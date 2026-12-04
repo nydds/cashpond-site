@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>n8n + LLM: Threads 자동화 파이프라인 구축 가이드</title>
+<meta name="description" content="n8n과 LLM을 연동해 Threads(스레드) 글 작성부터 포스팅까지 100% 자동화하는 파이프라인을 구축하는 것이 현실적으로 가능한가? 결론부터 말하면, **기술적으로는 충분히 실현 가능**하며, 특히 **무인 계정 운영(콘텐츠 공장)** 모델을 구축하는 데 있어 매우 강력한…"/>
+<meta property="og:type" content="website"/>
+<meta property="og:site_name" content="머니 저수지"/>
+<meta property="og:title" content="n8n + LLM: Threads 자동화 파이프라인 구축 가이드"/>
+<meta property="og:description" content="n8n과 LLM을 연동해 Threads(스레드) 글 작성부터 포스팅까지 100% 자동화하는 파이프라인을 구축하는 것이 현실적으로 가능한가? 결론부터 말하면, **기술적으로는 충분히 실현 가능**하며, 특히 **무인 계정 운영(콘텐츠 공장)** 모델을 구축하는 데 있어 매우 강력한…"/>
+<meta property="og:url" content="https://cashpond.kr/entry/n8n-LLM-Threads-%EC%9E%90%EB%8F%99%ED%99%94-%ED%8C%8C%EC%9D%B4%ED%94%84%EB%9D%BC%EC%9D%B8-%EA%B5%AC%EC%B6%95-%EA%B0%80%EC%9D%B4%EB%93%9C"/>
+<meta property="og:image" content="https://cashpond.kr/assets/images/e8c7f98dc989e413.jpg"/>
+<link rel="canonical" href="https://cashpond.kr/entry/n8n-LLM-Threads-%EC%9E%90%EB%8F%99%ED%99%94-%ED%8C%8C%EC%9D%B4%ED%94%84%EB%9D%BC%EC%9D%B8-%EA%B5%AC%EC%B6%95-%EA%B0%80%EC%9D%B4%EB%93%9C"/>
+<link rel="alternate" type="application/rss+xml" title="머니 저수지" href="/rss.xml"/>
+<link rel="stylesheet" href="/assets/style.css"/>
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9195074800454776" crossorigin="anonymous"></script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "mainEntityOfPage": {"@type": "WebPage", "@id": "https://cashpond.kr/entry/n8n-LLM-Threads-%EC%9E%90%EB%8F%99%ED%99%94-%ED%8C%8C%EC%9D%B4%ED%94%84%EB%9D%BC%EC%9D%B8-%EA%B5%AC%EC%B6%95-%EA%B0%80%EC%9D%B4%EB%93%9C"}, "headline": "n8n + LLM: Threads 자동화 파이프라인 구축 가이드", "url": "https://cashpond.kr/entry/n8n-LLM-Threads-%EC%9E%90%EB%8F%99%ED%99%94-%ED%8C%8C%EC%9D%B4%ED%94%84%EB%9D%BC%EC%9D%B8-%EA%B5%AC%EC%B6%95-%EA%B0%80%EC%9D%B4%EB%93%9C", "datePublished": "2026-09-24T10:00:48+09:00", "dateModified": "2026-11-17T13:52:33+09:00", "author": {"@type": "Person", "name": "Money복사기"}, "publisher": {"@type": "Organization", "name": "머니 저수지"}, "articleSection": "AI·테크·이슈", "image": "https://cashpond.kr/assets/images/e8c7f98dc989e413.jpg"}</script>
+</head>
+<body class="single">
+<a class="skip" href="#main">본문 바로가기</a>
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="/">머니 저수지</a>
+    <button class="menu-btn" type="button" aria-label="메뉴" aria-expanded="false">메뉴</button>
+    <nav class="gnb" id="gnb">
+      <a href="/">홈</a>
+      <a href="/category/">카테고리</a>
+      <a href="/tag/">태그</a>
+    </nav>
+    <form class="search" action="/search/" method="get" role="search">
+      <input type="search" name="q" placeholder="검색내용을 입력하세요." aria-label="블로그 내 검색"/>
+      <button type="submit">검색</button>
+    </form>
+  </div>
+</header>
+<main id="main" class="wrap">
+<article class="post">
+  <nav class="breadcrumb"><a href="/">홈</a> › <a href="/category/AI·테크·이슈/">AI·테크·이슈</a></nav>
+  <h1 class="post-title">n8n + LLM: Threads 자동화 파이프라인 구축 가이드</h1>
+  <p class="post-meta"><span class="by">Money복사기</span><time datetime="2026-09-24T10:00:48+09:00">2026. 9. 24.</time></p>
+  <div class="ad-slot" data-ad-label="post-top"><!-- AdSense manual slot: <ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-9195074800454776" data-ad-slot="SLOT_ID" data-ad-format="auto" data-full-width-responsive="true"></ins><script>(adsbygoogle=window.adsbygoogle||[]).push({});</script> --></div>
+  <figure class="hero"><img src="/assets/images/e8c7f98dc989e413.jpg" alt="n8n + LLM: Threads 자동화 파이프라인 구축 가이드" width="1200" height="630"/></figure>
+  <div class="entry-content"><p data-ke-size="size16">n8n과 LLM을 연동해 Threads(스레드) 글 작성부터 포스팅까지 100% 자동화하는 파이프라인을 구축하는 것이 현실적으로 가능한가? 결론부터 말하면, **기술적으로는 충분히 실현 가능**하며, 특히 **무인 계정 운영(콘텐츠 공장)** 모델을 구축하는 데 있어 매우 강력한 도구입니다.</p>
+<p data-ke-size="size16">혹시 매일 아침 일어나서 어떤 글을 쓸지 고민하며 하루를 시작해 본 적 있으신가요? 저는 처음에 '이걸 자동으로 하면 안 되나?'라는 생각으로 시작했는데요, 실제로 n8n 워크플로우를 짜는 과정은 생각보다 복잡했지만, 일단 돌아가기 시작하면 손이 전혀 가지 않는다는 점이 가장 큰 매력입니다.</p>
+<h4 data-ke-size="size20">핵심 요약</h4>
+<ul data-ke-list-type="disc" style="list-style-type: disc;">
+<li>**기술 스택**: n8n(오케스트레이션) + LLM(콘텐츠 생성) + Threads API(배포) 조합</li>
+</ul>
+<ul data-ke-list-type="disc" style="list-style-type: disc;">
+<li>**핵심 가치**: 반복적인 콘텐츠 발행 업무에서 해방되어 전략 수립에 집중 가능</li>
+</ul>
+<ul data-ke-list-type="disc" style="list-style-type: disc;">
+<li>**주의사항**: Threads API의 제한사항(일일게시 수)과 LLM의 할루시네이션 관리가 필수</li>
+</ul>
+<ul data-ke-list-type="disc" style="list-style-type: disc;">
+<li>**적합 대상**: 자체 API 접근 권한이 있거나, 브라우저 자동화 도구(Playwright 등)를 활용할 수 있는 개발자/기술형 마케터</li>
+</ul>
+<p data-ke-size="size16">---</p>
+<h3 data-ke-size="size23">문제와 배경: 왜 '수동 발행'은 한계가 있는가?</h3>
+<p data-ke-size="size16">콘텐츠 마케팅의 가장 큰 적은 '일관성'의 부재입니다. 아무리 좋은 아이디어가 있어도, 매일 정해진 시간에 고품질 콘텐츠를 발행하기란 물리적으로 어렵습니다. 특히 Threads는 트위터(X)와 달리 텍스트 중심의 빠른 소비가 특징인 플랫폼이라, **빈틈없는 업데이트 주기가 팔로워 성장에 직결**됩니다.</p>
+<p data-ke-size="size16">하지만 수동으로 매일 3~5개의 글을 작성하고, 해시태그를 붙이고, 이미지를 첨부하는 과정은 단순 반복 노동에 다름없습니다. 여기서 n8n과 LLM의 조합이 등장합니다.</p>
+<p data-ke-size="size16">&gt; "콘텐츠의 양(Quantity)이 질(Quality)을 이기는 시대가 왔습니다."</p>
+<p data-ke-size="size16">이것은 과장이 아닙니다. Threads 알고리즘은 초기 단계에서 빈도수를 높게 평가하는 경향이 있다는 점은 많은 커뮤니티에서 공유되는 경험칙입니다. 이 빈도수를 사람이 감당하기 위해 필요한 시간 비용은 무시할 수 없습니다.</p>
+<h4 data-ke-size="size20">Q. n8n과 LLM을 연동할 때 가장 큰 장점은 무엇인가요?</h4>
+<p data-ke-size="size16">n8n은 시각적 워크플로우 편집기를 제공해 코드 작성 부담을 줄여주고, LLM은 컨텍스트를 이해해 자연스러운 문장을 생성합니다. 이 둘을 결합하면 **'트리거(특정 시간/사건) → 콘텐츠 생성 → 플랫폼 배포'라는 로직을 하드코딩 없이 구현**할 수 있다는 점이 가장 큰 장점입니다.</p>
+<p><img alt="n8n workflow editor, LLM API node connection" src="https://blog.kakaocdn.net/dna/bx9LUf/dJMcagtAbWz/AAAAAAAAAAAAAAAAAAAAANeeIa1iyVDZeYvCO92ZkPtLXeBvoDJJeMlibioerF_f/img.jpg?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&amp;expires=1790780399&amp;allow_ip=&amp;allow_referer=&amp;signature=3oCjf9tpRaqLvuM2OpnFP6kCrik%3D"/></p>
+<p data-ke-size="size16">---</p>
+<h3 data-ke-size="size23">현재 상황과 확인 가능한 근거: 기술적 실현 가능성</h3>
+<p data-ke-size="size16">2024~2025년 기준, Threads API가 공개적으로 안정화되고 있으며, n8n은 해당 API를 위한 네이티브 노드나 커스텀 HTTP 요청 노드를 통해 연동할 수 있는 생태계가 갖춰져 있습니다.</p>
+<p data-ke-size="size16">**1. n8n의 역할 (오케스트레이터)**</p>
+<ul data-ke-list-type="disc" style="list-style-type: disc;">
+<li>**트리거 설정**: Cron Job을 통해 매일 아침 9시, 오후 1시 등 특정 시간에 워크플로우 실행</li>
+</ul>
+<ul data-ke-list-type="disc" style="list-style-type: disc;">
+<li>**데이터 수집**: RSS 피드, 경쟁사 계정 모니터링, 또는 내부 데이터베이스에서 소재 추출</li>
+</ul>
+<ul data-ke-list-type="disc" style="list-style-type: disc;">
+<li>**API 호출**: LLM API에 프롬프트 전송 및 결과 수신</li>
+</ul>
+<ul data-ke-list-type="disc" style="list-style-type: disc;">
+<li>**배포**: Threads API에 게시 요청 전송</li>
+</ul>
+<p data-ke-size="size16">**2. LLM의 역할 (콘텐츠 엔지니어)**</p>
+<ul data-ke-list-type="disc" style="list-style-type: disc;">
+<li>**컨텍스트 이식**: 브랜드 톤앤매너(Tone &amp; Manner)를 시스템 프롬프트에 고정</li>
+</ul>
+<ul data-ke-list-type="disc" style="list-style-type: disc;">
+<li>**변형 생성**: 하나의 주제에서 3가지 다른 각도의 스레드 글 생성 (A/B 테스트용)</li>
+</ul>
+<ul data-ke-list-type="disc" style="list-style-type: disc;">
+<li>**해시태그 제안**: 트렌딩 키워드를 반영한 최적의 해시태그 조합 제안</li>
+</ul>
+<p data-ke-size="size16">**3. Threads API의 접근성**</p>
+<ul data-ke-list-type="disc" style="list-style-type: disc;">
+<li>Meta(페이스북) 개발자 계정을 통해 Threads API 접근 권한을 신청할 수 있습니다.</li>
+</ul>
+<ul data-ke-list-type="disc" style="list-style-type: disc;">
+<li>**주의**: 초기 단계의 API는 일일 게시 횟수에 제한이 있을 수 있으므로, 공식 문서의 최신 Rate Limit을 반드시 확인해야 합니다.</li>
+</ul>
+<h4 data-ke-size="size20">Q. Threads API 없이도 자동화가 가능한가요?</h4>
+<p data-ke-size="size16">가능합니다. 하지만 **브라우저 자동화 도구(예: Playwright, Puppeteer)**를 n8n에 통합하여 실제 웹 브라우저처럼 로그인 후 게시 버튼을 클릭하는 방식을 사용해야 합니다. 이 방식은 API보다 불안정할 수 있으며, 계정 보안상 리스크가 있으므로 **공식 API 사용이 우선**되어야 합니다.</p>
+<p data-ke-size="size16">[CHART: compare | 자동화 방식 비교 | 안정성:API/브라우저, 속도:API/브라우저, 개발 난이도:API/브라우저 | API 방식 | 브라우저 자동화 방식]</p>
+<p data-ke-size="size16">---</p>
+<h3 data-ke-size="size23">독자에게 중요한 이유: '무인 공장' 모델의 의미</h3>
+<p data-ke-size="size16">이 파이프라인의 궁극적 목표는 **'무인 계정 운영(Factory)'**입니다. 마치 공장처럼, 소재가 들어오면(입력), LLM이 가공을 하고(처리), n8n이 컨베이어 벨트처럼 제품을 출고(게시)하는 구조입니다.</p>
+<p data-ke-size="size16">**1. 시간 비용의 획기적 절감**</p>
+<ul data-ke-list-type="disc" style="list-style-type: disc;">
+<li>수동 발행 시: 하루 1시간 이상 소요 (글쓰기 + 업로드 + 반응 확인)</li>
+</ul>
+<ul data-ke-list-type="disc" style="list-style-type: disc;">
+<li>자동화 시: 하루 10~15분 (출력물 검토 + 예외 상황 대응)</li>
+</ul>
+<p data-ke-size="size16">**2. 데이터 기반 최적화 가능**</p>
+<ul data-ke-list-type="disc" style="list-style-type: disc;">
+<li>자동화한 콘텐츠의 성과(좋아요, 리포스트)를 데이터베이스에 저장하고, 어떤 톤의 글이 반응이 좋은지 분석할 수 있습니다.</li>
+</ul>
+<ul data-ke-list-type="disc" style="list-style-type: disc;">
+<li>이 데이터를 다시 LLM의 프롬프트에 피드백하여 다음 주 콘텐츠의 퀄리티를 높이는 **'학습 루프'**를 만들 수 있습니다.</li>
+</ul>
+<p data-ke-size="size16">**3. 확장성**</p>
+<ul data-ke-list-type="disc" style="list-style-type: disc;">
+<li>하나의 워크플로우를 복제하여 다른 플랫폼(X, LinkedIn)으로 확장하거나, 다른 계정을 동시에 운영할 수 있습니다.</li>
+</ul>
+<p data-ke-size="size16">&gt; "자동화의 목적은 사람이 안 하는 게 아니라, 사람이 더 중요한 일을 하도록 만드는 것입니다."</p>
+<p><img alt="Content factory concept diagram, LLM processing, n8n distrib" src="https://blog.kakaocdn.net/dna/zpM1c/dJMcaamtbIW/AAAAAAAAAAAAAAAAAAAAAL8YeQokfO3qadHDeBNEtLysqZrncTg-cyHIwNEGHPk5/img.jpg?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&amp;expires=1790780399&amp;allow_ip=&amp;allow_referer=&amp;signature=Xzw6ptd1Zp5Wh5M%2Fdz82UIf5nJY%3D"/></p>
+<p data-ke-size="size16">---</p>
+<h3 data-ke-size="size23">선택지와 실제 적용 시 고려 사항</h3>
+<p data-ke-size="size16">이제 실제 구축을 앞두고 있다면, 아래 사항들을 반드시 검토해야 합니다.</p>
+<h4 data-ke-size="size20">1. LLM 선택과 프롬프트 엔지니어링</h4>
+<ul data-ke-list-type="disc" style="list-style-type: disc;">
+<li>**모델 선택**: GPT-4o, Claude 3.5 Sonnet, Llama 3 등 최신 모델을 추천합니다. 한국어 자연스러움이 중요하므로, **한국어 최적화 성능이 입증된 모델**을 선택하세요.</li>
+</ul>
+<ul data-ke-list-type="disc" style="list-style-type: disc;">
+<li>**프롬프트 구조화**:</li>
+</ul>
+<ul data-ke-list-type="disc" style="list-style-type: disc;">
+<li>*역할 정의*: "당신은 [산업] 분야의 전문가입니다."</li>
+</ul>
+<ul data-ke-list-type="disc" style="list-style-type: disc;">
+<li>*스타일 지정": "구어체, 친근하게, 이모지 적절히 사용"</li>
+</ul>
+<ul data-ke-list-type="disc" style="list-style-type: disc;">
+<li>*제약 조건*: "500자 이내, 해시태그 3개 포함, CTA(행동 유도) 포함"</li>
+</ul>
+<ul data-ke-list-type="disc" style="list-style-type: disc;">
+<li>*출력 형식": JSON 또는 특정 구문으로 정렬하여 n8n이 파싱하기 쉽게 만듦</li>
+</ul>
+<h4 data-ke-size="size20">2. n8n 워크플로우 설계 팁</h4>
+<ul data-ke-list-type="disc" style="list-style-type: disc;">
+<li>**에러 핸들링**: LLM 응답이 형식에 맞지 않거나, API 호출 실패 시 어떻게 할지 분기(IF) 노드를 반드시 설정하세요.</li>
+</ul>
+<ul data-ke-list-type="disc" style="list-style-type: disc;">
+<li>**대기 시간(Sleep)**: 연달아 게시할 경우, Threads API의 Rate Limit을 피하기 위해 게시 사이 간격을 두는 Sleep 노드를 삽입하세요.</li>
+</ul>
+<ul data-ke-list-type="disc" style="list-style-type: disc;">
+<li>**데이터베이스 연결**: PostgreSQL 또는 Airtable 등 외부 DB에 생성된 콘텐츠와 발행 메타데이터를 저장하는 노드를 추가하세요. 추후 분석을 위해 필수입니다.</li>
+</ul>
+<h4 data-ke-size="size20">3. 법적 및 윤리적 고려</h4>
+<ul data-ke-list-type="disc" style="list-style-type: disc;">
+<li>**인공지능 표시**: 많은 플랫폼에서 AI 생성 콘텐츠에 대한 표기를 요구하거나 권장합니다. Meta의 정책도 계속 업데이트되므로, **AI 생성임을 투명하게 밝히는 것**이 계정 안전을 위해 유리할 수 있습니다.</li>
+</ul>
+<ul data-ke-list-type="disc" style="list-style-type: disc;">
+<li>**저작권**: LLM이 생성한 텍스트의 저작권은 현재 법적 쟁점이 있으므로, 상업적 활용 시 주의가 필요합니다.</li>
+</ul>
+<h4 data-ke-size="size20">Q. 비용은 얼마나 들까요?</h4>
+<ul data-ke-list-type="disc" style="list-style-type: disc;">
+<li>**n8n**: 자체 호스팅 시 서버 비용(월 5~10달러 수준) 또는 클라우드 요금제</li>
+</ul>
+<ul data-ke-list-type="disc" style="list-style-type: disc;">
+<li>**LLM API**: 사용량 기반 과금. 하루 10개 글 생성 시 월 10~50달러 수준으로 추정됩니다 (모델과 토큰 수에 따라 변동).</li>
+</ul>
+<ul data-ke-list-type="disc" style="list-style-type: disc;">
+<li>**Threads API**: 무료 (Meta 개발자 계정 필요)</li>
+</ul>
+<p data-ke-size="size16">[CHART: bar | 월 예상 자동화 비용 구성 | n8n 서버:5, LLM API:20, 기타 도구:5 | 달러(USD)]</p>
+<p data-ke-size="size16">---</p>
+<h3 data-ke-size="size23">핵심 요약과 다음 단계</h3>
+<p data-ke-size="size16">n8n과 LLM을 활용한 Threads 자동화 파이프라인은 단순한 '편리함'을 넘어, **콘텐츠 비즈니스의 스케일업(확장성)**을 가능하게 하는 핵심 인프라입니다. 하지만 기술적 구현 이후의 **'콘텐츠 전략'**과 **'품질 관리'**가 성공의 열쇠입니다.</p>
+<p data-ke-size="size16">**다음 단계 액션 플랜:**</p>
+<p data-ke-size="size16">1. **소규모 테스트**: n8n 워크플로우를 만들어 하루 1개 글만 자동 생성/게시하도록 설정</p>
+<p data-ke-size="size16">2. **품질 모니터링**: 1주일간 생성된 콘텐츠의 톤앤매너와 정확성 확인</p>
+<p data-ke-size="size16">3. **프롬프트 보완**: 부족한 부분(예: 이모지 과다, 문법 오류)을 프롬프트에 반영</p>
+<p data-ke-size="size16">4. **확장**: 안정화 후 게시 빈도를 높이고, 데이터베이스 연동을 통해 성과 추적 시작</p>
+<p data-ke-size="size16">&gt; "완벽한 자동화보다, 꾸준한 자동화가 더 중요합니다."</p>
+<h4 data-ke-size="size20">자주 묻는 질문 (FAQ)</h4>
+<p data-ke-size="size16">**Q1. n8n 노드 설치 없이 Threads API 연동이 가능한가요?**</p>
+<p data-ke-size="size16">A1. 네, 'HTTP Request' 노드를 직접 구성하여 Threads API 엔드포인트에 POST 요청을 보내는 방식으로 구현할 수 있습니다. 공식 노드가 없더라도 기능 자체는 동일합니다.</p>
+<p data-ke-size="size16">**Q2. LLM이 잘못된 사실을 생성(할루시네이션)하면 어떻게 하나요?**</p>
+<p data-ke-size="size16">A2. 팩트 체크가 필요한 콘텐츠(뉴스, 과학 등)에는 LLM 생성 내용을 그대로 게시하지 말고, **인간 검토(Human-in-the-loop)** 단계를 꼭 삽입하세요. 또는 RAG(검색 증강 생성) 기법을 활용해 신뢰할 수 있는 소스 기반 생성을 유도하세요.</p>
+<p data-ke-size="size16">**Q3. 스팸으로 간주되어 계정 정지 위험은 없나요?**</p>
+<p data-ke-size="size16">A3. 일일 게시 횟수를 과도하게 늘리지 않고, 자연스러운 시간 간격을 두며, 콘텐츠 질을 유지하면 위험은 낮습니다. 하지만 '무제한'으로 폭주하면 플랫폼 정책에 따라 제재를 받을 수 있으므로, **공식 Rate Limit을 철저히 준수**해야 합니다.</p>
+<p data-ke-size="size16">**Q4. 이미지 생성도 함께 자동화할 수 있나요?**</p>
+<p data-ke-size="size16">A4. 네, DALL-E 3, 공식 API 제공 이미지 모델(예: OpenAI GPT Image, Black Forest Labs FLUX.2)을 n8n에 연동하여 텍스트와 함께 이미지를 생성하고, 이를 Threads 게시 요청에 첨부 파일로 포함시킬 수 있습니다.</p>
+<p data-ke-size="size16">**Q5. 기존 블로그 글을 Threads용으로 변환하는 것도 가능할까요?**</p>
+<p data-ke-size="size16">A5. 매우 효과적입니다. 블로그 RSS 피드를 n8n 트리거로 사용하고, LLM을 통해 긴 블로그 글을 Threads에 적합한 짧은 스레드(3~5개 연동 글)로 요약/변환하는 워크플로우가 인기입니다.</p>
+<p data-ke-size="size16">---</p>
+<p data-ke-size="size16">**출처:**</p>
+<p data-ke-size="size16">[^1]: Meta for Developers - Threads API Documentation (공식 API 규격 및 Rate Limit)</p>
+<p data-ke-size="size16">[^2]: n8n Community Forum - Threads API integration examples (커뮤니티 공유 사례)</p>
+<p data-ke-size="size16">[^3]: OpenAI/Claude API Pricing Pages (LLM 호출 비용 기준)</p>
+<h2 data-ke-size="size26">n8n #AI자동화 #Threads #콘텐츠마케팅 #LLM #무인계정 #생산성향상 #자동화워크플로우</h2>
+<p data-ke-size="size16">정리하면, 콘텐츠 발행의 적은 '시간 부족'이 아니라 '일관성 부족'입니다. 수동으로 직접 작성하는 글의 비율이 높다면, 그중 반복되는 부분부터 자동화 후보에 올려 두는 게 시작점입니다. 다음 글에서는 n8n으로 블로그 RSS를 스레드 자동화하는 구체적인 프롬프트 템플릿을 공유합니다.</p></div>
+  <div class="post-tags"><a href="/tag/AI자동화/">#AI자동화</a><a href="/tag/LLM/">#LLM</a><a href="/tag/n8n/">#n8n</a><a href="/tag/Threads/">#Threads</a><a href="/tag/콘텐츠마케팅/">#콘텐츠마케팅</a></div>
+  <div class="ad-slot" data-ad-label="post-bottom"><!-- AdSense manual slot: <ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-9195074800454776" data-ad-slot="SLOT_ID" data-ad-format="auto" data-full-width-responsive="true"></ins><script>(adsbygoogle=window.adsbygoogle||[]).push({});</script> --></div>
+  <nav class="post-nav"><a class="prev" href="/entry/매일-반복-업무에-치여-산다면-AI-자동화-도구-고르기-전-꼭-확인할-3가지"><span>이전 글</span><strong>매일 반복 업무에 치여 산다면? AI 자동화 도구 고르기 전 꼭 확인할 3가지</strong></a><a class="next" href="/entry/비개발자-AI-도구로-24시간-내-Micro-SaaS-출시-실전"><span>다음 글</span><strong>비개발자 AI 도구로 24시간 내 Micro-SaaS 출시 실전</strong></a></nav>
+  <section class="related"><h2>같은 카테고리 글</h2><ul><li><a href="/entry/정부지원금-신청방법-정부24-조회-결과는-지급-확정이-아니다-신청-전-확인할-5가지">정부지원금 신청방법: 정부24 조회 결과는 &#x27;지급 확정&#x27;이 아니다, 신청 전 확인할 5가지</a></li><li><a href="/entry/서울시-지원금-10월-16일-지나면-100만원이-사라진다-자격-안-맞으면-0원-맞으면-최대-800만원">서울시 지원금, 10월 16일 지나면 100만원이 사라진다: 자격 안 맞으면 0원, 맞으면 최대 800만원</a></li><li><a href="/entry/kospi-crash-5-things-to-check">코스피 -5.46% 급락, 개인투자자가 지금 확인해야 할 5가지</a></li><li><a href="/entry/보험료-비교-조회-전-필수-체크리스트-3가지">보험료 비교 조회 전 필수 체크리스트 3가지</a></li></ul></section>
+</article>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <p class="f-brand">머니 저수지</p>
+    <p>한국과 미국의 거시경제·세금·금융 실무 가이드 — 연말정산·청약·대출·배당을 숫자와 출처로 정리합니다</p>
+    <p class="copy">© Money복사기 · <a href="/rss.xml">RSS</a> · <a href="/sitemap.xml">사이트맵</a> · <a href="/ads.txt">ads.txt</a></p>
+  </div>
+</footer>
+<script src="/assets/app.js" defer></script>
+</body>
+</html>

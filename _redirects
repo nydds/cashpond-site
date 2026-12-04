@@ -1,0 +1,5 @@
+/rss /rss.xml 200
+/rss/ /rss.xml 200
+/feed /rss.xml 200
+/search/* /search/index.html 200
+/category /category/ 301

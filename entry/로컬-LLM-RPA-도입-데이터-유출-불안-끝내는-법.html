@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>로컬 LLM RPA 도입, 데이터 유출 불안 끝내는 법</title>
+<meta name="description" content="클라우드 API 비용이 매달 고정 지출로 자리 잡았다면, &#x27;내 PC가 곧 AI 데이터센터가 되는 날&#x27;을 준비할 시점이다. 핵심은 기업 내부 데이터가 외부로 나가지 않는 로컬 LLM 기반 RPA 솔루션을 구축하는 것이다. 이는 단순한 기술 전환이 아닌, 데이터 주권을 되찾는 보안…"/>
+<meta property="og:type" content="website"/>
+<meta property="og:site_name" content="머니 저수지"/>
+<meta property="og:title" content="로컬 LLM RPA 도입, 데이터 유출 불안 끝내는 법"/>
+<meta property="og:description" content="클라우드 API 비용이 매달 고정 지출로 자리 잡았다면, &#x27;내 PC가 곧 AI 데이터센터가 되는 날&#x27;을 준비할 시점이다. 핵심은 기업 내부 데이터가 외부로 나가지 않는 로컬 LLM 기반 RPA 솔루션을 구축하는 것이다. 이는 단순한 기술 전환이 아닌, 데이터 주권을 되찾는 보안…"/>
+<meta property="og:url" content="https://cashpond.kr/entry/%EB%A1%9C%EC%BB%AC-LLM-RPA-%EB%8F%84%EC%9E%85-%EB%8D%B0%EC%9D%B4%ED%84%B0-%EC%9C%A0%EC%B6%9C-%EB%B6%88%EC%95%88-%EB%81%9D%EB%82%B4%EB%8A%94-%EB%B2%95"/>
+<meta property="og:image" content="https://cashpond.kr/assets/images/88ffc08cdbef8f3b.jpg"/>
+<link rel="canonical" href="https://cashpond.kr/entry/%EB%A1%9C%EC%BB%AC-LLM-RPA-%EB%8F%84%EC%9E%85-%EB%8D%B0%EC%9D%B4%ED%84%B0-%EC%9C%A0%EC%B6%9C-%EB%B6%88%EC%95%88-%EB%81%9D%EB%82%B4%EB%8A%94-%EB%B2%95"/>
+<link rel="alternate" type="application/rss+xml" title="머니 저수지" href="/rss.xml"/>
+<link rel="stylesheet" href="/assets/style.css"/>
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9195074800454776" crossorigin="anonymous"></script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "mainEntityOfPage": {"@type": "WebPage", "@id": "https://cashpond.kr/entry/%EB%A1%9C%EC%BB%AC-LLM-RPA-%EB%8F%84%EC%9E%85-%EB%8D%B0%EC%9D%B4%ED%84%B0-%EC%9C%A0%EC%B6%9C-%EB%B6%88%EC%95%88-%EB%81%9D%EB%82%B4%EB%8A%94-%EB%B2%95"}, "headline": "로컬 LLM RPA 도입, 데이터 유출 불안 끝내는 법", "url": "https://cashpond.kr/entry/%EB%A1%9C%EC%BB%AC-LLM-RPA-%EB%8F%84%EC%9E%85-%EB%8D%B0%EC%9D%B4%ED%84%B0-%EC%9C%A0%EC%B6%9C-%EB%B6%88%EC%95%88-%EB%81%9D%EB%82%B4%EB%8A%94-%EB%B2%95", "datePublished": "2026-10-03T15:43:22+09:00", "dateModified": "2026-11-17T13:52:05+09:00", "author": {"@type": "Person", "name": "Money복사기"}, "publisher": {"@type": "Organization", "name": "머니 저수지"}, "articleSection": "AI·테크·이슈", "image": "https://cashpond.kr/assets/images/88ffc08cdbef8f3b.jpg"}</script>
+</head>
+<body class="single">
+<a class="skip" href="#main">본문 바로가기</a>
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="/">머니 저수지</a>
+    <button class="menu-btn" type="button" aria-label="메뉴" aria-expanded="false">메뉴</button>
+    <nav class="gnb" id="gnb">
+      <a href="/">홈</a>
+      <a href="/category/">카테고리</a>
+      <a href="/tag/">태그</a>
+    </nav>
+    <form class="search" action="/search/" method="get" role="search">
+      <input type="search" name="q" placeholder="검색내용을 입력하세요." aria-label="블로그 내 검색"/>
+      <button type="submit">검색</button>
+    </form>
+  </div>
+</header>
+<main id="main" class="wrap">
+<article class="post">
+  <nav class="breadcrumb"><a href="/">홈</a> › <a href="/category/AI·테크·이슈/">AI·테크·이슈</a></nav>
+  <h1 class="post-title">로컬 LLM RPA 도입, 데이터 유출 불안 끝내는 법</h1>
+  <p class="post-meta"><span class="by">Money복사기</span><time datetime="2026-10-03T15:43:22+09:00">2026. 10. 3.</time></p>
+  <div class="ad-slot" data-ad-label="post-top"><!-- AdSense manual slot: <ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-9195074800454776" data-ad-slot="SLOT_ID" data-ad-format="auto" data-full-width-responsive="true"></ins><script>(adsbygoogle=window.adsbygoogle||[]).push({});</script> --></div>
+  <figure class="hero"><img src="/assets/images/88ffc08cdbef8f3b.jpg" alt="로컬 LLM RPA 도입, 데이터 유출 불안 끝내는 법" width="1200" height="630"/></figure>
+  <div class="entry-content"><p data-ke-size="size16">클라우드 API 비용이 매달 고정 지출로 자리 잡았다면, '내 PC가 곧 AI 데이터센터가 되는 날'을 준비할 시점이다. 핵심은 기업 내부 데이터가 외부로 나가지 않는 <b>로컬 LLM 기반 RPA</b> 솔루션을 구축하는 것이다. 이는 단순한 기술 전환이 아닌, 데이터 주권을 되찾는 보안 전략이다.</p>
+<h3 data-ke-size="size23">핵심 요약</h3>
+<ul data-ke-list-type="disc" style="list-style-type: disc;">
+<li><b>로컬 LLM 운영체제</b>: 인터넷 연결 없이도 AI 추론이 가능한 하드웨어/소프트웨어 환경 구축.</li>
+<li><b>제로-트러스트 보안</b>: 모든 요청을 의심하고, 데이터가 외부 클라우드 서버로 전송되지 않도록 격리.</li>
+<li><b>Aiden 활용</b>: 깃허브에 공개된 local-first AI OS. 1,500개 이상의 자동화 스킬을 로컬에서 실행.</li>
+<li><b>선택 기준</b>: GPU 성능, 모델 양자화 수준, 스킬 호환성 세 가지로 판단.</li>
+</ul>
+<figure><img alt="로컬 LLM RPA 관련 이미지" src="https://images.pexels.com/photos/8438967/pexels-photo-8438967.jpeg?auto=compress&amp;cs=tinysrgb&amp;h=650&amp;w=940&amp;auto=compress&amp;cs=tinysrgb&amp;w=1200"/>
+<figcaption>📷 Photo by Google DeepMind on Pexels</figcaption>
+</figure>
+<h2 data-ke-size="size26">문제와 배경: 클라우드 의존의 한계</h2>
+<h3 data-ke-size="size23">Q. 왜 갑자기 로컬 AI가 중요해졌나?</h3>
+<p data-ke-size="size16">클라우드 AI의 성능은 뛰어나지만, <b>데이터 전송 과정에서의 프라이버시 리스크</b>가 상존한다. 금융, 의료, 제조업 등 규제 산업은 민감한 데이터를 외부 서버로 보내는 것 자체가 위법이거나 내부 정책 위반일 수 있다. 현재 많은 기업은 '클라우드 API 호출' 단계에서 데이터가 어디로 가는지 전적으로 제3자 제공자에 의존하고 있다. 이는 디지털 시대의 '해방'이 아니라 '위탁'에 불과하다.</p>
+<p data-ke-size="size16">클라우드 비용 구조도 문제다. 처리량에 비례하는 과금 방식은 업무량이 증가할수록 비용이 기하급수적으로 늘어난다. 반면, 로컬 인프라는 초기 투자 비용(CAPEX)이 크지만, 운용 비용(OPEX)은 상대적으로 고정적이다. 장기적인 관점에서 로컬 전환은 비용 효율성뿐 아니라 <b>데이터 주권 회복</b>이라는 전략적 가치를 지닌다.</p>
+<blockquote data-ke-style="style1">
+<p data-ke-size="size16">"데이터는 이제 원유가 아니라, 우리 손에 꼭 쥐어야 할 주권이다."</p>
+</blockquote>
+<p data-ke-size="size16">물론 클라우드가 더 나은 경우도 있다. 초거대 모델의 가장 최신 버전이 필요하거나, 극한의 추론 속도가 요구되는 실시간 서비스라면 클라우드가 여전히 우세하다. 단, '민감 데이터 + 반복 업무'라는 조합이라면 로컬이 압도적 우위를 점한다.</p>
+<h2 data-ke-size="size26">현재 상황과 확인 가능한 근거</h2>
+<h3 data-ke-size="size23">Q. 로컬에서 실행 가능한 AI의 성능은 어디까지인가?</h3>
+<p data-ke-size="size16">현재 기술 수준은 1년 전과 비교할 수 없을 정도로 빨라졌다. <b>양자화(Quantization) 기술</b>의 발전으로, 과거 서버급 GPU가 필요했던 모델들이 소비자용 PC의 GPU에서도 효율적으로 구동된다. <b>Aiden</b>은 깃허브에 공개된 local-first AI OS로, 1,500개 이상의 자동화 스킬을 로컬에서 실행한다. 파일 조작, 데이터 추출, 보고서 작성 같은 구조화된 업무 프로세스를 인터넷 없이 처리할 수 있다는 의미다.</p>
+<figure><img alt="로컬 LLM RPA 관련 이미지" src="https://images.pexels.com/photos/34207359/pexels-photo-34207359.jpeg?auto=compress&amp;cs=tinysrgb&amp;h=650&amp;w=940&amp;auto=compress&amp;cs=tinysrgb&amp;w=1200"/>
+<figcaption>📷 Photo by Brett Sayles on Pexels</figcaption>
+</figure>
+<table data-ke-align="alignLeft">
+<thead>
+<tr>
+<th style="text-align: left;">구분</th>
+<th style="text-align: left;">클라우드 기반 RPA</th>
+<th style="text-align: left;">로컬 기반 RPA (제로-트러스트)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><b>데이터 전송</b></td>
+<td style="text-align: left;">외부 API 서버로 전송</td>
+<td style="text-align: left;">내부 네트워크 내 처리</td>
+</tr>
+<tr>
+<td style="text-align: left;"><b>보안 리스크</b></td>
+<td style="text-align: left;">전송 중 탈취, 제공자 정책 변경</td>
+<td style="text-align: left;">물리적 격리, 완전한 통제</td>
+</tr>
+<tr>
+<td style="text-align: left;"><b>비용 구조</b></td>
+<td style="text-align: left;">사용량 과금 (가변)</td>
+<td style="text-align: left;">초기 장비 투자 + 전기료 (고정)</td>
+</tr>
+<tr>
+<td style="text-align: left;"><b>응답 속도</b></td>
+<td style="text-align: left;">네트워크 지연 포함</td>
+<td style="text-align: left;">하드웨어 성능 의존 (일반적으로 빠름)</td>
+</tr>
+<tr>
+<td style="text-align: left;"><b>모델 업데이트</b></td>
+<td style="text-align: left;">제공자 서버에서 자동 반영</td>
+<td style="text-align: left;">수동 업데이트 필요</td>
+</tr>
+</tbody>
+</table>
+<p data-ke-size="size16"><b>Aiden 스킬의 규모</b>가 갖는 의미는 단순하지 않다. 1,500개 이상의 스킬은 특정 업무에 국한되지 않고, 광범위한 기업 프로세스를 자동화할 수 있는 '범용성'을 보여준다. 이 스킬들을 로컬 LLM과 연결하면, 인터넷 없이도 복잡한 비즈니스 로직을 실행할 수 있는 '오프라인 AI 데이터센터'가 완성된다.</p>
+<p data-ke-size="size16">👉 정리하면: 기술적 장벽은 낮아졌고, 이제 남은 과제는 '어떤 하드웨어와 모델 조합'을 선택하느냐의 문제다.</p>
+<h2 data-ke-size="size26">독자에게 중요한 이유: 보안과 생산성의 교차점</h2>
+<h3 data-ke-size="size23">Q. 제로-트러스트 기반 RPA가 내 업무에 미치는 영향은?</h3>
+<p data-ke-size="size16">'제로-트러스트'란 '절대 신뢰하지 않고, 항상 검증한다'는 보안 원칙이다. 로컬 AI 환경에서 이 원칙은 <b>데이터가 기기를 나가지 않도록 하는 것</b>으로 구체화된다. 도입 시 얻는 이점은 두 가지다. 첫째, <b>심리적 안정감</b>이다. '내 데이터가 외부 서버에 기록되지 않는다'는 확신은 클라우드 사용 시에는 얻기 어렵다. 둘째, <b>응답 예측 가능성</b>이다. 네트워크 장애나 API 장애가 발생해도 로컬 시스템은 정상 작동한다. 이는 업무 연속성(BCP) 측면에서 결정적이다.</p>
+<p data-ke-size="size16">생산성 측면에서도 변화가 크다. 클라우드 API 호출 시 발생하는 대기 시간(Latency)이 제거되면, 대량 데이터 처리나 실시간 피드백이 필요한 자동화 작업의 효율이 극대화된다. 특히 Aiden처럼 표준화된 작업 단위들이 로컬에서 실행될 때, IT 부서 없이도 비즈니스 사용자가 직접 자동화 시나리오를 구성하고 테스트할 수 있는 환경이 만들어진다.</p>
+<figure><img alt="로컬 LLM RPA 관련 이미지" src="https://images.pexels.com/photos/34207369/pexels-photo-34207369.jpeg?auto=compress&amp;cs=tinysrgb&amp;h=650&amp;w=940&amp;auto=compress&amp;cs=tinysrgb&amp;w=1200"/>
+<figcaption>📷 Photo by Ann H on Pexels</figcaption>
+</figure>
+<p data-ke-size="size16">단, 주의할 점도 있다. 로컬 환경은 '완전 격리'를 의미한다. 즉, 인터넷에 연결된 최신 정보나 외부 API 서비스와의 연동이 제한된다. 따라서 이 시스템은 <b>내부 데이터 기반의 처리</b>에 최적화되어 있으며, 외부 정보 검색이 핵심인 용도에는 적합하지 않을 수 있다. 이 한계를 명확히 인지하고 도입 범위를 설정해야 한다.</p>
+<h2 data-ke-size="size26">선택지와 실제 적용 시 고려 사항</h2>
+<h3 data-ke-size="size23">Q. 로컬 AI 도입 시 체크해야 할 3가지 기준은?</h3>
+<p data-ke-size="size16">로컬 AI OS 구축은 단순한 소프트웨어 설치 문제가 아니다. 하드웨어, 모델, 스킬 호환성 세 축의 균형이 필요하다.</p>
+<ol data-ke-list-type="decimal" style="list-style-type: decimal;">
+<li><b>하드웨어 성능 (GPU VRAM)</b>: LLM의 크기에 따라 필요한 VRAM 용량이 다르다. 7B~13B 파라미터 모델은 중급 게임용 GPU로도 구동 가능하지만, 70B 이상의 대형 모델은 데이터센터급 하드웨어가 요구될 수 있다. 자신의 업무가 요구하는 모델 크기를 먼저 정의하라.</li>
+<li><b>모델 선택 (양자화 수준)</b>: 같은 모델이라도 양자화 비트 수(8-bit, 4-bit 등)에 따라 성능과 속도가 달라진다. 4-bit 양자화는 속도와 용량 효율이 좋지만, 미세한 문맥 이해력은 다소 저하될 수 있다. 업무의 정밀도에 맞춰 선택해야 한다.</li>
+<li><b>스킬 호환성</b>: Aiden 스킬 중 어떤 작업이 로컬 환경에서 완벽하게 재현되는지 확인해야 한다. 일부 스킬은 외부 라이브러리나 API에 의존할 수 있으므로, 이를 로컬 환경에서 대체할 수 있는지가 핵심이다.</li>
+</ol>
+<figure><img alt="로컬 LLM RPA 관련 이미지" src="https://images.pexels.com/photos/16544054/pexels-photo-16544054.jpeg?auto=compress&amp;cs=tinysrgb&amp;h=650&amp;w=940&amp;auto=compress&amp;cs=tinysrgb&amp;w=1200"/>
+<figcaption>📷 Photo by Andrey Matveev on Pexels</figcaption>
+</figure>
+<p data-ke-size="size16"><b>판단 프레임워크: '격리-성능-확장' 3각형</b></p>
+<ul data-ke-list-type="disc" style="list-style-type: disc;">
+<li><b>격리(Isolation)</b>: 데이터가 외부로 나가지 않는 물리적/논리적 장치가 확보되었는가?</li>
+<li><b>성능(Performance)</b>: 업무 피크 시간대에 필요한 응답 속도를 하드웨어가 보장하는가?</li>
+<li><b>확장(Scalability)</b>: 1,500개 이상의 스킬 중 필요한 부분을 단계적으로 추가하고 관리할 수 있는 구조인가?</li>
+</ul>
+<p data-ke-size="size16">이 세 가지 질문에 '예'라고 답할 수 있을 때만 도입을 결정하라. 하나라도 '아니오'라면, 클라우드 하이브리드 모델이나 클라우드 전용 솔루션을 재검토하는 것이 합리적이다.</p>
+<p data-ke-size="size16">👉 정리하면: '가장 비싼 하드웨어'가 아니라, '내 업무에 맞는 최소 사양'을 찾는 것이 비용 대비 효과의 핵심이다.</p>
+<h2 data-ke-size="size26">핵심 요약과 다음 단계</h2>
+<h3 data-ke-size="size23">Q. 오늘 당장 시작할 수 있는 첫 단계는?</h3>
+<p data-ke-size="size16">로컬 AI 데이터센터 구축은 거창한 프로젝트로 보일 수 있지만, 실제 첫 단계는 간단하다. <b>현재 클라우드에서 처리하는 업무 중 '민감도가 높지만 복잡도는 낮다'는 작업</b>을 식별하는 것이다. 예를 들어, 내부 보고서 형식 변환, 데이터 마스킹, 단순 추출 작업 등이 해당된다.</p>
+<p data-ke-size="size16">이러한 작업들을 Aiden 스킬 목록에서 매칭하고, 해당 스킬을 로컬 LLM으로 구동할 수 있는지 테스트해보자. 작은 성공 사례가 쌓여야 조직 내 신뢰가 생기고, 점차 더 복잡한 프로세스로 확장할 수 있다.</p>
+<blockquote data-ke-style="style1">
+<p data-ke-size="size16">"완벽한 시스템은 없지만, 리스크를 통제할 수 있는 시스템은 있다."</p>
+</blockquote>
+<p data-ke-size="size16">클라우드 의존에서 탈피하는 것은 기술적 선택이 아니라, <b>데이터 주권을 회복하는 전략적 결정</b>이다. 1,500개 이상의 스킬이 준비된 생태계에서, 이제 남은 것은 내 PC를 AI 데이터센터로 바꾸는 실행 의지뿐이다. 첫 단계는 민감도가 높은 저복잡도 업무 하나를 골라 로컬에서 테스트하는 것이다.</p>
+<h3 data-ke-size="size23">자주 묻는 질문</h3>
+<p data-ke-size="size16"><b>Q1. 로컬 LLM은 클라우드 LLM보다 성능이 떨어지지 않나요?</b></p>
+<p data-ke-size="size16">A. 모델 크기에 따라 다르다. 최신 최상위 클라우드 모델에 비해 미세한 추론 능력은 부족할 수 있다. 하지만 특정 도메인에 fine-tuning된 로컬 모델은 해당 업무에서 클라우드 모델과 동등하거나 더 나은 성능을 낼 수 있다. 업무 특화도가 높을수록 로컬의 이점이 크다.</p>
+<p data-ke-size="size16"><b>Q2. Aiden이란 구체적으로 무엇인가요?</b></p>
+<p data-ke-size="size16">A. 깃허브에 공개된 local-first AI 운영체제다. 1,500개 이상의 자동화 스킬을 로컬에서 실행하며, API와 CLI를 제공한다. 인터넷 없이 Ollama 같은 로컬 모델로 동작하는 것이 특징이다.</p>
+<p data-ke-size="size16"><b>Q3. 인터넷이 끊겨도 RPA가 작동하나요?</b></p>
+<p data-ke-size="size16">A. 로컬 LLM 기반 RPA는 인터넷 연결 없이도 내부 프로세스를 처리할 수 있다. 단, 외부 웹 크롤링이나 클라우드 API 연동이 필요한 스킬은 예외이다.</p>
+<p data-ke-size="size16"><b>Q4. 초기 투자 비용은 어느 정도인가요?</b></p>
+<p data-ke-size="size16">A. 사용하는 모델 크기에 따라 다르다. 7B~13B 모델은 소비자용 GPU(16GB VRAM 이상)로 충분해 수백만 원대부터 시작할 수 있다. 70B 이상 모델은 기업용 GPU 클러스터가 필요해 비용이 수천만 원에서 수억 원대까지 상승할 수 있다.</p>
+<p data-ke-size="size16"><b>Q5. 보안 업데이트는 어떻게 관리하나요?</b></p>
+<p data-ke-size="size16">A. 클라우드와 달리 수동으로 OS와 LLM 런타임 업데이트를 관리해야 한다. 정기적인 패치 적용과 취약점 스캔을 위한 내부 IT 프로세스가 필수적이다.</p>
+<h3 data-ke-size="size23">출처</h3>
+<div class="footnote"><hr data-ke-style="style1"/>
+<ol data-ke-list-type="decimal" style="list-style-type: decimal;">
+<li id="fn:1">Aiden - local-first AI OS (GitHub: <a href="https://github.com/silxntrxge/aiden">github.com/silxntrxge/aiden</a>, 1,500+ skills) <a class="footnote-backref" href="#fnref:1" title="Jump back to footnote 1 in the text">↩</a></li>
+<li id="fn:2">로컬 LLM 양자화 기술 관련 공개 기술 자료 (4-bit/8-bit 성능 비교 기준) <a class="footnote-backref" href="#fnref:2" title="Jump back to footnote 2 in the text">↩</a></li>
+<li id="fn:3">제로-트러스트 보안 아키텍처 개념 (NIST 및 주요 보안 컨퍼런스 발표 자료 기반) <a class="footnote-backref" href="#fnref:3" title="Jump back to footnote 3 in the text">↩</a></li>
+</ol>
+</div></div>
+  <div class="post-tags"><a href="/tag/ai데이터센터/">#ai데이터센터</a><a href="/tag/RPA자동화/">#RPA자동화</a><a href="/tag/데이터보안/">#데이터보안</a><a href="/tag/로컬AI/">#로컬AI</a><a href="/tag/생산성향상/">#생산성향상</a><a href="/tag/제로트러스트/">#제로트러스트</a></div>
+  <div class="ad-slot" data-ad-label="post-bottom"><!-- AdSense manual slot: <ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-9195074800454776" data-ad-slot="SLOT_ID" data-ad-format="auto" data-full-width-responsive="true"></ins><script>(adsbygoogle=window.adsbygoogle||[]).push({});</script> --></div>
+  <nav class="post-nav"><a class="prev" href="/entry/Rust-경량-DB-관리자가-AI-워크플로우를-바꾼다"><span>이전 글</span><strong>Rust 경량 DB 관리자가 AI 워크플로우를 바꾼다</strong></a><a class="next" href="/entry/정부지원금-신청-조회-3가지-공식-경로로-내-돈-찾는-법"><span>다음 글</span><strong>정부지원금 신청 조회, 3가지 공식 경로로 내 돈 찾는 법</strong></a></nav>
+  <section class="related"><h2>같은 카테고리 글</h2><ul><li><a href="/entry/정부지원금-신청방법-정부24-조회-결과는-지급-확정이-아니다-신청-전-확인할-5가지">정부지원금 신청방법: 정부24 조회 결과는 &#x27;지급 확정&#x27;이 아니다, 신청 전 확인할 5가지</a></li><li><a href="/entry/서울시-지원금-10월-16일-지나면-100만원이-사라진다-자격-안-맞으면-0원-맞으면-최대-800만원">서울시 지원금, 10월 16일 지나면 100만원이 사라진다: 자격 안 맞으면 0원, 맞으면 최대 800만원</a></li><li><a href="/entry/kospi-crash-5-things-to-check">코스피 -5.46% 급락, 개인투자자가 지금 확인해야 할 5가지</a></li><li><a href="/entry/보험료-비교-조회-전-필수-체크리스트-3가지">보험료 비교 조회 전 필수 체크리스트 3가지</a></li></ul></section>
+</article>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <p class="f-brand">머니 저수지</p>
+    <p>한국과 미국의 거시경제·세금·금융 실무 가이드 — 연말정산·청약·대출·배당을 숫자와 출처로 정리합니다</p>
+    <p class="copy">© Money복사기 · <a href="/rss.xml">RSS</a> · <a href="/sitemap.xml">사이트맵</a> · <a href="/ads.txt">ads.txt</a></p>
+  </div>
+</footer>
+<script src="/assets/app.js" defer></script>
+</body>
+</html>

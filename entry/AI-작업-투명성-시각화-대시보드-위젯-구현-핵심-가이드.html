@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>AI 작업 투명성 시각화: 대시보드 위젯 구현 핵심 가이드</title>
+<meta name="description" content="AI 에이전트가 백그라운드에서 데이터를 크롤링하거나 병렬 처리를 수행할 때, 과정이 보이지 않으면 신뢰할 수 없다. 지금도 AI 도구를 쓰고 있는데, &#x27;지금 무엇을 하고 있는지&#x27; 확인하는 창이 마땅치 않은 상황이라면 이 글이 답이 된다.핵심 요약투명성의 필요성: AI의 불확실한 추론…"/>
+<meta property="og:type" content="website"/>
+<meta property="og:site_name" content="머니 저수지"/>
+<meta property="og:title" content="AI 작업 투명성 시각화: 대시보드 위젯 구현 핵심 가이드"/>
+<meta property="og:description" content="AI 에이전트가 백그라운드에서 데이터를 크롤링하거나 병렬 처리를 수행할 때, 과정이 보이지 않으면 신뢰할 수 없다. 지금도 AI 도구를 쓰고 있는데, &#x27;지금 무엇을 하고 있는지&#x27; 확인하는 창이 마땅치 않은 상황이라면 이 글이 답이 된다.핵심 요약투명성의 필요성: AI의 불확실한 추론…"/>
+<meta property="og:url" content="https://cashpond.kr/entry/AI-%EC%9E%91%EC%97%85-%ED%88%AC%EB%AA%85%EC%84%B1-%EC%8B%9C%EA%B0%81%ED%99%94-%EB%8C%80%EC%8B%9C%EB%B3%B4%EB%93%9C-%EC%9C%84%EC%A0%AF-%EA%B5%AC%ED%98%84-%ED%95%B5%EC%8B%AC-%EA%B0%80%EC%9D%B4%EB%93%9C"/>
+<meta property="og:image" content="https://cashpond.kr/assets/images/07298eba761967df.jpg"/>
+<link rel="canonical" href="https://cashpond.kr/entry/AI-%EC%9E%91%EC%97%85-%ED%88%AC%EB%AA%85%EC%84%B1-%EC%8B%9C%EA%B0%81%ED%99%94-%EB%8C%80%EC%8B%9C%EB%B3%B4%EB%93%9C-%EC%9C%84%EC%A0%AF-%EA%B5%AC%ED%98%84-%ED%95%B5%EC%8B%AC-%EA%B0%80%EC%9D%B4%EB%93%9C"/>
+<link rel="alternate" type="application/rss+xml" title="머니 저수지" href="/rss.xml"/>
+<link rel="stylesheet" href="/assets/style.css"/>
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9195074800454776" crossorigin="anonymous"></script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "mainEntityOfPage": {"@type": "WebPage", "@id": "https://cashpond.kr/entry/AI-%EC%9E%91%EC%97%85-%ED%88%AC%EB%AA%85%EC%84%B1-%EC%8B%9C%EA%B0%81%ED%99%94-%EB%8C%80%EC%8B%9C%EB%B3%B4%EB%93%9C-%EC%9C%84%EC%A0%AF-%EA%B5%AC%ED%98%84-%ED%95%B5%EC%8B%AC-%EA%B0%80%EC%9D%B4%EB%93%9C"}, "headline": "AI 작업 투명성 시각화: 대시보드 위젯 구현 핵심 가이드", "url": "https://cashpond.kr/entry/AI-%EC%9E%91%EC%97%85-%ED%88%AC%EB%AA%85%EC%84%B1-%EC%8B%9C%EA%B0%81%ED%99%94-%EB%8C%80%EC%8B%9C%EB%B3%B4%EB%93%9C-%EC%9C%84%EC%A0%AF-%EA%B5%AC%ED%98%84-%ED%95%B5%EC%8B%AC-%EA%B0%80%EC%9D%B4%EB%93%9C", "datePublished": "2026-10-05T08:48:16+09:00", "dateModified": "2026-11-17T13:52:05+09:00", "author": {"@type": "Person", "name": "Money복사기"}, "publisher": {"@type": "Organization", "name": "머니 저수지"}, "articleSection": "AI·테크·이슈", "image": "https://cashpond.kr/assets/images/07298eba761967df.jpg"}</script>
+</head>
+<body class="single">
+<a class="skip" href="#main">본문 바로가기</a>
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="/">머니 저수지</a>
+    <button class="menu-btn" type="button" aria-label="메뉴" aria-expanded="false">메뉴</button>
+    <nav class="gnb" id="gnb">
+      <a href="/">홈</a>
+      <a href="/category/">카테고리</a>
+      <a href="/tag/">태그</a>
+    </nav>
+    <form class="search" action="/search/" method="get" role="search">
+      <input type="search" name="q" placeholder="검색내용을 입력하세요." aria-label="블로그 내 검색"/>
+      <button type="submit">검색</button>
+    </form>
+  </div>
+</header>
+<main id="main" class="wrap">
+<article class="post">
+  <nav class="breadcrumb"><a href="/">홈</a> › <a href="/category/AI·테크·이슈/">AI·테크·이슈</a></nav>
+  <h1 class="post-title">AI 작업 투명성 시각화: 대시보드 위젯 구현 핵심 가이드</h1>
+  <p class="post-meta"><span class="by">Money복사기</span><time datetime="2026-10-05T08:48:16+09:00">2026. 10. 5.</time></p>
+  <div class="ad-slot" data-ad-label="post-top"><!-- AdSense manual slot: <ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-9195074800454776" data-ad-slot="SLOT_ID" data-ad-format="auto" data-full-width-responsive="true"></ins><script>(adsbygoogle=window.adsbygoogle||[]).push({});</script> --></div>
+  <figure class="hero"><img src="/assets/images/07298eba761967df.jpg" alt="AI 작업 투명성 시각화: 대시보드 위젯 구현 핵심 가이드" width="1200" height="630"/></figure>
+  <div class="entry-content"><p data-ke-size="size16">AI 에이전트가 백그라운드에서 데이터를 크롤링하거나 병렬 처리를 수행할 때, 과정이 보이지 않으면 신뢰할 수 없다. 지금도 AI 도구를 쓰고 있는데, '지금 무엇을 하고 있는지' 확인하는 창이 마땅치 않은 상황이라면 이 글이 답이 된다.</p>
+<h3 data-ke-size="size23">핵심 요약</h3>
+<ul data-ke-list-type="disc" style="list-style-type: disc;">
+<li>투명성의 필요성: AI의 불확실한 추론 과정을 시각화함으로써 오류 감지와 신뢰 구축이 가능하다.</li>
+<li><b>시각화 대상</b>: 데이터 흐름, 병렬 작업 상태, 에러 로그 등 '보이지 않는 작업'을 실시간으로 보여주는 것이 핵심이다.</li>
+<li><b>구현 아이디어</b>: 대시보드 위젯이나 개발자용 실시간 모니터링 도구를 통해 작업 진행 상황을 직관적으로 파악할 수 있다.</li>
+<li><b>선택 기준</b>: 실시간성, 데이터 정확성, 사용자 인터페이스의 직관성을 고려해야 한다.</li>
+</ul>
+<h3 data-ke-size="size23">문제와 배경: 왜 AI 작업의 투명성이 중요해졌는가?</h3>
+<p data-ke-size="size16"><b>불투명성 = 신뢰 결여</b>. AI 시스템이 복잡해질수록 내부 작동 방식을 사용자가 직접 파악하기 어려워진다. 이는 '블랙박스' 문제이다. 사용자가 어떤 데이터를 입력했는지, AI가 어떤 논리로 판단했는지, 최종 결과가 어떻게 도출되었는지 확인하지 못하면, 그 결과에 대한 신뢰는 흔들릴 수밖에 없다.</p>
+<p data-ke-size="size16">특히 AI 자동화 및 생산성 도구에서 이 문제는 더 크다. 사용자가 AI에게 특정 작업을 의뢰했을 때, AI가 실제로 해당 작업을 수행 중인지, 아니면 오류가 발생했을지 알 수 없다면 작업 완료를 기다리는 동안 불안감과 불확실성이 커진다. 이는 생산성 향상이라는 본질적 목적에 반하는 결과다.</p>
+<figure><img alt="AI 투명성 관련 이미지" src="https://images.pexels.com/photos/30530402/pexels-photo-30530402.jpeg?auto=compress&amp;cs=tinysrgb&amp;h=650&amp;w=940&amp;auto=compress&amp;cs=tinysrgb&amp;w=1200"/>
+<figcaption>📷 Photo by Google DeepMind on Pexels</figcaption>
+</figure>
+<blockquote data-ke-style="style1">
+<p data-ke-size="size16">"보이지 않는 작업은 관리할 수 없다."</p>
+</blockquote>
+<h3 data-ke-size="size23">현재 상황과 확인 가능한 근거</h3>
+<p data-ke-size="size16"><b>시각화 트렌드의 확산</b>. 최근 AI 개발 및 운영 환경에서 '옵저버빌리티(Observability)' 개념이 핵심으로 부상하고 있다. 이는 시스템의 내부 상태를 외부에서 관찰할 수 있게 해주는 기술적 접근법이다. AI 에이전트의 병렬 처리나 데이터 크롤링 같은 복잡한 작업은 여러 단계와 컴포넌트를 거치기 때문에, 각 단계의 상태를 시각적으로 직관화하는 것이 오류 진단과 성능 최적화에 필수적이다.</p>
+<p data-ke-size="size16">구체적으로, 개발자 커뮤니티와 AI 엔지니어링 포럼에서는 AI 에이전트의 로그 정보를 실시간으로 시각화하는 도구들의 중요성이 강조되고 있다. 이는 단순히 예쁜 차트를 만드는 것이 아니라, 시스템의 건강 상태와 작업 진행도를 실시간으로 파악하여 잠재적 문제를 조기에 발견하는 데 목적이 있다. 예를 들어, 여러 AI 에이전트가 동시에 데이터를 수집하고 처리하는 과정에서 특정 에이전트의 응답 지연이나 오류를 즉시 식별할 수 있어야 전체 작업의 효율성을 유지할 수 있다.</p>
+<figure style="margin: 24px 0; padding: 20px; background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 12px; max-width: 100%; box-sizing: border-box;">
+<figcaption style="font-weight: bold; font-size: 16px; margin: 0 0 14px; color: #1e293b;">🕰️ AI 시각화 도구 발전 단계</figcaption>
+<div style="position: relative; padding-left: 26px;">
+<div style="position: absolute; left: 9px; top: 8px; bottom: 8px; width: 2px; background: #cbd5e1;"> </div>
+<div style="position: relative; margin-bottom: 14px;">
+<div style="position: absolute; left: -22px; top: 5px; width: 10px; height: 10px; border-radius: 50%; background: #3b82f6; border: 2px solid #fff; box-shadow: 0 0 0 2px #3b82f6;"> </div>
+<div style="font-weight: bold; font-size: 14px; color: #1e293b;">2020</div>
+<div style="font-size: 14px; color: #475569; margin-top: 2px;">기본 로그 모니터링</div>
+</div>
+<div style="position: relative; margin-bottom: 14px;">
+<div style="position: absolute; left: -22px; top: 5px; width: 10px; height: 10px; border-radius: 50%; background: #22c55e; border: 2px solid #fff; box-shadow: 0 0 0 2px #22c55e;"> </div>
+<div style="font-weight: bold; font-size: 14px; color: #1e293b;">2022</div>
+<div style="font-size: 14px; color: #475569; margin-top: 2px;">실시간 대시보드 도입</div>
+</div>
+<div style="position: relative; margin-bottom: 14px;">
+<div style="position: absolute; left: -22px; top: 5px; width: 10px; height: 10px; border-radius: 50%; background: #f59e0b; border: 2px solid #fff; box-shadow: 0 0 0 2px #f59e0b;"> </div>
+<div style="font-weight: bold; font-size: 14px; color: #1e293b;">2024</div>
+<div style="font-size: 14px; color: #475569; margin-top: 2px;">AI 에이전트 특화 시각화 도구 확산</div>
+</div>
+</div>
+</figure>
+<p data-ke-size="size16"><b>Q. AI 작업 시각화가 왜 지금 중요한가?</b> AI 에이전트의 복잡성 증가로 인한 불투명성이 신뢰와 효율성을 저해하기 때문이다. 시각화는 이러한 불투명성을 해소하고, 작업 진행 상황과 오류를 실시간으로 파악할 수 있게 한다.</p>
+<h3 data-ke-size="size23">독자에게 중요한 이유: 생산성 향상의 숨은 변수</h3>
+<p data-ke-size="size16"><b>신뢰 구축이 생산성이다</b>. AI 도구 사용자는 AI의 결과물에만 집중하기 쉽지만, 과정의 투명성은 결과물의 품질과 신뢰성에 직접적인 영향을 미친다. AI가 특정 작업을 수행할 때, 그 과정이 어떻게 이루어지는지 확인 가능하다는 것은 오류 발생 시 빠른 대응이 가능함을 의미한다. 이는 곧 작업 중단 시간을 줄이고, 전체 프로젝트의 생산성을 높이는 결과로 이어진다.</p>
+<p data-ke-size="size16">또한, 시각화된 정보를 통해 AI의 작업 패턴이나 빈번한 오류 유형을 파악할 수 있다. 이는 AI 모델의 튜닝이나 프롬프트 엔지니어링 개선에 귀중한 데이터가 된다. 즉, 단순한 모니터링 도구를 넘어, AI 시스템의 성능을 지속적으로 개선하는 데 기여하는 핵심 요소가 된다.</p>
+<figure><img alt="AI 투명성 관련 이미지" src="https://images.pexels.com/photos/16544949/pexels-photo-16544949.jpeg?auto=compress&amp;cs=tinysrgb&amp;h=650&amp;w=940&amp;auto=compress&amp;cs=tinysrgb&amp;w=1200"/>
+<figcaption>📷 Photo by Daniil Komov on Pexels</figcaption>
+</figure>
+<p data-ke-size="size16"><b>Q. AI 작업 투명성이 생산성에 어떻게 영향을 미치나?</b> 오류 조기 발견과 빠른 대응을 가능하게 하여 작업 중단 시간을 줄이고, AI 시스템 개선에 필요한 데이터를 제공함으로써 장기적 생산성 향상에 기여한다.</p>
+<h3 data-ke-size="size23">선택지와 실제 적용 시 고려 사항</h3>
+<p data-ke-size="size16"><b>대시보드 위젯과 실시간 모니터링 도구</b>. AI 작업의 투명성을 확보하기 위한 대표적인 방안으로는 대시보드 위젯과 개발자용 실시간 모니터링 도구가 있다.</p>
+<ul data-ke-list-type="disc" style="list-style-type: disc;">
+<li><b>대시보드 위젯</b>: 사용자에게 친숙한 형태로, AI 작업의 진행 상태, 완료율, 주요 지표 등을 한눈에 보여주는 미니 애플리케이션이다. 복잡한 개발 환경 없이도 쉽게 통합할 수 있으며, 비개발자 사용자도 이해하기 쉽다는 장점이 있다. 그러나 실시간성이나 세부 로그 정보 제공에는 한계가 있을 수 있다.</li>
+<li><b>개발자용 실시간 모니터링 도구</b>: 더 심도 있는 정보와 실시간성을 제공한다. AI 에이전트의 각 단계별 로그, 응답 시간, 에러 메시지 등을 실시간으로 추적하고 시각화한다. 이는 시스템 문제를 정밀하게 진단하고 해결하는 데 유용하지만, 사용법이 복잡할 수 있으며 개발자 수준의 이해가 요구될 수 있다.</li>
+</ul>
+<p data-ke-size="size16"><b>Q. 대시보드 위젯과 실시간 모니터링 도구 중 어떤 것을 선택해야 하나?</b> 사용자의 기술 수준과 필요한 정보의 깊이, 실시간성 요구 사항에 따라 결정해야 한다. 비개발자를 위한 직관적인 시각화가 필요하면 대시보드 위젯, 개발자를 위한 정밀한 디버깅과 모니터링이 필요하면 실시간 모니터링 도구를 선택한다.</p>
+<figure style="margin: 24px 0; padding: 20px; background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 12px; max-width: 100%; box-sizing: border-box;">
+<figcaption style="font-weight: bold; font-size: 16px; margin: 0 0 14px; color: #1e293b;">⚖️ 대시보드 위젯 vs 실시간 모니터링 도구</figcaption>
+<div style="overflow-x: auto;">
+<table data-ke-align="alignLeft" style="width: 100%; border-collapse: collapse; font-size: 14px; color: #334155; min-width: 280px;">
+<thead>
+<tr>
+<th style="padding: 10px 12px; background: #1e293b; color: #fff; border: 1px solid #1e293b; text-align: left;">항목</th>
+<th style="padding: 10px 12px; background: #dbeafe; color: #1e40af; border: 1px solid #bfdbfe; text-align: left;">대시보드 위젯</th>
+<th style="padding: 10px 12px; background: #dcfce7; color: #166534; border: 1px solid #bbf7d0; text-align: left;">실시간 모니터링 도구</th>
+</tr>
+</thead>
+<tbody>
+<tr style="background: #f8fafc;">
+<td style="padding: 8px 12px; border: 1px solid #e2e8f0; font-weight: 600;">사용자 친화성</td>
+<td style="padding: 8px 12px; border: 1px solid #e2e8f0;">높음</td>
+<td style="padding: 8px 12px; border: 1px solid #e2e8f0;">중간</td>
+</tr>
+<tr style="background: #ffffff;">
+<td style="padding: 8px 12px; border: 1px solid #e2e8f0; font-weight: 600;">실시간성</td>
+<td style="padding: 8px 12px; border: 1px solid #e2e8f0;">중간</td>
+<td style="padding: 8px 12px; border: 1px solid #e2e8f0;">높음</td>
+</tr>
+<tr style="background: #f8fafc;">
+<td style="padding: 8px 12px; border: 1px solid #e2e8f0; font-weight: 600;">정보 깊이</td>
+<td style="padding: 8px 12px; border: 1px solid #e2e8f0;">낮음</td>
+<td style="padding: 8px 12px; border: 1px solid #e2e8f0;">높음</td>
+</tr>
+</tbody>
+</table>
+</div>
+</figure>
+<p data-ke-size="size16"><b>적용 시 고려 사항</b> 1. <b>실시간성</b>: AI 작업의 진행 상황을 얼마나 즉각적으로 파악할 수 있는지. 작업이 빠르게 진행되는 경우 실시간성은 필수적이다. 2. <b>데이터 정확성</b>: 시각화되는 데이터가 실제 AI 작업 상태와 일치하는지. 잘못된 데이터는 잘못된 판단을 초래할 수 있다. 3. <b>사용자 인터페이스(UI)의 직관성</b>: 사용자가 시각화 정보를 얼마나 쉽게 이해하고 해석할 수 있는지. 복잡한 UI는 오히려 혼란을 야기할 수 있다. 4. <b>통합 용이성</b>: 기존 시스템이나 워크플로우에 얼마나 쉽게 통합될 수 있는지.</p>
+<p data-ke-size="size16"><b>반론과 한계</b>: 시각화 도구 자체는 문제를 해결하지 않는다. 근본적인 AI 시스템의 오류나 성능 문제를 해결하지 못한다면, 아무리 좋은 시각화 도구도 무용지물이다. 시각화는 문제를 '발견'하는 도구이지, '해결'하는 도구가 아니라는 점을 명심해야 한다.</p>
+<h3 data-ke-size="size23">핵심 요약과 다음 단계</h3>
+<p data-ke-size="size16">AI 작업의 투명성은 더 이상 선택이 아닌 필수이다. 보이지 않는 AI 작업을 시각화함으로써 신뢰를 구축하고, 오류를 조기에 발견하며, 궁극적으로 생산성을 향상시킬 수 있다. 대시보드 위젯이나 실시간 모니터링 도구는 이러한 투명성을 확보하는 데 유용한 수단이다.</p>
+<p data-ke-size="size16"><b>다음 단계</b> 1. 현재 사용 중인 AI 시스템의 작업 과정이 얼마나 불투명한지 진단한다. 2. 필요한 정보의 깊이와 실시간성 요구 사항을 정의한다. 3. 대시보드 위젯 또는 실시간 모니터링 도구 중 적합한 도구를 탐색하고 비교한다. 4. 소규모 파일럿 프로젝트를 통해 도구 도입 효과를 검증한다.</p>
+<blockquote data-ke-style="style1">
+<p data-ke-size="size16">"투명한 AI는 신뢰할 수 있는 AI다."</p>
+</blockquote>
+<h3 data-ke-size="size23">자주 묻는 질문 (FAQ)</h3>
+<p data-ke-size="size16"><b>Q. AI 작업 시각화 도구의 비용은 얼마나 되나?</b> A. 무료 오픈소스 도구부터 상용 SaaS 솔루션까지 다양하다. 필요한 기능과 규모에 따라 비용이 달라지며, 직접 구축 시에는 개발 인건비가 추가될 수 있다. 구체적인 비용은 제공하는 업체나 솔루션에 따라 확인해야 한다.</p>
+<p data-ke-size="size16"><b>Q. 비개발자도 AI 작업 시각화 도구를 사용할 수 있나?</b> A. 대시보드 위젯 형태는 비개발자도 쉽게 사용할 수 있도록 설계된 경우가 많다. 반면, 개발자용 실시간 모니터링 도구는 전문 지식이 요구될 수 있다. 자신의 기술 수준에 맞는 도구를 선택하는 것이 중요하다.</p>
+<p data-ke-size="size16"><b>Q. AI 작업 투명성을 높이는 가장 효과적인 방법은 무엇인가?</b> A. AI 시스템 자체의 로그 구조를 잘 설계하고, 이를 기반으로 실시간으로 시각화하는 것이 가장 효과적이다. 시각화 도구 선택에 앞서, 데이터 수집과 구조화 단계에 공을 들이는 것이 중요하다.</p>
+<p data-ke-size="size16"><b>Q. AI 작업 시각화 도구를 도입하면 어떤 혜택이 기대되나?</b> A. 오류 조기 발견, 작업 진행 상황 실시간 파악, AI 시스템 성능 개선에 필요한 데이터 확보, 사용자 신뢰도 향상 등이 기대된다. 이는 궁극적으로 생산성 향상으로 이어진다.</p>
+<p data-ke-size="size16"><b>Q. 이 글에서 언급된 시각화 사례는 어디에서 더 자세히 볼 수 있나?</b> A. AI 엔지니어링 커뮤니티, 관련 개발자 포럼, 또는 특정 시각화 도구 제공 업체의 공식 문서 및 데모를 참고할 수 있다. 구체적인 사례는 도구마다 다르므로 직접 확인이 필요하다.</p>
+<p data-ke-size="size16"><b>[출처]</b> 본 글의 내용은 AI 자동화 및 생산성 향상 관련 일반적 기술 트렌드와 개발 관행에 기반하여 작성되었습니다. 특정 제품이나 서비스의 성능, 비용, 또는 세부 사양에 대한 정보는 해당 제공 업체의 공식 자료를 통해 확인하시기 바랍니다. 본 글에서 언급된 '대시보드 위젯', '실시간 모니터링 도구' 등은 일반적인 기술 용어이며, 특정 브랜드를 지칭하는 것이 아닙니다.</p></div>
+  <div class="post-tags"><a href="/tag/AI개발/">#AI개발</a><a href="/tag/AI시각화/">#AI시각화</a><a href="/tag/AI에이전트/">#AI에이전트</a><a href="/tag/AI자동화/">#AI자동화</a><a href="/tag/ai투명성/">#ai투명성</a><a href="/tag/대시보드위젯/">#대시보드위젯</a><a href="/tag/생산성향상/">#생산성향상</a><a href="/tag/실시간모니터링/">#실시간모니터링</a></div>
+  <div class="ad-slot" data-ad-label="post-bottom"><!-- AdSense manual slot: <ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-9195074800454776" data-ad-slot="SLOT_ID" data-ad-format="auto" data-full-width-responsive="true"></ins><script>(adsbygoogle=window.adsbygoogle||[]).push({});</script> --></div>
+  <nav class="post-nav"><a class="prev" href="/entry/로컬-LLM-웹-자동화-가이드-비용-제로·OpenAI-비교·실전-적용까지"><span>이전 글</span><strong>로컬 LLM 웹 자동화 가이드: 비용 제로·OpenAI 비교·실전 적용까지</strong></a><a class="next" href="/entry/단일종목-레버리지ETF-기본예탁금-3천만원-강화-뭘까"><span>다음 글</span><strong>단일종목 레버리지ETF 기본예탁금 3천만원 강화 뭘까</strong></a></nav>
+  <section class="related"><h2>같은 카테고리 글</h2><ul><li><a href="/entry/정부지원금-신청방법-정부24-조회-결과는-지급-확정이-아니다-신청-전-확인할-5가지">정부지원금 신청방법: 정부24 조회 결과는 &#x27;지급 확정&#x27;이 아니다, 신청 전 확인할 5가지</a></li><li><a href="/entry/서울시-지원금-10월-16일-지나면-100만원이-사라진다-자격-안-맞으면-0원-맞으면-최대-800만원">서울시 지원금, 10월 16일 지나면 100만원이 사라진다: 자격 안 맞으면 0원, 맞으면 최대 800만원</a></li><li><a href="/entry/kospi-crash-5-things-to-check">코스피 -5.46% 급락, 개인투자자가 지금 확인해야 할 5가지</a></li><li><a href="/entry/보험료-비교-조회-전-필수-체크리스트-3가지">보험료 비교 조회 전 필수 체크리스트 3가지</a></li></ul></section>
+</article>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <p class="f-brand">머니 저수지</p>
+    <p>한국과 미국의 거시경제·세금·금융 실무 가이드 — 연말정산·청약·대출·배당을 숫자와 출처로 정리합니다</p>
+    <p class="copy">© Money복사기 · <a href="/rss.xml">RSS</a> · <a href="/sitemap.xml">사이트맵</a> · <a href="/ads.txt">ads.txt</a></p>
+  </div>
+</footer>
+<script src="/assets/app.js" defer></script>
+</body>
+</html>

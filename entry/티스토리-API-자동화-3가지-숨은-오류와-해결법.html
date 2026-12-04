@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>티스토리 API 자동화, 3가지 숨은 오류와 해결법</title>
+<meta name="description" content="티스토리 API 자동화 작업 중 문서에 없는 동작 때문에 새벽까지 디버깅을 한 경험이 있다면, 이 글이 바로 그 답입니다. 오늘 밤(2026-09-23) 5개의 글을 수정하다 발견한 API의 &#x27;조용한 거짓말&#x27; 3가지를 실제 디버깅 로그 기반으로 풀어보겠습니다.핵심 요약 * POST…"/>
+<meta property="og:type" content="website"/>
+<meta property="og:site_name" content="머니 저수지"/>
+<meta property="og:title" content="티스토리 API 자동화, 3가지 숨은 오류와 해결법"/>
+<meta property="og:description" content="티스토리 API 자동화 작업 중 문서에 없는 동작 때문에 새벽까지 디버깅을 한 경험이 있다면, 이 글이 바로 그 답입니다. 오늘 밤(2026-09-23) 5개의 글을 수정하다 발견한 API의 &#x27;조용한 거짓말&#x27; 3가지를 실제 디버깅 로그 기반으로 풀어보겠습니다.핵심 요약 * POST…"/>
+<meta property="og:url" content="https://cashpond.kr/entry/%ED%8B%B0%EC%8A%A4%ED%86%A0%EB%A6%AC-API-%EC%9E%90%EB%8F%99%ED%99%94-3%EA%B0%80%EC%A7%80-%EC%88%A8%EC%9D%80-%EC%98%A4%EB%A5%98%EC%99%80-%ED%95%B4%EA%B2%B0%EB%B2%95"/>
+<meta property="og:image" content="https://cashpond.kr/assets/images/72f31282843c4013.jpg"/>
+<link rel="canonical" href="https://cashpond.kr/entry/%ED%8B%B0%EC%8A%A4%ED%86%A0%EB%A6%AC-API-%EC%9E%90%EB%8F%99%ED%99%94-3%EA%B0%80%EC%A7%80-%EC%88%A8%EC%9D%80-%EC%98%A4%EB%A5%98%EC%99%80-%ED%95%B4%EA%B2%B0%EB%B2%95"/>
+<link rel="alternate" type="application/rss+xml" title="머니 저수지" href="/rss.xml"/>
+<link rel="stylesheet" href="/assets/style.css"/>
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9195074800454776" crossorigin="anonymous"></script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "mainEntityOfPage": {"@type": "WebPage", "@id": "https://cashpond.kr/entry/%ED%8B%B0%EC%8A%A4%ED%86%A0%EB%A6%AC-API-%EC%9E%90%EB%8F%99%ED%99%94-3%EA%B0%80%EC%A7%80-%EC%88%A8%EC%9D%80-%EC%98%A4%EB%A5%98%EC%99%80-%ED%95%B4%EA%B2%B0%EB%B2%95"}, "headline": "티스토리 API 자동화, 3가지 숨은 오류와 해결법", "url": "https://cashpond.kr/entry/%ED%8B%B0%EC%8A%A4%ED%86%A0%EB%A6%AC-API-%EC%9E%90%EB%8F%99%ED%99%94-3%EA%B0%80%EC%A7%80-%EC%88%A8%EC%9D%80-%EC%98%A4%EB%A5%98%EC%99%80-%ED%95%B4%EA%B2%B0%EB%B2%95", "datePublished": "2026-09-24T18:59:08+09:00", "dateModified": "2026-11-17T13:52:33+09:00", "author": {"@type": "Person", "name": "Money복사기"}, "publisher": {"@type": "Organization", "name": "머니 저수지"}, "articleSection": "AI·테크·이슈", "image": "https://cashpond.kr/assets/images/72f31282843c4013.jpg"}</script>
+</head>
+<body class="single">
+<a class="skip" href="#main">본문 바로가기</a>
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="/">머니 저수지</a>
+    <button class="menu-btn" type="button" aria-label="메뉴" aria-expanded="false">메뉴</button>
+    <nav class="gnb" id="gnb">
+      <a href="/">홈</a>
+      <a href="/category/">카테고리</a>
+      <a href="/tag/">태그</a>
+    </nav>
+    <form class="search" action="/search/" method="get" role="search">
+      <input type="search" name="q" placeholder="검색내용을 입력하세요." aria-label="블로그 내 검색"/>
+      <button type="submit">검색</button>
+    </form>
+  </div>
+</header>
+<main id="main" class="wrap">
+<article class="post">
+  <nav class="breadcrumb"><a href="/">홈</a> › <a href="/category/AI·테크·이슈/">AI·테크·이슈</a></nav>
+  <h1 class="post-title">티스토리 API 자동화, 3가지 숨은 오류와 해결법</h1>
+  <p class="post-meta"><span class="by">Money복사기</span><time datetime="2026-09-24T18:59:08+09:00">2026. 9. 24.</time></p>
+  <div class="ad-slot" data-ad-label="post-top"><!-- AdSense manual slot: <ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-9195074800454776" data-ad-slot="SLOT_ID" data-ad-format="auto" data-full-width-responsive="true"></ins><script>(adsbygoogle=window.adsbygoogle||[]).push({});</script> --></div>
+  <figure class="hero"><img src="/assets/images/72f31282843c4013.jpg" alt="티스토리 API 자동화, 3가지 숨은 오류와 해결법" width="1200" height="630"/></figure>
+  <div class="entry-content"><p data-ke-size="size16">티스토리 API 자동화 작업 중 문서에 없는 동작 때문에 새벽까지 디버깅을 한 경험이 있다면, 이 글이 바로 그 답입니다. 오늘 밤(2026-09-23) 5개의 글을 수정하다 발견한 API의 '조용한 거짓말' 3가지를 실제 디버깅 로그 기반으로 풀어보겠습니다.</p>
+<p data-ke-size="size16"><b>핵심 요약</b> * POST 요청에 id를 넣으면 수정이 아닌 <b>새 글 발행</b>이 됨 (212번 유지, 213번 생성) * 본문 내 이미지만으로는 썸네일이 생성되지 않음, <code>thumbnail</code> 필드 필수 * HTML 추출 시 <code>&amp;amp;</code> 이스케이프 처리 누락 시 썸네일 깨짐 (218번 글 사례)</p>
+<h2 data-ke-size="size26">도입: 문서가 빠뜨린 디테일, 새벽 디버깅의 기록</h2>
+<p data-ke-size="size16">어젯밤, 블로그 자동화 파이프라인의 글 5개를 일괄 수정하는 작업을 진행했습니다. 1인 개발자로서 자동화 스크립트를 직접 만지작거리다 보면, '이 정도면 되겠지'라는 안일함은 곧바로 에러 코드로 찾아옵니다. 특히 비공식 API를 다룰 때는 공식 문서에 없는 '실제 동작'과 '문서상 동작'의 괴리를 체감하게 됩니다.</p>
+<p data-ke-size="size16">제가 겪은 상황은 단순했습니다. 기존 글 5개의 제목과 본문을 업데이트하는 작업이었죠. 하지만 스크립트가 종료된 후 블로그를 확인했을 때, 원본 글은 그대로 남아 있었고 그 옆에 똑같은 제목의 새 글이 5개 더 생성되어 있었습니다. 총 10개의 글이 나란히 줄을 선 모습이었죠. 이 순간, 뭔가 근본적인 부분이 잘못되었다는 걸 직감했습니다.</p>
+<figure><img alt="새벽 시간대의 코딩 작업 공간" src="https://blog.kakaocdn.net/dna/bwhF0K/dJMcaatrimh/AAAAAAAAAAAAAAAAAAAAAI-wW5fLV_Of9MQK8tOhOAM2JcFMx3AB_EFDJAuoDjE4/img.jpg?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&amp;expires=1790780399&amp;allow_ip=&amp;allow_referer=&amp;signature=Zs9rjbKy1bi0V7yodLxS33Dz%2BpY%3D"/>
+<figcaption>📷 Photo by Daniil Komov on Pexels</figcaption>
+</figure>
+<h3 data-ke-size="size23">Q. 티스토리 글 수정 API는 어떤 요청을 보내야 하나요?</h3>
+<p data-ke-size="size16">글을 수정하려면 <code>PUT /manage/post/{id}.json</code>(비공식 내부 엔드포인트) 요청을 보내야 합니다. 단순히 <code>POST</code> 요청에 <code>id</code> 파라미터를 포함시키는 방식은 수정이 아닌 <b>새 글 생성</b>으로 처리됩니다. 공식 Open API 기준으로는 <code>POST https://www.tistory.com/apis/post/modify</code>를 사용합니다. 이는 티스토리 API의 RESTful 원칙과 다른 독특한 동작입니다.</p>
+<h2 data-ke-size="size26">거짓말 1: POST에 id를 넣으면 수정되는 줄 알았는데</h2>
+<p data-ke-size="size16"><b>예상했던 것:</b> 일반적인 REST API 관례에 비추어 보았을 때, 리소스 식별자(id)를 포함하여 <code>POST</code> 요청을 보내면 해당 리소스를 업데이트하거나, 그렇지 않으면 생성하는 로직을 기대했습니다. 많은 프레임워크에서 'upsert' 개념을 지원하거든요. 그래서 저는 <code>POST /manage/post.json</code> 엔드포인트에 기존 글의 <code>id</code> 값을 본문에 담아 전송했습니다.</p>
+<p data-ke-size="size16"><b>실제 동작:</b> 서버는 <code>id</code> 필드를 무시하고, 요청된 데이터를 바탕으로 <b>새로운 글</b>을 발행했습니다. 결과적으로 원본 글(212번)은 그대로 있었고, 동일한 제목과 내용으로 새 글(213번)이 생성되었습니다. 5개 글을 수정하려다 보니, 5개의 원본과 5개의 중복 글이 총 10개로 늘어나버렸습니다.</p>
+<p data-ke-size="size16"><b>해결:</b> 문서를 다시 정독하니, 글 수정은 반드시 <code>PUT /manage/post/{id}.json</code>(관리자 웹의 비공식 엔드포인트)을 사용해야 한다고 적혀 있었습니다. 저는 이 부분을 무시하고 있었죠. 스크립트를 수정하여 HTTP 메서드를 <code>PUT</code>으로 변경하고, URL 경로에 글 번호를 직접 매핑하도록 로직을 바꿨습니다.</p>
+<blockquote data-ke-style="style1">
+<p data-ke-size="size16">"(공식 경로 기준) 문서가 말하는 방법은 POST .../post/modify 입니다."</p>
+</blockquote>
+<p data-ke-size="size16">[CHART: compare | 요청 방식별 결과 | POST+id:새글생성/PUT+id:정상수정 | 예상 | 실제]</p>
+<h3 data-ke-size="size23">Q. 중복된 글은 어떻게 삭제해야 하나요?</h3>
+<p data-ke-size="size16">관리자 페이지의 '글 목록'에서 중복된 글(213번 등)을 선택하여 삭제하면 됩니다. API를 통한 일괄 삭제는 위험할 수 있으므로, 소량(5개)이라면 직접 삭제하는 것이 안전합니다. 이후 스크립트 실행 전 항상 '현재 존재하는 글 목록'을 조회하여 id 매핑을 확인하는 단계를 추가해야 합니다.</p>
+<h2 data-ke-size="size26">거짓말 2: 본문에 이미지가 있으면 썸네일이 생기는 줄 알았는데</h2>
+<p data-ke-size="size16"><b>예상했던 것:</b> 블로그 플랫폼의 일반적 동작 방식에 따르면, 본문 안에 <code>&lt;img&gt;</code> 태그로 이미지가 포함되어 있다면, 목록 화면에서 자동으로 해당 이미지를 썸네일로 추출해 보여줄 거라 생각했습니다. 자동화 스크립트는 본문 HTML에 이미지만 제대로 삽입하면 나머지는 플랫폼이 알아서 처리해줄 것이라고 믿었거든요.</p>
+<p data-ke-size="size16"><b>실제 동작:</b> 스크립트 실행 후 블로그 목록을 확인했을 때, 5개 글 중 4개는 정상적으로 썸네일이 표시되었습니다. 하지만 1개 글(218번)은 썸네일 영역이 하얀색으로 비어 있었습니다.</p>
+<p data-ke-size="size16">잠시 당황했습니다. 4개는 되는데 왜 1개만 안 되는 걸까요? 코드 차이를 비교해보니, 성공한 4개는 본문에 이미지가 1장 이상 있었지만, 실패한 1개는 본문에 이미지가 없었지만 <code>thumbnail</code> 필드가 비어 있었습니다. 아니, 더 정확히 말하면, 저는 썸네일을 위해 별도의 필드를 설정하지 않았습니다.</p>
+<p data-ke-size="size16"><b>해결:</b> 티스토리 API에서는 본문 이미지와 무관하게, 목록 썸네일은 <code>thumbnail</code> 필드를 통해 명시적으로 지정해야 합니다. 이 필드는 <code>kage@</code>로 시작하는 특수한 URL 형식을 요구합니다.</p>
+<ul data-ke-list-type="disc" style="list-style-type: disc;">
+<li><b>필드 형식:</b> <code>thumbnail=kage@&lt;a&gt;/&lt;b&gt;/&lt;c&gt;/&lt;file&gt;?&lt;q&gt;</code></li>
+<li><b>적용 방법:</b> <code>(비공식 엔드포인트) PUT</code> 요청 시 <code>thumbnail</code> 파라미터에 위 형식의 값을 넣어야 합니다.</li>
+</ul>
+<p data-ke-size="size16">그 1개 글(218번)은 제가 본문에 이미지를 넣지 않은 채로 실험했던 글이었기 때문에, <code>thumbnail</code> 필드가 비어있어 썸네일이 생성되지 않은 것이었습니다. 5개 중 4개가 된 이유는 나머지 4개는 우연히 본문에 이미지가 있었고, 플랫폼이 이를 기본 썸네일로 채택했기 때문일 수 있지만, <b>신뢰할 수 있는 방법은 <code>thumbnail</code> 필드를 항상 명시하는 것입니다.</b></p>
+<figure><img alt="노트북으로 글을 쓰는 모습" src="https://blog.kakaocdn.net/dna/JVYe2/dJMcaaNLz7u/AAAAAAAAAAAAAAAAAAAAAEYMDe6votn_AFwyywSkCoUFF6iNIhS4OxijFOEc--3c/img.jpg?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&amp;expires=1790780399&amp;allow_ip=&amp;allow_referer=&amp;signature=jjeOEj8%2F9CVosCaufj7r25RZbvY%3D"/>
+<figcaption>📷 Photo by Polina Kovaleva on Pexels</figcaption>
+</figure>
+<h3 data-ke-size="size23">Q. thumbnail 필드의 kage@ 형식은 어디서 찾을 수 있나요?</h3>
+<p data-ke-size="size16">기존에 발행된 글의 HTML 소스를 확인하거나, 이미지 업로드 시 API가 반환하는 <code>kage</code> URL을 기록해 두면 됩니다. 이 URL은 공개 이미지 경로이므로, 이를 <code>thumbnail</code> 필드에 그대로 사용해야 합니다.</p>
+<h2 data-ke-size="size26">거짓말 3: HTML에서 긁은 이미지 URL을 그대로 쓰면 될 줄 알았는데</h2>
+<p data-ke-size="size16"><b>예상했던 것:</b> 공개된 블로그 페이지의 HTML 소스에서 이미지 URL을 추출하여 <code>thumbnail</code> 필드에 넣으면 되리라 생각했습니다. 브라우저에서 보이는 URL이니까, API에서도 동일하게 동작할 거라 믿었거든요.</p>
+<p data-ke-size="size16"><b>실제 동작:</b> HTML 소스에서 추출한 URL은 <code>&amp;amp;</code> 형태로 이스케이프되어 있었습니다. 이를 그대로 <code>thumbnail</code> 필드에 넣었더니, 썸네일이 깨진 상태로 표시되었습니다. 218번 글의 썸네일이 하얀색으로 보인 진짜 이유였습니다.</p>
+<p data-ke-size="size16"><b>해결:</b> HTML 엔티티를 디코딩하는 과정이 필요합니다. <code>&amp;amp;</code>를 <code>&amp;</code>로 변환하는 <code>unescape</code> 또는 <code>html.unescape</code> (파이썬 기준) 처리를 반드시 수행해야 합니다.</p>
+<pre class="makefile"><code>import html
+
+raw_url = "kage@.../file.jpg?width=500&amp;amp;height=500"
+decoded_url = html.unescape(raw_url)
+# 결과: kage@.../file.jpg?width=500&amp;height=500
+</code></pre>
+<p data-ke-size="size16">이 작은 이스케이프 처리를 놓치는 순간, 썸네일은 깨지고 맙니다. 특히 자동화 스크립트에서 HTML 파서를 사용할 때, 원본 문자열을 그대로 가져오는 경우가 많기 때문에 주의가 필요합니다.</p>
+<h3 data-ke-size="size23">Q. &amp; 오류는 어떻게 방지할 수 있나요?</h3>
+<p data-ke-size="size16">HTML 파서(BeautifulSoup 등)를 사용할 때, <code>img</code> 태그의 <code>src</code> 속성을 가져오면 자동으로 디코딩된 값을 반환합니다. 원본 HTML 문자열을 직접 정규식으로 추출하는 경우, 반드시 <code>html.unescape</code>를 적용해야 합니다.</p>
+<h2 data-ke-size="size26">정리: 디버깅 시간, 가장 비싼 자원</h2>
+<p data-ke-size="size16">이번 경험을 통해 깨달은 점은, 자동화를 망치는 건 AI의 성능이 아니라 <b>문서에 없는 API의 실제 동작</b>이라는 것입니다. 특히 비공식 API를 다룰 때는, 문서가 '상식적으로' 작동한다고 가정하는 순간이 가장 위험합니다.</p>
+<p data-ke-size="size16">비공식 API를 사용할 때 체크리스트 3줄을 정리해 보겠습니다.</p>
+<ol data-ke-list-type="decimal" style="list-style-type: decimal;">
+<li><b>HTTP 메서드 확인:</b> 수정은 <code>PUT</code>(비공식) 또는 공식 <code>POST .../post/modify</code>, 생성은 <code>POST</code>로 명확히 구분한다.</li>
+<li><b>필드 명시:</b> 본문에 의존하지 않고, <code>thumbnail</code> 등 메타데이터 필드를 항상 명시적으로 설정한다.</li>
+<li><b>인코딩 검증:</b> HTML에서 추출한 URL은 반드시 이스케이프 해제(<code>unescape</code>) 후 사용한다.</li>
+</ol>
+<p data-ke-size="size16">[CHART: timeline | 디버깅 과정 | 22:00:스크립트 실행, 23:30:중복 글 발견, 00:15:PUT 수정, 01:00:썸네일 오류 확인, 01:30:unescape 적용, 02:00:정상 동작]</p>
+<h3 data-ke-size="size23">Q. 비공식 API 사용 시 가장 큰 리스크는 무엇인가요?</h3>
+<p data-ke-size="size16">서비스 정책 변경 시 API가 갑자기 폐지되거나 동작이 바뀌는 점입니다. 따라서 항상 '실패 시 수동 복구' 절차를 준비해 두어야 합니다.</p>
+<h2 data-ke-size="size26">자주 묻는 질문</h2>
+<h3 data-ke-size="size23">Q. 티스토리 API 키는 어디에서 발급받나요?</h3>
+<p data-ke-size="size16">티스토리 개발자 센터에서 '내 앱'을 등록하여 Client ID와 Client Secret을 발급받을 수 있습니다.</p>
+<h3 data-ke-size="size23">Q. (비공식) PUT 엔드포인트 사용 시 전체 필드를 보내야 하나요?</h3>
+<p data-ke-size="size16">아니요, 수정하려는 필드만 보내도 됩니다. 하지만 <code>title</code>, <code>content</code>, <code>thumbnail</code> 중 하나라도 누락하면 해당 필드가 초기화될 수 있으므로, 기존 값을 조회하여 함께 보내는 것이 안전합니다.</p>
+<h3 data-ke-size="size23">Q. 썸네일 이미지는 어떤 해상도가 적당하나요?</h3>
+<p data-ke-size="size16">목록 화면에서 선명하게 보이려면 최소 500x500 픽셀 이상의 정사각형 이미지를 권장합니다. 너무 작으면 픽셀화가 심해집니다.</p>
+<h3 data-ke-size="size23">Q. API 호출 빈도 제한이 있나요?</h3>
+<p data-ke-size="size16">네, 비공식 API이지만 과도한 호출 시 IP 차단될 수 있습니다. 1초당 1회 이하로 요청 간격을 두고, 불필요한 조회를 피하는 것이 좋습니다.</p>
+<h3 data-ke-size="size23">Q. 이 방법은 공식 API와 다른가요?</h3>
+<p data-ke-size="size16">네, 티스토리 공식 API 문서에는 이 정도의 디테일(특히 thumbnail 필드의 정확한 형식과 unescape 필요성)이 명시되어 있지 않을 수 있어, 직접 테스트를 통한 검증이 필수적입니다.</p>
+<p data-ke-size="size16">혹시 티스토리 API로 자동화를 시도하면서 비슷한 '조용한 거짓말'에 걸려본 적 있으신가요? 댓글로 공유해 주세요.</p>
+<h1>티스토리API #블로그자동화 #개발자삽질 #API디버깅 #인디해커 #티스토리글수정 #웹크롤링</h1>
+<p data-ke-size="size16"><i>※ 2026-10-06 정정: 본문에서 언급한 <code>PUT /manage/post/{id}.json</code>은 티스토리 관리자 웹의 비공식 내부 엔드포인트입니다. 티스토리 공식 Open API 문서 기준 글 수정은 <code>POST https://www.tistory.com/apis/post/modify</code>(postId 파라미터 포함)를 사용합니다.</i></p></div>
+  <div class="post-tags"><a href="/tag/API디버깅/">#API디버깅</a><a href="/tag/개발자삽질/">#개발자삽질</a><a href="/tag/블로그자동화/">#블로그자동화</a><a href="/tag/웹크롤링/">#웹크롤링</a><a href="/tag/인디해커/">#인디해커</a><a href="/tag/티스토리API/">#티스토리API</a><a href="/tag/티스토리글수정/">#티스토리글수정</a></div>
+  <div class="ad-slot" data-ad-label="post-bottom"><!-- AdSense manual slot: <ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-9195074800454776" data-ad-slot="SLOT_ID" data-ad-format="auto" data-full-width-responsive="true"></ins><script>(adsbygoogle=window.adsbygoogle||[]).push({});</script> --></div>
+  <nav class="post-nav"><a class="prev" href="/entry/AI-마이크로-SaaS-만들기-24시간-자동화-서비스-출시"><span>이전 글</span><strong>AI 마이크로 SaaS 만들기: 24시간 자동화 서비스 출시</strong></a><a class="next" href="/entry/블로그-수익-자동화-실험-무과금-공장을-짓는-1인-사업자의-선언"><span>다음 글</span><strong>블로그 수익 자동화 실험: 무과금 공장을 짓는 1인 사업자의 선언</strong></a></nav>
+  <section class="related"><h2>같은 카테고리 글</h2><ul><li><a href="/entry/정부지원금-신청방법-정부24-조회-결과는-지급-확정이-아니다-신청-전-확인할-5가지">정부지원금 신청방법: 정부24 조회 결과는 &#x27;지급 확정&#x27;이 아니다, 신청 전 확인할 5가지</a></li><li><a href="/entry/서울시-지원금-10월-16일-지나면-100만원이-사라진다-자격-안-맞으면-0원-맞으면-최대-800만원">서울시 지원금, 10월 16일 지나면 100만원이 사라진다: 자격 안 맞으면 0원, 맞으면 최대 800만원</a></li><li><a href="/entry/kospi-crash-5-things-to-check">코스피 -5.46% 급락, 개인투자자가 지금 확인해야 할 5가지</a></li><li><a href="/entry/보험료-비교-조회-전-필수-체크리스트-3가지">보험료 비교 조회 전 필수 체크리스트 3가지</a></li></ul></section>
+</article>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <p class="f-brand">머니 저수지</p>
+    <p>한국과 미국의 거시경제·세금·금융 실무 가이드 — 연말정산·청약·대출·배당을 숫자와 출처로 정리합니다</p>
+    <p class="copy">© Money복사기 · <a href="/rss.xml">RSS</a> · <a href="/sitemap.xml">사이트맵</a> · <a href="/ads.txt">ads.txt</a></p>
+  </div>
+</footer>
+<script src="/assets/app.js" defer></script>
+</body>
+</html>
