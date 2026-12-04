@@ -1,0 +1,111 @@
+#!/usr/bin/env python3
+"""Build latest.html — 최신 글 5편 + 계산기 3개 허브.
+
+Source: index.html (header/footer/head + the newest card blocks, which are already
+in RSS order) and calc.cashpond.kr's calc-index.json descriptions.
+Run from the repo root: python3 build_latest.py
+"""
+import json
+import re
+from pathlib import Path
+
+ROOT = Path(__file__).parent
+TODAY = "2026-12-04"
+CALC = "https://calc.cashpond.kr"
+
+CALCS = [
+    {
+        "id": "kr-midpay-installment-2026",
+        "title": "종합소득세 중간예납 분납 계산기",
+        "hook": "중간예납 세액을 넣으면 분납 가능액과 11월 30일까지 한 번에 내야 하는 금액을 나눠 보여줍니다.",
+    },
+    {
+        "id": "kr-hf-loan-repayment-2026",
+        "title": "주택금융공사 대출 상환 계산기",
+        "hook": "대출 잔액·금리·기간·상환 방식을 넣으면 월 상환액과 총 이자를 원리금균등·원금균등으로 비교해 줍니다.",
+    },
+    {
+        "id": "kr-vehicle-acquisition-tax-2026",
+        "title": "자동차 취득세 감면 계산기",
+        "hook": "장애인·국가유공자 면제, 다자녀 감면, 15% 최소납부제를 한 번에 계산합니다.",
+    },
+]
+
+
+def main() -> None:
+    index = (ROOT / "index.html").read_text(encoding="utf-8")
+
+    head = index.split("</head>")[0]
+    header = re.search(r'<header class="site-header">.*?</header>', index, re.S).group(0)
+    footer = re.search(r'<footer class="site-footer">.*?</footer>', index, re.S).group(0)
+
+    cards = re.findall(r'<li class="card">.*?</li>', index, re.S)
+    if len(cards) < 5:
+        raise SystemExit(f"only {len(cards)} cards found in index.html")
+    latest_cards = cards[:5]
+
+    title = "최신 글·계산기 — 머니 저수지"
+    desc = ("새로 올라온 글 다섯 편과 지금 바로 쓸 수 있는 계산기 세 개를 한 화면에 모았습니다. "
+            "한국·미국 세금, 대출, 지원금 계산기를 숫자와 출처로 확인하세요.")
+    url = "https://cashpond.kr/latest"
+
+    head = head.replace("<title>머니 저수지</title>", f"<title>{title}</title>", 1)
+    head = re.sub(r'<meta name="description" content="[^"]*"/>',
+                  f'<meta name="description" content="{desc}"/>', head, count=1)
+    head = re.sub(r'<meta property="og:title" content="[^"]*"/>',
+                  f'<meta property="og:title" content="{title}"/>', head, count=1)
+    head = re.sub(r'<meta property="og:description" content="[^"]*"/>',
+                  f'<meta property="og:description" content="{desc}"/>', head, count=1)
+    head = re.sub(r'<meta property="og:url" content="[^"]*"/>',
+                  f'<meta property="og:url" content="{url}"/>', head, count=1)
+    head = re.sub(r'<link rel="canonical" href="[^"]*"/>',
+                  f'<link rel="canonical" href="{url}"/>', head, count=1)
+
+    calc_cards = "\n".join(
+        f'''<li class="card">
+  <div class="card-body">
+    <a class="card-cat" href="{CALC}/">계산기</a>
+    <h2 class="card-title"><a href="{CALC}/c/{c["id"]}/">{c["title"]}</a></h2>
+    <p class="card-excerpt">{c["hook"]}</p>
+    <p class="card-meta">바로 계산 →</p>
+  </div>
+</li>''' for c in CALCS
+    )
+
+    body = f'''{head}</head>
+<body class="latest">
+<a class="skip" href="#main">본문 바로가기</a>
+{header}
+<main id="main" class="wrap">
+<div class="list-head">
+  <h1>최신 글과 계산기</h1>
+  <p class="list-sub">새로 올라온 글 다섯 편과 바로 쓸 수 있는 계산기 세 개입니다. 업데이트 {TODAY}</p>
+</div>
+
+<section aria-labelledby="latest-posts">
+  <h2 id="latest-posts">최신 글 5편</h2>
+  <ul class="post-list">
+{chr(10).join(latest_cards)}
+  </ul>
+  <p class="list-sub"><a href="/">전체 글 보기 →</a></p>
+</section>
+
+<section aria-labelledby="latest-calcs">
+  <h2 id="latest-calcs">바로 쓰는 계산기 3개</h2>
+  <ul class="post-list">
+{calc_cards}
+  </ul>
+  <p class="list-sub"><a href="{CALC}/">계산기 전체 37개 보기 →</a> (정책·세금·사업 계산기, 별도 사이트)</p>
+</section>
+</main>
+{footer}
+<script src="/assets/app.js" defer></script>
+</body>
+</html>
+'''
+    (ROOT / "latest.html").write_text(body, encoding="utf-8")
+    print("wrote latest.html", len(body), "bytes")
+
+
+if __name__ == "__main__":
+    main()

@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 <url><loc>https://cashpond.kr/</loc><lastmod>2026-12-04T22:26:56+09:00</lastmod></url>
+<url><loc>https://cashpond.kr/latest</loc><lastmod>2026-12-04T22:26:56+09:00</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
 <url><loc>https://cashpond.kr/category/</loc><lastmod>2026-12-04T22:26:56+09:00</lastmod></url>
 <url><loc>https://cashpond.kr/tag/</loc><lastmod>2026-12-04T22:26:56+09:00</lastmod></url>
 <url><loc>https://cashpond.kr/category/%EC%83%9D%ED%99%9C%EA%B8%88%EC%9C%B5%C2%B7%EC%A7%80%EC%9B%90%EA%B8%88/</loc><lastmod>2026-12-04T22:26:56+09:00</lastmod></url>
