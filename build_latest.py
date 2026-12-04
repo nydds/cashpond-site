@@ -113,7 +113,8 @@ def main() -> None:
     if (items.length < 5) return;
     var newest = items[0].querySelector("link").textContent;
     var first = list.querySelector(".card-title a");
-    if (first && first.href === newest) return;
+    var path = function (u) {{ try {{ return new URL(u, location.origin).pathname; }} catch (e) {{ return u; }} }};
+    if (first && path(first.href) === path(newest)) return;
     var frag = document.createDocumentFragment();
     items.forEach(function (it) {{
       var link = it.querySelector("link").textContent;
@@ -161,7 +162,7 @@ def main() -> None:
       if (pd && !isNaN(pd)) {{
         var pm = document.createElement("p");
         pm.className = "card-meta";
-        pm.textContent = pd.getFullYear() + ". " + (pd.getMonth() + 1) + ". " + pd.getDate() + ".";
+        pm.textContent = pd.toLocaleDateString("ko-KR", {{ timeZone: "Asia/Seoul", year: "numeric", month: "numeric", day: "numeric" }});
         body.appendChild(pm);
       }}
       li.appendChild(body); frag.appendChild(li);
