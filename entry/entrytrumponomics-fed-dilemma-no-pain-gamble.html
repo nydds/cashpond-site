@@ -46,7 +46,7 @@
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
 <title>트럼프의 진짜 목표: 고통 없이 모든 것을 얻으려는 위험한 도박</title>
-<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+
 <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;700;900&amp;display=swap" rel="stylesheet"/>
 <style>.post.has-own-style .entry-content{ --bg:#f8fafc; --card-bg:#ffffff; --text-color:#1e293b; --brand-color:#1d4ed8; --accent-color:#991b1b; --warning-color:#f59e0b; }.post.has-own-style .entry-content *{ box-sizing: border-box; }.post.has-own-style .entry-content{ margin:0; font-family:'Noto Sans KR', sans-serif; background:var(--bg); color:var(--text-color); line-height:1.8; }.container{ max-width:1200px; margin:30px auto; background:var(--card-bg); box-shadow:0 25px 60px rgba(0,0,0,0.08); }.header{ background:linear-gradient(135deg, #1e293b 0%, #334155 100%); color:white; padding:80px 60px; text-align:center; }.header h1{ font-size:clamp(2.5rem, 5vw, 3.5rem); margin-bottom:24px; font-weight:900; }.content{ padding: 60px; }.executive-summary{ background:#eef2ff; border-left:6px solid var(--brand-color); padding:50px; border-radius:20px; margin-bottom:60px; }.section{ margin-bottom: 80px; }.section h2{ font-size: 2.4rem; font-weight: 700; color:var(--brand-color); border-bottom:4px solid #dbeafe; padding-bottom:20px; margin-bottom:40px; }.hypothesis-box{ background:#fffbeb; border-left:6px solid var(--warning-color); padding:40px; margin:40px 0; border-radius:15px; }.chart-container{ background:#f8fafc; padding:40px; border-radius:20px; margin:50px 0; box-shadow:0 10px 30px rgba(0,0,0,0.1); }.chart-title{ font-size:1.6rem; font-weight:700; margin-bottom:30px; text-align:center; }.data-grid{ display:grid; grid-template-columns:1fr 1fr; gap:30px; margin:40px 0; }
         @media (max-width: 900px) {.data-grid{ grid-template-columns: 1fr; } }.data-card{ background:var(--card-bg); padding:30px; border-radius:15px; text-align:center; box-shadow: 0 10px 25px rgba(0,0,0,0.07); }.data-card .value{ font-size:2.8rem; font-weight:900; line-height:1.1; color: var(--accent-color); }.conclusion{ background: var(--brand-color); color: white; padding: 60px; border-radius: 20px; margin-top: 60px; }.footnotes{ background:#f1f5f9; padding:40px; margin-top:60px; border-top:3px solid #e2e8f0; font-size:0.85rem; }blockquote{ background: #f1f5f9; border-left: 5px solid var(--brand-color); margin: 30px 0; padding: 25px; font-style: italic; font-weight: 500; font-size: 1.2rem; border-radius: 10px; }.premium-cta{ background: linear-gradient(135deg, #fbbf24 0%, #f59e0b 100%); padding: 25px; border-radius: 15px; margin: 30px 0; text-align: center; border: 2px solid #d97706; }.premium-cta p{ margin: 0; font-weight: 600; color: #92400e; }
@@ -143,14 +143,15 @@
 <link href="https://edge.daumcdn.net/tistory/tistory-admin/userblog/userblog-c028d8dc1de2ef592014729b3fa48b465d7ea01b/static/style/revenue.css" rel="stylesheet" type="text/css"/>
 <link href="/entry/entrytrumponomics-fed-dilemma-no-pain-gamble" rel="canonical"/>
 <!-- BEGIN STRUCTURED_DATA -->
+
 <!-- END STRUCTURED_DATA -->
 <link href="https://edge.daumcdn.net/tistory/tistory-admin/userblog/userblog-c028d8dc1de2ef592014729b3fa48b465d7ea01b/static/style/dialog.css" rel="stylesheet" type="text/css"/>
 <link href="//t1.daumcdn.net/tistory_admin/www/style/top/font.css" rel="stylesheet" type="text/css"/>
 <link href="https://edge.daumcdn.net/tistory/tistory-admin/userblog/userblog-c028d8dc1de2ef592014729b3fa48b465d7ea01b/static/style/postBtn.css" rel="stylesheet" type="text/css"/>
 <link href="https://edge.daumcdn.net/tistory/tistory-admin/userblog/userblog-c028d8dc1de2ef592014729b3fa48b465d7ea01b/static/style/tistory.css" rel="stylesheet" type="text/css"/>
-<script src="https://edge.daumcdn.net/tistory/tistory-admin/userblog/userblog-c028d8dc1de2ef592014729b3fa48b465d7ea01b/static/script/common.js" type="text/javascript"></script>
+
 <div class="container">
-<header class="header"><h1>트럼프의 진짜 목표: 고통 없이 모든 것을 얻으려는 위험한 도박</h1><p>불가능한 방정식을 풀려는 정치인과 딜레마에 빠진 연준</p></header>
+
 <div class="content">
 <div class="executive-summary">
 <h2>Executive Summary: 경제학 교과서를 찢어버린 실험</h2>
@@ -208,31 +209,8 @@
 </div>
 </div>
 </div>
-<script>
-        // 트럼프 목표 차트
-        const trumpGoalsCtx = document.getElementById('trumpGoalsChart').getContext('2d');
-        new Chart(trumpGoalsCtx, {
-            type: 'radar',
-            data: {
-                labels: ['금리 인하', '달러 약세 (수출↑)', '관세 부과 (재정↑)', '에너지 증산 (물가↓)'],
-                datasets: [{
-                    label: '정책 우선순위',
-                    data: [9, 8, 9, 7],
-                    borderColor: '#1d4ed8',
-                    backgroundColor: 'rgba(29, 78, 216, 0.2)',
-                    borderWidth: 3,
-                    pointRadius: 6
-                }]
-            },
-            options: { responsive: true, scales: { r: { beginAtZero: true, max: 10 } } }
-        });
-    </script>
-<div style="margin:0; padding:0; border:none; background:none; float:none; clear:none; z-index:0"></div>
-<script src="https://edge.daumcdn.net/tistory/tistory-admin/userblog/userblog-c028d8dc1de2ef592014729b3fa48b465d7ea01b/static/script/common.js" type="text/javascript"></script>
-<script>window.tiara = {"svcDomain":"user.tistory.com","section":"글뷰","trackPage":"글뷰_보기","page":"글뷰","key":"5671940-150","customProps":{"userId":"0","blogId":"5671940","entryId":"150","role":"guest","trackPage":"글뷰_보기","filterTarget":false},"entry":{"entryId":"150","entryTitle":"트럼프의 진짜 목표: 고통 없이 모든 것을 얻으려는 위험한 도박","entryType":"POST","categoryName":"미국 거시경제·금리","categoryId":"1319725","serviceCategoryName":"경제","serviceCategoryId":605,"author":"5637402","authorNickname":"Money복사기","blogNmae":"머니 저수지","image":"kage@cDzqZU/btsQBniGca4/gdLiKTi9BlW5HeIWaKIGM0","plink":"/entry/entrytrumponomics-fed-dilemma-no-pain-gamble","tags":["QCW","고용쇼크","금리인하","미국경제","보험적금리인하","연준","인플레이션","자산양극화","투자전략","트럼프노믹스"]},"kakaoAppKey":"3e6ddd834b023f24221217e370daed18","appUserId":"null","thirdProvideAgree":null}</script>
-<script src="https://edge.daumcdn.net/tistory/tistory-admin/frontend/tiara/v1.0.8/index.js" type="module"></script>
-<script defer="true" nomodule="true" src="https://edge.daumcdn.net/tistory/tistory-admin/frontend/tiara/v1.0.8/polyfills-legacy.js"></script>
-<script defer="true" nomodule="true" src="https://edge.daumcdn.net/tistory/tistory-admin/frontend/tiara/v1.0.8/index-legacy.js"></script></div>
+
+<div style="margin:0; padding:0; border:none; background:none; float:none; clear:none; z-index:0"></div></div>
   <div class="post-tags"><a href="/tag/QCW/">#QCW</a><a href="/tag/고용쇼크/">#고용쇼크</a><a href="/tag/금리인하/">#금리인하</a><a href="/tag/미국경제/">#미국경제</a><a href="/tag/보험적금리인하/">#보험적금리인하</a><a href="/tag/연준/">#연준</a><a href="/tag/인플레이션/">#인플레이션</a><a href="/tag/자산양극화/">#자산양극화</a><a href="/tag/투자전략/">#투자전략</a><a href="/tag/트럼프노믹스/">#트럼프노믹스</a></div>
   <div class="ad-slot" data-ad-label="post-bottom"><!-- AdSense manual slot: <ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-9195074800454776" data-ad-slot="SLOT_ID" data-ad-format="auto" data-full-width-responsive="true"></ins><script>(adsbygoogle=window.adsbygoogle||[]).push({});</script> --></div>
   <nav class="post-nav"><a class="prev" href="/entry/entrykorea-semiconductor-perfect-storm-us-china"><span>이전 글</span><strong>고래 싸움에 새우 등 터진다: 삼성·SK하이닉스, 최악의 시나리오</strong></a><a class="next" href="/entry/entrytrumponomics-fed-dilemma-no-pain-gamble-1"><span>다음 글</span><strong>트럼프노믹스 2.0의 위험한 도박: 금리 인하로 모든 것을 얻으려는 그의 진짜 목표</strong></a></nav>

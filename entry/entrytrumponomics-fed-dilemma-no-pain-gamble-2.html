@@ -46,8 +46,8 @@
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
 <title>트럼프노믹스 2.0의 위험한 도박: 금리 인하로 모든 것을 얻으려는 그의 진짜 목표</title>
-<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/chartjs-plugin-annotation/3.0.1/chartjs-plugin-annotation.min.js"></script>
+
+
 <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;700;900&amp;display=swap" rel="stylesheet"/>
 <style>.post.has-own-style .entry-content{
             --bg:#f8fafc; --card:#ffffff; --muted:#6b7280; --accent:#b30000; --brand:#213861; --warning-orange:#f59e0b;
@@ -145,17 +145,15 @@
 <link href="https://edge.daumcdn.net/tistory/tistory-admin/userblog/userblog-c028d8dc1de2ef592014729b3fa48b465d7ea01b/static/style/revenue.css" rel="stylesheet" type="text/css"/>
 <link href="/entry/entrytrumponomics-fed-dilemma-no-pain-gamble-2" rel="canonical"/>
 <!-- BEGIN STRUCTURED_DATA -->
+
 <!-- END STRUCTURED_DATA -->
 <link href="https://edge.daumcdn.net/tistory/tistory-admin/userblog/userblog-c028d8dc1de2ef592014729b3fa48b465d7ea01b/static/style/dialog.css" rel="stylesheet" type="text/css"/>
 <link href="//t1.daumcdn.net/tistory_admin/www/style/top/font.css" rel="stylesheet" type="text/css"/>
 <link href="https://edge.daumcdn.net/tistory/tistory-admin/userblog/userblog-c028d8dc1de2ef592014729b3fa48b465d7ea01b/static/style/postBtn.css" rel="stylesheet" type="text/css"/>
 <link href="https://edge.daumcdn.net/tistory/tistory-admin/userblog/userblog-c028d8dc1de2ef592014729b3fa48b465d7ea01b/static/style/tistory.css" rel="stylesheet" type="text/css"/>
-<script src="https://edge.daumcdn.net/tistory/tistory-admin/userblog/userblog-c028d8dc1de2ef592014729b3fa48b465d7ea01b/static/script/common.js" type="text/javascript"></script>
+
 <div class="container">
-<header class="header">
-<h1>트럼프의 진짜 목표: 고통 없이 모든 것을 얻으려는 위험한 도박</h1>
-<p>연준의 딜레마, 미스터리한 금리 커브, 그리고 투자자의 생존 전략</p>
-</header>
+
 <div class="content">
 <div class="executive-summary">
 <h2>Executive Summary: 세 가지 불가능을 동시에 추구하는 실험</h2>
@@ -255,149 +253,21 @@
 </div>
 </div>
 </div>
-<script>
-        // 실업률 차트 (예시 데이터, 실제 데이터로 대체 필요)
-        const unemploymentCtx = document.getElementById('unemploymentChart').getContext('2d');
-        new Chart(unemploymentCtx, {
-            type: 'line',
-            data: {
-                labels: ['1998', '2000', '2002', '2004', '2006', '2008', '2010', '2012', '2014', '2016', '2018', '2020', '2022', '2024', '2025(e)'],
-                datasets: [{
-                    label: '미국 실업률 (%)',
-                    data: [4.5, 4.0, 5.8, 5.4, 4.5, 5.8, 9.6, 8.1, 6.2, 4.9, 3.9, 8.1, 3.7, 3.8, 4.2], // 2025(e)는 증가 가정
-                    borderColor: '#b91c1c',
-                    backgroundColor: 'rgba(185, 28, 28, 0.1)',
-                    borderWidth: 3,
-                    tension: 0.2,
-                    fill: true
-                }]
-            },
-            options: { responsive: true, scales: { y: { beginAtZero: false, suggestedMax: 10, ticks: { callback: value => value + '%' } } } }
-        });
 
-        // 금리 커브 차트 (예시 데이터, 실제 데이터로 대체 필요)
-        const yieldCurveCtx = document.getElementById('yieldCurveChart').getContext('2d');
-        new Chart(yieldCurveCtx, {
-            type: 'line',
-            data: {
-                labels: ['3개월', '6개월', '1년', '2년', '3년', '5년', '7년', '10년', '20년', '30년'],
-                datasets: [
-                    {
-                        label: '미국 (현재)',
-                        data: [5.2, 5.1, 5.0, 4.8, 4.6, 4.5, 4.4, 4.3, 4.4, 4.5], // 단기 하락, 장기 반등
-                        borderColor: '#1d4ed8',
-                        borderWidth: 3,
-                        tension: 0.3
-                    },
-                    {
-                        label: '일본 (현재)',
-                        data: [-0.1, 0.0, 0.1, 0.3, 0.5, 0.8, 1.0, 1.2, 1.8, 2.0], // 10년 타게팅 후 상승
-                        borderColor: '#e74c3c',
-                        borderWidth: 2,
-                        borderDash: [5, 5],
-                        tension: 0.3
-                    },
-                     {
-                        label: '한국 (현재)',
-                        data: [3.7, 3.6, 3.5, 3.4, 3.3, 3.2, 3.1, 3.0, 2.9, 2.8], // 장기 하락
-                        borderColor: '#2ecc71',
-                        borderWidth: 2,
-                        borderDash: [2, 2],
-                        tension: 0.3
-                    }
-                ]
-            },
-            options: { responsive: true, scales: { y: { beginAtZero: false, ticks: { callback: value => value + '%' } } } }
-        });
-
-        // 트럼프 목표 차트
-        const trumpGoalsCtx = document.getElementById('trumpGoalsChart').getContext('2d');
-        new Chart(trumpGoalsCtx, {
-            type: 'radar',
-            data: {
-                labels: ['금리 인하', '달러 약세 (수출 증대)', '관세 부과 (재정 증대)', '에너지 증산 (물가 안정)'],
-                datasets: [{
-                    label: '정책 우선순위',
-                    data: [9, 8, 9, 7], // 가상 우선순위
-                    borderColor: '#1d4ed8',
-                    backgroundColor: 'rgba(29, 78, 216, 0.2)',
-                    borderWidth: 3,
-                    pointRadius: 6
-                }]
-            },
-            options: { responsive: true, scales: { r: { beginAtZero: true, max: 10 } } }
-        });
-    </script>
 <div style="margin:0; padding:0; border:none; background:none; float:none; clear:none; z-index:0"></div>
-<script src="https://edge.daumcdn.net/tistory/tistory-admin/userblog/userblog-c028d8dc1de2ef592014729b3fa48b465d7ea01b/static/script/common.js" type="text/javascript"></script>
-<script>window.tiara = {"svcDomain":"user.tistory.com","section":"글뷰","trackPage":"글뷰_보기","page":"글뷰","key":"5671940-154","customProps":{"userId":"0","blogId":"5671940","entryId":"154","role":"guest","trackPage":"글뷰_보기","filterTarget":false},"entry":{"entryId":"154","entryTitle":"트럼프노믹스 2.0의 위험한 도박: 금리 인하로 모든 것을 얻으려는 그의 진짜 목표","entryType":"POST","categoryName":"미국 거시경제·금리","categoryId":"1319725","serviceCategoryName":"경제","serviceCategoryId":605,"author":"5637402","authorNickname":"Money복사기","blogNmae":"머니 저수지","image":"kage@mhvvH/btsQ33j3mWx/YSDv2Ok2eXYUlgy7ikE7U0","plink":"/entry/entrytrumponomics-fed-dilemma-no-pain-gamble-2","tags":["QCW","고용쇼크","금리인하","금리커브","미국경제","연준","인플레이션","정책딜레마","투자전략","트럼프노믹스"]},"kakaoAppKey":"3e6ddd834b023f24221217e370daed18","appUserId":"null","thirdProvideAgree":null}</script>
-<script src="https://edge.daumcdn.net/tistory/tistory-admin/frontend/tiara/v1.0.8/index.js" type="module"></script>
-<script defer="true" nomodule="true" src="https://edge.daumcdn.net/tistory/tistory-admin/frontend/tiara/v1.0.8/polyfills-legacy.js"></script>
-<script defer="true" nomodule="true" src="https://edge.daumcdn.net/tistory/tistory-admin/frontend/tiara/v1.0.8/index-legacy.js"></script>
+
+
+
+
+
 </div>
 <!-- System - START -->
 <!-- System - END -->
 <!-- inventory -->
-<div class="container_postbtn #post_button_group">
-<div class="postbtn_like"><script>window.ReactionButtonType = 'reaction';
-window.ReactionApiUrl = '//cashpond.kr/reaction';
-window.ReactionReqBody = {
-    entryId: 154
-}</script>
-<div class="wrap_btn" data-tistory-react-app="Reaction" id="reaction-154"></div><div class="wrap_btn wrap_btn_share"><button aria-expanded="false" class="btn_post sns_btn btn_share" data-blog-title="머니 저수지" data-description="트럼프의 진짜 목표: 고통 없이 모든 것을 얻으려는 위험한 도박 연준의 딜레마, 미스터리한 금리 커브, 그리고 투자자의 생존 전략 Executive Summary: 세 가지 불가능을 동시에 추구하는 실험 지금 글로벌 금융시장에서 벌어지는 일은 단순한 정책 조정이 아니다. 이는 마치 **삼각형 퍼즐의 세 꼭짓점을 동시에 맞추려는 불가능한 시도**와 같다. 트럼프는 '금리 인하, 달러 약세, 관세, 저유가'라는 상호 모순되는 목표들을 동시에 추구하며, 그 배후에는 '고통 없는 무역/재정 적자 해소'라는 더욱 야심찬 계획이 숨어있다. 한편, QCW 쇼크로 드러난 **90만 개 일자리 감소.." data-entry-id="154" data-pc-url="/entry/entrytrumponomics-fed-dilemma-no-pain-gamble-2" data-profile-image="https://t1.daumcdn.net/tistory_admin/static/manage/images/r3/default_L.png" data-profile-name="Money복사기" data-relative-pc-url="/entry/entrytrumponomics-fed-dilemma-no-pain-gamble-2" data-thumbnail-url="/assets/images/152602cbda75c65c.jpg" data-title="트럼프노믹스 2.0의 위험한 도박: 금리 인하로 모든 것을 얻으려는 그의 진짜 목표" type="button"><span class="ico_postbtn ico_share">공유하기</span></button>
-<div class="layer_post" id="tistorySnsLayer"></div>
-</div><div class="wrap_btn wrap_btn_etc" data-category-visibility="public" data-entry-id="154" data-entry-visibility="public"><button aria-expanded="false" class="btn_post btn_etc2" type="button"><span class="ico_postbtn ico_etc">게시글 관리</span></button>
-<div class="layer_post" id="tistoryEtcLayer"></div>
-</div></div>
-<button class="btn_menu_toolbar btn_subscription #subscribe" data-blog-id="5671940" data-device="web_pc" data-tiara-action-name="구독 버튼_클릭" data-url="/entry/entrytrumponomics-fed-dilemma-no-pain-gamble-2" type="button"><em class="txt_state"></em><strong class="txt_tool_id">머니 저수지</strong><span class="img_common_tistory ico_check_type1"></span></button><div class="postbtn_ccl" data-ccl-derive="2" data-ccl-type="1">
-<a class="link_ccl" href="https://creativecommons.org/licenses/by-nc-nd/4.0/deed.ko" rel="license" target="_blank">
-<span class="bundle_ccl">
-<span class="ico_postbtn ico_ccl1">저작자표시</span> <span class="ico_postbtn ico_ccl2">비영리</span> <span class="ico_postbtn ico_ccl3">변경금지</span>
-</span>
-<span class="screen_out">(새창열림)</span>
-</a>
-</div>
-<!--
-<rdf:RDF xmlns="https://web.resource.org/cc/" xmlns:dc="https://purl.org/dc/elements/1.1/" xmlns:rdf="https://www.w3.org/1999/02/22-rdf-syntax-ns#">
-    <Work rdf:about="">
-        <license rdf:resource="https://creativecommons.org/licenses/by-nc-nd/4.0/deed.ko" />
-    </Work>
-    <License rdf:about="https://creativecommons.org/licenses/by-nc-nd/4.0/deed.ko">
-        <permits rdf:resource="https://web.resource.org/cc/Reproduction"/>
-        <permits rdf:resource="https://web.resource.org/cc/Distribution"/>
-        <requires rdf:resource="https://web.resource.org/cc/Notice"/>
-        <requires rdf:resource="https://web.resource.org/cc/Attribution"/>
-        <prohibits rdf:resource="https://web.resource.org/cc/CommercialUse"/>
 
-    </License>
-</rdf:RDF>
---> </div>
+
 <!-- PostListinCategory - START -->
-<div class="another_category another_category_color_gray">
-<h4>'<a href="/category/%EB%AF%B8%EA%B5%AD%20%EA%B1%B0%EC%8B%9C%EA%B2%BD%EC%A0%9C%C2%B7%EA%B8%88%EB%A6%AC">미국 거시경제·금리</a>' 카테고리의 다른 글</h4>
-<table>
-<tr>
-<th><a href="/entry/causation-confirmed-mmf-flow-2026-strategy">인과관계 확정 및 2026 투자전략</a>  <span>(0)</span></th>
-<td>2025.11.08</td>
-</tr>
-<tr>
-<th><a href="/entry/liquidity-crisis-qt-end-2026-strategy">유동성 붕괴와 2026년 투자 전략</a>  <span>(0)</span></th>
-<td>2025.11.07</td>
-</tr>
-<tr>
-<th><a href="/entry/entryus-shutdown-2025-liquidity-party-crypto-strategy">10월 1일 미국 셧다운, 거대한 유동성 파티의 서막인가?</a>  <span>(1)</span></th>
-<td>2025.09.29</td>
-</tr>
-<tr>
-<th><a href="/entry/entrykorea-economy-two-waves-trump-naver-dunamu">트럼프의 '뉴 프로텍션리즘'과 네이버-두나무의 야망: 2025 한국 경제의 두 얼굴</a>  <span>(0)</span></th>
-<td>2025.09.29</td>
-</tr>
-<tr>
-<th><a href="/entry/entrytrumponomics-fed-dilemma-no-pain-gamble-1">트럼프노믹스 2.0의 위험한 도박: 금리 인하로 모든 것을 얻으려는 그의 진짜 목표</a>  <span>(3)</span></th>
-<td>2025.09.22</td>
-</tr>
-</table>
-</div>
+
 <!-- PostListinCategory - END --></div>
   <div class="post-tags"><a href="/tag/QCW/">#QCW</a><a href="/tag/고용쇼크/">#고용쇼크</a><a href="/tag/금리인하/">#금리인하</a><a href="/tag/금리커브/">#금리커브</a><a href="/tag/미국경제/">#미국경제</a><a href="/tag/연준/">#연준</a><a href="/tag/인플레이션/">#인플레이션</a><a href="/tag/정책딜레마/">#정책딜레마</a><a href="/tag/투자전략/">#투자전략</a><a href="/tag/트럼프노믹스/">#트럼프노믹스</a></div>
   <div class="ad-slot" data-ad-label="post-bottom"><!-- AdSense manual slot: <ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-9195074800454776" data-ad-slot="SLOT_ID" data-ad-format="auto" data-full-width-responsive="true"></ins><script>(adsbygoogle=window.adsbygoogle||[]).push({});</script> --></div>

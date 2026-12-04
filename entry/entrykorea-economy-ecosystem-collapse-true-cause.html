@@ -42,16 +42,13 @@
   <div class="ad-slot" data-ad-label="post-top"><!-- AdSense manual slot: <ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-9195074800454776" data-ad-slot="SLOT_ID" data-ad-format="auto" data-full-width-responsive="true"></ins><script>(adsbygoogle=window.adsbygoogle||[]).push({});</script> --></div>
   <figure class="hero"><img src="/assets/images/44baf09566b2421d.jpg" alt="불완전한 독립 80년, 대한민국 &#x27;생태계 붕괴&#x27;의 기원" width="1200" height="630"/></figure>
   <div class="entry-content"><p data-ke-size="size16"> </p>
-<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+
 <div>
 <style>.post.has-own-style .entry-content{ --bg:#f6f8fb; --card:#ffffff; --muted:#6b7280; --accent:#b30000; --brand:#213861; }.post.has-own-style .entry-content *{ box-sizing:border-box; }.post.has-own-style .entry-content{ margin:0; font-family:'Noto Sans KR', sans-serif; background:var(--bg); color:#111; line-height:1.8; }.container{ max-width:1200px; margin:28px auto; background:var(--card); border-radius:12px; box-shadow:0 10px 30px rgba(16,24,40,0.08); overflow:hidden; }.header{ background:linear-gradient(135deg,#213861 0%, #4b5563 100%); color:#fff; padding:60px 40px; text-align:center; }.header h1{ margin:0; font-size:2.5rem; letter-spacing:-0.4px; }.header p{ margin-top:10px; color:#d1d9e6; max-width:800px; margin-left:auto; margin-right:auto; }.content{ padding:32px 40px; }.executive-summary{ background:#f1f5f9; border-left:6px solid var(--brand); padding:25px; border-radius:10px; margin-bottom:30px; }.section{ margin-bottom:50px; }h2{ font-size:2rem; color:var(--brand); margin:30px 0 20px 0; border-bottom:3px solid #e2e8f0; padding-bottom:10px; }h3{ font-size:1.5rem; margin:25px 0 15px 0; color:#20304a; }.hypothesis{ background:#fff7ed; border-left:6px solid #ffb547; padding:20px; border-radius:10px; margin:20px 0; }.chart-panel{ display:grid; grid-template-columns:1fr 1fr; gap:25px; margin-top:25px; }
         @media (max-width:900px){.chart-panel{grid-template-columns:1fr} }.chart-box{ background:#f8fafc; border-radius:10px; padding:20px; border:1px solid #e6eef6; }.chart-title{ font-weight:700; color:#213861; margin-bottom:15px; text-align:center; }.note{ color:var(--muted); font-size:0.9rem; text-align:center; margin-top:10px; }.conclusion{ background:#0f1724; color:#fff; padding:30px; border-radius:10px; margin-top:30px; }.footnotes{ font-size:0.85rem; color:var(--muted); margin-top:30px; padding:20px; background:#f1f5f9; border-top:1px solid #e2e8f0; }.key-stat{ font-weight:700; color:var(--accent); }
     </style>
 </div>
-<div class="container"><header class="hero">
-<h1>불완전한 독립 80년, 대한민국 '생태계 붕괴'의 기원</h1>
-<p data-ke-size="size16">식민지 잔재와 압축 성장의 모순이 빚어낸 구조적 위기, 미디어가 숨기는 데이터의 진실, 그리고 생존하는 투자자만이 아는 본질</p>
-</header>
+<div class="container">
 <div class="content">
 <div class="executive-summary">
 <h2 data-ke-size="size26">Executive Summary</h2>
@@ -116,73 +113,7 @@
 </ol>
 </div>
 </div>
-</div>
-<script>
-    // 국채 이자 차트
-    const debtInterestCtx = document.getElementById('debtInterestChart').getContext('2d');
-    new Chart(debtInterestCtx, {
-        type: 'bar',
-        data: {
-            labels: ['2021', '2022', '2023', '2024(e)', '2025(e)'],
-            datasets: [
-                {
-                    label: 'GDP 대비 이자 비율 (%)',
-                    data: [0.9, 1.0, 1.1, 1.2, 1.2],
-                    borderColor: '#0056b3',
-                    backgroundColor: 'rgba(0, 86, 179, 0.1)',
-                    type: 'line',
-                    yAxisID: 'y1',
-                    tension: 0.3,
-                    fill: true
-                },
-                {
-                    label: '국채 이자 지급액 (조 원)',
-                    data: [23.1, 25.9, 28.7, 30.5, 32.0],
-                    backgroundColor: '#6c757d',
-                }
-            ]
-        },
-        options: {
-            responsive: true,
-            scales: {
-                y: { beginAtZero: true, position: 'left', title: { display: true, text: '조 원' } },
-                y1: { beginAtZero: false, position: 'right', title: { display: true, text: '%' }, grid: { drawOnChartArea: false }, suggestedMax: 1.5 }
-            }
-        }
-    });
-
-    // 시장 성과 비교 차트
-    const marketPerfCtx = document.getElementById('marketPerformanceChart').getContext('2d');
-    new Chart(marketPerfCtx, {
-        type: 'line',
-        data: {
-            labels: ['시작점', '+3개월', '+6개월', '+9개월', '+12개월'],
-            datasets: [
-                {
-                    label: 'KOSPI 총수익률',
-                    data: [100, 105, 110, 115, 117.4],
-                    borderColor: '#b30000',
-                    backgroundColor: 'rgba(179, 0, 0, 0.1)',
-                    borderWidth: 3,
-                    tension: 0.3
-                },
-                {
-                    label: 'S&P 500 총수익률',
-                    data: [100, 102, 104, 105, 106.8],
-                    borderColor: '#495057',
-                    backgroundColor: 'rgba(73, 80, 87, 0.1)',
-                    borderWidth: 2,
-                    borderDash: [5, 5],
-                    tension: 0.3
-                }
-            ]
-        },
-        options: {
-            responsive: true,
-            plugins: { title: { display: false, text: '특정 기간 수익률 (시작점=100)' } }
-        }
-    });
-</script></div>
+</div></div>
   <div class="post-tags"><a href="/tag/ai거품/">#ai거품</a><a href="/tag/거시경제/">#거시경제</a><a href="/tag/국채이자/">#국채이자</a><a href="/tag/생태계붕괴/">#생태계붕괴</a><a href="/tag/암호화폐리스크/">#암호화폐리스크</a><a href="/tag/의식의식민성/">#의식의식민성</a><a href="/tag/재정건전성/">#재정건전성</a><a href="/tag/투자전망/">#투자전망</a><a href="/tag/한국경제/">#한국경제</a></div>
   <div class="ad-slot" data-ad-label="post-bottom"><!-- AdSense manual slot: <ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-9195074800454776" data-ad-slot="SLOT_ID" data-ad-format="auto" data-full-width-responsive="true"></ins><script>(adsbygoogle=window.adsbygoogle||[]).push({});</script> --></div>
   <nav class="post-nav"><a class="prev" href="/entry/entryfrance-fiscal-crisis-imf-bailout-scenario-data"><span>이전 글</span><strong>프랑스 부채위기: &#x27;유럽의 새로운 병자&#x27; 진단과 글로벌 파급효과 분석 | 투자전략 연구소</strong></a><a class="next" href="/entry/entryus-china-chip-war-nvidia-shock-huawei-7nm"><span>다음 글</span><strong>미국의 완벽한 패배: 화웨이는 어떻게 제재를 뚫고 7nm 칩을 만들었나</strong></a></nav>

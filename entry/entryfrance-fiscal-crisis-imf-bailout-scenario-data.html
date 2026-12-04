@@ -42,9 +42,9 @@
   <div class="ad-slot" data-ad-label="post-top"><!-- AdSense manual slot: <ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-9195074800454776" data-ad-slot="SLOT_ID" data-ad-format="auto" data-full-width-responsive="true"></ins><script>(adsbygoogle=window.adsbygoogle||[]).push({});</script> --></div>
   <figure class="hero"><img src="/assets/images/5fc8b71c043a0ba8.jpg" alt="프랑스 부채위기: &#x27;유럽의 새로운 병자&#x27; 진단과 글로벌 파급효과 분석 | 투자전략 연구소" width="1200" height="630"/></figure>
   <div class="entry-content"><p data-ke-size="size16"> </p>
-<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
-<script src="https://cdn.jsdelivr.net/npm/chartjs-adapter-date-fns/dist/chartjs-adapter-date-fns.bundle.min.js"></script>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/chartjs-plugin-annotation/3.0.1/chartjs-plugin-annotation.min.js"></script>
+
+
+
 <p></p>
 <div>
 <style>.post.has-own-style .entry-content{
@@ -587,15 +587,13 @@
 </div>
 <p></p>
 <!-- BEGIN STRUCTURED_DATA -->
+
 <!-- END STRUCTURED_DATA -->
 <p> </p>
-<script src="https://edge.daumcdn.net/tistory/tistory-admin/userblog/userblog-542bd84ce37260cece1e68a465e3c63534629c86/static/script/common.js" type="text/javascript"></script>
+
 <div class="container">
 <div class="alert-banner">역사적 전환점: 프랑스 10년 국채금리가 그리스를 역전한 첫 번째 순간</div>
-<header class="header">
-<h1>프랑스 부채위기</h1>
-<p class="subtitle" data-ke-size="size16">'유럽의 새로운 병자' 진단과 글로벌 파급효과 심층분석<br/>정치적 혼란이 촉발한 국가신용등급의 몰락</p>
-</header>
+
 <div class="meta-bar">
 <div class="meta-grid">
 <div class="meta-item"><span class="value">113.0%</span> <span class="label">2024년 GDP 대비 정부부채</span></div>
@@ -864,216 +862,8 @@
 </div>
 </div>
 </div>
-<script>
-        Chart.register(ChartjsPluginAnnotation);
-        
-        // 부채 비교 차트
-        const debtCtx = document.getElementById('debtChart').getContext('2d');
-        new Chart(debtCtx, {
-            type: 'bar',
-            data: {
-                labels: ['독일', '프랑스', '이탈리아', '그리스', 'EU 평균'],
-                datasets: [{
-                    label: 'GDP 대비 정부부채 (%)',
-                    data: [62.7, 113.0, 134.8, 159.8, 81.2],
-                    backgroundColor: [
-                        'rgba(34, 197, 94, 0.8)',
-                        'rgba(220, 53, 69, 0.8)', 
-                        'rgba(251, 146, 60, 0.8)',
-                        'rgba(147, 51, 234, 0.8)',
-                        'rgba(107, 114, 128, 0.8)'
-                    ],
-                    borderColor: [
-                        'rgb(34, 197, 94)',
-                        'rgb(220, 53, 69)',
-                        'rgb(251, 146, 60)',
-                        'rgb(147, 51, 234)',
-                        'rgb(107, 114, 128)'
-                    ],
-                    borderWidth: 2,
-                    borderRadius: 8
-                }]
-            },
-            options: {
-                responsive: true,
-                maintainAspectRatio: false,
-                plugins: {
-                    legend: {
-                        display: false
-                    },
-                    annotation: {
-                        annotations: {
-                            euLimit: {
-                                type: 'line',
-                                yMin: 60,
-                                yMax: 60,
-                                borderColor: 'red',
-                                borderWidth: 2,
-                                borderDash: [5, 5],
-                                label: {
-                                    content: 'EU 기준선 (60%)',
-                                    enabled: true,
-                                    position: 'end'
-                                }
-                            }
-                        }
-                    }
-                },
-                scales: {
-                    y: {
-                        beginAtZero: true,
-                        max: 180,
-                        ticks: {
-                            callback: function(value) {
-                                return value + '%';
-                            }
-                        }
-                    }
-                }
-            }
-        });
 
-        // 국채금리 비교 차트
-        const yieldCtx = document.getElementById('yieldChart').getContext('2d');
-        new Chart(yieldCtx, {
-            type: 'line',
-            data: {
-                labels: ['2024-01', '2024-02', '2024-03', '2024-04', '2024-05', '2024-06', '2024-07', '2024-08', '2024-09', '2024-10', '2024-11'],
-                datasets: [{
-                    label: '프랑스 10년 국채',
-                    data: [2.85, 2.92, 2.78, 3.05, 2.98, 3.15, 3.08, 2.85, 2.95, 3.02, 3.03],
-                    borderColor: 'rgb(220, 53, 69)',
-                    backgroundColor: 'rgba(220, 53, 69, 0.1)',
-                    borderWidth: 3,
-                    tension: 0.3,
-                    fill: false
-                }, {
-                    label: '독일 10년 국채',
-                    data: [2.15, 2.18, 2.05, 2.28, 2.35, 2.42, 2.38, 2.15, 2.25, 2.18, 2.13],
-                    borderColor: 'rgb(34, 197, 94)',
-                    backgroundColor: 'rgba(34, 197, 94, 0.1)',
-                    borderWidth: 3,
-                    tension: 0.3,
-                    fill: false
-                }, {
-                    label: '그리스 10년 국채',
-                    data: [3.45, 3.38, 3.25, 3.52, 3.48, 3.55, 3.42, 3.35, 3.38, 3.44, 3.41],
-                    borderColor: 'rgb(147, 51, 234)',
-                    backgroundColor: 'rgba(147, 51, 234, 0.1)',
-                    borderWidth: 3,
-                    tension: 0.3,
-                    fill: false
-                }]
-            },
-            options: {
-                responsive: true,
-                maintainAspectRatio: false,
-                interaction: {
-                    intersect: false,
-                    mode: 'index'
-                },
-                scales: {
-                    y: {
-                        min: 1.5,
-                        max: 4.0,
-                        ticks: {
-                            callback: function(value) {
-                                return value.toFixed(1) + '%';
-                            }
-                        }
-                    }
-                },
-                plugins: {
-                    legend: {
-                        display: true,
-                        position: 'top'
-                    }
-                }
-            }
-        });
-
-        // 정부지출 구조 차트
-        const expenditureCtx = document.getElementById('expenditureChart').getContext('2d');
-        new Chart(expenditureCtx, {
-            type: 'doughnut',
-            data: {
-                labels: ['사회보장', '공공서비스', '국방/치안', '경제사업', '교육', '이자지출', '기타'],
-                datasets: [{
-                    data: [33.2, 24.8, 8.5, 7.2, 9.3, 5.8, 11.2],
-                    backgroundColor: [
-                        'rgba(220, 53, 69, 0.8)',
-                        'rgba(59, 130, 246, 0.8)',
-                        'rgba(251, 146, 60, 0.8)',
-                        'rgba(34, 197, 94, 0.8)',
-                        'rgba(168, 85, 247, 0.8)',
-                        'rgba(239, 68, 68, 0.8)',
-                        'rgba(107, 114, 128, 0.8)'
-                    ],
-                    borderWidth: 2,
-                    borderColor: 'white'
-                }]
-            },
-            options: {
-                responsive: true,
-                maintainAspectRatio: false,
-                plugins: {
-                    legend: {
-                        position: 'right'
-                    },
-                    tooltip: {
-                        callbacks: {
-                            label: function(context) {
-                                return context.label + ': ' + context.parsed + '%';
-                            }
-                        }
-                    }
-                }
-            }
-        });
-
-        // 은행 익스포저 차트
-        const bankCtx = document.getElementById('bankExposureChart').getContext('2d');
-        new Chart(bankCtx, {
-            type: 'bar',
-            data: {
-                labels: ['독일 은행', '이탈리아 은행', '스페인 은행', '네덜란드 은행', '벨기에 은행'],
-                datasets: [{
-                    label: '프랑스 국채 보유액 (십억 €)',
-                    data: [89, 45, 32, 28, 21],
-                    backgroundColor: 'rgba(220, 53, 69, 0.8)',
-                    borderColor: 'rgb(220, 53, 69)',
-                    borderWidth: 2,
-                    borderRadius: 8
-                }]
-            },
-            options: {
-                responsive: true,
-                maintainAspectRatio: false,
-                indexAxis: 'y',
-                plugins: {
-                    legend: {
-                        display: false
-                    }
-                },
-                scales: {
-                    x: {
-                        beginAtZero: true,
-                        ticks: {
-                            callback: function(value) {
-                                return value + 'B €';
-                            }
-                        }
-                    }
-                }
-            }
-        });
-    </script>
-<div style="margin: 0; padding: 0; border: none; background: none; float: none; clear: none; z-index: 0;"> </div>
-<script src="https://edge.daumcdn.net/tistory/tistory-admin/userblog/userblog-542bd84ce37260cece1e68a465e3c63534629c86/static/script/common.js" type="text/javascript"></script>
-<script>window.tiara = {"svcDomain":"user.tistory.com","section":"글뷰","trackPage":"글뷰_보기","page":"글뷰","key":"5671940-145","customProps":{"userId":"0","blogId":"5671940","entryId":"145","role":"guest","trackPage":"글뷰_보기","filterTarget":false},"entry":{"entryId":"145","entryTitle":"프랑스 부채위기: '유럽의 새로운 병자' 진단과 글로벌 파급효과 분석 | 투자전략 연구소","entryType":"POST","categoryName":"카테고리 없음","categoryId":"0","serviceCategoryName":"경제","serviceCategoryId":605,"author":"5637402","authorNickname":"Money복사기","blogNmae":"머니 저수지","image":"kage@qTVqJ/btsQa1nYfxg/ZKVydTOZyDpo0RiTm7WSNk","plink":"/145","tags":["IMF","국가부채","국채금리","리스크관리","유럽증시","유로존위기","유로화","재정위기","투자전략","프랑스경제"]},"kakaoAppKey":"3e6ddd834b023f24221217e370daed18","appUserId":"null","thirdProvideAgree":null}</script>
-<script src="https://edge.daumcdn.net/tistory/tistory-admin/frontend/tiara/v1.0.8/index.js" type="module"></script>
-<script src="https://edge.daumcdn.net/tistory/tistory-admin/frontend/tiara/v1.0.8/polyfills-legacy.js"></script>
-<script src="https://edge.daumcdn.net/tistory/tistory-admin/frontend/tiara/v1.0.8/index-legacy.js"></script></div>
+<div style="margin: 0; padding: 0; border: none; background: none; float: none; clear: none; z-index: 0;"> </div></div>
   <div class="post-tags"><a href="/tag/IMF/">#IMF</a><a href="/tag/국가부채/">#국가부채</a><a href="/tag/국채금리/">#국채금리</a><a href="/tag/리스크관리/">#리스크관리</a><a href="/tag/유럽증시/">#유럽증시</a><a href="/tag/유로존위기/">#유로존위기</a><a href="/tag/유로화/">#유로화</a><a href="/tag/재정위기/">#재정위기</a><a href="/tag/투자전략/">#투자전략</a><a href="/tag/프랑스경제/">#프랑스경제</a></div>
   <div class="ad-slot" data-ad-label="post-bottom"><!-- AdSense manual slot: <ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-9195074800454776" data-ad-slot="SLOT_ID" data-ad-format="auto" data-full-width-responsive="true"></ins><script>(adsbygoogle=window.adsbygoogle||[]).push({});</script> --></div>
   <nav class="post-nav"><a class="prev" href="/entry/entrykorea-economy-structural-crisis-data-reframing"><span>이전 글</span><strong>&#x27;국채 이자 30조&#x27;의 진실: GDP 대비 vs 세입 대비, 데이터가 말해주는 것</strong></a><a class="next" href="/entry/entrykorea-economy-ecosystem-collapse-true-cause"><span>다음 글</span><strong>불완전한 독립 80년, 대한민국 &#x27;생태계 붕괴&#x27;의 기원</strong></a></nav>

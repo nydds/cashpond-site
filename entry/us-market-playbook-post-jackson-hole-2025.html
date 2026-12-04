@@ -52,19 +52,10 @@
     @media (max-width:900px){.g3{grid-template-columns:1fr}.g2{grid-template-columns:1fr}}
   </style>
 </div>
-<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
-<script src="https://cdn.jsdelivr.net/npm/mermaid@10/dist/mermaid.min.js"></script>
+
+
 <div class="wrap">
-<article class="card" id="article"><header class="header">
-<h1>미국 증시의 숨겨진 설계도: 관세·감세·규제완화의 3중주 — 잭슨홀 2025 이후 투자전략</h1>
-<p class="sub" data-ke-size="size16">정책-시장 메커니즘을 실증적 출처로 점검하고, <b>시나리오 기반</b>으로 투자전략을 구조화했습니다. (수정: 2025-08-26)</p>
-<div aria-label="예시용 티커(정적)" class="ticker">
-<div class="tick"><span class="badge">예시</span> S&amp;P 500: 5,7xx</div>
-<div class="tick">미 10년: ~4.x%</div>
-<div class="tick">CPI YoY: ~2.x%</div>
-<div class="tick">VIX: ~1x</div>
-</div>
-</header>
+<article class="card" id="article">
 <section style="padding: 0 24px 20px;">
 <div class="grid g3">
 <div class="metric">
@@ -173,81 +164,7 @@
 <p class="small" data-ke-size="size16" style="opacity: 0.8; margin-top: 12px;">※ 일부 항목은 제안/잠정/유동적 상태입니다. 최신 정보는 공식 문서를 우선하며, 투자 판단의 최종 책임은 투자자 본인에게 있습니다.</p>
 </section>
 </article>
-</div>
-<script>
-  // Mermaid init
-  mermaid.initialize({ startOnLoad: true, theme: 'dark' });
-
-  // === Policy Simulator ===
-  const ctxSim = document.getElementById('simChart');
-  const tariff = document.getElementById('tariff');
-  const dereg = document.getElementById('dereg');
-  const tax = document.getElementById('tax');
-  const bills = document.getElementById('bills');
-  const tariffVal = document.getElementById('tariffVal');
-  const deregVal  = document.getElementById('deregVal');
-  const taxVal    = document.getElementById('taxVal');
-  const billVal   = document.getElementById('billVal');
-
-  const labels = ['에너지','산업','금융','소형주','기술(고duration)','내구재·유통'];
-  const W = {
-    tariff:   [ +0.6, +0.35, 0.00, +0.10, -0.25, -0.55 ],
-    dereg:    [ +0.10, +0.20, +0.55, +0.45, +0.05, +0.15 ],
-    tax:      [ +0.20, +0.25, +0.20, +0.25, +0.20, +0.15 ],
-    bills:    [ -0.05, +0.05, +0.20, +0.10, +0.15, -0.05 ]
-  };
-
-  function compute(){
-    const t = +tariff.value/100, d=+dereg.value/100, x=+tax.value/100, b=+bills.value/100;
-    tariffVal.textContent = tariff.value; deregVal.textContent = dereg.value;
-    taxVal.textContent = tax.value; billVal.textContent = bills.value;
-    const scores = labels.map((_,i)=>(t*W.tariff[i] + d*W.dereg[i] + x*W.tax[i] + b*W.bills[i]));
-    return scores;
-  }
-
-  const simChart = new Chart(ctxSim, {
-    type:'bar',
-    data:{ labels, datasets:[{label:'정책 시나리오 점수(정규화, 예시)', data: compute(), backgroundColor: '#6bb3ff',
-    borderColor: '#a6c6ff', borderWidth: 1 }]},
-    options:{
-      responsive:true, maintainAspectRatio: false,
-      plugins:{ legend:{display:false}, tooltip:{callbacks:{label:(c)=>`점수: ${c.parsed.y.toFixed(2)}`}} },
-      scales:{
-        y:{ beginAtZero:true, grid:{color:'#1f2a44'}, ticks:{color: '#a8b3cf'} },
-        x:{ grid:{color:'#1f2a44'}, ticks:{color: '#a8b3cf'} }
-      }
-    }
-  });
-
-  [tariff,dereg,tax,bills].forEach(el=>el.addEventListener('input',()=>{
-    simChart.data.datasets[0].data = compute();
-    simChart.update();
-  }));
-
-  // === Duration Sensitivity ===
-  const dur = document.getElementById('durChart');
-  new Chart(dur,{
-    type:'radar',
-    data:{
-      labels:['성장(플랫폼)','반도체','소형주','금융','에너지','필수소비'],
-      datasets:[
-        { label:'금리 +50bp 충격(상대 민감도·예시)', data:[0.9,0.7,0.5,0.2,0.3,0.15],
-          backgroundColor: 'rgba(80, 227, 194, 0.2)', borderColor: '#50e3c2',
-          pointBackgroundColor: '#50e3c2', pointBorderColor: '#fff' }
-      ]
-    },
-    options:{
-      responsive: true, maintainAspectRatio: false,
-      plugins:{ legend:{ display:false, labels:{color: '#a8b3cf'} }},
-      scales:{ r:{
-          beginAtZero:true, suggestedMax:1,
-          grid:{color:'#1f2a44'}, angleLines:{color:'#1f2a44'},
-          pointLabels:{color: '#a8b3cf', font:{size:12}},
-          ticks:{backdropColor:'#0b1020', color: '#a8b3cf'}
-      }}
-    }
-  });
-</script></div>
+</div></div>
   <div class="post-tags"><a href="/tag/slr/">#slr</a><a href="/tag/거시경제/">#거시경제</a><a href="/tag/경제분석/">#경제분석</a><a href="/tag/미국증시/">#미국증시</a><a href="/tag/스테이블코인/">#스테이블코인</a><a href="/tag/연준/">#연준</a><a href="/tag/자산배분/">#자산배분</a><a href="/tag/잭슨홀/">#잭슨홀</a><a href="/tag/정책플라이휠/">#정책플라이휠</a><a href="/tag/투자전략/">#투자전략</a></div>
   <div class="ad-slot" data-ad-label="post-bottom"><!-- AdSense manual slot: <ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-9195074800454776" data-ad-slot="SLOT_ID" data-ad-format="auto" data-full-width-responsive="true"></ins><script>(adsbygoogle=window.adsbygoogle||[]).push({});</script> --></div>
   <nav class="post-nav"><a class="prev" href="/entry/pbr-controversy-and-us-chips-act-equity-requirements"><span>이전 글</span><strong>대한민국 자본시장 업그레이드 보고서</strong></a><a class="next" href="/entry/entrykorea-economy-structural-crisis-data-reframing"><span>다음 글</span><strong>&#x27;국채 이자 30조&#x27;의 진실: GDP 대비 vs 세입 대비, 데이터가 말해주는 것</strong></a></nav>
