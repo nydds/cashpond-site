@@ -44,32 +44,8 @@
   <div class="entry-content"><p data-ke-size="size16"> </p>
 <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
 <div>
-<style>
-        :root { --bg:#f8fafc; --card-bg:#ffffff; --text-color:#1e293b; --brand-color:#1d4ed8; --accent-color:#991b1b; --muted-text:#475569; }
-        * { box-sizing: border-box; }
-        body { margin:0; font-family:'Noto Sans KR', sans-serif; background:var(--bg); color:var(--text-color); line-height:1.8; }
-        .container { max-width:1400px; margin:0 auto; background:var(--card-bg); box-shadow:0 25px 60px rgba(0,0,0,0.08); }
-        .header { background:linear-gradient(135deg, #1e293b 0%, #334155 100%); color:white; padding:80px 60px; text-align:center; }
-        .header h1 { font-size:clamp(2.5rem, 5vw, 3.5rem); margin-bottom:24px; font-weight:900; line-height:1.2; }
-        .header .subtitle { font-size:clamp(1.1rem, 2.5vw, 1.4rem); opacity:0.9; max-width:800px; margin:0 auto; }
-        .content { padding: 60px; }
-        .executive-summary { background:#eef2ff; border-left:6px solid var(--brand-color); padding:50px; border-radius:20px; margin-bottom:60px; }
-        .executive-summary h2 { font-size: 2.2rem; margin-bottom: 25px; }
-        .section { margin-bottom: 80px; }
-        .section h2 { font-size: 2.4rem; font-weight: 700; color:var(--brand-color); border-bottom:4px solid #dbeafe; padding-bottom:20px; margin-bottom:40px; }
-        .hypothesis-box { background:#fff1f2; border-left:6px solid var(--accent-color); padding:40px; margin:40px 0; border-radius:15px; }
-        .hypothesis-box h4 { font-size:1.4rem; margin-bottom:20px; color:var(--accent-color); }
-        .chart-container { background:#f8fafc; padding:40px; border-radius:20px; margin:50px 0; box-shadow:0 10px 30px rgba(0,0,0,0.1); }
-        .chart-title { font-size:1.6rem; font-weight:700; margin-bottom:30px; text-align:center; }
-        .data-grid { display:grid; grid-template-columns:1fr 1fr; gap:30px; margin:40px 0; }
-        @media (max-width: 900px) { .data-grid { grid-template-columns: 1fr; } }
-        .data-card { background:var(--card-bg); padding:30px; border-radius:15px; text-align:center; box-shadow: 0 10px 25px rgba(0,0,0,0.07); border-top: 4px solid var(--brand-color); }
-        .data-card .value { font-size:2.8rem; font-weight:900; color:var(--accent-color); }
-        .data-card .label { font-size:1rem; color:var(--muted-text); margin-top:10px; }
-        .conclusion { background: var(--brand-color); color: white; padding: 60px; border-radius: 20px; margin-top: 60px; }
-        .conclusion h2 { color: white; border-bottom-color: rgba(255,255,255,0.3); }
-        .footnotes { background:#f1f5f9; padding:40px; margin-top:60px; border-top:3px solid #e2e8f0; }
-        .footnotes ol { font-size:0.9rem; color:#475569; }
+<style>.post.has-own-style .entry-content{ --bg:#f8fafc; --card-bg:#ffffff; --text-color:#1e293b; --brand-color:#1d4ed8; --accent-color:#991b1b; --muted-text:#475569; }.post.has-own-style .entry-content *{ box-sizing: border-box; }.post.has-own-style .entry-content{ margin:0; font-family:'Noto Sans KR', sans-serif; background:var(--bg); color:var(--text-color); line-height:1.8; }.container{ max-width:1400px; margin:0 auto; background:var(--card-bg); box-shadow:0 25px 60px rgba(0,0,0,0.08); }.header{ background:linear-gradient(135deg, #1e293b 0%, #334155 100%); color:white; padding:80px 60px; text-align:center; }.header h1{ font-size:clamp(2.5rem, 5vw, 3.5rem); margin-bottom:24px; font-weight:900; line-height:1.2; }.header .subtitle{ font-size:clamp(1.1rem, 2.5vw, 1.4rem); opacity:0.9; max-width:800px; margin:0 auto; }.content{ padding: 60px; }.executive-summary{ background:#eef2ff; border-left:6px solid var(--brand-color); padding:50px; border-radius:20px; margin-bottom:60px; }.executive-summary h2{ font-size: 2.2rem; margin-bottom: 25px; }.section{ margin-bottom: 80px; }.section h2{ font-size: 2.4rem; font-weight: 700; color:var(--brand-color); border-bottom:4px solid #dbeafe; padding-bottom:20px; margin-bottom:40px; }.hypothesis-box{ background:#fff1f2; border-left:6px solid var(--accent-color); padding:40px; margin:40px 0; border-radius:15px; }.hypothesis-box h4{ font-size:1.4rem; margin-bottom:20px; color:var(--accent-color); }.chart-container{ background:#f8fafc; padding:40px; border-radius:20px; margin:50px 0; box-shadow:0 10px 30px rgba(0,0,0,0.1); }.chart-title{ font-size:1.6rem; font-weight:700; margin-bottom:30px; text-align:center; }.data-grid{ display:grid; grid-template-columns:1fr 1fr; gap:30px; margin:40px 0; }
+        @media (max-width: 900px) {.data-grid{ grid-template-columns: 1fr; } }.data-card{ background:var(--card-bg); padding:30px; border-radius:15px; text-align:center; box-shadow: 0 10px 25px rgba(0,0,0,0.07); border-top: 4px solid var(--brand-color); }.data-card .value{ font-size:2.8rem; font-weight:900; color:var(--accent-color); }.data-card .label{ font-size:1rem; color:var(--muted-text); margin-top:10px; }.conclusion{ background: var(--brand-color); color: white; padding: 60px; border-radius: 20px; margin-top: 60px; }.conclusion h2{ color: white; border-bottom-color: rgba(255,255,255,0.3); }.footnotes{ background:#f1f5f9; padding:40px; margin-top:60px; border-top:3px solid #e2e8f0; }.footnotes ol{ font-size:0.9rem; color:#475569; }
     </style>
 </div>
 <div class="container"><header class="header">

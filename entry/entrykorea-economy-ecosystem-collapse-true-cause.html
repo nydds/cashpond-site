@@ -44,28 +44,8 @@
   <div class="entry-content"><p data-ke-size="size16"> </p>
 <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
 <div>
-<style>
-        :root { --bg:#f6f8fb; --card:#ffffff; --muted:#6b7280; --accent:#b30000; --brand:#213861; }
-        * { box-sizing:border-box; }
-        body { margin:0; font-family:'Noto Sans KR', sans-serif; background:var(--bg); color:#111; line-height:1.8; }
-        .container { max-width:1200px; margin:28px auto; background:var(--card); border-radius:12px; box-shadow:0 10px 30px rgba(16,24,40,0.08); overflow:hidden; }
-        .header { background:linear-gradient(135deg,#213861 0%, #4b5563 100%); color:#fff; padding:60px 40px; text-align:center; }
-        .header h1 { margin:0; font-size:2.5rem; letter-spacing:-0.4px; }
-        .header p { margin-top:10px; color:#d1d9e6; max-width:800px; margin-left:auto; margin-right:auto; }
-        .content { padding:32px 40px; }
-        .executive-summary { background:#f1f5f9; border-left:6px solid var(--brand); padding:25px; border-radius:10px; margin-bottom:30px; }
-        .section { margin-bottom:50px; }
-        h2 { font-size:2rem; color:var(--brand); margin:30px 0 20px 0; border-bottom:3px solid #e2e8f0; padding-bottom:10px; }
-        h3 { font-size:1.5rem; margin:25px 0 15px 0; color:#20304a; }
-        .hypothesis { background:#fff7ed; border-left:6px solid #ffb547; padding:20px; border-radius:10px; margin:20px 0; }
-        .chart-panel { display:grid; grid-template-columns:1fr 1fr; gap:25px; margin-top:25px; }
-        @media (max-width:900px){ .chart-panel{grid-template-columns:1fr} }
-        .chart-box { background:#f8fafc; border-radius:10px; padding:20px; border:1px solid #e6eef6; }
-        .chart-title { font-weight:700; color:#213861; margin-bottom:15px; text-align:center; }
-        .note { color:var(--muted); font-size:0.9rem; text-align:center; margin-top:10px; }
-        .conclusion { background:#0f1724; color:#fff; padding:30px; border-radius:10px; margin-top:30px; }
-        .footnotes { font-size:0.85rem; color:var(--muted); margin-top:30px; padding:20px; background:#f1f5f9; border-top:1px solid #e2e8f0; }
-        .key-stat { font-weight:700; color:var(--accent); }
+<style>.post.has-own-style .entry-content{ --bg:#f6f8fb; --card:#ffffff; --muted:#6b7280; --accent:#b30000; --brand:#213861; }.post.has-own-style .entry-content *{ box-sizing:border-box; }.post.has-own-style .entry-content{ margin:0; font-family:'Noto Sans KR', sans-serif; background:var(--bg); color:#111; line-height:1.8; }.container{ max-width:1200px; margin:28px auto; background:var(--card); border-radius:12px; box-shadow:0 10px 30px rgba(16,24,40,0.08); overflow:hidden; }.header{ background:linear-gradient(135deg,#213861 0%, #4b5563 100%); color:#fff; padding:60px 40px; text-align:center; }.header h1{ margin:0; font-size:2.5rem; letter-spacing:-0.4px; }.header p{ margin-top:10px; color:#d1d9e6; max-width:800px; margin-left:auto; margin-right:auto; }.content{ padding:32px 40px; }.executive-summary{ background:#f1f5f9; border-left:6px solid var(--brand); padding:25px; border-radius:10px; margin-bottom:30px; }.section{ margin-bottom:50px; }h2{ font-size:2rem; color:var(--brand); margin:30px 0 20px 0; border-bottom:3px solid #e2e8f0; padding-bottom:10px; }h3{ font-size:1.5rem; margin:25px 0 15px 0; color:#20304a; }.hypothesis{ background:#fff7ed; border-left:6px solid #ffb547; padding:20px; border-radius:10px; margin:20px 0; }.chart-panel{ display:grid; grid-template-columns:1fr 1fr; gap:25px; margin-top:25px; }
+        @media (max-width:900px){.chart-panel{grid-template-columns:1fr} }.chart-box{ background:#f8fafc; border-radius:10px; padding:20px; border:1px solid #e6eef6; }.chart-title{ font-weight:700; color:#213861; margin-bottom:15px; text-align:center; }.note{ color:var(--muted); font-size:0.9rem; text-align:center; margin-top:10px; }.conclusion{ background:#0f1724; color:#fff; padding:30px; border-radius:10px; margin-top:30px; }.footnotes{ font-size:0.85rem; color:var(--muted); margin-top:30px; padding:20px; background:#f1f5f9; border-top:1px solid #e2e8f0; }.key-stat{ font-weight:700; color:var(--accent); }
     </style>
 </div>
 <div class="container"><header class="hero">
