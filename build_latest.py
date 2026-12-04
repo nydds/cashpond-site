@@ -115,6 +115,13 @@ def main() -> None:
     var first = list.querySelector(".card-title a");
     var path = function (u) {{ try {{ return new URL(u, location.origin).pathname; }} catch (e) {{ return u; }} }};
     if (first && path(first.href) === path(newest)) return;
+    // 재구성 시에도 기존 카드의 대표 이미지는 경로로 매칭해 재사용한다
+    var thumbByPath = {{}};
+    Array.prototype.forEach.call(list.querySelectorAll(".card"), function (c) {{
+      var a = c.querySelector(".card-title a");
+      var t = c.querySelector(".card-thumb img");
+      if (a && t) thumbByPath[path(a.href)] = t.getAttribute("src");
+    }});
     var frag = document.createDocumentFragment();
     items.forEach(function (it) {{
       var link = it.querySelector("link").textContent;
@@ -128,6 +135,7 @@ def main() -> None:
       var text = (holder.textContent || "").replace(/\s+/g, " ").trim();
       var img = holder.querySelector("img");
       var src = img ? img.getAttribute("src") || "" : "";
+      if (!src && thumbByPath[path(link)]) src = thumbByPath[path(link)];
       if (src.indexOf("//") === 0) src = "https:" + src;
       var li = document.createElement("li");
       li.className = "card";
