@@ -1,0 +1,345 @@
+#!/usr/bin/env python3
+"""Publish one gate-passed prepared fragment as a static entry on cashpond.kr.
+
+Fits the existing nydds/cashpond-site static structure (no new templates):
+  entry/<slug>.html            flat file, same as the existing 232 posts
+  index.html + page/2..N       12 cards per page, full cascade on insert
+  category/<cat>/ + page/2..M  same cascade within the category
+  rss.xml                      newest-first, capped at 30 items
+  sitemap.xml                  new <url> + home/latest/category lastmod refresh
+  build_latest.py              run at the end (also refreshes its TODAY stamp)
+
+Usage:
+  python3 publish_entry.py --fragment <prepared.html> --slug <slug> \
+      --title <title> --category <category> --hero <local.jpg> [--hero-name <name>]
+
+  --slug: file name without .html, e.g. 의료관리사-자격-및-인력-기준-실무-가이드
+  --hero: local JPEG to copy into assets/images/ (md5[:16].jpg by default)
+  --hero-name: override the assets file name (default: md5[:16] of the bytes + .jpg)
+
+Prints a JSON summary on stdout. Exits non-zero on any inconsistency
+(missing template piece, slug collision, >1 post-list in a page, new page
+needed by the cascade, XML parse failure, ...). Run from the repo root.
+"""
+import argparse
+import hashlib
+import html
+import json
+import re
+import shutil
+import subprocess
+import sys
+from datetime import datetime, timedelta, timezone
+from email.utils import format_datetime
+from pathlib import Path
+from urllib.parse import quote, unquote, urlparse
+from xml.etree import ElementTree as ET
+
+ROOT = Path(__file__).parent
+KST = timezone(timedelta(hours=9))
+SITE = "https://cashpond.kr"
+ADS_CLIENT = "ca-pub-9195074800454776"
+AUTHOR = "Money복사기"
+PER_PAGE = 12
+RSS_CAP = 30
+
+CARD_RE = re.compile(r'<li class="card">.*?</li>', re.S)
+UL_RE = re.compile(r'(<ul class="post-list">)(\s*)(.*?)(\s*)(</ul>)', re.S)
+ITEM_RE = re.compile(r'  <item>.*?\n  </item>', re.S)
+
+
+def fail(msg):
+    print(f"ERROR: {msg}", file=sys.stderr)
+    sys.exit(1)
+
+
+def excerpt_of(fragment, limit=200):
+    m = re.search(r'<p[^>]*>(.*?)</p>', fragment, re.S)
+    text = re.sub(r'<[^>]+>', '', m.group(1)) if m else ''
+    text = re.sub(r'\s+', ' ', text).strip()
+    if len(text) > limit:
+        text = text[:limit] + '…'
+    return text
+
+
+def amp_escape(fragment):
+    # Bare & (only in the Pexels query string) -> &amp;; leave entities alone.
+    return re.sub(r'&(?!amp;|lt;|gt;|quot;|apos;|#\d+;|#x[0-9a-fA-F]+;)', '&amp;', fragment)
+
+
+def enc_url(path):
+    return SITE + quote(path)
+
+
+def card_html(slug_raw, title, category, hero_name, excerpt, date_ko):
+    return (
+        '<li class="card">\n'
+        f'  <a class="card-thumb" href="/entry/{slug_raw}"><img src="/assets/images/{hero_name}" alt="" loading="lazy" width="480" height="320"/></a>\n'
+        '  <div class="card-body">\n'
+        f'    <a class="card-cat" href="/category/{category}/">{html.escape(category)}</a>\n'
+        f'    <h2 class="card-title"><a href="/entry/{slug_raw}">{html.escape(title)}</a></h2>\n'
+        f'    <p class="card-excerpt">{html.escape(excerpt)}</p>\n'
+        f'    <p class="card-meta">{date_ko}</p>\n'
+        '  </div>\n'
+        '</li>'
+    )
+
+
+def cascade_insert(page_files, new_card):
+    """Insert new_card at the top of the first page, cascading 12/page."""
+    pages = []
+    all_cards = [new_card]
+    for p in page_files:
+        text = p.read_text(encoding='utf-8')
+        m = UL_RE.search(text)
+        if not m:
+            fail(f'no <ul class="post-list"> in {p}')
+        if len(UL_RE.findall(text)) != 1:
+            fail(f'multiple <ul class="post-list"> in {p}')
+        all_cards.extend(CARD_RE.findall(m.group(3)))
+        pages.append((p, text, m))
+    if len(all_cards) > len(pages) * PER_PAGE:
+        fail(f'cascade needs a new page: {len(all_cards)} cards, {len(pages)} pages')
+    for i, (p, text, m) in enumerate(pages):
+        chunk = all_cards[i * PER_PAGE:(i + 1) * PER_PAGE]
+        # keep the original whitespace around the list
+        new_text = text[:m.start(2)] + m.group(2) + '\n'.join(chunk) + m.group(4) + text[m.end(4):]
+        p.write_text(new_text, encoding='utf-8')
+    return len(all_cards)
+
+
+def page_chain(first, subdir):
+    pages = [first]
+    if subdir.is_dir():
+        pages += sorted(
+            (d / 'index.html' for d in subdir.iterdir() if d.is_dir() and d.name.isdigit()),
+            key=lambda p: int(p.parent.name),
+        )
+    return [p for p in pages if p.exists()]
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument('--fragment', required=True)
+    ap.add_argument('--slug', required=True)
+    ap.add_argument('--title', required=True)
+    ap.add_argument('--category', required=True)
+    ap.add_argument('--hero', required=True)
+    ap.add_argument('--hero-name', default=None)
+    args = ap.parse_args()
+
+    slug = args.slug
+    title = args.title
+    category = args.category
+    if '/' in slug or slug.endswith('.html'):
+        fail('slug must be a plain file name without / or .html')
+    entry_path = ROOT / 'entry' / f'{slug}.html'
+    if entry_path.exists():
+        fail(f'slug collision: {entry_path} already exists')
+
+    now = datetime.now(KST)
+    iso = now.strftime('%Y-%m-%dT%H:%M:%S+09:00')
+    rfc = format_datetime(now)
+    date_ko = f'{now.year}. {now.month}. {now.day}.'
+    slug_enc = quote('/entry/' + slug)
+
+    fragment_raw = Path(args.fragment).read_text(encoding='utf-8')
+    fragment = amp_escape(fragment_raw)  # entry page only; RSS escapes the raw one
+    excerpt = excerpt_of(fragment)
+    if not excerpt:
+        fail('could not extract an excerpt (no <p> in fragment)')
+
+    hero_bytes = Path(args.hero).read_bytes()
+    if hero_bytes[:3] != b'\xff\xd8\xff':
+        fail('hero is not a JPEG')
+    hero_name = args.hero_name or (hashlib.md5(hero_bytes).hexdigest()[:16] + '.jpg')
+    hero_dest = ROOT / 'assets' / 'images' / hero_name
+    if hero_dest.exists() and hero_dest.read_bytes() != hero_bytes:
+        fail(f'hero name collision with different bytes: {hero_dest}')
+    hero_dest.write_bytes(hero_bytes)
+
+    index_text = (ROOT / 'index.html').read_text(encoding='utf-8')
+    header = re.search(r'<header class="site-header">.*?</header>', index_text, re.S)
+    footer = re.search(r'<footer class="site-footer">.*?</footer>', index_text, re.S)
+    if not header or not footer:
+        fail('header/footer not found in index.html')
+    header, footer = header.group(0), footer.group(0)
+
+    # Newest existing posts from RSS (newest-first) for prev/related links.
+    rss_text = (ROOT / 'rss.xml').read_text(encoding='utf-8')
+    items = ITEM_RE.findall(rss_text)
+    if not items:
+        fail('no <item> in rss.xml')
+    parsed = []
+    for it in items:
+        t = re.search(r'<title>(.*?)</title>', it, re.S).group(1)
+        l = re.search(r'<link>(.*?)</link>', it, re.S).group(1)
+        c = re.search(r'<category>(.*?)</category>', it, re.S)
+        parsed.append({
+            'title': html.unescape(t),
+            'path': unquote(urlparse(html.unescape(l)).path),
+            'category': html.unescape(c.group(1)) if c else '',
+        })
+    prev = parsed[0]
+    related = [p for p in parsed if p['category'] == category][:4]
+    if len(related) < 1:
+        fail(f'no same-category posts for related section: {category}')
+
+    esc_title = html.escape(title, quote=True)
+    json_ld = {
+        '@context': 'https://schema.org',
+        '@type': 'BlogPosting',
+        'mainEntityOfPage': {'@type': 'WebPage', '@id': enc_url('/entry/' + slug)},
+        'headline': title,
+        'url': enc_url('/entry/' + slug),
+        'datePublished': iso,
+        'dateModified': iso,
+        'author': {'@type': 'Person', 'name': AUTHOR},
+        'publisher': {'@type': 'Organization', 'name': '머니 저수지'},
+        'articleSection': category,
+        'image': f'{SITE}/assets/images/{hero_name}',
+    }
+    related_html = ''.join(
+        f'<li><a href="{r["path"]}">{html.escape(r["title"])}</a></li>' for r in related
+    )
+    entry_html = f'''<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>{esc_title}</title>
+<meta name="description" content="{html.escape(excerpt, quote=True)}"/>
+<meta property="og:type" content="website"/>
+<meta property="og:site_name" content="머니 저수지"/>
+<meta property="og:title" content="{esc_title}"/>
+<meta property="og:description" content="{html.escape(excerpt, quote=True)}"/>
+<meta property="og:url" content="{enc_url('/entry/' + slug)}"/>
+<meta property="og:image" content="{SITE}/assets/images/{hero_name}"/>
+<link rel="canonical" href="{enc_url('/entry/' + slug)}"/>
+<link rel="alternate" type="application/rss+xml" title="머니 저수지" href="/rss.xml"/>
+<link rel="stylesheet" href="/assets/style.css"/>
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client={ADS_CLIENT}" crossorigin="anonymous"></script>
+<script type="application/ld+json">{json.dumps(json_ld, ensure_ascii=False)}</script>
+</head>
+<body class="single">
+<a class="skip" href="#main">본문 바로가기</a>
+{header}
+<main id="main" class="wrap">
+<article class="post">
+  <nav class="breadcrumb"><a href="/">홈</a> › <a href="/category/{category}/">{html.escape(category)}</a></nav>
+  <h1 class="post-title">{html.escape(title)}</h1>
+  <p class="post-meta"><span class="by">{AUTHOR}</span><time datetime="{iso}">{date_ko}</time></p>
+  <div class="ad-slot" data-ad-label="post-top"><!-- AdSense manual slot: <ins class="adsbygoogle" style="display:block" data-ad-client="{ADS_CLIENT}" data-ad-slot="SLOT_ID" data-ad-format="auto" data-full-width-responsive="true"></ins><script>(adsbygoogle=window.adsbygoogle||[]).push({{}});</script> --></div>
+  <figure class="hero"><img src="/assets/images/{hero_name}" alt="{esc_title}" width="1200" height="630"/></figure>
+  <div class="entry-content">{fragment}</div>
+  <div class="ad-slot" data-ad-label="post-bottom"><!-- AdSense manual slot: <ins class="adsbygoogle" style="display:block" data-ad-client="{ADS_CLIENT}" data-ad-slot="SLOT_ID" data-ad-format="auto" data-full-width-responsive="true"></ins><script>(adsbygoogle=window.adsbygoogle||[]).push({{}});</script> --></div>
+  <nav class="post-nav"><a class="prev" href="{prev['path']}"><span>이전 글</span><strong>{html.escape(prev['title'])}</strong></a></nav>
+  <section class="related"><h2>같은 카테고리 글</h2><ul>{related_html}</ul></section>
+</article>
+</main>
+{footer}
+<script src="/assets/app.js" defer></script>
+</body>
+</html>
+'''
+    entry_path.write_text(entry_html, encoding='utf-8')
+
+    # Prev post (was newest): add the forward link.
+    prev_file = ROOT / prev['path'].lstrip('/')
+    if prev_file.suffix != '.html':
+        prev_file = ROOT / (prev['path'].lstrip('/') + '.html')
+    prev_text = prev_file.read_text(encoding='utf-8')
+    if 'class="next"' in prev_text:
+        fail(f'prev post already has a next link: {prev_file}')
+    nxt = (f'<a class="next" href="/entry/{slug}"><span>다음 글</span>'
+           f'<strong>{html.escape(title)}</strong></a>')
+    prev_text2, n = re.subn(r'(<nav class="post-nav">.*?)</nav>', r'\g<1>' + nxt + '</nav>',
+                            prev_text, count=1, flags=re.S)
+    if n != 1:
+        fail(f'post-nav not found in prev post: {prev_file}')
+    prev_file.write_text(prev_text2, encoding='utf-8')
+
+    # Listings: home + category, 12/page cascade.
+    card = card_html(slug, title, category, hero_name, excerpt, date_ko)
+    home_pages = page_chain(ROOT / 'index.html', ROOT / 'page')
+    home_total = cascade_insert(home_pages, card)
+    cat_dir = ROOT / 'category' / category
+    cat_pages = page_chain(cat_dir / 'index.html', cat_dir / 'page')
+    cat_total = cascade_insert(cat_pages, card)
+
+    # RSS: new item first, channel dates now, cap 30.
+    new_item = (
+        '  <item>\n'
+        f'    <title>{html.escape(title)}</title>\n'
+        f'    <link>{enc_url("/entry/" + slug)}</link>\n'
+        f'    <guid isPermaLink="true">{enc_url("/entry/" + slug)}</guid>\n'
+        f'    <description>{html.escape(fragment_raw)}</description>\n'
+        f'    <category>{html.escape(category)}</category>\n'
+        f'    <pubDate>{rfc}</pubDate>\n'
+        '  </item>'
+    )
+    dropped = None
+    if len(items) >= RSS_CAP:
+        dropped_m = re.search(r'<title>(.*?)</title>', items[-1], re.S)
+        dropped = html.unescape(dropped_m.group(1)) if dropped_m else items[-1][:60]
+        items = items[:-1]
+    rss_new = rss_text
+    rss_new = re.sub(r'(<channel>\s*<title>[^<]*</title>\s*<link>[^<]*</link>\s*<description>.*?</description>\s*<language>ko</language>\s*)<pubDate>[^<]*</pubDate>',
+                     r'\g<1>' + f'<pubDate>{rfc}</pubDate>', rss_new, count=1, flags=re.S)
+    rss_new = re.sub(r'<lastBuildDate>[^<]*</lastBuildDate>',
+                     f'<lastBuildDate>{rfc}</lastBuildDate>', rss_new, count=1)
+    first_item_pos = rss_new.find(items[0])
+    rss_new = rss_new[:first_item_pos] + new_item + '\n' + rss_new[first_item_pos:]
+    if dropped is not None:
+        # remove the old last item (now the 31st)
+        all_items = ITEM_RE.findall(rss_new)
+        rss_new = rss_new.replace(all_items[-1], '', 1)
+    (ROOT / 'rss.xml').write_text(rss_new, encoding='utf-8')
+    ET.fromstring(rss_new.encode('utf-8'))  # fail loudly on malformed XML
+
+    # Sitemap: new entry url first among entries; refresh touched lastmods.
+    sm_text = (ROOT / 'sitemap.xml').read_text(encoding='utf-8')
+    new_url = f'<url><loc>{enc_url("/entry/" + slug)}</loc><lastmod>{iso}</lastmod></url>\n'
+    m = re.search(r'<url><loc>https://cashpond\.kr/entry/', sm_text)
+    if not m:
+        fail('no entry <url> in sitemap.xml')
+    sm_text = sm_text[:m.start()] + new_url + sm_text[m.start():]
+    for loc in [SITE + '/', SITE + '/latest', SITE + '/category/' + quote(category) + '/']:
+        sm_text = re.sub(
+            r'(<url><loc>' + re.escape(loc) + r'</loc>)<lastmod>[^<]*</lastmod>',
+            r'\g<1>' + f'<lastmod>{iso}</lastmod>', sm_text, count=1)
+    (ROOT / 'sitemap.xml').write_text(sm_text, encoding='utf-8')
+    ET.fromstring(sm_text.encode('utf-8'))
+
+    # build_latest.py: refresh its TODAY stamp, then rebuild latest.html.
+    bl = ROOT / 'build_latest.py'
+    bl_text = bl.read_text(encoding='utf-8')
+    bl_text2 = re.sub(r'TODAY = "\d{4}-\d{2}-\d{2}"',
+                      f'TODAY = "{now.strftime("%Y-%m-%d")}"', bl_text, count=1)
+    bl.write_text(bl_text2, encoding='utf-8')
+    r = subprocess.run([sys.executable, 'build_latest.py'], cwd=ROOT,
+                       capture_output=True, text=True)
+    if r.returncode != 0:
+        print(r.stdout)
+        print(r.stderr, file=sys.stderr)
+        fail('build_latest.py failed')
+
+    print(json.dumps({
+        'entry': str(entry_path.relative_to(ROOT)),
+        'url': enc_url('/entry/' + slug),
+        'hero': f'assets/images/{hero_name}',
+        'iso': iso,
+        'rfc2822': rfc,
+        'prev': prev['title'],
+        'related': [x['title'] for x in related],
+        'home_cards': home_total,
+        'category_cards': cat_total,
+        'rss_items': len(ITEM_RE.findall(rss_new)),
+        'rss_dropped': dropped,
+        'sitemap_urls': sm_text.count('<url>'),
+        'build_latest': r.stdout.strip(),
+    }, ensure_ascii=False, indent=2))
+
+
+if __name__ == '__main__':
+    main()
