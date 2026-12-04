@@ -11,6 +11,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).parent
 TODAY = "2026-12-04"
+
 CALC = "https://calc.cashpond.kr"
 
 CALCS = [
@@ -84,7 +85,7 @@ def main() -> None:
 
 <section aria-labelledby="latest-posts">
   <h2 id="latest-posts">최신 글 5편</h2>
-  <ul class="post-list">
+  <ul class="post-list" id="latest-posts-list">
 {chr(10).join(latest_cards)}
   </ul>
   <p class="list-sub"><a href="/">전체 글 보기 →</a></p>
@@ -100,11 +101,81 @@ def main() -> None:
 </main>
 {footer}
 <script src="/assets/app.js" defer></script>
+<script>
+/* 최신 글 5편을 /rss.xml로 새로고침 — 발행이 며칠 지나도 이 페이지가 낡지 않게.
+   서버에 렌더된 위 카드는 JS가 없거나 RSS가 비었을 때 그대로 남는다. */
+(function () {{
+  var list = document.getElementById("latest-posts-list");
+  if (!list || !window.fetch || !window.DOMParser) return;
+  fetch("/rss.xml", {{ cache: "no-store" }}).then(function (r) {{ return r.text(); }}).then(function (t) {{
+    var doc = new DOMParser().parseFromString(t, "text/xml");
+    var items = Array.prototype.slice.call(doc.querySelectorAll("item")).slice(0, 5);
+    if (items.length < 5) return;
+    var newest = items[0].querySelector("link").textContent;
+    var first = list.querySelector(".card-title a");
+    if (first && first.href === newest) return;
+    var frag = document.createDocumentFragment();
+    items.forEach(function (it) {{
+      var link = it.querySelector("link").textContent;
+      var title = it.querySelector("title").textContent;
+      var catEl = it.querySelector("category");
+      var pdEl = it.querySelector("pubDate");
+      var pd = pdEl ? new Date(pdEl.textContent) : null;
+      var holder = document.createElement("div");
+      var d = it.querySelector("description");
+      holder.innerHTML = d ? d.textContent : "";
+      var text = (holder.textContent || "").replace(/\s+/g, " ").trim();
+      var img = holder.querySelector("img");
+      var src = img ? img.getAttribute("src") || "" : "";
+      if (src.indexOf("//") === 0) src = "https:" + src;
+      var li = document.createElement("li");
+      li.className = "card";
+      if (src) {{
+        var a1 = document.createElement("a");
+        a1.className = "card-thumb";
+        a1.href = link;
+        var im = document.createElement("img");
+        im.src = src; im.alt = ""; im.loading = "lazy"; im.width = 480; im.height = 320;
+        a1.appendChild(im); li.appendChild(a1);
+      }}
+      var body = document.createElement("div");
+      body.className = "card-body";
+      if (catEl && catEl.textContent) {{
+        var ac = document.createElement("a");
+        ac.className = "card-cat";
+        ac.href = "/category/" + encodeURIComponent(catEl.textContent) + "/";
+        ac.textContent = catEl.textContent;
+        body.appendChild(ac);
+      }}
+      var h2 = document.createElement("h2");
+      h2.className = "card-title";
+      var a2 = document.createElement("a");
+      a2.href = link; a2.textContent = title;
+      h2.appendChild(a2); body.appendChild(h2);
+      if (text) {{
+        var p = document.createElement("p");
+        p.className = "card-excerpt";
+        p.textContent = text.length > 140 ? text.slice(0, 140) + "…" : text;
+        body.appendChild(p);
+      }}
+      if (pd && !isNaN(pd)) {{
+        var pm = document.createElement("p");
+        pm.className = "card-meta";
+        pm.textContent = pd.getFullYear() + ". " + (pd.getMonth() + 1) + ". " + pd.getDate() + ".";
+        body.appendChild(pm);
+      }}
+      li.appendChild(body); frag.appendChild(li);
+    }});
+    list.innerHTML = "";
+    list.appendChild(frag);
+  }}).catch(function () {{}});
+}})();
+</script>
 </body>
 </html>
 '''
     (ROOT / "latest.html").write_text(body, encoding="utf-8")
-    print("wrote latest.html", len(body), "bytes")
+    print("wrote latest.html", len(body), "chars")
 
 
 if __name__ == "__main__":
