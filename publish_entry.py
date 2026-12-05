@@ -46,6 +46,7 @@ RSS_CAP = 30
 CARD_RE = re.compile(r'<li class="card">.*?</li>', re.S)
 UL_RE = re.compile(r'(<ul class="post-list">)(\s*)(.*?)(\s*)(</ul>)', re.S)
 ITEM_RE = re.compile(r'  <item>.*?\n  </item>', re.S)
+PAGINATION_RE = re.compile(r'<nav class="pagination"[^>]*>.*?</nav>', re.S)
 
 
 def fail(msg):
@@ -85,8 +86,12 @@ def card_html(slug_raw, title, category, hero_name, excerpt, date_ko):
     )
 
 
-def cascade_insert(page_files, new_card):
-    """Insert new_card at the top of the first page, cascading 12/page."""
+def cascade_insert(page_files, new_card, grow=False):
+    """Insert new_card at the top of the first page, cascading 12/page.
+
+    With grow=True a list that is already full gets extra page files cloned
+    from its last page instead of aborting.
+    """
     pages = []
     all_cards = [new_card]
     for p in page_files:
@@ -98,14 +103,96 @@ def cascade_insert(page_files, new_card):
             fail(f'multiple <ul class="post-list"> in {p}')
         all_cards.extend(CARD_RE.findall(m.group(3)))
         pages.append((p, text, m))
-    if len(all_cards) > len(pages) * PER_PAGE:
+    needed = -(-len(all_cards) // PER_PAGE)
+    if needed > len(pages) and not grow:
         fail(f'cascade needs a new page: {len(all_cards)} cards, {len(pages)} pages')
+    while len(pages) < needed:
+        new_path = grow_page(pages[-1][0], len(pages) + 1)
+        text = new_path.read_text(encoding='utf-8')
+        m = UL_RE.search(text)
+        if not m:
+            fail(f'grown page has no <ul class="post-list">: {new_path}')
+        pages.append((new_path, text, m))
     for i, (p, text, m) in enumerate(pages):
         chunk = all_cards[i * PER_PAGE:(i + 1) * PER_PAGE]
         # keep the original whitespace around the list
         new_text = text[:m.start(2)] + m.group(2) + '\n'.join(chunk) + m.group(4) + text[m.end(4):]
         p.write_text(new_text, encoding='utf-8')
     return len(all_cards)
+
+
+def grow_page(last_page, new_n):
+    """Clone the last page of a list into page new_n with an empty post list."""
+    src = last_page.read_text(encoding='utf-8')
+    prev_n = int(last_page.parent.name)
+    src = src.replace(f'— {prev_n}페이지', f'— {new_n}페이지')
+    src = src.replace(f'/page/{prev_n}/', f'/page/{new_n}/')
+    src = UL_RE.sub(lambda m: m.group(1) + m.group(4) + m.group(5), src, count=1)
+    dest = last_page.parent.parent / str(new_n) / 'index.html'
+    dest.parent.mkdir(parents=True, exist_ok=True)
+    dest.write_text(src, encoding='utf-8')
+    return dest
+
+
+def pagination_html(cur, total, url_for):
+    """The pagination nav for page cur of total. Same markup as build_site.py."""
+    if total <= 1:
+        return ''
+
+    def link(n, label=None, cls=''):
+        label = label or str(n)
+        if n == cur:
+            return f'<span class="pg current" aria-current="page">{label}</span>'
+        return f'<a class="pg {cls}" href="{url_for(n)}">{label}</a>'
+
+    parts = []
+    if cur > 1:
+        parts.append(link(cur - 1, '이전'))
+    start = max(1, cur - 2)
+    end = min(total, cur + 2)
+    if start > 1:
+        parts.append(link(1))
+        if start > 2:
+            parts.append('<span class="pg gap">…</span>')
+    for n in range(start, end + 1):
+        parts.append(link(n))
+    if end < total:
+        if end < total - 1:
+            parts.append('<span class="pg gap">…</span>')
+        parts.append(link(total))
+    if cur < total:
+        parts.append(link(cur + 1, '다음'))
+    return '<nav class="pagination" aria-label="페이지 이동">' + ''.join(parts) + '</nav>'
+
+
+def refresh_pagination(pages, url_for):
+    """Rewrite every page's pagination nav so it matches its real position.
+
+    url_for(n) is the URL of page n of this list (page 1 included), e.g.
+    '/' -> '/page/2/' for home or '/category/X/' -> '/category/X/page/2/'.
+    """
+    total = len(pages)
+    for i, p in enumerate(pages, 1):
+        text = p.read_text(encoding='utf-8')
+        nav = pagination_html(i, total, url_for)
+        if not nav:
+            if PAGINATION_RE.search(text):
+                p.write_text(PAGINATION_RE.sub('', text, count=1), encoding='utf-8')
+            continue
+        if not PAGINATION_RE.search(text):
+            fail(f'no pagination nav in {p}')
+        new_text = PAGINATION_RE.sub(lambda m: nav, text, count=1)
+        if new_text != text:
+            p.write_text(new_text, encoding='utf-8')
+
+
+def home_url(n):
+    return '/' if n == 1 else f'/page/{n}/'
+
+
+def category_url(category, n):
+    base = f'/category/{category}/'
+    return base if n == 1 else f'{base}page/{n}/'
 
 
 def page_chain(first, subdir):
@@ -259,13 +346,17 @@ def main():
         fail(f'post-nav not found in prev post: {prev_file}')
     prev_file.write_text(prev_text2, encoding='utf-8')
 
-    # Listings: home + category, 12/page cascade.
+    # Listings: home + category, 12/page cascade, pagination refreshed to match.
     card = card_html(slug, title, category, hero_name, excerpt, date_ko)
     home_pages = page_chain(ROOT / 'index.html', ROOT / 'page')
-    home_total = cascade_insert(home_pages, card)
+    home_total = cascade_insert(home_pages, card, grow=True)
+    home_pages = page_chain(ROOT / 'index.html', ROOT / 'page')
+    refresh_pagination(home_pages, home_url)
     cat_dir = ROOT / 'category' / category
     cat_pages = page_chain(cat_dir / 'index.html', cat_dir / 'page')
-    cat_total = cascade_insert(cat_pages, card)
+    cat_total = cascade_insert(cat_pages, card, grow=True)
+    cat_pages = page_chain(cat_dir / 'index.html', cat_dir / 'page')
+    refresh_pagination(cat_pages, lambda n: category_url(category, n))
 
     # RSS: new item first, channel dates now, cap 30.
     new_item = (
