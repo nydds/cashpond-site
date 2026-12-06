@@ -205,6 +205,36 @@ def page_chain(first, subdir):
     return [p for p in pages if p.exists()]
 
 
+def _hero_refs(text):
+    return re.findall(r'/assets/images/([A-Za-z0-9_.\-]+\.jpg)', text)
+
+
+def hero_used_by_other_entry(root, hero_name, slug):
+    """Slug of another entry already using this hero file, else None.
+
+    EN-DEFENSE 2026-12-05 (NOTE PICKLE-SERVER-AUDIT-REPLY-20261205-01):
+    the site itself is the hero registry — every published entry embeds
+    its hero as /assets/images/<md5>.jpg, and the hero asset name IS its
+    md5. A hero file referenced by two entries is the 2026-12-04
+    duplicate-hero accident (Pexels 6693664 on two en.cashpond.kr posts)
+    by definition. Same-slug re-publish is impossible (slug collision
+    check runs first), so any hit here is a real clash.
+    """
+    entry_dir = Path(root) / 'entry'
+    if not entry_dir.is_dir():
+        return None
+    for p in sorted(entry_dir.glob('*.html')):
+        if p.stem == slug:
+            continue
+        try:
+            text = p.read_text(encoding='utf-8')
+        except OSError:
+            continue
+        if hero_name in _hero_refs(text):
+            return p.stem
+    return None
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument('--fragment', required=True)
@@ -240,6 +270,9 @@ def main():
     if hero_bytes[:3] != b'\xff\xd8\xff':
         fail('hero is not a JPEG')
     hero_name = args.hero_name or (hashlib.md5(hero_bytes).hexdigest()[:16] + '.jpg')
+    clash = hero_used_by_other_entry(ROOT, hero_name, slug)
+    if clash:
+        fail(f'hero already used by another post: {hero_name} in entry/{clash}.html')
     hero_dest = ROOT / 'assets' / 'images' / hero_name
     if hero_dest.exists() and hero_dest.read_bytes() != hero_bytes:
         fail(f'hero name collision with different bytes: {hero_dest}')
