@@ -5,9 +5,216 @@
   <link>https://cashpond.kr/</link>
   <description>한국과 미국의 거시경제·세금·금융 실무 가이드 — 연말정산·청약·대출·배당을 숫자와 출처로 정리합니다</description>
   <language>ko</language>
-  <pubDate>Sat, 05 Dec 2026 05:38:45 +0900</pubDate>
-  <lastBuildDate>Sat, 05 Dec 2026 05:38:45 +0900</lastBuildDate>
+  <pubDate>Sun, 06 Dec 2026 21:58:13 +0900</pubDate>
+  <lastBuildDate>Sun, 06 Dec 2026 21:58:13 +0900</lastBuildDate>
   <managingEditor>Money복사기</managingEditor>
+  <item>
+    <title>뉴스 환율과 환전 환율이 다른 이유: 오후 3시 고시와 24시간 외환시장 구조</title>
+    <link>https://cashpond.kr/entry/understanding-exchange-rates-and-market-structure</link>
+    <guid isPermaLink="true">https://cashpond.kr/entry/understanding-exchange-rates-and-market-structure</guid>
+    <description>&lt;h2&gt;뉴스 환율과 환전 환율이 다른 이유: 오후 &lt;a href=&quot;https://www.bok.or.kr/portal/bbs/B0000218/view.do?menuNo=200147&amp;nttId=10017498&amp;pageIndex=2&amp;searchOptn2=05&quot; rel=&quot;nofollow noopener noreferrer&quot;&gt;3&lt;/a&gt;시 고시와 &lt;a href=&quot;https://www.bok.or.kr/portal/bbs/B0000218/view.do?menuNo=200147&amp;nttId=10017498&amp;pageIndex=2&amp;searchOptn2=05&quot; rel=&quot;nofollow noopener noreferrer&quot;&gt;24&lt;/a&gt;시간 외환시장 구조&lt;/h2&gt;
+&lt;blockquote style=&quot;margin:1.5em 0;padding:16px 18px;background:#f3f6fb;border-left:4px solid #2563eb;border-radius:0 12px 12px 0;&quot;&gt;&lt;p style=&quot;margin:0&quot;&gt;환율은 금리와 무역 조건 등 여러 요인에 따라 움직이며, 미국의 금리 정책과 관세 정책도 달러와 환율에 영향을 준다. 미국 금리 안정화 전략과 관세 정책의 상호작용을 다룬 이 사이트의 관련 글은 금리와 달러의 움직임을 함께 읽는 데 참고가 된다. 이 기사는 고시 시점과 결정 방식을 설명할 뿐, 세금 신고나 연금 수령에 어떤 환율을 써야 하는지는 다루지 않으므로, 행정 절차에 적용할 환율은 해당 절차의 안내를 따로 확인해야 한다.&lt;/p&gt;&lt;/blockquote&gt;
+&lt;p&gt;뉴스에서 본 환율과 실제로 환전할 때 적용되는 환율이 다른 이유는 기준환율이 정해지는 방식에 있다. 한국은행 경제교육 게시물에 따르면 기준환율은 오후 3시에 고시되며, 중개회사를 통해 오전 9시부터 오후 3시까지 이뤄진 은행 간 거래 가격으로 정해진다. 외환시장은 24시간 운영되지만, 계약일로부터 2일 이내에 결제가 이뤄지면 현물환이고 그 이후는 선물환이다. 전자중개시스템은 2002년 10월부터 중개회사를 통한 거래에 쓰이고 있다. 이 글은 한국은행이 2013년 1월 14일에 게시한 13년 전 자료를 바탕으로 환율 시점과 외환시장 구조를 정리한다.&lt;/p&gt;
+
+&lt;h2&gt;핵심 요약&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;기준환율은 오후 3시에 고시된다. 고시되는 가격은 중개회사를 통해 오전 9시부터 오후 3시까지 이뤄진 은행 간 거래 가격이다.&lt;/li&gt;
+&lt;li&gt;외환시장은 24시간 운영된다. 원화는 서울뿐 아니라 도쿄, 런던, 뉴욕 등 전 세계 외환시장에서 거래된다.&lt;/li&gt;
+&lt;li&gt;계약일로부터 2일 이내에 결제가 이뤄지면 현물환, 그 이후는 선물환이다.&lt;/li&gt;
+&lt;li&gt;중개회사를 통한 거래에는 2002년 10월부터 전자중개시스템이 활용되고 있다.&lt;/li&gt;
+&lt;li&gt;근거 자료는 한국은행 경제교육 게시물로, 등록일은 2013년 1월 14일이다. 조회수는 보강 시점에 다시 확인한 24,326회이며 수시로 변하는 수치이다. 담당부서는 경제교육기획팀이며 연락처는 02-759-5321이다.&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;img src=&quot;https://upload.wikimedia.org/wikipedia/commons/8/8e/Bank_of_Korea_20070103.jpg&quot; alt=&quot;한국은행 본점 건물(서울)&quot; /&gt;
+&lt;p&gt;사진: 한국은행 본점 건물(서울). 출처: Wikimedia Commons, File:Bank of Korea 20070103.jpg, 퍼블릭 도메인.&lt;/p&gt;
+
+&lt;h2&gt;24시간 돌아가는 외환시장과 오후 3시 고시&lt;/h2&gt;
+&lt;p&gt;외환시장은 24시간 거래가 이뤄지는 세계적인 시장이다. 한국은행 경제교육 게시물은 외환시장에서는 24시간 거래가 이뤄지는데도 오후 3시에 환율이 고시되기 때문에 헷갈릴 수 있다고 설명한다. 원화도 서울뿐 아니라 도쿄, 런던, 뉴욕 등 전 세계 외환시장에서 거래되고 있다. 시장이 밤낮없이 이어진다는 점이 곧 모든 거래가 같은 방식으로 이뤄진다는 뜻은 아니다. 외환시장에서는 대부분의 거래가 제한된 참여자들에 의해 장외에서 이뤄진다. 장외시장에서는 수요와 공급 조건이 맞으면 언제 어디서든 거래가 성립한다. 이 구조를 알아야 뉴스 환율과 환전 환율이 왜 다른지 이해할 수 있다.&lt;/p&gt;
+&lt;p&gt;24시간 운영과 오후 3시 고시는 서로 다른 차원의 개념이다. 24시간 운영은 시장이 어떻게 돌아가는지를 설명하고, 오후 3시 고시는 그날의 기준이 되는 가격이 언제 어떻게 정해지는지를 설명한다. 시장이 계속 열려 있다고 해서 기준환율이 실시간으로 바뀌는 것은 아니며, 기준환율은 정해진 시간대의 거래 가격으로 정해진다. 이 개념들을 섞으면 환율 시점을 잘못 읽게 된다.&lt;/p&gt;
+&lt;p&gt;장외시장과 장내시장의 구분도 함께 알아야 한다. 외환시장의 대부분의 거래는 장외에서 이뤄지며, 장외시장에서는 수요와 공급 조건이 맞으면 언제 어디서든 거래가 성립한다. 반면 일부 외환파생상품은 주식처럼 별도의 구조로 만들어져 거래소, 즉 장내시장에서 거래되기도 한다. 같은 외환시장이라는 이름 아래에서도 거래가 이뤄지는 장소와 방식이 다르므로, 환율이라는 숫자 하나만으로는 시장의 구조를 다 알 수 없다. 원화가 서울뿐 아니라 도쿄, 런던, 뉴욕 등 전 세계 외환시장에서 거래된다는 점도 같은 맥락이다. 거래 장소가 여러 곳으로 나뉘어 있다는 사실이 곧 시장이 24시간 이어지는 이유이다.&lt;/p&gt;
+
+&lt;table border=&quot;1&quot;&gt;
+&lt;tr&gt;
+&lt;th&gt;구분&lt;/th&gt;
+&lt;th&gt;24시간 시장 운영&lt;/th&gt;
+&lt;th&gt;오후 3시 기준환율&lt;/th&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;설명하는 것&lt;/td&gt;
+&lt;td&gt;시장이 어떻게 돌아가는지&lt;/td&gt;
+&lt;td&gt;기준 가격이 언제 어떻게 정해지는지&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;시간 개념&lt;/td&gt;
+&lt;td&gt;24시간 연속 거래&lt;/td&gt;
+&lt;td&gt;오후 3시 고시&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;가격의 근거&lt;/td&gt;
+&lt;td&gt;전 세계 시장의 거래&lt;/td&gt;
+&lt;td&gt;오전 9시부터 오후 3시까지 중개회사 경유 은행 간 거래 가격&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;읽는 법&lt;/td&gt;
+&lt;td&gt;환전 시점의 실시간 가격을 따로 확인할 것&lt;/td&gt;
+&lt;td&gt;고시 가격과 실제 거래 가격을 구분할 것&lt;/td&gt;
+&lt;/tr&gt;
+&lt;/table&gt;
+&lt;figure&gt;&lt;img src=&quot;https://lh3.googleusercontent.com/d/1p-mmcbZQTvrdP0_KopWf1JurLVIJ8e1w&quot; alt=&quot;차트: 은행 간 거래 시간대와 24시간 외환시장 구조 — 중개회사를 통한 은행 간 거래는 오전 9시부터 오후 3시까지 6시간 동안 이뤄지며, 나머지 18시간에도 전 세계 외환시장에서는 거래가 이어진다. 6시간과 18시간은 한국은행 경제교육 게시물의 거래 시간대를 시간 수로 정리한 것이다.&quot; loading=&quot;lazy&quot; referrerpolicy=&quot;no-referrer&quot; style=&quot;width:100%;height:auto;&quot;&gt;&lt;figcaption&gt;중개회사를 통한 은행 간 거래는 오전 9시부터 오후 3시까지 6시간 동안 이뤄지며, 나머지 18시간에도 전 세계 외환시장에서는 거래가 이어진다. 6시간과 18시간은 한국은행 경제교육 게시물의 거래 시간대를 시간 수로 정리한 것이다.&lt;br&gt;자료: 한국은행 경제교육 &amp;#x27;뉴스에서 알려준 환율, 환전때 환율과 왜 다르지?&amp;#x27;&lt;/figcaption&gt;&lt;/figure&gt;
+
+&lt;h2&gt;기준환율은 어떻게 정해지나&lt;/h2&gt;
+&lt;p&gt;오후 3시에 발표되는 기준환율은 어디서 결정된 것일까. 한국은행 경제교육 게시물에 따르면, 이 가격은 장외시장인 은행 간 시장 중에서도 중개회사를 통해 오전 9시부터 오후 3시까지 이뤄진 거래가격을 말한다. 즉 기준환율은 하루 종일 거래된 모든 가격의 평균이 아니라, 정해진 시간대에 중개회사를 거친 은행 간 거래에서 형성된 가격이다. 이 시간대를 벗어난 거래 가격은 그날의 기준환율에 반영되지 않는다. 환전할 때 적용되는 환율이 뉴스에서 본 기준환율과 다른 것은 이 때문이다. 실제 환전 가격에는 거래 시점의 시장 가격과 은행의 스프레드, 수수료가 함께 반영된다.&lt;/p&gt;
+&lt;p&gt;환율은 금리와 무역 조건 등 여러 요인에 따라 움직이며, 미국의 금리 정책과 관세 정책도 달러와 환율에 영향을 준다. &lt;a href=&quot;https://cashpond.kr/entry/us-rate-strategy-vs-tariff-risk-2025&quot;&gt;미국 금리 안정화 전략과 관세 정책의 상호작용&lt;/a&gt;을 다룬 이 사이트의 관련 글은 금리와 달러의 움직임을 함께 읽는 데 참고가 된다. 이 기사는 고시 시점과 결정 방식을 설명할 뿐, 세금 신고나 연금 수령에 어떤 환율을 써야 하는지는 다루지 않으므로, 행정 절차에 적용할 환율은 해당 절차의 안내를 따로 확인해야 한다.&lt;/p&gt;
+&lt;p&gt;기준환율과 실제 거래 가격을 구분하는 습관이 중요한 이유는, 두 가격이 정해지는 기준이 다르기 때문이다. 기준환율은 정해진 시간대에 중개회사를 거친 은행 간 거래 가격에서 정해지지만, 실제 환전 가격은 거래를 실행하는 시점의 시장 가격을 바탕으로 정해진다. 같은 날이라도 거래 시점에 따라 적용 가격이 달라질 수 있으며, 고시된 가격을 보고 환전 가격을 그대로 예상하면 어긋날 수 있다. 뉴스가 전하는 환율이 기준환율인지, 거래 시점의 시장 가격인지부터 확인하는 것이 순서이다.&lt;/p&gt;
+
+&lt;img src=&quot;https://upload.wikimedia.org/wikipedia/commons/8/83/Korea_Banknotes_-_1000_Won_and_10000_Won.jpg&quot; alt=&quot;원화 지폐&quot; /&gt;
+&lt;p&gt;사진: 원화 지폐. 출처: Wikimedia Commons, File:Korea Banknotes - 1000 Won and 10000 Won.jpg, 한국은행 발행 지폐 사진, 라이선스 표기: South Korean currency.&lt;/p&gt;
+
+
+&lt;p&gt;위 차트는 은행 간 거래가 집중되는 시간대를 보여준다. 중개회사를 통한 은행 간 거래는 오전 9시부터 오후 3시까지 6시간 동안 이뤄지며, 나머지 18시간에도 전 세계 외환시장에서는 거래가 이어진다. 6시간과 18시간은 게시물의 거래 시간대를 시간 수로 정리한 것이다.&lt;/p&gt;
+
+&lt;table border=&quot;1&quot;&gt;
+&lt;tr&gt;
+&lt;th&gt;항목&lt;/th&gt;
+&lt;th&gt;수치&lt;/th&gt;
+&lt;th&gt;게시물의 설명&lt;/th&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;기준환율 고시&lt;/td&gt;
+&lt;td&gt;오후 3시&lt;/td&gt;
+&lt;td&gt;오후 3시에 환율이 고시된다&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;은행 간 거래 시간&lt;/td&gt;
+&lt;td&gt;오전 9시부터 오후 3시까지&lt;/td&gt;
+&lt;td&gt;중개회사를 통해 이뤄진 거래가격이 기준환율이 된다&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;현물환 결제 기한&lt;/td&gt;
+&lt;td&gt;계약일로부터 2일 이내&lt;/td&gt;
+&lt;td&gt;2일 이내에 결제가 이뤄지면 현물환이다&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;전자중개시스템 도입&lt;/td&gt;
+&lt;td&gt;2002년 10월부터&lt;/td&gt;
+&lt;td&gt;중개회사를 통한 거래에 전자중개시스템을 활용한다&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;근거 자료 등록일&lt;/td&gt;
+&lt;td&gt;2013년 1월 14일&lt;/td&gt;
+&lt;td&gt;한국은행 경제교육 게시물의 등록일이다&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;게시물 조회수&lt;/td&gt;
+&lt;td&gt;24,326회&lt;/td&gt;
+&lt;td&gt;보강 시점에 다시 확인한 값이며 수시로 변한다&lt;/td&gt;
+&lt;/tr&gt;
+&lt;/table&gt;
+
+&lt;h2&gt;2002년 10월부터 바뀐 거래 방식: 전자중개시스템&lt;/h2&gt;
+&lt;p&gt;우리나라는 2002년 10월부터 중개회사를 통한 거래에 전자중개시스템을 활용하고 있다. 이 시스템에서는 은행 딜러가 전용단말기에 직접 매매 주문을 입력하면 중개회사 전산망을 통해 거래가 자동적으로 체결된다. 그 전에는 딜링기기, 텔렉스, 팩시밀리, 전화 등 통신기기를 이용해 거래했다. 전자중개시스템은 중개회사를 통한 거래에 적용되는 방식이다. 게시물은 중개회사를 통한 거래에 대해서만 전자중개시스템 활용을 말하고 있으며, 그 밖의 거래까지 같은 방식이라고 단정할 근거는 이 게시물에 없다.&lt;/p&gt;
+&lt;p&gt;전자중개시스템의 도입 시점을 아는 것은 시장 구조를 이해하는 데 도움이 된다. 2002년 10월 이후 중개회사를 통한 은행 간 거래는 전산망을 통해 체결되는 구조가 되었고, 이는 오전 9시부터 오후 3시까지의 거래 시간대와 함께 오늘의 은행 간 시장 구조를 이룬다. 다만 이 게시물만으로는 전자중개시스템이 거래 가격이나 스프레드에 어떤 영향을 주는지까지는 알 수 없으므로, 그 부분은 별도의 자료로 확인해야 한다.&lt;/p&gt;
+&lt;p&gt;거래 방식이 바뀐 배경에는 거래 상대방을 직접 만나지 않고도 거래를 성사시켜야 한다는 외환시장의 특성이 있다. 전 세계에서 거래되는 통화를 모두 만나서 거래할 수는 없으므로, 통신기기를 이용해 거래해 왔다. 전자중개시스템은 이 흐름을 이어받은 것으로, 은행 딜러가 전용단말기에 직접 매매 주문을 입력하면 중개회사 전산망을 통해 거래가 자동적으로 체결될 수 있게 해준다. 거래 방식의 변화는 시장 구조를 설명하는 자료이지, 거래 가격이나 환율 수준을 예측하는 자료가 아니므로, 도입 시점을 가격 전망의 근거로 삼아서는 안 된다.&lt;/p&gt;
+
+&lt;h2&gt;현물환과 선물환은 2일로 갈린다&lt;/h2&gt;
+&lt;p&gt;외환시장에서는 결제 시점에 따라 거래를 구분한다. 한국은행 경제교육 게시물에 따르면 계약일로부터 2일 이내에 결제가 이뤄지면 현물환, 그 이후는 선물환으로 정해두고 있다. 다른 나라와의 시차 등으로 결제일을 무조건 당일로 하기는 어렵기 때문에 2일이라는 기준을 둔 것이다. 계약일로부터 2일 이내에 결제가 이뤄지는지가 현물환인지 선물환인지를 가르는 기준이다.&lt;/p&gt;
+&lt;p&gt;스와프 거래는 현물환과 선물환 거래를 합해 놓은 것이다. 현물환과 선물환을 구분하는 기준은 결제 시점이므로, 송금이나 환전을 계획할 때는 계약일과 결제일 사이의 간격을 먼저 확인하는 것이 순서이다. 이 게시물에는 주말이나 공휴일이 낀 경우 결제일을 어떻게 계산하는지가 나와 있지 않으므로, 실제 거래에서는 거래 은행의 안내를 확인해야 한다.&lt;/p&gt;
+
+&lt;table border=&quot;1&quot;&gt;
+&lt;tr&gt;
+&lt;th&gt;거래 유형&lt;/th&gt;
+&lt;th&gt;결제 완료 기준&lt;/th&gt;
+&lt;th&gt;게시물의 설명&lt;/th&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;현물환&lt;/td&gt;
+&lt;td&gt;계약일로부터 2일 이내 결제&lt;/td&gt;
+&lt;td&gt;2일 이내에 결제가 이뤄지면 현물환이다&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;선물환&lt;/td&gt;
+&lt;td&gt;계약일로부터 2일 이후 결제&lt;/td&gt;
+&lt;td&gt;2일 이후는 선물환으로 정해두고 있다&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;스와프&lt;/td&gt;
+&lt;td&gt;현물환과 선물환을 합한 거래&lt;/td&gt;
+&lt;td&gt;현물환과 선물환 거래를 합해 놓은 것이다&lt;/td&gt;
+&lt;/tr&gt;
+&lt;/table&gt;
+
+&lt;p&gt;결제 시점을 기준으로 거래를 구분하는 방식은 외환시장의 관행에서 온 것이다. 다른 나라와의 시차 등으로 결제일을 무조건 당일로 하기는 어렵기 때문에, 계약일로부터 2일 이내에 결제가 이뤄지면 현물환으로 정해두고 있다. 이 기준은 결제일을 정하는 약속에 가깝다. 계약을 맺은 날과 돈이 실제로 오가는 날이 다를 수 있다는 점을 전제로, 그 간격이 2일 이내인지 아닌지로 거래의 성격을 나누는 것이다. 송금 일정을 짤 때도 계약일과 결제일을 따로 적어 두는 것이 이 구분을 실무에 적용하는 방법이다.&lt;/p&gt;
+
+&lt;h2&gt;한국거래소에 상장된 통화 파생상품&lt;/h2&gt;
+&lt;p&gt;일부 외환파생상품은 주식처럼 별도의 구조로 만들어져 거래소, 즉 장내시장에서 거래되기도 한다. 우리나라에도 통화선물 및 일부 통화옵션이 한국거래소에 상장돼 거래되고 있다. 장내시장의 상품은 표준화된 조건으로 거래된다는 점에서, 은행 간 장외시장에서 개별 조건으로 이뤄지는 거래와 구분된다. 통화선물과 일부 통화옵션이 상장돼 있다는 사실 자체는 게시물에 나와 있지만, 각 상품의 계약 규모나 만기일 같은 세부 조건은 이 게시물에 나와 있지 않으므로 한국거래소의 상품 안내를 따로 확인해야 한다.&lt;/p&gt;
+&lt;p&gt;달러를 둘러싼 구조 변화에 대한 논의도 환율을 읽는 배경이 된다. &lt;a href=&quot;https://cashpond.kr/entry/stablecoin-us-debt-dollar-future&quot;&gt;달러의 미래와 스테이블코인&lt;/a&gt;을 다룬 이 사이트의 관련 글은 달러의 지위가 어떻게 논의되는지를 정리하고 있다. 통화 파생상품이 상장돼 거래된다는 사실과 달러의 지위에 대한 논의는 서로 다른 층위의 이야기이므로, 환율 시점을 확인할 때는 게시물의 사실과 시장의 논의를 구분해 읽어야 한다.&lt;/p&gt;
+&lt;p&gt;장내시장과 장외시장을 구분하면 통화 파생상품의 위치가 분명해진다. 통화선물과 일부 통화옵션은 한국거래소라는 장내시장에 상장돼 거래되며, 은행 간 외환 거래는 장외시장에서 이뤄진다. 상장 상품은 거래소의 틀 안에서 거래된다는 점에서, 개별 조건으로 이뤄지는 장외 거래와 성격이 다르다. 다만 상장돼 있다는 사실만으로 어떤 상품이 개인의 상황에 맞는지까지 판단할 수는 없으므로, 상품의 세부 조건은 한국거래소의 안내를 따로 확인해야 한다.&lt;/p&gt;
+
+&lt;table border=&quot;1&quot;&gt;
+&lt;tr&gt;
+&lt;th&gt;구분&lt;/th&gt;
+&lt;th&gt;거래 시장&lt;/th&gt;
+&lt;th&gt;주요 특징&lt;/th&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;은행 간 거래&lt;/td&gt;
+&lt;td&gt;장외시장&lt;/td&gt;
+&lt;td&gt;중개회사를 통해 오전 9시부터 오후 3시까지 거래되며, 이 가격으로 기준환율이 정해진다&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;통화선물 및 일부 통화옵션&lt;/td&gt;
+&lt;td&gt;한국거래소 장내시장&lt;/td&gt;
+&lt;td&gt;상장돼 거래되며 표준화된 조건으로 거래된다&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;현물 외환&lt;/td&gt;
+&lt;td&gt;은행 간 시장&lt;/td&gt;
+&lt;td&gt;계약일로부터 2일 이내에 결제가 이뤄지면 현물환이다&lt;/td&gt;
+&lt;/tr&gt;
+&lt;/table&gt;
+
+&lt;h2&gt;미국 동부 시간으로 보면 몇 시인가&lt;/h2&gt;
+&lt;p&gt;오후 3시는 한국 시간 기준이다. 한국 시간 오후 3시는 미국 동부 표준시 기준 오전 1시, 일광절약시간제 적용 시 오전 2시에 해당한다. 미국에서 기준환율 고시 시점을 기다린다면 밤사이 시간이라는 점을 염두에 둬야 한다. 이 환산은 한국 시간과 미국 동부 시간의 시차에서 도출한 것이며, 게시물의 고시 시점과 함께 읽어야 한다.&lt;/p&gt;
+&lt;p&gt;이 게시물의 담당부서는 경제교육기획팀이며 연락처는 02-759-5321이다. 경제교육기획팀은 이 게시물의 담당부서이지, 스팟 거래 문의를 받는 창구가 아니다. 게시물 내용에 대한 문의는 담당부서를 통해 확인할 수 있으나, 개별 거래 조건이나 결제일 계산은 거래 은행에 확인하는 것이 맞다.&lt;/p&gt;
+&lt;p&gt;고시 시점을 확인할 때는 한국 시간과 미국 동부 시간의 시차를 함께 적어 두는 것이 실수를 줄인다. 한국 시간 오후 3시는 미국 동부 표준시 기준 오전 1시이며, 일광절약시간제가 적용되는 기간에는 오전 2시가 된다. 같은 고시라도 계절에 따라 미국 현지 시각이 달라지므로, 달력에 고시 시점을 적을 때는 표준시와 일광절약시간제를 구분해 적어야 한다.&lt;/p&gt;
+
+&lt;table border=&quot;1&quot;&gt;
+&lt;tr&gt;
+&lt;th&gt;기준&lt;/th&gt;
+&lt;th&gt;시각&lt;/th&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;한국 시간 기준환율 고시&lt;/td&gt;
+&lt;td&gt;오후 3시&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;미국 동부 표준시&lt;/td&gt;
+&lt;td&gt;오전 1시&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;미국 동부 일광절약시간제 적용 시&lt;/td&gt;
+&lt;td&gt;오전 2시&lt;/td&gt;
+&lt;/tr&gt;
+&lt;/table&gt;
+
+&lt;h2&gt;자주 묻는 질문&lt;/h2&gt;
+&lt;h3&gt;뉴스에서 본 환율과 환전할 때 환율이 왜 다른가?&lt;/h3&gt;
+&lt;p&gt;뉴스에서 보는 환율은 대개 오후 3시에 고시되는 기준환율이다. 기준환율은 중개회사를 통해 오전 9시부터 오후 3시까지 이뤄진 은행 간 거래 가격으로 정해진다. 반면 실제 환전 가격은 거래 시점의 시장 가격에 은행의 스프레드와 수수료가 더해져 정해진다. 따라서 고시 가격과 환전 가격은 다를 수밖에 없으며, 환전 전에 거래 은행이 제시하는 실시간 가격과 수수료를 함께 확인해야 한다.&lt;/p&gt;
+&lt;h3&gt;오후 3시 기준환율은 어떻게 정해지나?&lt;/h3&gt;
+&lt;p&gt;오후 3시에 발표되는 기준환율은 장외시장인 은행 간 시장 중에서도 중개회사를 통해 오전 9시부터 오후 3시까지 이뤄진 거래가격이다. 하루 종일 거래된 모든 가격의 평균이 아니라, 정해진 시간대에 중개회사를 거친 은행 간 거래에서 형성된 가격이다. 이 시간대를 벗어난 거래 가격은 그날의 기준환율에 반영되지 않는다.&lt;/p&gt;
+&lt;h3&gt;현물환과 선물환은 어떻게 구분하나?&lt;/h3&gt;
+&lt;p&gt;계약일로부터 2일 이내에 결제가 이뤄지면 현물환, 그 이후는 선물환으로 정해두고 있다. 결제일을 무조건 당일로 하기는 어려운 사정이 있어 2일이라는 기준을 두었다. 스와프 거래는 현물환과 선물환 거래를 합해 놓은 것이다. 주말이나 공휴일이 낀 경우 결제일을 어떻게 계산하는지는 이 게시물에 나와 있지 않으므로 거래 은행에 확인해야 한다.&lt;/p&gt;
+&lt;h3&gt;한국 시간 오후 3시 고시는 미국 동부 시간으로 몇 시인가?&lt;/h3&gt;
+&lt;p&gt;미국 동부 표준시로는 오전 1시, 일광절약시간제가 적용되는 기간에는 오전 2시가 된다. 미국에서는 밤사이 시간이다. 기준환율 고시를 실시간으로 확인하려면 이 시차를 감안해 일정을 잡아야 하며, 고시 가격은 한국은행 경제교육 게시물에서 확인할 수 있다. 고시된 가격은 그날의 기준환율이며, 실제 환전 가격은 거래 시점의 시장 가격과 다를 수 있다.&lt;/p&gt;
+
+&lt;h2&gt;마무리&lt;/h2&gt;
+&lt;img src=&quot;https://upload.wikimedia.org/wikipedia/commons/3/3c/BankofKoreaMuseum.jpg&quot; alt=&quot;한국은행 화폐박물관 건물&quot; /&gt;
+&lt;p&gt;사진: 한국은행 화폐박물관 건물. 출처: Wikimedia Commons, File:BankofKoreaMuseum.jpg, CC BY-SA 2.0.&lt;/p&gt;
+&lt;p&gt;뉴스 환율과 환전 환율이 다른 이유는 기준환율이 정해지는 방식에 있다. 기준환율은 오후 3시에 고시되며, 중개회사를 통해 오전 9시부터 오후 3시까지 이뤄진 은행 간 거래 가격으로 정해진다. 계약일로부터 2일 이내에 결제가 이뤄지면 현물환이고, 전자중개시스템은 2002년 10월부터 중개회사를 통한 거래에 적용되고 있다. 이 글의 근거는 한국은행이 2013년 1월 14일에 게시한 경제교육 게시물이며, 조회수는 보강 시점에 다시 확인한 24,326회이다. 환율 시점을 확인할 때는 고시 시점과 실제 거래 시점을 구분해 읽는 것이 순서이다.&lt;/p&gt;
+</description>
+    <category>생활금융·지원금</category>
+    <pubDate>Sun, 06 Dec 2026 21:58:13 +0900</pubDate>
+  </item>
   <item>
     <title>의료관리사 자격 및 인력 기준 실무 가이드</title>
     <link>https://cashpond.kr/entry/%EC%9D%98%EB%A3%8C%EA%B4%80%EB%A6%AC%EC%82%AC-%EC%9E%90%EA%B2%A9-%EB%B0%8F-%EC%9D%B8%EB%A0%A5-%EA%B8%B0%EC%A4%80-%EC%8B%A4%EB%AC%B4-%EA%B0%80%EC%9D%B4%EB%93%9C</link>
@@ -868,26 +1075,7 @@
     <category>카테고리 없음</category>
     <pubDate>Tue, 24 Nov 2026 11:10:13 +0900</pubDate>
   </item>
-  <item>
-    <title>6+6 부모육아휴직 6개월 2,000만원, 부부가 각자 받으면 4,000만원</title>
-    <link>https://cashpond.kr/entry/parent-6plus6-leave-benefit-2026</link>
-    <guid isPermaLink="true">https://cashpond.kr/entry/parent-6plus6-leave-benefit-2026</guid>
-    <description>&lt;h1&gt;6+6 부모육아휴직 6개월 2,000만원, 부부가 각자 받으면 4,000만원&lt;/h1&gt;
-&lt;p data-ke-size=&quot;size16&quot;&gt;부모 함께 육아휴직제(6+6)를 쓰면 자녀 생후 18개월 안에 부모가 각자 첫 6개월 동안 통상임금의 100%를 월 상한 250만 원에서 450만 원까지 받습니다. 한 사람 6개월 합계가 2,000만원이고, 부부가 각자 채우면 4,000만원입니다. 특례를 놓치면 반년에 650만원이 갈립니다. 7개월째부터는 월 160만 원으로 내려가는데, 왜 이렇게 확 줄어들까요?&lt;/p&gt;
-&lt;div style=&quot;border: 1px solid #cbd5e1; border-left: 5px solid #7c3aed; background: #faf5ff; padding: 16px 18px; margin: 20px 0; border-radius: 10px;&quot;&gt;
-&lt;h3 data-ke-size=&quot;size23&quot; style=&quot;margin: 0 0 10px; font-size: 17px; color: #3b0764;&quot;&gt;핵심 요약&lt;/h3&gt;
-&lt;ul data-ke-list-type=&quot;disc&quot; style=&quot;margin: 0; padding-left: 20px; line-height: 1.7;&quot;&gt;
-&lt;li&gt;6+6 첫 6개월 월 상한: 250만·250만·300만·350만·400만·450만 원 (통상임금 100%)&lt;/li&gt;
-&lt;li&gt;한 사람 6개월 2,000만원, 부부 합계 4,000만원 (일반 규정 부부 합계는 2,700만원)&lt;/li&gt;
-&lt;li&gt;7개월째부터는 일반 규정으로 돌아가 월 상한 160만 원 (통상임금 80%)&lt;/li&gt;
-&lt;/ul&gt;
-&lt;/div&gt;
-&lt;h2 data-ke-size=&quot;size26&quot;&gt;6+6은 자녀 생후 18개월 안에 부모가 모두 써야 하나?&lt;/h2&gt;
-&lt;p data-ke-size=&quot;size16&quot;&gt;고용24의 &lt;a href=&quot;https://www.work24.go.kr/cm/c/f/1100/selecSystInfo.do?systId=SI00000402&quot; rel=&quot;nofollow noopener noreferrer&quot;&gt;육아휴직급여 제도안내&lt;/a&gt;는 6+6의 조건을 자녀 생후 18개월 이내에 부모 모두가 육아휴직을 사용하는 경우로 적습니다. 두 사람이 같은 시기에 함께 쉴 필요는 없고, 한 사람이 먼저 끝낸 뒤 다른 사람이 이어서 써도 됩니다. 자녀 한 명을 기준으로 부모 각자의 첫 6개월 급여가 올라가는 구조이므로, 아버지가 먼저 3개월을 쓰고 어머니가 나중에 6개월을 쓰는 식으로 순서가 엇갈려도 각자의 첫 6개월 구간에 특례가 적용됩니다.&lt;/p&gt;
-&lt;figure style=&quot;margin: 24px 0; text-align: center;&quot;&gt;&lt;img alt=&quot;부모와 신생아&quot; src=&quot;https://images.pexels.com/photos/7919577/pexels-photo-7919577.jpeg?auto=compress&amp;amp;cs=tinysrgb&amp;amp;w=1200&quot; style=&quot;max-width: 100%; height: auto;&quot;/&gt;</description>
-    <category>카테고리 없음</category>
-    <pubDate>Tue, 24 Nov 2026 11:06:28 +0900</pubDate>
-  </item>
+
 
 </channel>
 </rss>
