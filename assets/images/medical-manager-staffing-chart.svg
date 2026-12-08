@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="300" viewBox="0 0 860 300" role="img" aria-label="의료관리사 자격 확인 흐름도">
+  <rect x="0" y="0" width="860" height="300" rx="16" fill="#f8fafc"/>
+  <text x="430" y="42" text-anchor="middle" font-family="sans-serif" font-size="22" font-weight="700" fill="#1e293b">의료관리사 자격 확인 흐름도</text>
+  <defs>
+    <marker id="arr" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto">
+      <path d="M0,0 L10,4 L0,8 Z" fill="#2563eb"/>
+    </marker>
+  </defs>
+  <g font-family="sans-serif" text-anchor="middle">
+    <rect x="20" y="86" width="180" height="118" rx="12" fill="#ffffff" stroke="#2563eb" stroke-width="2"/>
+    <text x="110" y="128" font-size="19" font-weight="700" fill="#1e293b">의료인 자격</text>
+    <text x="110" y="158" font-size="15" fill="#475569">의료법상 의료인</text>
+    <text x="110" y="182" font-size="15" fill="#475569">① 첫 번째 조건</text>
+    <rect x="235" y="86" width="180" height="118" rx="12" fill="#ffffff" stroke="#2563eb" stroke-width="2"/>
+    <text x="325" y="128" font-size="19" font-weight="700" fill="#1e293b">의료기관</text>
+    <text x="325" y="158" font-size="19" font-weight="700" fill="#1e293b">2년 이상 근무</text>
+    <text x="325" y="182" font-size="15" fill="#475569">시행규칙 제2조제3항</text>
+    <rect x="450" y="86" width="180" height="118" rx="12" fill="#ffffff" stroke="#2563eb" stroke-width="2"/>
+    <text x="540" y="128" font-size="19" font-weight="700" fill="#1e293b">의료관리사 인정</text>
+    <text x="540" y="158" font-size="15" fill="#475569">자격 요건 충족</text>
+    <text x="540" y="182" font-size="15" fill="#475569">③ 인정</text>
+    <rect x="665" y="86" width="180" height="118" rx="12" fill="#eff6ff" stroke="#2563eb" stroke-width="2"/>
+    <text x="755" y="128" font-size="19" font-weight="700" fill="#1e293b">연간 12시간 교육</text>
+    <text x="755" y="158" font-size="19" font-weight="700" fill="#1e293b">이수</text>
+    <text x="755" y="182" font-size="15" fill="#475569">자격 유지 의무(매년)</text>
+    <line x1="200" y1="145" x2="232" y2="145" stroke="#2563eb" stroke-width="2" marker-end="url(#arr)"/>
+    <line x1="415" y1="145" x2="447" y2="145" stroke="#2563eb" stroke-width="2" marker-end="url(#arr)"/>
+    <line x1="630" y1="145" x2="662" y2="145" stroke="#2563eb" stroke-width="2" marker-end="url(#arr)"/>
+  </g>
+  <text x="430" y="252" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#64748b">기준: 보건복지부령 제1188호(2026년 7월 10일 시행) · 본문 수치와 동일</text>
+</svg>
