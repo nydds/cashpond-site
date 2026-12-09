@@ -243,6 +243,11 @@ def main():
     ap.add_argument('--category', required=True)
     ap.add_argument('--hero', required=True)
     ap.add_argument('--hero-name', default=None)
+    ap.add_argument('--hero-src', default=None,
+                    help='URL of the hero image as it appears in the fragment; '
+                    'when it equals the fragment first <img> src, the top hero '
+                    '<figure> is omitted (og:image stays) so the same photo '
+                    'does not appear twice at the top')
     args = ap.parse_args()
 
     slug = args.slug
@@ -261,6 +266,13 @@ def main():
     slug_enc = quote('/entry/' + slug)
 
     fragment_raw = Path(args.fragment).read_text(encoding='utf-8')
+    # Part 2 (B638 D2): omit the top hero <figure> when the hero IS the
+    # fragment's first photo — og:image / JSON-LD image stay untouched.
+    _first_img = re.search(r'<img[^>]*src="([^"]+)"', fragment_raw)
+    _first_src = (_first_img.group(1).replace('&amp;', '&')
+                  if _first_img else None)
+    hero_figure_omitted = bool(args.hero_src and _first_src
+                               and args.hero_src == _first_src)
     fragment = amp_escape(fragment_raw)  # entry page only; RSS escapes the raw one
     excerpt = excerpt_of(fragment)
     if not excerpt:
@@ -322,6 +334,9 @@ def main():
     related_html = ''.join(
         f'<li><a href="{r["path"]}">{html.escape(r["title"])}</a></li>' for r in related
     )
+    hero_figure = ('' if hero_figure_omitted else
+                   f'<figure class="hero"><img src="/assets/images/{hero_name}" '
+                   f'alt="{esc_title}" width="1200" height="630"/></figure>')
     entry_html = f'''<!DOCTYPE html>
 <html lang="ko">
 <head>
@@ -350,7 +365,7 @@ def main():
   <h1 class="post-title">{html.escape(title)}</h1>
   <p class="post-meta"><span class="by">{AUTHOR}</span><time datetime="{iso}">{date_ko}</time></p>
   <div class="ad-slot" data-ad-label="post-top"><!-- AdSense manual slot: <ins class="adsbygoogle" style="display:block" data-ad-client="{ADS_CLIENT}" data-ad-slot="SLOT_ID" data-ad-format="auto" data-full-width-responsive="true"></ins><script>(adsbygoogle=window.adsbygoogle||[]).push({{}});</script> --></div>
-  <figure class="hero"><img src="/assets/images/{hero_name}" alt="{esc_title}" width="1200" height="630"/></figure>
+  {hero_figure}
   <div class="entry-content">{fragment}</div>
   <div class="ad-slot" data-ad-label="post-bottom"><!-- AdSense manual slot: <ins class="adsbygoogle" style="display:block" data-ad-client="{ADS_CLIENT}" data-ad-slot="SLOT_ID" data-ad-format="auto" data-full-width-responsive="true"></ins><script>(adsbygoogle=window.adsbygoogle||[]).push({{}});</script> --></div>
   <nav class="post-nav"><a class="prev" href="{prev['path']}"><span>이전 글</span><strong>{html.escape(prev['title'])}</strong></a></nav>
@@ -452,6 +467,8 @@ def main():
         'entry': str(entry_path.relative_to(ROOT)),
         'url': enc_url('/entry/' + slug),
         'hero': f'assets/images/{hero_name}',
+        'hero_figure': ('omitted (first body photo == hero-src)'
+                        if hero_figure_omitted else 'emitted'),
         'iso': iso,
         'rfc2822': rfc,
         'prev': prev['title'],
