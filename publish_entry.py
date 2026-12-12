@@ -350,6 +350,12 @@ def main():
 <meta property="og:description" content="{html.escape(excerpt, quote=True)}"/>
 <meta property="og:url" content="{enc_url('/entry/' + slug)}"/>
 <meta property="og:image" content="{SITE}/assets/images/{hero_name}"/>
+<meta name="twitter:card" content="summary_large_image"/>
+<meta name="twitter:title" content="{esc_title}"/>
+<meta name="twitter:description" content="{html.escape(excerpt, quote=True)}"/>
+<meta name="twitter:image" content="{SITE}/assets/images/{hero_name}"/>
+<link rel="icon" href="https://cashpond.kr/favicon.ico" sizes="any"/>
+<link rel="icon" type="image/png" href="https://cashpond.kr/assets/favicon.png"/>
 <link rel="canonical" href="{enc_url('/entry/' + slug)}"/>
 <link rel="alternate" type="application/rss+xml" title="머니 저수지" href="/rss.xml"/>
 <link rel="stylesheet" href="/assets/style.css"/>
