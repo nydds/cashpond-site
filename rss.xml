@@ -5,9 +5,238 @@
   <link>https://cashpond.kr/</link>
   <description>한국과 미국의 거시경제·세금·금융 실무 가이드 — 연말정산·청약·대출·배당을 숫자와 출처로 정리합니다</description>
   <language>ko</language>
-  <pubDate>Sun, 13 Dec 2026 21:58:18 +0900</pubDate>
-  <lastBuildDate>Sun, 13 Dec 2026 21:58:18 +0900</lastBuildDate>
+  <pubDate>Tue, 15 Dec 2026 05:57:53 +0900</pubDate>
+  <lastBuildDate>Tue, 15 Dec 2026 05:57:53 +0900</lastBuildDate>
   <managingEditor>Money복사기</managingEditor>
+  <item>
+    <title>2026 최저임금 월급 계산: 시급 10,320원, 209시간, 연장수당까지 실수령 기준</title>
+    <link>https://cashpond.kr/entry/2026-minimum-wage-monthly-pay-calculator</link>
+    <guid isPermaLink="true">https://cashpond.kr/entry/2026-minimum-wage-monthly-pay-calculator</guid>
+    <description>&lt;h2&gt;2026 최저임금 월급 계산: 시급 10,320원, 209시간, 연장수당까지 실수령 기준&lt;/h2&gt;
+&lt;p class=&quot;v2-core-answer&quot;&gt;&lt;strong&gt;2026년 최저임금은 시급 10,320원이고, 주 40시간·주휴 포함 기준 월 환산액은 2,156,880원으로 2025년 10,030원보다 2.9% 오른 금액입니다.&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;고용노동부고시 제2025-47호(2025.8.5.)로 2026년 1월 1일부터 12월 31일까지 적용되는 최저임금이 확정됐습니다. 시급 10,320원, 일급(8시간) 82,560원, 월 환산액 2,156,880원입니다. 그런데 여기서 끝내면 실제 통장에 찍히는 금액과 어긋납니다. 월 환산액 2,156,880원은 &lt;em&gt;1주 소정근로시간 40시간 + 주휴 8시간&lt;/em&gt;이라는 특정 조건을 전제로 한 고시 기준값이고, 주 20시간 단시간 근로자나 주 45시간 연장근로자에게는 같은 숫자가 적용되지 않습니다. 이 글은 고시된 두 숫자(10,320원, 2,156,880원)에서 출발해 209시간이 어디서 나오는지, 주휴수당이 언제 붙고 언제 안 붙는지, 연장 1.5배가 어디에만 적용되는지를 계산 과정으로 풀어냅니다.&lt;/p&gt;
+
+&lt;div class=&quot;tldr&quot;&gt;
+&lt;h2&gt;한눈에 정리&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;2026 최저임금 시급:&lt;/strong&gt; 10,320원 (2025년 10,030원 대비 2.9% 인상)&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;일급(8시간):&lt;/strong&gt; 82,560원&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;월 환산액:&lt;/strong&gt; 2,156,880원 — 주 40시간 + 주휴 8시간, 월 209시간 기준&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;209시간 공식:&lt;/strong&gt; (40시간 + 주휴 8시간) × 4.345주&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;연장근로 가산:&lt;/strong&gt; 통상임금의 50% 이상 (주 40시간 초과분에만)&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;주의:&lt;/strong&gt; 5인 이상 사업장이어야 연장·야간·휴일 가산이 적용됩니다&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/div&gt;
+
+&lt;h2&gt;209시간은 어디서 나온 숫자인가&lt;/h2&gt;
+&lt;figure&gt;&lt;img src=&quot;https://images.pexels.com/photos/7644145/pexels-photo-7644145.jpeg?auto=compress&amp;amp;cs=tinysrgb&amp;amp;h=650&amp;amp;w=940&amp;amp;auto=compress&amp;amp;cs=tinysrgb&amp;amp;w=1200&quot; alt=&quot;Professional man in business attire signing papers at an office desk.&quot; loading=&quot;lazy&quot; style=&quot;width:100%;height:auto;&quot;&gt;&lt;/figure&gt;
+
+&lt;p&gt;많은 분이 &quot;왜 한 달은 4주인데 209시간이냐&quot;에서 막힙니다. 209시간은 법 조문에 적힌 고정값이 아니라 &lt;strong&gt;1년 365일을 12개월로 나눈 평균 주 수&lt;/strong&gt;에서 나옵니다. 365 ÷ 7 ÷ 12를 계산하면 4.345주가 나오고, 여기에 1주 소정근로 40시간과 주휴 8시간을 더한 48시간을 곱하면 208.56시간이 됩니다. 행정 실무에서는 이 값을 209시간으로 반올림해 씁니다. 그래서 10,320원 × 209시간 = 2,156,880원이라는 고시 월 환산액이 만들어집니다.&lt;/p&gt;
+
+&lt;p&gt;중요한 것은 이 209시간이 &lt;strong&gt;주 40시간 근로자 전용 계산대&lt;/strong&gt;라는 점입니다. 주 30시간 근무자는 209시간이 아니라 (30시간 + 주휴 6시간) × 4.345주로 계산해야 하고, 주 15시간 미만 근무자는 주휴 자체가 발생하지 않아 시간 비례로만 늘어납니다. 같은 시급 10,320원을 받아도 계약서에 적힌 주 소정근로시간 한 줄에 따라 월급이 두 배 넘게 벌어지는 이유가 여기에 있습니다.&lt;/p&gt;
+
+
+
+&lt;h2&gt;주 소정근로시간별 월급 비교&lt;/h2&gt;
+
+&lt;p&gt;아래 표는 모두 시급 10,320원, 2026년 최저시급을 그대로 적용한 결과입니다. 입력값 중 시급만 같고 주 소정근로시간만 달라졌을 때 월 환산 임금이 어떻게 달라지는지 보여줍니다.&lt;/p&gt;
+
+&lt;table&gt;
+&lt;caption&gt;주 20·30·40시간 월급 (2026 최저시급)&lt;/caption&gt;
+&lt;thead&gt;
+&lt;tr&gt;&lt;th&gt;구분&lt;/th&gt;&lt;th&gt;월 환산 임금(세전)&lt;/th&gt;&lt;/tr&gt;
+&lt;/thead&gt;
+&lt;tbody&gt;
+&lt;tr&gt;&lt;td&gt;주 20시간&lt;/td&gt;&lt;td&gt;1,076,169.6원&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td&gt;주 30시간&lt;/td&gt;&lt;td&gt;1,614,254.4원&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td&gt;주 40시간&lt;/td&gt;&lt;td&gt;2,156,880원&lt;/td&gt;&lt;/tr&gt;
+&lt;/tbody&gt;
+&lt;/table&gt;
+
+&lt;p&gt;주 40시간 근로자의 2,156,880원과 주 20시간 근로자의 1,076,169.6원을 나란히 놓으면 정확히 두 배 관계가 됩니다. 주 30시간은 그 사이에 위치합니다. 여기서 흔히 하는 오해가 &quot;주 20시간이면 2,156,880원의 절반인 1,078,440원 아닌가&quot;라는 계산인데, 실제로는 소수점 계산 과정에서 1,076,169.6원이 나옵니다. 4.345주를 곱하는 과정에서 원 단위 미만의 차이가 생기기 때문입니다. 표시 단계에서는 원 단위 미만을 절사하니 1,076,169원으로 보이게 됩니다.&lt;/p&gt;
+
+
+
+&lt;h2&gt;주휴수당은 언제 붙고 언제 안 붙나&lt;/h2&gt;
+&lt;div class=&quot;calc-cta&quot; style=&quot;background:#1e3a8a;border-radius:14px;padding:20px;margin:24px 0;color:#fff;font-family:system-ui,sans-serif;&quot;&gt;&lt;span style=&quot;color:#fbbf24;font-weight:700;&quot;&gt;&amp;#9889; 무료 계산기&lt;/span&gt;&lt;div style=&quot;font-size:20px;font-weight:800;margin:6px 0;&quot;&gt;&lt;a href=&quot;#calc-B90019&quot; style=&quot;color:#fff;&quot;&gt;2026 최저임금 월급·연봉 계산 (주휴·연장 포함)&lt;/a&gt;&lt;/div&gt;&lt;div&gt;내 숫자를 넣으면 결과가 바로 바뀝니다.&lt;/div&gt;&lt;div id=&quot;calc-B90019&quot;&gt;&lt;label style=&quot;display:block;margin-top:8px;font-weight:700;&quot;&gt;시급(원)&lt;/label&gt;&lt;input type=&quot;number&quot; data-calc-key=&quot;hourly&quot; value=&quot;10320&quot; min=&quot;1&quot; max=&quot;1000000&quot; style=&quot;width:100%;padding:8px;box-sizing:border-box;&quot;&gt;&lt;label style=&quot;display:block;margin-top:8px;font-weight:700;&quot;&gt;1주 소정근로시간&lt;/label&gt;&lt;input type=&quot;number&quot; data-calc-key=&quot;weekly_hours&quot; value=&quot;40&quot; min=&quot;1&quot; max=&quot;68&quot; style=&quot;width:100%;padding:8px;box-sizing:border-box;&quot;&gt;&lt;div data-calc-out style=&quot;margin-top:14px;background:rgba(255,255,255,.08);border-radius:10px;padding:14px;&quot;&gt;&lt;/div&gt;&lt;/div&gt;&lt;script&gt;
+(function(){
+var spec={&quot;schema&quot;: &quot;calc_spec/v1&quot;, &quot;title&quot;: &quot;2026 최저임금 월급·연봉 계산 (주휴·연장 포함)&quot;, &quot;description&quot;: &quot;입력한 시급과 주 소정근로시간으로 주급, 월 환산액(주 40시간 이상은 고시 기준 209시간), 연장수당(주 40시간 초과분 1.5배), 연봉을 계산한다. 원 단위 미만은 표시 단계에서 절사하며, 엔진은 소수점을 유지한다.&quot;, &quot;inputs&quot;: [{&quot;key&quot;: &quot;hourly&quot;, &quot;label&quot;: &quot;시급(원)&quot;, &quot;type&quot;: &quot;number&quot;, &quot;default&quot;: 10320, &quot;min&quot;: 1, &quot;max&quot;: 1000000}, {&quot;key&quot;: &quot;weekly_hours&quot;, &quot;label&quot;: &quot;1주 소정근로시간&quot;, &quot;type&quot;: &quot;number&quot;, &quot;default&quot;: 40, &quot;min&quot;: 1, &quot;max&quot;: 68}], &quot;tables&quot;: {}, &quot;steps&quot;: {&quot;weekly_pay&quot;: {&quot;op&quot;: &quot;mul&quot;, &quot;left&quot;: {&quot;op&quot;: &quot;var&quot;, &quot;name&quot;: &quot;hourly&quot;}, &quot;right&quot;: {&quot;op&quot;: &quot;var&quot;, &quot;name&quot;: &quot;weekly_hours&quot;}}, &quot;over_15&quot;: {&quot;op&quot;: &quot;if&quot;, &quot;cond&quot;: {&quot;op&quot;: &quot;le&quot;, &quot;left&quot;: {&quot;op&quot;: &quot;const&quot;, &quot;value&quot;: 15}, &quot;right&quot;: {&quot;op&quot;: &quot;var&quot;, &quot;name&quot;: &quot;weekly_hours&quot;}}, &quot;then&quot;: {&quot;op&quot;: &quot;const&quot;, &quot;value&quot;: 1}, &quot;else&quot;: {&quot;op&quot;: &quot;const&quot;, &quot;value&quot;: 0}}, &quot;holiday_base&quot;: {&quot;op&quot;: &quot;if&quot;, &quot;cond&quot;: {&quot;op&quot;: &quot;le&quot;, &quot;left&quot;: {&quot;op&quot;: &quot;var&quot;, &quot;name&quot;: &quot;weekly_hours&quot;}, &quot;right&quot;: {&quot;op&quot;: &quot;const&quot;, &quot;value&quot;: 40}}, &quot;then&quot;: {&quot;op&quot;: &quot;var&quot;, &quot;name&quot;: &quot;weekly_hours&quot;}, &quot;else&quot;: {&quot;op&quot;: &quot;const&quot;, &quot;value&quot;: 40}}, &quot;holiday_hours&quot;: {&quot;op&quot;: &quot;mul&quot;, &quot;left&quot;: {&quot;op&quot;: &quot;mul&quot;, &quot;left&quot;: {&quot;op&quot;: &quot;var&quot;, &quot;name&quot;: &quot;holiday_base&quot;}, &quot;right&quot;: {&quot;op&quot;: &quot;const&quot;, &quot;value&quot;: 0.2}}, &quot;right&quot;: {&quot;op&quot;: &quot;var&quot;, &quot;name&quot;: &quot;over_15&quot;}}, &quot;weekly_holiday_pay&quot;: {&quot;op&quot;: &quot;mul&quot;, &quot;left&quot;: {&quot;op&quot;: &quot;var&quot;, &quot;name&quot;: &quot;holiday_hours&quot;}, &quot;right&quot;: {&quot;op&quot;: &quot;var&quot;, &quot;name&quot;: &quot;hourly&quot;}}, &quot;weekly_total&quot;: {&quot;op&quot;: &quot;sub&quot;, &quot;left&quot;: {&quot;op&quot;: &quot;var&quot;, &quot;name&quot;: &quot;weekly_pay&quot;}, &quot;right&quot;: {&quot;op&quot;: &quot;mul&quot;, &quot;left&quot;: {&quot;op&quot;: &quot;var&quot;, &quot;name&quot;: &quot;weekly_holiday_pay&quot;}, &quot;right&quot;: {&quot;op&quot;: &quot;const&quot;, &quot;value&quot;: -1}}}, &quot;holiday_month_hours&quot;: {&quot;op&quot;: &quot;mul&quot;, &quot;left&quot;: {&quot;op&quot;: &quot;var&quot;, &quot;name&quot;: &quot;holiday_hours&quot;}, &quot;right&quot;: {&quot;op&quot;: &quot;const&quot;, &quot;value&quot;: 4.345}}, &quot;monthly_hours_full&quot;: {&quot;op&quot;: &quot;if&quot;, &quot;cond&quot;: {&quot;op&quot;: &quot;le&quot;, &quot;left&quot;: {&quot;op&quot;: &quot;const&quot;, &quot;value&quot;: 40}, &quot;right&quot;: {&quot;op&quot;: &quot;var&quot;, &quot;name&quot;: &quot;weekly_hours&quot;}}, &quot;then&quot;: {&quot;op&quot;: &quot;const&quot;, &quot;value&quot;: 209}, &quot;else&quot;: {&quot;op&quot;: &quot;mul&quot;, &quot;left&quot;: {&quot;op&quot;: &quot;sub&quot;, &quot;left&quot;: {&quot;op&quot;: &quot;var&quot;, &quot;name&quot;: &quot;weekly_hours&quot;}, &quot;right&quot;: {&quot;op&quot;: &quot;mul&quot;, &quot;left&quot;: {&quot;op&quot;: &quot;var&quot;, &quot;name&quot;: &quot;holiday_hours&quot;}, &quot;right&quot;: {&quot;op&quot;: &quot;const&quot;, &quot;value&quot;: -1}}}, &quot;right&quot;: {&quot;op&quot;: &quot;const&quot;, &quot;value&quot;: 4.345}}}, &quot;monthly_regular&quot;: {&quot;op&quot;: &quot;mul&quot;, &quot;left&quot;: {&quot;op&quot;: &quot;var&quot;, &quot;name&quot;: &quot;hourly&quot;}, &quot;right&quot;: {&quot;op&quot;: &quot;var&quot;, &quot;name&quot;: &quot;monthly_hours_full&quot;}}, &quot;ot_hours&quot;: {&quot;op&quot;: &quot;mul&quot;, &quot;left&quot;: {&quot;op&quot;: &quot;if&quot;, &quot;cond&quot;: {&quot;op&quot;: &quot;le&quot;, &quot;left&quot;: {&quot;op&quot;: &quot;const&quot;, &quot;value&quot;: 0}, &quot;right&quot;: {&quot;op&quot;: &quot;sub&quot;, &quot;left&quot;: {&quot;op&quot;: &quot;var&quot;, &quot;name&quot;: &quot;weekly_hours&quot;}, &quot;right&quot;: {&quot;op&quot;: &quot;const&quot;, &quot;value&quot;: 40}}}, &quot;then&quot;: {&quot;op&quot;: &quot;sub&quot;, &quot;left&quot;: {&quot;op&quot;: &quot;var&quot;, &quot;name&quot;: &quot;weekly_hours&quot;}, &quot;right&quot;: {&quot;op&quot;: &quot;const&quot;, &quot;value&quot;: 40}}, &quot;else&quot;: {&quot;op&quot;: &quot;const&quot;, &quot;value&quot;: 0}}, &quot;right&quot;: {&quot;op&quot;: &quot;const&quot;, &quot;value&quot;: 4.345}}, &quot;ot_pay&quot;: {&quot;op&quot;: &quot;mul&quot;, &quot;left&quot;: {&quot;op&quot;: &quot;mul&quot;, &quot;left&quot;: {&quot;op&quot;: &quot;var&quot;, &quot;name&quot;: &quot;ot_hours&quot;}, &quot;right&quot;: {&quot;op&quot;: &quot;var&quot;, &quot;name&quot;: &quot;hourly&quot;}}, &quot;right&quot;: {&quot;op&quot;: &quot;const&quot;, &quot;value&quot;: 1.5}}, &quot;monthly_total&quot;: {&quot;op&quot;: &quot;sub&quot;, &quot;left&quot;: {&quot;op&quot;: &quot;var&quot;, &quot;name&quot;: &quot;monthly_regular&quot;}, &quot;right&quot;: {&quot;op&quot;: &quot;mul&quot;, &quot;left&quot;: {&quot;op&quot;: &quot;var&quot;, &quot;name&quot;: &quot;ot_pay&quot;}, &quot;right&quot;: {&quot;op&quot;: &quot;const&quot;, &quot;value&quot;: -1}}}, &quot;annual_total&quot;: {&quot;op&quot;: &quot;mul&quot;, &quot;left&quot;: {&quot;op&quot;: &quot;var&quot;, &quot;name&quot;: &quot;monthly_total&quot;}, &quot;right&quot;: {&quot;op&quot;: &quot;const&quot;, &quot;value&quot;: 12}}, &quot;daily_pay&quot;: {&quot;op&quot;: &quot;mul&quot;, &quot;left&quot;: {&quot;op&quot;: &quot;var&quot;, &quot;name&quot;: &quot;hourly&quot;}, &quot;right&quot;: {&quot;op&quot;: &quot;const&quot;, &quot;value&quot;: 8}}}, &quot;outputs&quot;: {&quot;headline&quot;: {&quot;label&quot;: &quot;월 환산 임금(세전)&quot;, &quot;value&quot;: {&quot;op&quot;: &quot;var&quot;, &quot;name&quot;: &quot;monthly_total&quot;}, &quot;format&quot;: &quot;krw&quot;}, &quot;rows&quot;: [{&quot;label&quot;: &quot;주급(주휴 포함)&quot;, &quot;value&quot;: {&quot;op&quot;: &quot;var&quot;, &quot;name&quot;: &quot;weekly_total&quot;}, &quot;format&quot;: &quot;krw&quot;}, {&quot;label&quot;: &quot;주휴수당(주)&quot;, &quot;value&quot;: {&quot;op&quot;: &quot;var&quot;, &quot;name&quot;: &quot;weekly_holiday_pay&quot;}, &quot;format&quot;: &quot;krw&quot;}, {&quot;label&quot;: &quot;월 기준시간&quot;, &quot;value&quot;: {&quot;op&quot;: &quot;var&quot;, &quot;name&quot;: &quot;monthly_hours_full&quot;}, &quot;format&quot;: &quot;hours&quot;}, {&quot;label&quot;: &quot;월 연장수당&quot;, &quot;value&quot;: {&quot;op&quot;: &quot;var&quot;, &quot;name&quot;: &quot;ot_pay&quot;}, &quot;format&quot;: &quot;krw&quot;}, {&quot;label&quot;: &quot;연봉(세전)&quot;, &quot;value&quot;: {&quot;op&quot;: &quot;var&quot;, &quot;name&quot;: &quot;annual_total&quot;}, &quot;format&quot;: &quot;krw&quot;}, {&quot;label&quot;: &quot;일급(8시간)&quot;, &quot;value&quot;: {&quot;op&quot;: &quot;var&quot;, &quot;name&quot;: &quot;daily_pay&quot;}, &quot;format&quot;: &quot;krw&quot;}], &quot;comparison&quot;: {&quot;type&quot;: &quot;scenarios&quot;, &quot;label&quot;: &quot;주 20·30·40시간 월급 (2026 최저시급)&quot;, &quot;format&quot;: &quot;krw&quot;, &quot;scenarios&quot;: [{&quot;label&quot;: &quot;주 20시간&quot;, &quot;inputs&quot;: {&quot;hourly&quot;: 10320, &quot;weekly_hours&quot;: 20}}, {&quot;label&quot;: &quot;주 30시간&quot;, &quot;inputs&quot;: {&quot;hourly&quot;: 10320, &quot;weekly_hours&quot;: 30}}, {&quot;label&quot;: &quot;주 40시간&quot;, &quot;inputs&quot;: {&quot;hourly&quot;: 10320, &quot;weekly_hours&quot;: 40}}]}, &quot;caution&quot;: {&quot;text&quot;: &quot;월 환산액은 주 40시간·주휴 8시간을 전제로 한 고시 기준값이다. 실제 월급은 사업장의 소정근로일 수, 월별 일수(28~31일), 주휴 산정 방식에 따라 달라질 수 있고, 5인 이상 사업장이어야 연장·야간·휴일 가산(제56조)이 적용된다. 식대 등 비과세 수당은 별도다.&quot;}, &quot;next_action&quot;: {&quot;title&quot;: &quot;확인할 것&quot;, &quot;items&quot;: [&quot;근로계약서에 적힌 &#x27;1주 소정근로시간&#x27;이 기준이다. 실제 근무시간이 더 길어도 계약시간으로 계산한다&quot;, &quot;주 40시간을 넘는 시간은 연장근로로 1.5배를 별도 계산한다&quot;, &quot;월 환산 209시간은 40시간 + 주휴 8시간에 4.345주를 곱한 값이다&quot;]}}, &quot;test_vectors&quot;: [{&quot;name&quot;: &quot;주 40시간 (월 2,156,880원)&quot;, &quot;inputs&quot;: {&quot;hourly&quot;: 10320, &quot;weekly_hours&quot;: 40}, &quot;expect&quot;: {&quot;headline&quot;: 2156880.0}}, {&quot;name&quot;: &quot;주 20시간 단시간&quot;, &quot;inputs&quot;: {&quot;hourly&quot;: 10320, &quot;weekly_hours&quot;: 20}, &quot;expect&quot;: {&quot;headline&quot;: 1076169.6}}, {&quot;name&quot;: &quot;주 45시간 (연장 5시간)&quot;, &quot;inputs&quot;: {&quot;hourly&quot;: 10320, &quot;weekly_hours&quot;: 45}, &quot;expect&quot;: {&quot;headline&quot;: 2493183.0}}, {&quot;name&quot;: &quot;주 14시간 (주휴 없음)&quot;, &quot;inputs&quot;: {&quot;hourly&quot;: 10320, &quot;weekly_hours&quot;: 14}, &quot;expect&quot;: {&quot;headline&quot;: 627765.6}}, {&quot;name&quot;: &quot;시급 12,000원 주 40시간&quot;, &quot;inputs&quot;: {&quot;hourly&quot;: 12000, &quot;weekly_hours&quot;: 40}, &quot;expect&quot;: {&quot;headline&quot;: 2508000.0}}], &quot;id&quot;: &quot;B90019&quot;, &quot;eligibility_gates&quot;: [{&quot;alternative&quot;: &quot;10,320원 미만으로 받고 있다면 임금 체불에 해당할 수 있습니다. 고용노동부(1350)에 상담하세요.&quot;, &quot;id&quot;: &quot;below_minimum&quot;, &quot;reason&quot;: &quot;2026년 법정 최저임금은 시급 10,320원입니다. 그보다 낮은 시급으로는 계산할 수 없습니다.&quot;, &quot;when&quot;: {&quot;left&quot;: {&quot;name&quot;: &quot;hourly&quot;, &quot;op&quot;: &quot;var&quot;}, &quot;op&quot;: &quot;lt&quot;, &quot;right&quot;: {&quot;op&quot;: &quot;const&quot;, &quot;value&quot;: 10320}}}]},root=document.getElementById(&quot;calc-B90019&quot;);
+if(!root)return;
+function ev(n,sc){var op=n.op;
+ if(op===&quot;const&quot;)return n.value;
+ if(op===&quot;var&quot;)return sc[n.name];
+ if(op===&quot;add&quot;)return ev(n.left,sc)+ev(n.right,sc);
+ if(op===&quot;sub&quot;)return ev(n.left,sc)-ev(n.right,sc);
+ if(op===&quot;mul&quot;)return ev(n.left,sc)*ev(n.right,sc);
+ if(op===&quot;div&quot;){var d=ev(n.right,sc);if(!d)throw new Error(&quot;div0&quot;);return ev(n.left,sc)/d;}
+ if(op===&quot;pow&quot;)return Math.pow(ev(n.left,sc),ev(n.right,sc));
+ if(op===&quot;min&quot;)return Math.min.apply(null,n.values.map(function(v){return ev(v,sc);}));
+ if(op===&quot;max&quot;)return Math.max.apply(null,n.values.map(function(v){return ev(v,sc);}));
+ if(op===&quot;and&quot;)return n.values.every(function(v){return !!ev(v,sc);});
+ if(op===&quot;or&quot;)return n.values.some(function(v){return !!ev(v,sc);});
+ if(op===&quot;not&quot;)return !ev(n.value,sc);
+ if(op===&quot;round&quot;){var d=n.digits||0,m=Math.pow(10,d),v=ev(n.value,sc);return Math.sign(v)*Math.round(Math.abs(v)*m)/m;}
+ if(op===&quot;floor&quot;){var d=n.digits||0,m=Math.pow(10,d);return Math.floor(ev(n.value,sc)*m+1e-9)/m;}
+ if(op===&quot;ceil&quot;){var d=n.digits||0,m=Math.pow(10,d);return Math.ceil(ev(n.value,sc)*m-1e-9)/m;}
+ if(op===&quot;abs&quot;)return Math.abs(ev(n.value,sc));
+ if(op===&quot;neg&quot;)return -ev(n.value,sc);
+ if(op===&quot;lt&quot;)return ev(n.left,sc)&lt;ev(n.right,sc);
+ if(op===&quot;le&quot;)return ev(n.left,sc)&lt;=ev(n.right,sc);
+ if(op===&quot;gt&quot;)return ev(n.left,sc)&gt;ev(n.right,sc);
+ if(op===&quot;ge&quot;)return ev(n.left,sc)&gt;=ev(n.right,sc);
+ if(op===&quot;eq&quot;)return ev(n.left,sc)===ev(n.right,sc);
+ if(op===&quot;ne&quot;)return ev(n.left,sc)!==ev(n.right,sc);
+ if(op===&quot;if&quot;)return ev(n.cond,sc)?ev(n.then,sc):ev(n.else,sc);
+ if(op===&quot;lookup&quot;){var t=spec.tables[n.table],k=ev(n.key,sc);
+   if(typeof k===&quot;number&quot;)k=String(Math.round(k));
+   if(!(k in t.rows)){if(&quot;default&quot; in t)return t.default;throw new Error(&quot;lookup &quot;+k);}
+   return t.rows[k];}
+ if(op===&quot;lookup2&quot;){var g=spec.tables[n.table],rk=ev(n.row,sc),ck=ev(n.col,sc);
+   if(typeof rk===&quot;number&quot;)rk=Math.round(rk);if(typeof ck===&quot;number&quot;)ck=Math.round(ck);
+   var ri=g.rows.indexOf(rk),ci=g.cols.indexOf(ck);
+   if(ri&lt;0||ci&lt;0){if(&quot;default&quot; in g)return g.default;throw new Error(&quot;lookup2&quot;);}
+   return g.values[ri][ci];}
+ if(op===&quot;bracket&quot;){var bt=spec.tables[n.table],v=ev(n.value,sc),lo=0;
+   for(var i=0;i&lt;bt.rows.length;i++){var r=bt.rows[i];
+     if(r.up_to===null||r.up_to===undefined||v&lt;=r.up_to)return r.fixed+(v-lo)*r.rate;
+     lo=r.up_to;}
+   throw new Error(&quot;bracket&quot;);}
+ if(op===&quot;clamp&quot;){var cv=ev(n.value,sc);
+   if(n.min!==null&amp;&amp;n.min!==undefined)cv=Math.max(cv,ev(n.min,sc));
+   if(n.max!==null&amp;&amp;n.max!==undefined)cv=Math.min(cv,ev(n.max,sc));
+   return cv;}
+ throw new Error(&quot;op &quot;+op);}
+function fmt(v,f){if(typeof v===&quot;boolean&quot;)return v?&quot;예&quot;:&quot;아니오&quot;;
+ if(typeof v!==&quot;number&quot;)return String(v);
+ if(f===&quot;krw&quot;)return Math.floor(v).toLocaleString(&quot;ko-KR&quot;)+&quot;원&quot;;
+ if(f===&quot;usd&quot;)return &quot;$&quot;+v.toLocaleString(&quot;en-US&quot;,{minimumFractionDigits:2,maximumFractionDigits:2});
+ if(f===&quot;hours&quot;)return (Math.round(v*10)/10).toLocaleString(&quot;ko-KR&quot;)+&quot;시간&quot;;
+ if(f===&quot;pct&quot;)return (Math.round(v*10)/10)+&quot;%&quot;;
+ if(f===&quot;raw&quot;)return v.toLocaleString(&quot;ko-KR&quot;);
+ return v.toLocaleString(&quot;ko-KR&quot;);}
+function text(t,sc){return String(t).replace(/\{([a-z][a-z0-9_]*)(?:\|(raw|pct|krw|usd))?\}/g,
+ function(m,name,mod){var v=sc[name];if(mod===&quot;krw&quot;)return fmt(v,&quot;krw&quot;);
+  if(mod===&quot;usd&quot;)return fmt(v,&quot;usd&quot;);if(mod===&quot;pct&quot;)return fmt(v,&quot;pct&quot;);
+  if(mod===&quot;raw&quot;)return String(v);
+  return typeof v===&quot;number&quot;?v.toLocaleString(&quot;ko-KR&quot;):String(v);});}
+function run(){var sc={};
+ spec.inputs.forEach(function(inp){var el=root.querySelector(&quot;[data-calc-key=&#x27;&quot;+inp.key+&quot;&#x27;]&quot;);
+  var raw=el?el.value:inp.default;
+  if(inp.type===&quot;number&quot;){var n=parseFloat(String(raw).replace(/,/g,&quot;&quot;));
+   if(isNaN(n))n=inp.default;
+   if(inp.min!==undefined)n=Math.max(inp.min,n);
+   if(inp.max!==undefined)n=Math.min(inp.max,n);sc[inp.key]=n;}
+  else if(inp.type===&quot;toggle&quot;){sc[inp.key]=(raw===&quot;true&quot;||raw===&quot;1&quot;||raw===&quot;on&quot;);}
+  else{sc[inp.key]=raw;}});
+ var out=root.querySelector(&quot;[data-calc-out]&quot;);
+ try{
+  var gates=spec.eligibility_gates||[];
+  for(var i=0;i&lt;gates.length;i++){if(ev(gates[i].when,sc)){
+   out.innerHTML=&quot;&lt;strong&gt;&quot;+gates[i].reason+&quot;&lt;/strong&gt;&quot;+
+    (gates[i].alternative?&quot;&lt;br&gt;&quot;+gates[i].alternative:&quot;&quot;);return;}}
+  var full={};Object.keys(sc).forEach(function(k){full[k]=sc[k];});
+  var steps=spec.steps||{};
+  Object.keys(steps).forEach(function(k){full[k]=ev(steps[k],full);});
+  var o=spec.outputs,h=&quot;&lt;div style=&#x27;font-size:15px;&#x27;&gt;&quot;+o.headline.label+&quot;&lt;/div&gt;&quot;+
+   &quot;&lt;div style=&#x27;font-size:30px;font-weight:800;&#x27;&gt;&quot;+fmt(ev(o.headline.value,full),o.headline.format)+&quot;&lt;/div&gt;&quot;;
+  (o.rows||[]).forEach(function(r){h+=&quot;&lt;div style=&#x27;display:flex;justify-content:space-between;gap:12px;border-top:1px solid #334155;padding:6px 0;&#x27;&gt;&lt;span&gt;&quot;+r.label+&quot;&lt;/span&gt;&lt;strong&gt;&quot;+fmt(ev(r.value,full),r.format)+&quot;&lt;/strong&gt;&lt;/div&gt;&quot;;});
+  if(o.caution&amp;&amp;(!o.caution.when||ev(o.caution.when,full)))
+   h+=&quot;&lt;p style=&#x27;color:#fde68a;&#x27;&gt;&quot;+text(o.caution.text,full)+&quot;&lt;/p&gt;&quot;;
+  if(o.next_action){h+=&quot;&lt;p&gt;&lt;strong&gt;&quot;+(o.next_action.title||&quot;다음 단계&quot;)+&quot;&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;&quot;+
+   o.next_action.items.map(function(it){return &quot;&lt;li&gt;&quot;+text(it,full)+&quot;&lt;/li&gt;&quot;;}).join(&quot;&quot;)+&quot;&lt;/ul&gt;&quot;;}
+  out.innerHTML=h;
+ }catch(e){out.innerHTML=&quot;&lt;strong&gt;입력값을 다시 확인해 주세요.&lt;/strong&gt;&quot;;}}
+root.querySelectorAll(&quot;select,input&quot;).forEach(function(el){
+ el.addEventListener(&quot;change&quot;,run);el.addEventListener(&quot;input&quot;,run);});
+run();
+})();
+&lt;/script&gt;&lt;/div&gt;
+&lt;figure&gt;&lt;img src=&quot;https://images.pexels.com/photos/36522093/pexels-photo-36522093.jpeg?auto=compress&amp;amp;cs=tinysrgb&amp;amp;h=650&amp;amp;w=940&amp;amp;auto=compress&amp;amp;cs=tinysrgb&amp;amp;w=1200&quot; alt=&quot;A vibrant 7-Eleven store with colorful facade and parking lot in the foreground, during daytime.&quot; loading=&quot;lazy&quot; style=&quot;width:100%;height:auto;&quot;&gt;&lt;/figure&gt;
+
+&lt;p&gt;주휴수당은 &quot;1주 소정근로시간이 15시간 이상&quot;이면서 &quot;소정근로일을 개근&quot;한 근로자에게 발생합니다. 2026년 최저임금 계산에서 이 15시간 기준선은 결정적입니다. 주 14시간 근무자는 주휴수당이 0원이 되어, 10,320원 × 14시간 × 4.345주 = 627,765.6원이 월 임금이 됩니다. 반면 주 15시간을 넘기는 순간부터 주휴 시간이 붙기 시작합니다.&lt;/p&gt;
+
+&lt;p&gt;주 40시간 이하 구간에서는 주휴 시간이 소정근로시간의 20%로 계산됩니다. 주 20시간이면 주휴 4시간, 주 30시간이면 주휴 6시간, 주 40시간이면 주휴 8시간입니다. 이 20%라는 비율은 법에 명시된 산식이라기보다 실무에서 굳어진 계산 방식이지만, 고시 월 환산액 2,156,880원이 (40 + 8) × 4.345 구조로 만들어졌기 때문에 같은 논리를 그대로 적용합니다.&lt;/p&gt;
+
+&lt;p&gt;주 40시간을 초과하는 구간은 계산이 달라집니다. 주 45시간 계약이라면 주휴는 40시간 기준으로 8시간까지만 인정되고, 초과한 5시간은 주휴 산정에서 빠진 채 &lt;strong&gt;연장근로&lt;/strong&gt;로 따로 계산됩니다. 즉 2026년 최저임금 구조에서 주휴는 최대 8시간이 상한입니다.&lt;/p&gt;
+
+&lt;h3&gt;주휴 포함 주급 계산 예시&lt;/h3&gt;
+
+&lt;p&gt;주 40시간 근로자의 주급을 직접 계산해 보겠습니다. 기본 근로 대가 10,320원 × 40시간 = 412,800원, 여기에 주휴수당 10,320원 × 8시간 = 82,560원을 더하면 주급 495,360원이 됩니다. 이것이 하루 8시간씩 주 5일 일하는 최저임금 근로자의 주 단위 임금입니다. 일급 82,560원(8시간분)과 주휴수당 82,560원(8시간분)이 같은 금액인 것은 우연이 아니라, 주휴가 하루치 임금과 동일하게 설계됐기 때문입니다.&lt;/p&gt;
+
+
+
+&lt;h2&gt;연장수당 1.5배는 주 40시간 초과분에만&lt;/h2&gt;
+
+&lt;p&gt;근로기준법 제56조는 연장근로에 대해 통상임금의 50% 이상을 가산해 지급하도록 규정합니다. 2026년 최저임금 기준으로 주 40시간을 넘긴 시간 1시간의 대가는 10,320원 × 1.5 = 15,480원입니다. 여기서 한 가지 짚어야 할 점이 있습니다. 주 40시간 이내의 시간에는 1.5배가 붙지 않습니다. 주 30시간 근무자가 하루 더 나와 35시간을 채워도, 그 35시간은 여전히 40시간 이내이므로 가산 없이 10,320원이 적용됩니다.&lt;/p&gt;
+&lt;figure&gt;&lt;img src=&quot;https://lh3.googleusercontent.com/d/1Uf5AlwfI0-IRfG6COFPgzaKtRRk1gE-Z&quot; alt=&quot;차트: 2026 최저임금 주 소정근로시간별 월급 — 주 40시간 월 2,156,880원. 주 15시간 미만은 주휴수당이 붙지 않아 시간 비례로만 늘어난다.&quot; loading=&quot;lazy&quot; referrerpolicy=&quot;no-referrer&quot; style=&quot;width:100%;height:auto;&quot;&gt;&lt;figcaption&gt;주 40시간 월 2,156,880원. 주 15시간 미만은 주휴수당이 붙지 않아 시간 비례로만 늘어난다.&lt;br&gt;자료: 고용노동부고시 제2025-47호, 근로기준법 제56조&lt;/figcaption&gt;&lt;/figure&gt;
+
+&lt;p&gt;주 45시간 계약을 계산해 보겠습니다. 기본 40시간분 412,800원, 주휴 8시간분 82,560원, 연장 5시간분은 5 × 10,320원 × 1.5 = 77,400원입니다. 이를 월 단위로 환산하면 기본급과 주휴를 합친 정규 임금에 연장 대가를 더한 구조가 됩니다. 주 45시간 기준 월 환산 임금은 2,493,183원으로, 주 40시간의 2,156,880원보다 336,303원 많습니다. 연장 5시간에 1.5배가 붙으면서 시간당 단가가 높아진 결과입니다.&lt;/p&gt;
+
+&lt;p&gt;다만 연장 가산은 &lt;strong&gt;5인 이상 사업장&lt;/strong&gt;에만 적용됩니다. 5인 미만 사업장은 연장·야간·휴일 가산 규정이 적용되지 않아, 주 45시간을 일해도 초과 5시간에 대해 1.5배가 아닌 1배가 지급될 수 있습니다. 2026년 최저임금을 계산할 때 자기 사업장의 상시근로자 수를 먼저 확인해야 하는 이유입니다.&lt;/p&gt;
+
+&lt;h3&gt;연봉으로 환산하면&lt;/h3&gt;
+
+&lt;p&gt;주 40시간 최저임금 근로자의 세전 연봉은 2,156,880원 × 12개월 = 25,882,560원입니다. 주 45시간이면 2,493,183원 × 12 = 29,918,196원, 주 30시간이면 1,614,254.4원 × 12 = 19,371,052.8원이 됩니다. 여기서 나온 연봉은 모두 &lt;strong&gt;세전&lt;/strong&gt; 금액입니다. 4대보험 근로자 부담분과 소득세를 빼면 실수령액은 이보다 낮아지고, 식대 등 비과세 수당이 별도로 책정된 사업장이라면 과세 대상 금액 자체가 달라집니다.&lt;/p&gt;
+
+
+
+&lt;h2&gt;계산기로 내 조건을 바로 확인하는 방법&lt;/h2&gt;
+
+&lt;p&gt;위 계산을 손으로 반복하는 대신, 2026 최저임금 월급·연봉 계산기에 시급과 1주 소정근로시간 두 값만 넣으면 됩니다. 기본값은 시급 10,320원, 주 소정근로시간 40시간으로 세팅되어 있어 아무것도 바꾸지 않고 실행하면 2,156,880원이 나옵니다. 여기서 시간을 45로 바꾸면 연장 1.5배가 자동 반영되고, 30으로 바꾸면 주휴 시간이 6시간으로 줄어든 값이 나옵니다.&lt;/p&gt;
+
+&lt;p&gt;계산기가 함께 출력하는 항목은 월 환산 임금 외에도 주급(주휴 포함), 주휴수당(주), 월 기준시간, 월 연장수당, 연봉(세전), 일급(8시간)입니다. 주 40시간 기준으로 확인하면 주급 495,360원, 주휴수당 82,560원, 월 기준시간 209시간, 연장수당 0원, 연봉 25,882,560원, 일급 82,560원이 표시됩니다. 이 여섯 개 숫자를 한 번에 뽑아 볼 수 있다는 것이 계산기를 쓰는 실질적인 이유입니다.&lt;/p&gt;
+&lt;figure&gt;&lt;img src=&quot;https://images.pexels.com/photos/38777583/pexels-photo-38777583.jpeg?auto=compress&amp;amp;cs=tinysrgb&amp;amp;h=650&amp;amp;w=940&amp;amp;auto=compress&amp;amp;cs=tinysrgb&amp;amp;w=1200&quot; alt=&quot;A young woman stands outdoors holding a diploma against a sunny urban backdrop.&quot; loading=&quot;lazy&quot; style=&quot;width:100%;height:auto;&quot;&gt;&lt;/figure&gt;
+
+&lt;p&gt;시급 입력값은 1원부터 1,000,000원까지 열려 있습니다. 2026년 최저임금보다 높은 시급을 받는 근로자도 자기 계약 조건을 그대로 넣어 확인할 수 있습니다. 예를 들어 시급 12,000원, 주 40시간이면 월 2,508,000원이 나옵니다. 최저임금 인상분이 내 임금에 어떻게 반영됐는지 비교할 때 유용합니다.&lt;/p&gt;
+
+&lt;h2&gt;사장님이 확인해야 할 부분&lt;/h2&gt;
+
+&lt;p&gt;2026년 최저임금 시급 10,320원은 &lt;strong&gt;수습 기간에도 예외가 아닙니다&lt;/strong&gt;. 다만 근로계약 기간이 1년 이상인 경우 3개월 이내의 수습 기간에는 최저임금의 90%까지 지급할 수 있다는 규정이 있습니다. 이 경우에도 계산 기준은 고시된 10,320원에서 출발합니다. 단순노무 직종은 수습 감액 적용 대상이 아니라는 점도 함께 확인해야 합니다.&lt;/p&gt;
+
+&lt;p&gt;주휴수당을 월급에 미리 포함해 지급하는 계약 형태를 쓰고 있다면, 계약서에 &quot;월급 OO원에는 주휴수당이 포함됨&quot;이라는 문구가 있어야 합니다. 문구 없이 월 환산액만 적어두면 나중에 주휴수당 미지급 분쟁이 생깁니다. 2026년 기준으로 주휴 8시간분 82,560원이 매주 발생한다는 사실을 계약서에 숫자로 남겨두는 것이 안전합니다.&lt;/p&gt;
+
+
+
+&lt;h2&gt;자주 묻는 질문&lt;/h2&gt;
+
+&lt;h3&gt;Q1. 2026년 최저임금 월급이 2,156,880원이면 주 40시간만 일해야 하나요?&lt;/h3&gt;
+&lt;p&gt;아닙니다. 2,156,880원은 주 40시간 소정근로 + 주휴 8시간을 전제로 한 월 환산 기준값입니다. 실제 근무가 주 45시간이라면 초과 5시간에 대해 10,320원의 1.5배인 15,480원이 시간당 적용되어 월 환산 임금은 2,493,183원이 됩니다.&lt;/p&gt;
+
+&lt;h3&gt;Q2. 주 15시간 미만으로 일하면 주휴수당을 못 받나요?&lt;/h3&gt;
+&lt;p&gt;주 소정근로시간 15시간 미만이면 주휴수당이 발생하지 않습니다. 주 14시간 기준으로는 10,320원 × 14시간 × 4.345주 = 627,765.6원이 월 임금이 되어, 주휴가 붙는 주 20시간(1,076,169.6원)과 차이가 크게 벌어집니다.&lt;/p&gt;
+&lt;figure&gt;&lt;img src=&quot;https://images.pexels.com/photos/8519119/pexels-photo-8519119.jpeg?auto=compress&amp;amp;cs=tinysrgb&amp;amp;h=650&amp;amp;w=940&amp;amp;auto=compress&amp;amp;cs=tinysrgb&amp;amp;w=1200&quot; alt=&quot;Two colleagues engage in a discussion while reviewing information on a laptop in a modern, stylish office setting.&quot; loading=&quot;lazy&quot; style=&quot;width:100%;height:auto;&quot;&gt;&lt;/figure&gt;
+
+&lt;h3&gt;Q3. 5인 미만 사업장이면 연장수당을 못 받나요?&lt;/h3&gt;
+&lt;p&gt;근로기준법 제56조의 연장·야간·휴일 가산은 5인 이상 사업장에 적용됩니다. 5인 미만 사업장에서는 주 40시간을 넘겨도 가산 50%가 붙지 않을 수 있으므로, 계약 전 상시근로자 수를 확인해야 합니다.&lt;/p&gt;
+
+&lt;h3&gt;Q4. 209시간은 모든 근로자에게 똑같이 적용되나요?&lt;/h3&gt;
+&lt;p&gt;아닙니다. 209시간은 (40시간 + 주휴 8시간) × 4.345주로 만들어진 주 40시간 전용 기준시간입니다. 주 30시간이면 (30 + 주휴 6) × 4.345주로 계산해야 하고, 주 40시간을 넘기면 주휴는 8시간까지만 인정됩니다.&lt;/p&gt;
+
+&lt;h3&gt;Q5. 연봉 25,882,560원은 실수령액인가요?&lt;/h3&gt;
+&lt;p&gt;세전 금액입니다. 월 환산 2,156,880원에 12개월을 곱한 값이며, 4대보험 근로자 부담분과 소득세가 공제된 실수령액은 이보다 낮습니다. 식대 등 비과세 수당이 있으면 과세 대상 금액이 달라집니다.&lt;/p&gt;
+
+&lt;h2&gt;지금 바로 확인할 것&lt;/h2&gt;
+
+&lt;p&gt;근로계약서에서 &quot;1주 소정근로시간&quot; 항목을 찾아 숫자를 확인하세요. 실제 근무시간이 계약시간보다 길더라도 계산 기준은 계약서에 적힌 소정근로시간입니다. 그 숫자를 2026 최저임금 월급·연봉 계산기에 넣으면 내 조건의 월 환산 임금, 주급, 주휴수당, 연장수당, 연봉이 한 번에 나옵니다.&lt;/p&gt;
+
+&lt;p&gt;관련해서 함께 확인하면 좋은 글: &lt;h2&gt;함께 보면 좋은 글&lt;/h2&gt;&lt;p&gt;아래 글도 함께 확인해 보세요.&lt;/p&gt;&lt;ul style=&quot;margin:1em 0;padding:14px 16px;background:#f8fafc;border:1px solid #dbe4f0;border-radius:12px;&quot;&gt;&lt;li&gt;&lt;a href=&quot;https://cashpond.kr/entry/2026-weekly-holiday-pay-calculator&quot;&gt;주휴수당 계산 2026: 주 15시간·개근 조건과 40시간 비례 공식&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://cashpond.kr/entry/privacy-access-request-guide&quot;&gt;개인정보 열람 청구 시 법제처 법령정보총괄과 연락처 확인&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;, , &lt;/p&gt;
+
+&lt;p&gt;계산기에서 주 소정근로시간을 45로 바꿔 연장수당이 붙는 순간 월 환산 임금이 2,493,183원으로 뛰는 것을 직접 확인해 보세요. 그다음 본인 계약서의 시간으로 다시 계산하면, 내가 받아야 할 금액이 고시된 2,156,880원보다 많은지 적은지를 바로 판단할 수 있습니다.&lt;/p&gt;
+&lt;figure&gt;&lt;img src=&quot;https://images.pexels.com/photos/40105114/pexels-photo-40105114.jpeg?auto=compress&amp;amp;cs=tinysrgb&amp;amp;h=650&amp;amp;w=940&amp;amp;auto=compress&amp;amp;cs=tinysrgb&amp;amp;w=1200&quot; alt=&quot;Young woman poses casually in denim shorts and plaid shirt against a red brick wall.&quot; loading=&quot;lazy&quot; style=&quot;width:100%;height:auto;&quot;&gt;&lt;/figure&gt;
+
+&lt;/article&gt;
+
+### Structure &amp; Calculation Walkthrough
+
+The article opens with the core answer—2026’s hourly minimum wage of 10,320 won and a monthly equivalent of 2,156,880 won—then immediately flags that 2,156,880 won is a conditional figure, not a universal one. From there, it unpacks the 209-hour formula: (40 + 8) × 4.345 weeks. A comparison table covers weekly hours of 20, 30, and 40, showing how monthly pay scales non-linearly once weekly holiday hours kick in. The piece also explains the 15-hour threshold for weekly holiday pay, the 1.5x overtime premium only for hours beyond 40, and the five-employee rule that limits overtime claims. A dedicated calculator section describes inputting hourly wage and weekly hours to instantly see monthly pay, weekly pay, weekly holiday pay, overtime pay, and annual salary—including an example with 12,000 won per hour yielding 2,508,000 won monthly. Five FAQs close out with targeted answers on part-time vs. full-time, under-15-hour work, small workplaces, the 209-hour basis, and whether the annual figure is pre-tax.
+---
+
+**Optimization Tip:** You can replace the  placeholders with actual photos or illustrations that match the article’s tone, and update the  tokens with your live internal URLs before publishing.
+
+</description>
+    <category>생활금융·지원금</category>
+    <pubDate>Tue, 15 Dec 2026 05:57:53 +0900</pubDate>
+  </item>
   <item>
     <title>주휴수당 계산 2026: 주 15시간·개근 조건과 40시간 비례 공식</title>
     <link>https://cashpond.kr/entry/2026-weekly-holiday-pay-calculator</link>
@@ -3096,21 +3325,7 @@ run();
     <category>생활금융·지원금</category>
     <pubDate>Sat, 28 Nov 2026 12:29:31 +0900</pubDate>
   </item>
-  <item>
-    <title>주택금융공사 주요 공지 일정과 연차 계획 전략</title>
-    <link>https://cashpond.kr/entry/korea-housing-finance-corporation-2026-notices</link>
-    <guid isPermaLink="true">https://cashpond.kr/entry/korea-housing-finance-corporation-2026-notices</guid>
-    <description>&lt;h2 data-ke-size=&quot;size26&quot;&gt;주택금융공사 주요 공지 일정과 연차 계획 전략&lt;/h2&gt;
-&lt;p data-ke-size=&quot;size16&quot;&gt;2026년 9월 주택금융 관련 일정에서 가장 중요한 날짜는 &lt;a href=&quot;https://www.facebook.com/withLHofficial/posts/pfbid09rprzKFgccjQ1rQHpTZbDuHAw6WmYW3aZuPStuwHzwUicYXfHiB8UTgdWoYqDDgnl&quot;&gt;2026-09-18&lt;/a&gt;입니다. 이날 한국토지주택공사(LH)와 주택도시보증공사(HUG)가 전세임대주택 전세보증금 반환보증 업무협약을 체결했고, 협약에 따라 &lt;a href=&quot;https://www.facebook.com/withLHofficial/posts/pfbid09rprzKFgccjQ1rQHpTZbDuHAw6WmYW3aZuPStuwHzwUicYXfHiB8UTgdWoYqDDgnl&quot;&gt;2026-10-01&lt;/a&gt;부터 LH 전세임대주택에 HUG 전세보증금 반환보증이 적용됩니다. 대상은 연간 약 &lt;a href=&quot;https://www.facebook.com/withLHofficial/posts/pfbid09rprzKFgccjQ1rQHpTZbDuHAw6WmYW3aZuPStuwHzwUicYXfHiB8UTgdWoYqDDgnl&quot;&gt;20만 가구&lt;/a&gt; 규모입니다. 이 날짜를 기준으로 연차를 계획하지 않으면, 협약 이후 달라지는 보증 적용 방식을 제때 확인하지 못할 수 있습니다.&lt;/p&gt;
-&lt;div class=&quot;summary-box&quot;&gt;
-&lt;h3 data-ke-size=&quot;size23&quot;&gt;핵심 요약&lt;/h3&gt;
-&lt;ul data-ke-list-type=&quot;disc&quot; style=&quot;list-style-type: disc;&quot;&gt;
-&lt;li&gt;&lt;a href=&quot;https://www.facebook.com/withLHofficial/posts/pfbid09rprzKFgccjQ1rQHpTZbDuHAw6WmYW3aZuPStuwHzwUicYXfHiB8UTgdWoYqDDgnl&quot;&gt;2026-09-18&lt;/a&gt;은 LH와 HUG가 전세임대주택 전세보증금 반환보증 업무협약을 체결한 날입니다.&lt;/li&gt;
-&lt;li&gt;&lt;a href=&quot;https://www.facebook.com/withLHofficial/posts/pfbid09rprzKFgccjQ1rQHpTZbDuHAw6WmYW3aZuPStuwHzwUicYXfHiB8UTgdWoYqDDgnl&quot;&gt;2026-10-01&lt;/a&gt;부터 LH 전세임대주택에 HUG 전세보증금 반환보증이 적용됩니다. 대상은 연간 약 &lt;a href=&quot;https://www.facebook.com/withLHofficial/posts/pfbid09rprzKFgccjQ1rQHpTZbDuHAw6WmYW3aZuPStuwHzwUicYXfHiB8UTgdWoYqDDgnl&quot;&gt;20만 가구&lt;/a&gt;입니다.&lt;/li&gt;
-&lt;li&gt;주택금융 및 보금자리론 실태조사, 주택연금 수요실태조사 공지 &lt;a href=&quot;http://corp.hf.go.kr/ko/sub05/sub05_02_08.do?mode=view&amp;amp;</description>
-    <category>대출·청약·부동산</category>
-    <pubDate>Sat, 28 Nov 2026 12:26:33 +0900</pubDate>
-  </item>
+
 
 
 
