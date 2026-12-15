@@ -5,9 +5,271 @@
   <link>https://cashpond.kr/</link>
   <description>한국과 미국의 거시경제·세금·금융 실무 가이드 — 연말정산·청약·대출·배당을 숫자와 출처로 정리합니다</description>
   <language>ko</language>
-  <pubDate>Tue, 15 Dec 2026 09:59:42 +0900</pubDate>
-  <lastBuildDate>Tue, 15 Dec 2026 09:59:42 +0900</lastBuildDate>
+  <pubDate>Tue, 15 Dec 2026 21:59:07 +0900</pubDate>
+  <lastBuildDate>Tue, 15 Dec 2026 21:59:07 +0900</lastBuildDate>
   <managingEditor>Money복사기</managingEditor>
+  <item>
+    <title>연차수당 계산 2026: 15일에서 25일까지, 미사용 일수 × 통상임금</title>
+    <link>https://cashpond.kr/entry/2026-annual-leave-allowance-calculator</link>
+    <guid isPermaLink="true">https://cashpond.kr/entry/2026-annual-leave-allowance-calculator</guid>
+    <description>&lt;h2&gt;연차수당 계산 2026: 15일에서 25일까지, 미사용 일수 × 통상임금&lt;/h2&gt;
+&lt;p class=&quot;v2-core-answer&quot;&gt;&lt;strong&gt;3년차 근로자가 연차 16일 중 5일을 사용했다면 남은 11일에 1일 통상임금 8만 원을 곱해 880,000원이 되는데, 이는 1년차 15일 전액 미사용 시 1,200,000원의 약 73% 수준이다.&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;숫자가 갈리는 지점은 딱 두 곳입니다. 하나는 &quot;내 연차가 15일인가, 16일인가&quot;이고 다른 하나는 &quot;1일 통상임금이 얼마인가&quot;입니다. 근로기준법 제60조는 1년 이상 80% 이상 출근한 근로자에게 15일을 주고, 3년 이상 근속하면 최초 1년을 초과한 매 2년마다 1일을 더하되 총 25일을 넘지 못하게 합니다. 여기에 1년 미만 근로자는 1개월 개근 시 1일, 최대 11일이 발생합니다. 이 구조는 2026년에도 그대로 유지되고 있습니다.&lt;/p&gt;
+
+&lt;p&gt;문제는 사람이 암산할 때 생깁니다. 7년차가 17일인지 18일인지 헷갈리고, 21년차와 25년차를 혼동하며, 1년 미만 구간에서 개근 개월 수를 그냥 12로 나눠버리는 실수가 잦습니다. 이 글은 그 지점을 계산기 입력값 단위로 잘라서 설명합니다. 끝까지 읽고 나면 통상임금 8만 원 기준으로 내 미사용 연차수당이 몇 원인지 바로 확인할 수 있습니다.&lt;/p&gt;
+
+
+
+&lt;h2&gt;1년 이상: 15일에서 시작해 2년마다 1일씩&lt;/h2&gt;
+
+&lt;p&gt;기본값은 15일입니다. 여기서 &quot;3년 이상&quot;이라는 조건이 붙으면 가산이 시작됩니다. 정확한 문구는 최초 1년을 초과한 매 2년마다 1일입니다. 즉 3년차에 처음 1일이 붙고, 그다음은 5년차, 7년차, 9년차 순으로 2년마다 한 칸씩 올라갑니다.&lt;/p&gt;
+&lt;figure&gt;&lt;img src=&quot;https://images.pexels.com/photos/8296991/pexels-photo-8296991.jpeg?auto=compress&amp;amp;amp;cs=tinysrgb&amp;amp;amp;h=650&amp;amp;amp;w=940&amp;amp;amp;auto=compress&amp;amp;amp;cs=tinysrgb&amp;amp;amp;w=1200&quot; alt=&quot;annual leave allowance calculator on laptop screen&quot; loading=&quot;lazy&quot; style=&quot;width:100%;height:auto;&quot;&gt;&lt;/figure&gt;
+
+&lt;p&gt;이 규칙을 그대로 계산식으로 옮기면 가산일수는 근속연수 구간별로 다음과 같이 잘립니다.&lt;/p&gt;
+
+&lt;ul&gt;
+&lt;li&gt;1년 이상 3년 미만: 가산 0일 → 발생 15일&lt;/li&gt;
+&lt;li&gt;3년 이상 5년 미만: 가산 1일 → 발생 16일&lt;/li&gt;
+&lt;li&gt;5년 이상 7년 미만: 가산 2일 → 발생 17일&lt;/li&gt;
+&lt;li&gt;7년 이상 9년 미만: 가산 3일 → 발생 18일&lt;/li&gt;
+&lt;li&gt;9년 이상 11년 미만: 가산 4일 → 발생 19일&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;p&gt;여기서 가장 많이 나오는 질문이 &quot;7년차면 17일 아닌가요&quot;입니다. 아닙니다. 5년차에 17일이 되고, 7년차에는 18일이 됩니다. 7년차를 17일로 계산하면 하루치 통상임금을 그대로 날리는 셈입니다. 통상임금 8만 원 기준이면 80,000원이 조용히 사라집니다.&lt;/p&gt;
+
+
+
+&lt;h2&gt;상한 25일: 21년차가 마지막 칸&lt;/h2&gt;
+
+&lt;p&gt;가산은 무한정 이어지지 않습니다. 총 상한이 25일입니다. 15일에서 출발해 2년마다 1일씩 더하면 21년차에 24일, 23년차에 25일에 도달하고 그 뒤로는 더 늘지 않습니다. 계산기 출력값에 &quot;25일 상한 도달 여부&quot; 행을 따로 둔 이유가 여기 있습니다. 그 값이 1로 표시되면 이후 근속이 아무리 길어져도 발생일수는 25일에서 멈춘다는 뜻입니다.&lt;/p&gt;
+
+&lt;p&gt;상한에 걸린 사람이 자주 하는 착각이 &quot;오래 다녔으니 30일쯤 되겠지&quot;입니다. 25일이 천장입니다. 반대로 상한 바로 아래 구간에 있는 사람은 2년마다 한 칸씩 올라가는 구조를 놓쳐서 1일씩 손해를 보는 경우가 많습니다. 근속 21년 이상이라면 계산기에서 25일 상한 도달 여부만 먼저 확인해 보시면 정리가 빠릅니다.&lt;/p&gt;
+&lt;div class=&quot;calc-cta&quot; style=&quot;background:#1e3a8a;border-radius:14px;padding:20px;margin:24px 0;color:#fff;font-family:system-ui,sans-serif;&quot;&gt;&lt;span style=&quot;color:#fbbf24;font-weight:700;&quot;&gt;&amp;#9889; 무료 계산기&lt;/span&gt;&lt;div style=&quot;font-size:20px;font-weight:800;margin:6px 0;&quot;&gt;&lt;a href=&quot;#calc-B90023&quot; style=&quot;color:#fff;&quot;&gt;2026 연차 발생일수와 미사용 연차수당&lt;/a&gt;&lt;/div&gt;&lt;div&gt;내 숫자를 넣으면 결과가 바로 바뀝니다.&lt;/div&gt;&lt;div id=&quot;calc-B90023&quot;&gt;&lt;label style=&quot;display:block;margin-top:8px;font-weight:700;&quot;&gt;계속근로연수&lt;/label&gt;&lt;input type=&quot;number&quot; data-calc-key=&quot;years&quot; value=&quot;3&quot; min=&quot;0&quot; max=&quot;40&quot; style=&quot;width:100%;padding:8px;box-sizing:border-box;&quot;&gt;&lt;label style=&quot;display:block;margin-top:8px;font-weight:700;&quot;&gt;1년 미만일 때 개근한 개월수&lt;/label&gt;&lt;input type=&quot;number&quot; data-calc-key=&quot;months&quot; value=&quot;0&quot; min=&quot;0&quot; max=&quot;11&quot; style=&quot;width:100%;padding:8px;box-sizing:border-box;&quot;&gt;&lt;label style=&quot;display:block;margin-top:8px;font-weight:700;&quot;&gt;이미 사용한 연차일수&lt;/label&gt;&lt;input type=&quot;number&quot; data-calc-key=&quot;used&quot; value=&quot;5&quot; min=&quot;0&quot; max=&quot;30&quot; style=&quot;width:100%;padding:8px;box-sizing:border-box;&quot;&gt;&lt;label style=&quot;display:block;margin-top:8px;font-weight:700;&quot;&gt;1일 통상임금(원)&lt;/label&gt;&lt;input type=&quot;number&quot; data-calc-key=&quot;daily_wage&quot; value=&quot;80000&quot; min=&quot;0&quot; max=&quot;10000000&quot; style=&quot;width:100%;padding:8px;box-sizing:border-box;&quot;&gt;&lt;div data-calc-out style=&quot;margin-top:14px;background:rgba(255,255,255,.08);border-radius:10px;padding:14px;&quot;&gt;&lt;/div&gt;&lt;/div&gt;&lt;script&gt;
+(function(){
+var spec={&quot;schema&quot;: &quot;calc_spec/v1&quot;, &quot;title&quot;: &quot;2026 연차 발생일수와 미사용 연차수당&quot;, &quot;description&quot;: &quot;근속연수로 연차 발생일수를 계산하고(1년 미만은 개월 개근 기준, 1년 이상은 15일 + 2년마다 1일 가산, 상한 25일), 사용일수를 빼서 남은 일수에 1일 통상임금을 곱한다. 원 단위 미만은 표시 단계에서 절사한다.&quot;, &quot;inputs&quot;: [{&quot;key&quot;: &quot;years&quot;, &quot;label&quot;: &quot;계속근로연수&quot;, &quot;type&quot;: &quot;number&quot;, &quot;default&quot;: 3, &quot;min&quot;: 0, &quot;max&quot;: 40}, {&quot;key&quot;: &quot;months&quot;, &quot;label&quot;: &quot;1년 미만일 때 개근한 개월수&quot;, &quot;type&quot;: &quot;number&quot;, &quot;default&quot;: 0, &quot;min&quot;: 0, &quot;max&quot;: 11}, {&quot;key&quot;: &quot;used&quot;, &quot;label&quot;: &quot;이미 사용한 연차일수&quot;, &quot;type&quot;: &quot;number&quot;, &quot;default&quot;: 5, &quot;min&quot;: 0, &quot;max&quot;: 30}, {&quot;key&quot;: &quot;daily_wage&quot;, &quot;label&quot;: &quot;1일 통상임금(원)&quot;, &quot;type&quot;: &quot;number&quot;, &quot;default&quot;: 80000, &quot;min&quot;: 0, &quot;max&quot;: 10000000}], &quot;tables&quot;: {}, &quot;steps&quot;: {&quot;extra&quot;: {&quot;op&quot;: &quot;if&quot;, &quot;cond&quot;: {&quot;op&quot;: &quot;le&quot;, &quot;left&quot;: {&quot;op&quot;: &quot;const&quot;, &quot;value&quot;: 21}, &quot;right&quot;: {&quot;op&quot;: &quot;var&quot;, &quot;name&quot;: &quot;years&quot;}}, &quot;then&quot;: {&quot;op&quot;: &quot;const&quot;, &quot;value&quot;: 10}, &quot;else&quot;: {&quot;op&quot;: &quot;if&quot;, &quot;cond&quot;: {&quot;op&quot;: &quot;le&quot;, &quot;left&quot;: {&quot;op&quot;: &quot;const&quot;, &quot;value&quot;: 19}, &quot;right&quot;: {&quot;op&quot;: &quot;var&quot;, &quot;name&quot;: &quot;years&quot;}}, &quot;then&quot;: {&quot;op&quot;: &quot;const&quot;, &quot;value&quot;: 9}, &quot;else&quot;: {&quot;op&quot;: &quot;if&quot;, &quot;cond&quot;: {&quot;op&quot;: &quot;le&quot;, &quot;left&quot;: {&quot;op&quot;: &quot;const&quot;, &quot;value&quot;: 17}, &quot;right&quot;: {&quot;op&quot;: &quot;var&quot;, &quot;name&quot;: &quot;years&quot;}}, &quot;then&quot;: {&quot;op&quot;: &quot;const&quot;, &quot;value&quot;: 8}, &quot;else&quot;: {&quot;op&quot;: &quot;if&quot;, &quot;cond&quot;: {&quot;op&quot;: &quot;le&quot;, &quot;left&quot;: {&quot;op&quot;: &quot;const&quot;, &quot;value&quot;: 15}, &quot;right&quot;: {&quot;op&quot;: &quot;var&quot;, &quot;name&quot;: &quot;years&quot;}}, &quot;then&quot;: {&quot;op&quot;: &quot;const&quot;, &quot;value&quot;: 7}, &quot;else&quot;: {&quot;op&quot;: &quot;if&quot;, &quot;cond&quot;: {&quot;op&quot;: &quot;le&quot;, &quot;left&quot;: {&quot;op&quot;: &quot;const&quot;, &quot;value&quot;: 13}, &quot;right&quot;: {&quot;op&quot;: &quot;var&quot;, &quot;name&quot;: &quot;years&quot;}}, &quot;then&quot;: {&quot;op&quot;: &quot;const&quot;, &quot;value&quot;: 6}, &quot;else&quot;: {&quot;op&quot;: &quot;if&quot;, &quot;cond&quot;: {&quot;op&quot;: &quot;le&quot;, &quot;left&quot;: {&quot;op&quot;: &quot;const&quot;, &quot;value&quot;: 11}, &quot;right&quot;: {&quot;op&quot;: &quot;var&quot;, &quot;name&quot;: &quot;years&quot;}}, &quot;then&quot;: {&quot;op&quot;: &quot;const&quot;, &quot;value&quot;: 5}, &quot;else&quot;: {&quot;op&quot;: &quot;if&quot;, &quot;cond&quot;: {&quot;op&quot;: &quot;le&quot;, &quot;left&quot;: {&quot;op&quot;: &quot;const&quot;, &quot;value&quot;: 9}, &quot;right&quot;: {&quot;op&quot;: &quot;var&quot;, &quot;name&quot;: &quot;years&quot;}}, &quot;then&quot;: {&quot;op&quot;: &quot;const&quot;, &quot;value&quot;: 4}, &quot;else&quot;: {&quot;op&quot;: &quot;if&quot;, &quot;cond&quot;: {&quot;op&quot;: &quot;le&quot;, &quot;left&quot;: {&quot;op&quot;: &quot;const&quot;, &quot;value&quot;: 7}, &quot;right&quot;: {&quot;op&quot;: &quot;var&quot;, &quot;name&quot;: &quot;years&quot;}}, &quot;then&quot;: {&quot;op&quot;: &quot;const&quot;, &quot;value&quot;: 3}, &quot;else&quot;: {&quot;op&quot;: &quot;if&quot;, &quot;cond&quot;: {&quot;op&quot;: &quot;le&quot;, &quot;left&quot;: {&quot;op&quot;: &quot;const&quot;, &quot;value&quot;: 5}, &quot;right&quot;: {&quot;op&quot;: &quot;var&quot;, &quot;name&quot;: &quot;years&quot;}}, &quot;then&quot;: {&quot;op&quot;: &quot;const&quot;, &quot;value&quot;: 2}, &quot;else&quot;: {&quot;op&quot;: &quot;if&quot;, &quot;cond&quot;: {&quot;op&quot;: &quot;le&quot;, &quot;left&quot;: {&quot;op&quot;: &quot;const&quot;, &quot;value&quot;: 3}, &quot;right&quot;: {&quot;op&quot;: &quot;var&quot;, &quot;name&quot;: &quot;years&quot;}}, &quot;then&quot;: {&quot;op&quot;: &quot;const&quot;, &quot;value&quot;: 1}, &quot;else&quot;: {&quot;op&quot;: &quot;const&quot;, &quot;value&quot;: 0}}}}}}}}}}}, &quot;days_long&quot;: {&quot;op&quot;: &quot;if&quot;, &quot;cond&quot;: {&quot;op&quot;: &quot;le&quot;, &quot;left&quot;: {&quot;op&quot;: &quot;sub&quot;, &quot;left&quot;: {&quot;op&quot;: &quot;const&quot;, &quot;value&quot;: 15}, &quot;right&quot;: {&quot;op&quot;: &quot;mul&quot;, &quot;left&quot;: {&quot;op&quot;: &quot;var&quot;, &quot;name&quot;: &quot;extra&quot;}, &quot;right&quot;: {&quot;op&quot;: &quot;const&quot;, &quot;value&quot;: -1}}}, &quot;right&quot;: {&quot;op&quot;: &quot;const&quot;, &quot;value&quot;: 25}}, &quot;then&quot;: {&quot;op&quot;: &quot;sub&quot;, &quot;left&quot;: {&quot;op&quot;: &quot;const&quot;, &quot;value&quot;: 15}, &quot;right&quot;: {&quot;op&quot;: &quot;mul&quot;, &quot;left&quot;: {&quot;op&quot;: &quot;var&quot;, &quot;name&quot;: &quot;extra&quot;}, &quot;right&quot;: {&quot;op&quot;: &quot;const&quot;, &quot;value&quot;: -1}}}, &quot;else&quot;: {&quot;op&quot;: &quot;const&quot;, &quot;value&quot;: 25}}, &quot;days_short&quot;: {&quot;op&quot;: &quot;if&quot;, &quot;cond&quot;: {&quot;op&quot;: &quot;le&quot;, &quot;left&quot;: {&quot;op&quot;: &quot;var&quot;, &quot;name&quot;: &quot;months&quot;}, &quot;right&quot;: {&quot;op&quot;: &quot;const&quot;, &quot;value&quot;: 11}}, &quot;then&quot;: {&quot;op&quot;: &quot;var&quot;, &quot;name&quot;: &quot;months&quot;}, &quot;else&quot;: {&quot;op&quot;: &quot;const&quot;, &quot;value&quot;: 11}}, &quot;days&quot;: {&quot;op&quot;: &quot;if&quot;, &quot;cond&quot;: {&quot;op&quot;: &quot;le&quot;, &quot;left&quot;: {&quot;op&quot;: &quot;const&quot;, &quot;value&quot;: 1}, &quot;right&quot;: {&quot;op&quot;: &quot;var&quot;, &quot;name&quot;: &quot;years&quot;}}, &quot;then&quot;: {&quot;op&quot;: &quot;var&quot;, &quot;name&quot;: &quot;days_long&quot;}, &quot;else&quot;: {&quot;op&quot;: &quot;var&quot;, &quot;name&quot;: &quot;days_short&quot;}}, &quot;unused&quot;: {&quot;op&quot;: &quot;if&quot;, &quot;cond&quot;: {&quot;op&quot;: &quot;le&quot;, &quot;left&quot;: {&quot;op&quot;: &quot;const&quot;, &quot;value&quot;: 0}, &quot;right&quot;: {&quot;op&quot;: &quot;sub&quot;, &quot;left&quot;: {&quot;op&quot;: &quot;var&quot;, &quot;name&quot;: &quot;days&quot;}, &quot;right&quot;: {&quot;op&quot;: &quot;var&quot;, &quot;name&quot;: &quot;used&quot;}}}, &quot;then&quot;: {&quot;op&quot;: &quot;sub&quot;, &quot;left&quot;: {&quot;op&quot;: &quot;var&quot;, &quot;name&quot;: &quot;days&quot;}, &quot;right&quot;: {&quot;op&quot;: &quot;var&quot;, &quot;name&quot;: &quot;used&quot;}}, &quot;else&quot;: {&quot;op&quot;: &quot;const&quot;, &quot;value&quot;: 0}}, &quot;allowance&quot;: {&quot;op&quot;: &quot;mul&quot;, &quot;left&quot;: {&quot;op&quot;: &quot;var&quot;, &quot;name&quot;: &quot;unused&quot;}, &quot;right&quot;: {&quot;op&quot;: &quot;var&quot;, &quot;name&quot;: &quot;daily_wage&quot;}}}, &quot;outputs&quot;: {&quot;headline&quot;: {&quot;label&quot;: &quot;미사용 연차수당&quot;, &quot;value&quot;: {&quot;op&quot;: &quot;var&quot;, &quot;name&quot;: &quot;allowance&quot;}, &quot;format&quot;: &quot;krw&quot;}, &quot;rows&quot;: [{&quot;label&quot;: &quot;발생 연차일수&quot;, &quot;value&quot;: {&quot;op&quot;: &quot;var&quot;, &quot;name&quot;: &quot;days&quot;}, &quot;format&quot;: &quot;num&quot;}, {&quot;label&quot;: &quot;가산일수&quot;, &quot;value&quot;: {&quot;op&quot;: &quot;var&quot;, &quot;name&quot;: &quot;extra&quot;}, &quot;format&quot;: &quot;num&quot;}, {&quot;label&quot;: &quot;미사용 일수&quot;, &quot;value&quot;: {&quot;op&quot;: &quot;var&quot;, &quot;name&quot;: &quot;unused&quot;}, &quot;format&quot;: &quot;num&quot;}, {&quot;label&quot;: &quot;1일 통상임금&quot;, &quot;value&quot;: {&quot;op&quot;: &quot;var&quot;, &quot;name&quot;: &quot;daily_wage&quot;}, &quot;format&quot;: &quot;krw&quot;}, {&quot;label&quot;: &quot;25일 상한 도달 여부(1=상한)&quot;, &quot;value&quot;: {&quot;op&quot;: &quot;if&quot;, &quot;cond&quot;: {&quot;op&quot;: &quot;eq&quot;, &quot;left&quot;: {&quot;op&quot;: &quot;var&quot;, &quot;name&quot;: &quot;days&quot;}, &quot;right&quot;: {&quot;op&quot;: &quot;const&quot;, &quot;value&quot;: 25}}, &quot;then&quot;: {&quot;op&quot;: &quot;const&quot;, &quot;value&quot;: 1}, &quot;else&quot;: {&quot;op&quot;: &quot;const&quot;, &quot;value&quot;: 0}}, &quot;format&quot;: &quot;num&quot;}], &quot;comparison&quot;: {&quot;type&quot;: &quot;scenarios&quot;, &quot;label&quot;: &quot;근속 1·3·5·7·10년의 발생일수 (통상임금 8만원)&quot;, &quot;format&quot;: &quot;krw&quot;, &quot;scenarios&quot;: [{&quot;label&quot;: &quot;1년차&quot;, &quot;inputs&quot;: {&quot;years&quot;: 1, &quot;months&quot;: 0, &quot;used&quot;: 0, &quot;daily_wage&quot;: 80000}}, {&quot;label&quot;: &quot;3년차&quot;, &quot;inputs&quot;: {&quot;years&quot;: 3, &quot;months&quot;: 0, &quot;used&quot;: 0, &quot;daily_wage&quot;: 80000}}, {&quot;label&quot;: &quot;7년차&quot;, &quot;inputs&quot;: {&quot;years&quot;: 7, &quot;months&quot;: 0, &quot;used&quot;: 0, &quot;daily_wage&quot;: 80000}}, {&quot;label&quot;: &quot;25년차&quot;, &quot;inputs&quot;: {&quot;years&quot;: 25, &quot;months&quot;: 0, &quot;used&quot;: 0, &quot;daily_wage&quot;: 80000}}]}, &quot;caution&quot;: {&quot;text&quot;: &quot;연차수당은 미사용 일수에 통상임금을 곱해 계산하는 것이 원칙이지만, 취업규칙이 평균임금을 정하면 그에 따른다. 1년 미만 근속자는 최초 1년의 근로가 끝날 때까지 사용해야 하고, 사용자의 귀책사유로 사용하지 못한 연차는 소멸하지 않는다.&quot;}, &quot;next_action&quot;: {&quot;title&quot;: &quot;확인할 것&quot;, &quot;items&quot;: [&quot;출근율 80% 미만이면 15일이 아니라 1개월 개근 1일 방식으로 바뀐다&quot;, &quot;연차 촉진(제61조)을 하지 않았다면 미사용분 보상 의무가 남는다&quot;, &quot;통상임금에 포함되는 수당(정기상여 등)을 확인한다&quot;]}}, &quot;test_vectors&quot;: [{&quot;name&quot;: &quot;3년차, 5일 사용, 8만원&quot;, &quot;inputs&quot;: {&quot;years&quot;: 3, &quot;months&quot;: 0, &quot;used&quot;: 5, &quot;daily_wage&quot;: 80000}, &quot;expect&quot;: {&quot;headline&quot;: 880000}}, {&quot;name&quot;: &quot;1년차, 0일 사용&quot;, &quot;inputs&quot;: {&quot;years&quot;: 1, &quot;months&quot;: 0, &quot;used&quot;: 0, &quot;daily_wage&quot;: 80000}, &quot;expect&quot;: {&quot;headline&quot;: 1200000}}, {&quot;name&quot;: &quot;6개월, 3개월 개근, 1일 사용&quot;, &quot;inputs&quot;: {&quot;years&quot;: 0.5, &quot;months&quot;: 3, &quot;used&quot;: 1, &quot;daily_wage&quot;: 80000}, &quot;expect&quot;: {&quot;headline&quot;: 160000}}, {&quot;name&quot;: &quot;25년차 (25일 상한)&quot;, &quot;inputs&quot;: {&quot;years&quot;: 25, &quot;months&quot;: 0, &quot;used&quot;: 10, &quot;daily_wage&quot;: 100000}, &quot;expect&quot;: {&quot;headline&quot;: 1500000}}], &quot;id&quot;: &quot;B90023&quot;, &quot;eligibility_gates&quot;: [{&quot;alternative&quot;: &quot;사용일수가 25일을 넘는다면 회사 내규의 별도 휴가(포상휴가 등)인지 인사팀에 확인하세요.&quot;, &quot;id&quot;: &quot;used_over_cap&quot;, &quot;reason&quot;: &quot;연차는 법정 상한 25일까지만 발생합니다.&quot;, &quot;when&quot;: {&quot;left&quot;: {&quot;name&quot;: &quot;used&quot;, &quot;op&quot;: &quot;var&quot;}, &quot;op&quot;: &quot;gt&quot;, &quot;right&quot;: {&quot;op&quot;: &quot;const&quot;, &quot;value&quot;: 25}}}]},root=document.getElementById(&quot;calc-B90023&quot;);
+if(!root)return;
+function ev(n,sc){var op=n.op;
+ if(op===&quot;const&quot;)return n.value;
+ if(op===&quot;var&quot;)return sc[n.name];
+ if(op===&quot;add&quot;)return ev(n.left,sc)+ev(n.right,sc);
+ if(op===&quot;sub&quot;)return ev(n.left,sc)-ev(n.right,sc);
+ if(op===&quot;mul&quot;)return ev(n.left,sc)*ev(n.right,sc);
+ if(op===&quot;div&quot;){var d=ev(n.right,sc);if(!d)throw new Error(&quot;div0&quot;);return ev(n.left,sc)/d;}
+ if(op===&quot;pow&quot;)return Math.pow(ev(n.left,sc),ev(n.right,sc));
+ if(op===&quot;min&quot;)return Math.min.apply(null,n.values.map(function(v){return ev(v,sc);}));
+ if(op===&quot;max&quot;)return Math.max.apply(null,n.values.map(function(v){return ev(v,sc);}));
+ if(op===&quot;and&quot;)return n.values.every(function(v){return !!ev(v,sc);});
+ if(op===&quot;or&quot;)return n.values.some(function(v){return !!ev(v,sc);});
+ if(op===&quot;not&quot;)return !ev(n.value,sc);
+ if(op===&quot;round&quot;){var d=n.digits||0,m=Math.pow(10,d),v=ev(n.value,sc);return Math.sign(v)*Math.round(Math.abs(v)*m)/m;}
+ if(op===&quot;floor&quot;){var d=n.digits||0,m=Math.pow(10,d);return Math.floor(ev(n.value,sc)*m+1e-9)/m;}
+ if(op===&quot;ceil&quot;){var d=n.digits||0,m=Math.pow(10,d);return Math.ceil(ev(n.value,sc)*m-1e-9)/m;}
+ if(op===&quot;abs&quot;)return Math.abs(ev(n.value,sc));
+ if(op===&quot;neg&quot;)return -ev(n.value,sc);
+ if(op===&quot;lt&quot;)return ev(n.left,sc)&lt;ev(n.right,sc);
+ if(op===&quot;le&quot;)return ev(n.left,sc)&lt;=ev(n.right,sc);
+ if(op===&quot;gt&quot;)return ev(n.left,sc)&gt;ev(n.right,sc);
+ if(op===&quot;ge&quot;)return ev(n.left,sc)&gt;=ev(n.right,sc);
+ if(op===&quot;eq&quot;)return ev(n.left,sc)===ev(n.right,sc);
+ if(op===&quot;ne&quot;)return ev(n.left,sc)!==ev(n.right,sc);
+ if(op===&quot;if&quot;)return ev(n.cond,sc)?ev(n.then,sc):ev(n.else,sc);
+ if(op===&quot;lookup&quot;){var t=spec.tables[n.table],k=ev(n.key,sc);
+   if(typeof k===&quot;number&quot;)k=String(Math.round(k));
+   if(!(k in t.rows)){if(&quot;default&quot; in t)return t.default;throw new Error(&quot;lookup &quot;+k);}
+   return t.rows[k];}
+ if(op===&quot;lookup2&quot;){var g=spec.tables[n.table],rk=ev(n.row,sc),ck=ev(n.col,sc);
+   if(typeof rk===&quot;number&quot;)rk=Math.round(rk);if(typeof ck===&quot;number&quot;)ck=Math.round(ck);
+   var ri=g.rows.indexOf(rk),ci=g.cols.indexOf(ck);
+   if(ri&lt;0||ci&lt;0){if(&quot;default&quot; in g)return g.default;throw new Error(&quot;lookup2&quot;);}
+   return g.values[ri][ci];}
+ if(op===&quot;bracket&quot;){var bt=spec.tables[n.table],v=ev(n.value,sc),lo=0;
+   for(var i=0;i&lt;bt.rows.length;i++){var r=bt.rows[i];
+     if(r.up_to===null||r.up_to===undefined||v&lt;=r.up_to)return r.fixed+(v-lo)*r.rate;
+     lo=r.up_to;}
+   throw new Error(&quot;bracket&quot;);}
+ if(op===&quot;clamp&quot;){var cv=ev(n.value,sc);
+   if(n.min!==null&amp;&amp;n.min!==undefined)cv=Math.max(cv,ev(n.min,sc));
+   if(n.max!==null&amp;&amp;n.max!==undefined)cv=Math.min(cv,ev(n.max,sc));
+   return cv;}
+ throw new Error(&quot;op &quot;+op);}
+function fmt(v,f){if(typeof v===&quot;boolean&quot;)return v?&quot;예&quot;:&quot;아니오&quot;;
+ if(typeof v!==&quot;number&quot;)return String(v);
+ if(f===&quot;krw&quot;)return Math.floor(v).toLocaleString(&quot;ko-KR&quot;)+&quot;원&quot;;
+ if(f===&quot;usd&quot;)return &quot;$&quot;+v.toLocaleString(&quot;en-US&quot;,{minimumFractionDigits:2,maximumFractionDigits:2});
+ if(f===&quot;hours&quot;)return (Math.round(v*10)/10).toLocaleString(&quot;ko-KR&quot;)+&quot;시간&quot;;
+ if(f===&quot;pct&quot;)return (Math.round(v*10)/10)+&quot;%&quot;;
+ if(f===&quot;raw&quot;)return v.toLocaleString(&quot;ko-KR&quot;);
+ return v.toLocaleString(&quot;ko-KR&quot;);}
+function text(t,sc){return String(t).replace(/\{([a-z][a-z0-9_]*)(?:\|(raw|pct|krw|usd))?\}/g,
+ function(m,name,mod){var v=sc[name];if(mod===&quot;krw&quot;)return fmt(v,&quot;krw&quot;);
+  if(mod===&quot;usd&quot;)return fmt(v,&quot;usd&quot;);if(mod===&quot;pct&quot;)return fmt(v,&quot;pct&quot;);
+  if(mod===&quot;raw&quot;)return String(v);
+  return typeof v===&quot;number&quot;?v.toLocaleString(&quot;ko-KR&quot;):String(v);});}
+function run(){var sc={};
+ spec.inputs.forEach(function(inp){var el=root.querySelector(&quot;[data-calc-key=&#x27;&quot;+inp.key+&quot;&#x27;]&quot;);
+  var raw=el?el.value:inp.default;
+  if(inp.type===&quot;number&quot;){var n=parseFloat(String(raw).replace(/,/g,&quot;&quot;));
+   if(isNaN(n))n=inp.default;
+   if(inp.min!==undefined)n=Math.max(inp.min,n);
+   if(inp.max!==undefined)n=Math.min(inp.max,n);sc[inp.key]=n;}
+  else if(inp.type===&quot;toggle&quot;){sc[inp.key]=(raw===&quot;true&quot;||raw===&quot;1&quot;||raw===&quot;on&quot;);}
+  else{sc[inp.key]=raw;}});
+ var out=root.querySelector(&quot;[data-calc-out]&quot;);
+ try{
+  var gates=spec.eligibility_gates||[];
+  for(var i=0;i&lt;gates.length;i++){if(ev(gates[i].when,sc)){
+   out.innerHTML=&quot;&lt;strong&gt;&quot;+gates[i].reason+&quot;&lt;/strong&gt;&quot;+
+    (gates[i].alternative?&quot;&lt;br&gt;&quot;+gates[i].alternative:&quot;&quot;);return;}}
+  var full={};Object.keys(sc).forEach(function(k){full[k]=sc[k];});
+  var steps=spec.steps||{};
+  Object.keys(steps).forEach(function(k){full[k]=ev(steps[k],full);});
+  var o=spec.outputs,h=&quot;&lt;div style=&#x27;font-size:15px;&#x27;&gt;&quot;+o.headline.label+&quot;&lt;/div&gt;&quot;+
+   &quot;&lt;div style=&#x27;font-size:30px;font-weight:800;&#x27;&gt;&quot;+fmt(ev(o.headline.value,full),o.headline.format)+&quot;&lt;/div&gt;&quot;;
+  (o.rows||[]).forEach(function(r){h+=&quot;&lt;div style=&#x27;display:flex;justify-content:space-between;gap:12px;border-top:1px solid #334155;padding:6px 0;&#x27;&gt;&lt;span&gt;&quot;+r.label+&quot;&lt;/span&gt;&lt;strong&gt;&quot;+fmt(ev(r.value,full),r.format)+&quot;&lt;/strong&gt;&lt;/div&gt;&quot;;});
+  if(o.caution&amp;&amp;(!o.caution.when||ev(o.caution.when,full)))
+   h+=&quot;&lt;p style=&#x27;color:#fde68a;&#x27;&gt;&quot;+text(o.caution.text,full)+&quot;&lt;/p&gt;&quot;;
+  if(o.next_action){h+=&quot;&lt;p&gt;&lt;strong&gt;&quot;+(o.next_action.title||&quot;다음 단계&quot;)+&quot;&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;&quot;+
+   o.next_action.items.map(function(it){return &quot;&lt;li&gt;&quot;+text(it,full)+&quot;&lt;/li&gt;&quot;;}).join(&quot;&quot;)+&quot;&lt;/ul&gt;&quot;;}
+  out.innerHTML=h;
+ }catch(e){out.innerHTML=&quot;&lt;strong&gt;입력값을 다시 확인해 주세요.&lt;/strong&gt;&quot;;}}
+root.querySelectorAll(&quot;select,input&quot;).forEach(function(el){
+ el.addEventListener(&quot;change&quot;,run);el.addEventListener(&quot;input&quot;,run);});
+run();
+})();
+&lt;/script&gt;&lt;/div&gt;
+&lt;figure&gt;&lt;img src=&quot;https://images.pexels.com/photos/17668838/pexels-photo-17668838.jpeg?auto=compress&amp;amp;amp;cs=tinysrgb&amp;amp;amp;h=650&amp;amp;amp;w=940&amp;amp;amp;auto=compress&amp;amp;amp;cs=tinysrgb&amp;amp;amp;w=1200&quot; alt=&quot;part time worker checking monthly attendance sheet&quot; loading=&quot;lazy&quot; style=&quot;width:100%;height:auto;&quot;&gt;&lt;/figure&gt;
+
+&lt;h2&gt;1년 미만: 월 개근 1일, 최대 11일&lt;/h2&gt;
+
+&lt;p&gt;입사 1년이 안 된 사람에게는 15일 규칙이 적용되지 않습니다. 대신 1개월 개근 시 1일이 발생하고, 최대 11일까지 쌓입니다. 왜 12일이 아니라 11일이냐면, 입사 후 첫 달은 유급휴일 등으로 개근 요건 판정이 갈리는 구조가 반영된 결과입니다. 어쨌든 상한은 11일입니다.&lt;/p&gt;
+
+&lt;p&gt;계산기 입력값에서 &quot;1년 미만일 때 개근한 개월수&quot; 칸은 0에서 11까지만 받습니다. 12를 넣으면 안 되는 이유가 이것입니다. 예를 들어 6개월 근속에 3개월 개근, 1일 사용, 통상임금 8만 원이라면 발생 3일에서 사용 1일을 빼고 남은 2일에 80,000원을 곱해 160,000원이 됩니다. 6개월이라는 숫자에 끌려 6일이 발생했다고 착각하면 3일치, 240,000원을 잘못 계산하게 됩니다.&lt;/p&gt;
+
+
+
+&lt;p&gt;1년 미만 구간의 또 하나의 함정은 소멸 시점입니다. 최초 1년의 근로가 끝날 때까지 사용해야 하고, 그때까지 쓰지 못한 연차는 원칙적으로 금전 보상 대상이 되지 않습니다. 1년 미만자는 &quot;발생일수는 쌓이지만 수당으로 환산되기 전에 시계가 먼저 끝난다&quot;고 기억해 두시면 안전합니다.&lt;/p&gt;
+
+&lt;h2&gt;가산일수 계산에서 1년 미만과 1년 이상을 가르는 지점&lt;/h2&gt;
+
+&lt;p&gt;계산기 내부 로직은 계속근로연수 1년을 기준으로 두 갈래로 갈립니다. 1년 이상이면 15일에 가산일수를 더하고 25일 상한을 적용하며, 1년 미만이면 개근 개월 수를 그대로 발생일수로 씁니다(최대 11일). 이 분기 하나만 정확해도 대부분의 계산 오류가 사라집니다.&lt;/p&gt;
+&lt;figure&gt;&lt;img src=&quot;https://images.pexels.com/photos/36733329/pexels-photo-36733329.jpeg?auto=compress&amp;amp;amp;cs=tinysrgb&amp;amp;amp;h=650&amp;amp;amp;w=940&amp;amp;amp;auto=compress&amp;amp;amp;cs=tinysrgb&amp;amp;amp;w=1200&quot; alt=&quot;HR manager reviewing employment contract and leave records&quot; loading=&quot;lazy&quot; style=&quot;width:100%;height:auto;&quot;&gt;&lt;/figure&gt;
+
+&lt;p&gt;실무에서 자주 보는 오류 유형은 세 가지입니다. 첫째, 6년차를 6으로 나눠 3일 가산으로 착각하는 경우. 둘째, 3년 미만인데도 무조건 가산 1일을 붙이는 경우. 셋째, 1년 미만인데 15일 규칙을 적용하는 경우입니다. 세 가지 모두 결과를 하루에서 여러 날까지 어긋나게 만듭니다.&lt;/p&gt;
+
+
+
+&lt;h2&gt;미사용 일수 × 1일 통상임금: 수당 계산&lt;/h2&gt;
+
+&lt;p&gt;수당 계산 자체는 단순합니다. 발생일수에서 이미 사용한 일수를 빼고, 남은 일수에 1일 통상임금을 곱합니다. 사용일수가 발생일수보다 크면 미사용은 0일이 되고 수당도 0원이 됩니다. 음수가 되지 않도록 계산기에서 막아둔 부분입니다.&lt;/p&gt;
+
+&lt;p&gt;기준이 되는 임금은 통상임금이 원칙이고, 취업규칙이 평균임금을 정하면 그에 따릅니다. 여기서 &quot;1일 통상임금&quot;을 월급여를 그대로 30으로 나눠 넣는 분들이 많은데, 통상임금에 포함되는 정기상여와 수당 항목을 확인하지 않으면 1일 단가가 낮게 잡힙니다. 단가가 낮게 잡히면 미사용 일수가 그대로여도 최종 금액이 통째로 작아집니다.&lt;/p&gt;
+
+&lt;p&gt;계산기 기본값은 1일 통상임금 80,000원입니다. 본인 명세서 기준 단가로 바꿔 넣으면 결과가 바로 달라지니, 기본값 결과를 그대로 믿지 마시고 반드시 본인 숫자로 한 번 더 돌려보시기 바랍니다.&lt;/p&gt;
+
+&lt;h2&gt;같은 입력, 다른 시나리오: 근속별 비교&lt;/h2&gt;
+
+&lt;p&gt;아래 표는 미사용 일수와 통상임금 조건을 동일하게 두고 근속연수만 바꾼 결과입니다. 통상임금 8만 원, 사용일수 0일 기준입니다.&lt;/p&gt;
+&lt;figure&gt;&lt;img src=&quot;https://lh3.googleusercontent.com/d/1PedL6jBKgpQ_5t353cAmr9Sbyjzluak0&quot; alt=&quot;차트: 근속연수별 연차 발생일수 — 1년 15일, 3년 16일, 5년 17일, 7년 18일, 21년 이후 25일 상한.&quot; loading=&quot;lazy&quot; referrerpolicy=&quot;no-referrer&quot; style=&quot;width:100%;height:auto;&quot;&gt;&lt;figcaption&gt;1년 15일, 3년 16일, 5년 17일, 7년 18일, 21년 이후 25일 상한.&lt;br&gt;자료: 근로기준법 제60조&lt;/figcaption&gt;&lt;/figure&gt;
+
+&lt;table&gt;
+&lt;caption&gt;근속 1·3·5·7·10년의 발생일수 (통상임금 8만원)&lt;/caption&gt;
+&lt;thead&gt;
+&lt;tr&gt;&lt;th&gt;시나리오&lt;/th&gt;&lt;th&gt;결과 금액&lt;/th&gt;&lt;/tr&gt;
+&lt;/thead&gt;
+&lt;tbody&gt;
+&lt;tr&gt;&lt;td&gt;1년차&lt;/td&gt;&lt;td&gt;1,200,000원&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td&gt;3년차&lt;/td&gt;&lt;td&gt;1,280,000원&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td&gt;7년차&lt;/td&gt;&lt;td&gt;1,440,000원&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td&gt;25년차&lt;/td&gt;&lt;td&gt;2,000,000원&lt;/td&gt;&lt;/tr&gt;
+&lt;/tbody&gt;
+&lt;/table&gt;
+
+&lt;p&gt;1년차와 25년차의 차이는 800,000원입니다. 하루 단가가 80,000원이므로 정확히 10일 차이입니다. 15일에서 25일까지, 상한까지 꽉 채운 사람과 최저 구간에 있는 사람의 격차가 10일이라는 뜻입니다. 근속이 길어질수록 이 격차는 2년마다 80,000원씩 벌어집니다.&lt;/p&gt;
+
+&lt;p&gt;표에서 3년차가 1,280,000원인 이유는 발생 16일에 80,000원을 곱했기 때문입니다. 7년차는 발생 18일이므로 1,440,000원입니다. 1년차 1,200,000원과 비교하면 각각 80,000원, 240,000원이 더 붙은 금액입니다. 표를 볼 때는 금액 차이보다 &quot;며칠 차이인지&quot;를 먼저 세어보시면 감이 빨리 옵니다.&lt;/p&gt;
+
+
+
+&lt;h2&gt;실제 계산 예시 네 가지&lt;/h2&gt;
+
+&lt;p&gt;계산기 검증에 쓰인 네 가지 조합을 그대로 옮겨봅니다. 본인 상황과 가장 비슷한 줄을 찾아 대조해 보시면 됩니다.&lt;/p&gt;
+&lt;figure&gt;&lt;img src=&quot;https://images.pexels.com/photos/8101499/pexels-photo-8101499.jpeg?auto=compress&amp;amp;amp;cs=tinysrgb&amp;amp;amp;h=650&amp;amp;amp;w=940&amp;amp;amp;auto=compress&amp;amp;amp;cs=tinysrgb&amp;amp;amp;w=1200&quot; alt=&quot;office team comparing payroll and leave balance documents&quot; loading=&quot;lazy&quot; style=&quot;width:100%;height:auto;&quot;&gt;&lt;/figure&gt;
+
+&lt;ol&gt;
+&lt;li&gt;&lt;strong&gt;3년차, 5일 사용, 1일 통상임금 80,000원&lt;/strong&gt; → 발생 16일, 미사용 11일, 수당 880,000원&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;1년차, 0일 사용, 1일 통상임금 80,000원&lt;/strong&gt; → 발생 15일, 미사용 15일, 수당 1,200,000원&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;6개월 근속, 3개월 개근, 1일 사용, 1일 통상임금 80,000원&lt;/strong&gt; → 발생 3일, 미사용 2일, 수당 160,000원&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;25년차, 10일 사용, 1일 통상임금 100,000원&lt;/strong&gt; → 발생 25일(상한), 미사용 15일, 수당 1,500,000원&lt;/li&gt;
+&lt;/ol&gt;
+
+&lt;p&gt;네 번째 예시에서 주목할 부분은 단가입니다. 통상임금이 80,000원이 아니라 100,000원이면 같은 15일 미사용이라도 1,200,000원이 아니라 1,500,000원이 됩니다. 근속연수를 아무리 정확히 계산해도 단가가 틀리면 최종 금액은 맞을 수 없습니다. 계산기에서 가장 자주 다시 입력하게 되는 칸이 바로 1일 통상임금 칸인 이유입니다.&lt;/p&gt;
+
+
+
+&lt;h2&gt;2026년에 달라진 것: 육아기 근로시간 단축과 출근율&lt;/h2&gt;
+
+&lt;p&gt;2026년 근로기준법 제60조 구조 자체는 유지됩니다. 다만 개정으로 육아기 근로시간 단축을 사용한 시간도 출근으로 보는 항목이 추가됐습니다. 이 변화는 단축근무자에게 직접 영향을 줍니다.&lt;/p&gt;
+
+&lt;p&gt;왜 중요한가 하면, 연차 15일의 전제 조건이 &quot;1년 이상 80% 이상 출근&quot;이기 때문입니다. 육아기 근로시간 단축으로 근로시간이 줄어든 사람이 출근율 판정에서 불리해지면 연차 자체가 15일에서 1개월 개근 1일 방식으로 떨어질 수 있습니다. 개정 취지는 그 구간을 출근으로 인정해 연차 산정이 흔들리지 않게 하려는 것입니다.&lt;/p&gt;
+&lt;figure&gt;&lt;img src=&quot;https://images.pexels.com/photos/6963844/pexels-photo-6963844.jpeg?auto=compress&amp;amp;amp;cs=tinysrgb&amp;amp;amp;h=650&amp;amp;amp;w=940&amp;amp;amp;auto=compress&amp;amp;amp;cs=tinysrgb&amp;amp;amp;w=1200&quot; alt=&quot;worker calculating daily ordinary wage on a notepad&quot; loading=&quot;lazy&quot; style=&quot;width:100%;height:auto;&quot;&gt;&lt;/figure&gt;
+
+&lt;p&gt;단축근무 중이라면 확인할 것이 두 가지입니다. 첫째, 본인의 출근율이 80% 이상으로 유지되는지. 둘째, 단축으로 줄어든 근로시간이 1일 통상임금 산정에 어떻게 반영됐는지입니다. 발생일수는 그대로인데 단가가 달라져서 최종 수당이 예상과 어긋나는 경우가 실제로 발생합니다.&lt;/p&gt;
+
+&lt;h2&gt;소멸, 촉진, 그리고 보상 의무&lt;/h2&gt;
+
+&lt;p&gt;연차는 1년 내 미사용 시 소멸하는 것이 원칙입니다. 다만 예외가 있습니다. 사용자가 연차 촉진 절차를 밟지 않았다면 미사용분에 대한 보상 의무가 남습니다. 반대로 촉진을 제대로 했다면 소멸시키고 보상하지 않을 수 있습니다. 여기서 &quot;제대로&quot;가 핵심인데, 촉진은 정해진 시점과 방식에 따라 근로자에게 사용을 서면으로 요구하고, 근로자가 사용 시기를 정해 통보하지 않으면 사용자가 시기를 지정하는 절차를 거쳐야 합니다.&lt;/p&gt;
+
+&lt;p&gt;또 하나 자주 놓치는 예외는 사용자 귀책사유입니다. 회사 사정으로 연차 사용을 못 하게 막았다면 그 연차는 소멸하지 않습니다. 이 경우 1년이 지났어도 보상 대상이 남습니다. 계산기에서 미사용 일수를 산출할 때 &quot;작년에 못 쓴 게 있는데 올해 발생분만 넣어야 하나&quot; 고민되는 지점이 바로 여기입니다. 귀책사유가 있다면 별도로 더해야 합니다.&lt;/p&gt;
+
+&lt;h2&gt;계산 전에 확인할 세 가지&lt;/h2&gt;
+
+&lt;p&gt;계산기에 숫자를 넣기 전에 다음 세 가지를 먼저 확인하시길 권합니다.&lt;/p&gt;
+
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;출근율 80% 미만인지&lt;/strong&gt; — 80% 미만이면 15일이 아니라 1개월 개근 1일 방식으로 바뀝니다. 입력 구조 자체가 달라지므로 이 판정이 먼저입니다.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;연차 촉진을 했는지&lt;/strong&gt; — 촉진을 하지 않았다면 미사용분 보상 의무가 남아 계산 결과가 그대로 청구 가능한 금액이 됩니다.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;통상임금에 포함되는 수당(정기상여 등)&lt;/strong&gt; — 단가가 낮게 잡히면 일수가 맞아도 금액이 틀립니다.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;figure&gt;&lt;img src=&quot;https://images.pexels.com/photos/8278870/pexels-photo-8278870.jpeg?auto=compress&amp;amp;amp;cs=tinysrgb&amp;amp;amp;h=650&amp;amp;amp;w=940&amp;amp;amp;auto=compress&amp;amp;amp;cs=tinysrgb&amp;amp;amp;w=1200&quot; alt=&quot;employee reviewing leave balance in HR system dashboard&quot; loading=&quot;lazy&quot; style=&quot;width:100%;height:auto;&quot;&gt;&lt;/figure&gt;
+
+&lt;p&gt;세 가지를 확인했다면 이제 남은 것은 입력뿐입니다. 계속근로연수, 1년 미만일 때 개근한 개월수, 이미 사용한 연차일수, 1일 통상임금. 네 칸이면 끝납니다. 원 단위 미만은 표시 단계에서 절사되므로 반올림 오차 걱정 없이 그대로 비교하시면 됩니다.&lt;/p&gt;
+
+
+
+&lt;h2&gt;자주 묻는 질문&lt;/h2&gt;
+
+&lt;p&gt;&lt;strong&gt;Q. 7년차인데 발생일수가 17일로 나왔습니다. 계산기가 틀린 건가요?&lt;/strong&gt;&lt;br /&gt;
+아닙니다. 5년차에 17일이 되고 7년차에는 18일입니다. 가산은 3년 이상부터 최초 1년 초과 매 2년마다 1일씩 붙으므로, 7년차는 가산 3일이 적용되어 18일이 맞습니다. 계산기 입력값의 계속근로연수를 7로 넣었는지 먼저 확인해 보세요.&lt;/p&gt;
+
+&lt;p&gt;&lt;strong&gt;Q. 1년 미만인데 개근한 달이 8개월입니다. 15일 규칙이 적용되나요?&lt;/strong&gt;&lt;br /&gt;
+적용되지 않습니다. 1년 미만은 1개월 개근 시 1일, 최대 11일 방식입니다. 8개월 개근이면 발생일수는 8일입니다. 15일 규칙은 1년 이상 80% 이상 출근한 경우에만 해당합니다.&lt;/p&gt;
+
+&lt;p&gt;&lt;strong&gt;Q. 통상임금이 아니라 평균임금으로 계산하면 어떻게 되나요?&lt;/strong&gt;&lt;br /&gt;
+취업규칙이 평균임금을 기준으로 정하고 있다면 그에 따릅니다. 다만 원칙은 통상임금이므로, 평균임금을 쓴다는 규정이 실제로 있는지 확인한 뒤 계산기에 단가를 넣어야 합니다. 규정 없이 평균임금으로 계산하면 금액이 어긋날 수 있습니다.&lt;/p&gt;
+&lt;figure&gt;&lt;img src=&quot;https://images.pexels.com/photos/7841411/pexels-photo-7841411.jpeg?auto=compress&amp;amp;amp;cs=tinysrgb&amp;amp;amp;h=650&amp;amp;amp;w=940&amp;amp;amp;auto=compress&amp;amp;amp;cs=tinysrgb&amp;amp;amp;w=1200&quot; alt=&quot;employment contract and labor law book on a desk&quot; loading=&quot;lazy&quot; style=&quot;width:100%;height:auto;&quot;&gt;&lt;/figure&gt;
+
+&lt;p&gt;&lt;strong&gt;Q. 사용일수가 발생일수보다 많으면 마이너스가 되나요?&lt;/strong&gt;&lt;br /&gt;
+아닙니다. 미사용 일수는 0일로 처리되고 수당도 0원이 됩니다. 초과 사용분을 임금에서 공제하는 것은 별개의 문제이므로 계산 결과와 분리해서 보셔야 합니다.&lt;/p&gt;
+
+&lt;p&gt;&lt;strong&gt;Q. 작년에 못 쓴 연차가 남아 있습니다. 올해 발생분과 합쳐서 계산해도 되나요?&lt;/strong&gt;&lt;br /&gt;
+원칙적으로 연차는 1년 내 미사용 시 소멸합니다. 다만 사용자의 귀책사유로 사용하지 못했거나 연차 촉진 절차를 밟지 않았다면 보상 의무가 남습니다. 이 경우에는 올해 발생분과 별도로 이전 미사용분을 더해 판단해야 하며, 소멸 시점과 귀책사유 여부를 함께 확인하셔야 합니다.&lt;/p&gt;
+
+&lt;p&gt;&lt;strong&gt;Q. 25년 넘게 근속했는데 25일보다 더 안 나오나요?&lt;/strong&gt;&lt;br /&gt;
+총 상한이 25일입니다. 가산이 계속 쌓이더라도 발생일수는 25일에서 멈춥니다. 계산기 결과 행에 &quot;25일 상한 도달 여부&quot;가 1로 표시되면 상한에 걸린 상태로 보시면 됩니다.&lt;/p&gt;
+
+
+
+&lt;h2&gt;정리: 이번 주에 할 수 있는 한 가지&lt;/h2&gt;
+
+&lt;p&gt;숫자 하나로 정리하겠습니다. 1년차 15일 전액 미사용, 통상임금 8만 원이면 1,200,000원입니다. 3년차에서 5일을 썼다면 880,000원, 7년차 전액 미사용이라면 1,440,000원입니다. 본인 근속연수에 해당하는 숫자를 찾은 다음, 1일 통상임금만 본인 명세서 기준으로 바꿔 넣으면 오차는 거의 사라집니다.&lt;/p&gt;
+
+&lt;p&gt;지금 바로 할 수 있는 일은 하나입니다. 계산기에서 계속근로연수와 
+
+
+&lt;h2&gt;함께 보면 좋은 글&lt;/h2&gt;&lt;p&gt;아래 글도 함께 확인해 보세요.&lt;/p&gt;&lt;ul style=&quot;margin:1em 0;padding:14px 16px;background:#f8fafc;border:1px solid #dbe4f0;border-radius:12px;&quot;&gt;&lt;li&gt;&lt;a href=&quot;https://cashpond.kr/entry/2026-child-allowance-expansion-and-payment&quot;&gt;2026년 아동수당 지급 확대와 시행 일정 확인&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://cashpond.kr/entry/privacy-access-request-guide&quot;&gt;개인정보 열람 청구 시 법제처 법령정보총괄과 연락처 확인&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;</description>
+    <category>생활금융·지원금</category>
+    <pubDate>Tue, 15 Dec 2026 21:59:07 +0900</pubDate>
+  </item>
   <item>
     <title>퇴직금 계산 2026: 평균임금 3개월, 1년에 30일분, 365일 비례식</title>
     <link>https://cashpond.kr/entry/2026-severance-pay-calculator</link>
@@ -3519,22 +3781,7 @@ run();
     <category>대출·청약·부동산</category>
     <pubDate>Mon, 30 Nov 2026 00:03:42 +0900</pubDate>
   </item>
-  <item>
-    <title>한국전력공사 연도별 전기요금표 데이터셋 활용 실무 가이드</title>
-    <link>https://cashpond.kr/entry/kepco-yearly-electricity-rate-table-dataset</link>
-    <guid isPermaLink="true">https://cashpond.kr/entry/kepco-yearly-electricity-rate-table-dataset</guid>
-    <description>&lt;h2&gt;한국전력공사 연도별 전기요금표 데이터셋 활용 실무 가이드&lt;/h2&gt;
-&lt;blockquote style=&quot;margin:1.5em 0;padding:16px 18px;background:#f3f6fb;border-left:4px solid #2563eb;border-radius:0 12px 12px 0;&quot;&gt;&lt;p style=&quot;margin:0&quot;&gt;텍스트 매체로 분류되었음에도 불구하고 PDF는 비구조화된 문서 형식에 가까우므로, 단순한 텍스트 추출만으로는 데이터의 맥락을 완전히 파악하기 어려울 수 있습니다. 실무에서는 PDF 파일을 열람하여 데이터의 구조를 시각적으로 확인한 후, 필요한 정보를 수동으로 입력하거나 OCR(광학 문자 인식) 기술을 활용하여 디지털 데이터로 변환하는 과정을 거칩니다. 이 과정에서 데이터 행 총수가 1행으로 기록되어 있다는 사실은 데이터의 규모가 매우 작음을 의미하며, 이는 처리 시간과 자원의 효율적인 배분에 긍정적인 영향을 미칩니다.&lt;/p&gt;&lt;/blockquote&gt;
-&lt;p&gt;한국전력공사 연도별 전기요금표 데이터셋은 공공데이터포털에서 제공되며, 해당 페이지의 파일명 끝부분에 포함된 기준 날짜 코드는 &lt;a href=&quot;https://www.data.go.kr/data/15090576/fileData.do&quot; rel=&quot;nofollow noopener noreferrer&quot;&gt;공공데이터포털&lt;/a&gt;에서 확인 가능한 &lt;a href=&quot;https://www.data.go.kr/data/15090576/fileData.do&quot; rel=&quot;nofollow noopener noreferrer&quot;&gt;20250101&lt;/a&gt;입니다. 단, 데이터셋 표에 실제로 나열된 데이터 행의 총수는 &lt;a href=&quot;https://www.data.go.kr/data/15090576/fileData.do&quot; rel=&quot;nofollow noopener noreferrer&quot;&gt;공공데이터포털&lt;/a&gt; 기준 &lt;a href=&quot;https://www.data.go.kr/data/15090576/fileData.do&quot; rel=&quot;nofollow noopener noreferrer&quot;&gt;1행&lt;/a&gt;으로 제한되어 있습니다.&lt;/p&gt;
-&lt;div class=&quot;summary-box&quot;&gt;
-&lt;h2&gt;핵심 요약&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;데이터셋 파일명의 기준 날짜 코드는 공공데이터포털에서 확인되는 &lt;a href=&quot;https://www.data.go.kr/data/15090576/fileData.do&quot; rel=&quot;nofollow noopener noreferrer&quot;&gt;20250101&lt;/a&gt;입니다.&lt;/li&gt;
-&lt;li&gt;해당 페이지의 데이터셋 표에 포함된 데이터 행의 총수는 공공데이터포털 기준 &lt;a href=&quot;https://www.data.go.kr/data/15090576/fileData.do&quot; rel=&quot;nofollow noopener noreferrer&quot;&gt;1행&lt;/a&gt;입니다.&lt;/li&gt;
-&lt;li&gt;데이터 접근 및 확인은 &lt;a href=&quot;https://www.data.go.kr/data/15090576/fileData.do&quot; rel=&quot;nofo</description>
-    <category>카테고리 없음</category>
-    <pubDate>Sun, 29 Nov 2026 07:56:11 +0900</pubDate>
-  </item>
+
 
 
 
