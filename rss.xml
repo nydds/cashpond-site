@@ -5,9 +5,281 @@
   <link>https://cashpond.kr/</link>
   <description>한국과 미국의 거시경제·세금·금융 실무 가이드 — 연말정산·청약·대출·배당을 숫자와 출처로 정리합니다</description>
   <language>ko</language>
-  <pubDate>Wed, 16 Dec 2026 02:00:38 +0900</pubDate>
-  <lastBuildDate>Wed, 16 Dec 2026 02:00:38 +0900</lastBuildDate>
+  <pubDate>Wed, 16 Dec 2026 05:58:34 +0900</pubDate>
+  <lastBuildDate>Wed, 16 Dec 2026 05:58:34 +0900</lastBuildDate>
   <managingEditor>Money복사기</managingEditor>
+  <item>
+    <title>간이과세 부가세 2026: 연 매출 1억 400만원 기준, 업종 부가율 15~40%</title>
+    <link>https://cashpond.kr/entry/2026-simplified-vat-calculator</link>
+    <guid isPermaLink="true">https://cashpond.kr/entry/2026-simplified-vat-calculator</guid>
+    <description>&lt;h2&gt;간이과세 부가세 2026: 연 매출 1억 400만원 기준, 업종 부가율 15~40%&lt;/h2&gt;
+&lt;p class=&quot;v2-core-answer&quot;&gt;&lt;strong&gt;연 공급대가 8,000만원이면 소매·음식점(부가율 15%)은 120만원, 부동산임대·전문서비스(40%)는 320만원으로 같은 매출에서 200만원 차이가 납니다.&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;간이과세자는 부가가치세를 계산할 때 실제 매출에 10%를 바로 곱하지 않습니다. 먼저 업종별 부가율을 곱하고, 그 결과에 다시 10%를 곱합니다. 그래서 매출이 같아도 업종 코드 하나로 세액이 크게 달라집니다. 게다가 계산 기준은 부가세를 뺀 매출이 아니라 부가세가 포함된 ‘공급대가’입니다. 연 공급대가 4,800만원 미만이면 납부의무가 면제되고, 매입 세금계산서를 받았다면 공급대가의 0.5%만 공제됩니다. 이 세 가지를 한 화면에서 계산하는 것이 핵심입니다.&lt;/p&gt;
+
+&lt;div class=&quot;tldr&quot;&gt;
+  &lt;h2&gt;TLDR&lt;/h2&gt;
+  &lt;ul&gt;
+    &lt;li&gt;간이과세 기준은 직전연도 공급대가 1억 400만원 미만입니다. 부동산임대·과세유흥장소는 4,800만원 미만입니다.&lt;/li&gt;
+    &lt;li&gt;납부세액은 공급대가 × 부가율 × 10%로 계산합니다. 부가율은 소매·음식점 15%, 제조·농림어업 20%, 숙박업 25%, 건설·운수·정보통신 30%, 부동산임대·전문서비스 40%입니다.&lt;/li&gt;
+    &lt;li&gt;연 공급대가 4,800만원 미만이면 납부의무가 면제됩니다. 다만 신고·가산세는 별도로 확인해야 합니다.&lt;/li&gt;
+    &lt;li&gt;매입 세금계산서를 받았다면 공급대가의 0.5%를 공제합니다. 계산세액보다 공제액이 크면 공제는 계산세액까지만 됩니다.&lt;/li&gt;
+  &lt;/ul&gt;
+&lt;/div&gt;
+
+&lt;h2&gt;1. 같은 8,000만원인데 왜 120만원과 320만원으로 갈릴까&lt;/h2&gt;
+
+&lt;p&gt;핵심은 부가율입니다. 소매업·음식점업·재생재료는 15%, 제조업·농림어업·소화물운송은 20%, 숙박업은 25%, 건설업·운수창고업·정보통신업·기타 서비스는 30%, 부동산임대·전문과학기술·금융보험은 40%입니다. 공급대가 8,000만원에 15%를 곱하면 1,200만원이고, 여기에 10%를 곱하면 120만원입니다. 같은 8,000만원에 40%를 곱하면 3,200만원이고, 10%를 곱하면 320만원입니다. 매출은 같지만 업종 부가율이 15%에서 40%로 올라가면 계산세액도 120만원에서 320만원으로 커집니다.&lt;/p&gt;
+&lt;figure&gt;&lt;img src=&quot;https://images.pexels.com/photos/5835019/pexels-photo-5835019.jpeg?auto=compress&amp;amp;amp;cs=tinysrgb&amp;amp;amp;h=650&amp;amp;amp;w=940&amp;amp;amp;auto=compress&amp;amp;amp;cs=tinysrgb&amp;amp;amp;w=1200&quot; alt=&quot;small retail shop owner checking receipts&quot; loading=&quot;lazy&quot; style=&quot;width:100%;height:auto;&quot;&gt;&lt;/figure&gt;
+
+&lt;p&gt;여기서 많이 하는 착각이 “매출 8,000만원의 10%니까 800만원”이라고 계산하는 것입니다. 간이과세자는 그렇게 계산하지 않습니다. 공급대가 8,000만원 × 부가율 15% = 1,200만원, 다시 × 10% = 120만원입니다. 부가율이 낮은 업종은 실제 부가세 부담이 매출의 1.5% 수준이고, 부가율 40% 업종은 매출의 4% 수준으로 올라갑니다. 이 차이를 모르고 업종을 잘못 선택하면 계산 자체가 달라집니다.&lt;/p&gt;
+
+&lt;div class=&quot;tbl&quot;&gt;
+  &lt;p&gt;&lt;strong&gt;연 매출 6,000만·8,000만·1억원, 업종별&lt;/strong&gt;&lt;/p&gt;
+  &lt;table border=&quot;1&quot; cellpadding=&quot;8&quot; cellspacing=&quot;0&quot;&gt;
+    &lt;thead&gt;
+      &lt;tr&gt;
+        &lt;th&gt;시나리오&lt;/th&gt;
+        &lt;th&gt;납부세액&lt;/th&gt;
+      &lt;/tr&gt;
+    &lt;/thead&gt;
+    &lt;tbody&gt;
+      &lt;tr&gt;&lt;td&gt;6,000만원 소매&lt;/td&gt;&lt;td&gt;90만원&lt;/td&gt;&lt;/tr&gt;
+      &lt;tr&gt;&lt;td&gt;8,000만원 소매&lt;/td&gt;&lt;td&gt;120만원&lt;/td&gt;&lt;/tr&gt;
+      &lt;tr&gt;&lt;td&gt;1억원 소매&lt;/td&gt;&lt;td&gt;150만원&lt;/td&gt;&lt;/tr&gt;
+    &lt;/tbody&gt;
+  &lt;/table&gt;
+  &lt;p&gt;세 시나리오 모두 매입 세금계산서 공제가 없는 경우입니다. 같은 소매 업종이라도 공급대가가 6,000만원에서 1억원으로 늘면 납부세액은 90만원에서 150만원으로 늘어납니다.&lt;/p&gt;
+&lt;/div&gt;
+
+&lt;div class=&quot;photo&quot;&gt;
+  
+&lt;/div&gt;
+
+&lt;h2&gt;2. 계산 기준은 ‘매출’이 아니라 ‘공급대가’입니다&lt;/h2&gt;
+
+&lt;p&gt;간이과세 계산에서 가장 먼저 확인할 숫자는 부가세 포함 매출, 즉 공급대가입니다. 부가가치세법 제63조와 시행령 제111조②는 납부세액을 ‘공급대가 × 부가율 × 10%’로 규정합니다. 그래서 장부에 찍힌 매출이 부가세 별도 금액이라면 부가세를 더한 공급대가로 다시 잡아야 합니다. 예를 들어 부가세 별도 매출이 8,000만원이라면 공급대가는 그보다 커집니다. 반대로 통장에 찍힌 입금액이 부가세 포함 금액이라면 그 금액이 공급대가입니다.&lt;/p&gt;
+&lt;div class=&quot;calc-cta&quot; style=&quot;background:#1e3a8a;border-radius:14px;padding:20px;margin:24px 0;color:#fff;font-family:system-ui,sans-serif;&quot;&gt;&lt;span style=&quot;color:#fbbf24;font-weight:700;&quot;&gt;&amp;#9889; 무료 계산기&lt;/span&gt;&lt;div style=&quot;font-size:20px;font-weight:800;margin:6px 0;&quot;&gt;&lt;a href=&quot;#calc-B90025&quot; style=&quot;color:#fff;&quot;&gt;2026 간이과세자 부가가치세 계산&lt;/a&gt;&lt;/div&gt;&lt;div&gt;내 숫자를 넣으면 결과가 바로 바뀝니다.&lt;/div&gt;&lt;div id=&quot;calc-B90025&quot;&gt;&lt;label style=&quot;display:block;margin-top:8px;font-weight:700;&quot;&gt;연 공급대가(부가세 포함 매출)&lt;/label&gt;&lt;input type=&quot;number&quot; data-calc-key=&quot;supply&quot; value=&quot;80000000&quot; min=&quot;0&quot; max=&quot;500000000&quot; style=&quot;width:100%;padding:8px;box-sizing:border-box;&quot;&gt;&lt;label style=&quot;display:block;margin-top:8px;font-weight:700;&quot;&gt;업종&lt;/label&gt;&lt;select data-calc-key=&quot;industry&quot; style=&quot;width:100%;padding:8px;&quot;&gt;&lt;option value=&quot;RETAIL&quot; selected&gt;소매업·음식점업·재생재료(15%)&lt;/option&gt;&lt;option value=&quot;MFG&quot;&gt;제조업·농림어업·소화물운송(20%)&lt;/option&gt;&lt;option value=&quot;LODGE&quot;&gt;숙박업(25%)&lt;/option&gt;&lt;option value=&quot;BUILD&quot;&gt;건설업·운수창고업·정보통신업·기타 서비스(30%)&lt;/option&gt;&lt;option value=&quot;PROF&quot;&gt;부동산임대·전문과학기술·금융보험(40%)&lt;/option&gt;&lt;/select&gt;&lt;label style=&quot;display:block;margin-top:8px;font-weight:700;&quot;&gt;매입 세금계산서 받은 공급대가&lt;/label&gt;&lt;input type=&quot;number&quot; data-calc-key=&quot;purchases&quot; value=&quot;0&quot; min=&quot;0&quot; max=&quot;500000000&quot; style=&quot;width:100%;padding:8px;box-sizing:border-box;&quot;&gt;&lt;div data-calc-out style=&quot;margin-top:14px;background:rgba(255,255,255,.08);border-radius:10px;padding:14px;&quot;&gt;&lt;/div&gt;&lt;/div&gt;&lt;script&gt;
+(function(){
+var spec={&quot;schema&quot;: &quot;calc_spec/v1&quot;, &quot;title&quot;: &quot;2026 간이과세자 부가가치세 계산&quot;, &quot;description&quot;: &quot;연 공급대가(부가세 포함)와 업종 부가율로 계산세액을 내고, 매입 세금계산서 공급대가의 0.5%를 공제한 뒤 4,800만원 미만이면 납부의무 면제를 적용한다. 간이과세 적용 여부(1억 400만원)도 함께 반환한다. 10원 미만은 표시 단계에서 절사한다.&quot;, &quot;inputs&quot;: [{&quot;key&quot;: &quot;supply&quot;, &quot;label&quot;: &quot;연 공급대가(부가세 포함 매출)&quot;, &quot;type&quot;: &quot;number&quot;, &quot;default&quot;: 80000000, &quot;min&quot;: 0, &quot;max&quot;: 500000000}, {&quot;key&quot;: &quot;industry&quot;, &quot;label&quot;: &quot;업종&quot;, &quot;type&quot;: &quot;select&quot;, &quot;default&quot;: &quot;RETAIL&quot;, &quot;options&quot;: [{&quot;label&quot;: &quot;소매업·음식점업·재생재료(15%)&quot;, &quot;value&quot;: &quot;RETAIL&quot;}, {&quot;label&quot;: &quot;제조업·농림어업·소화물운송(20%)&quot;, &quot;value&quot;: &quot;MFG&quot;}, {&quot;label&quot;: &quot;숙박업(25%)&quot;, &quot;value&quot;: &quot;LODGE&quot;}, {&quot;label&quot;: &quot;건설업·운수창고업·정보통신업·기타 서비스(30%)&quot;, &quot;value&quot;: &quot;BUILD&quot;}, {&quot;label&quot;: &quot;부동산임대·전문과학기술·금융보험(40%)&quot;, &quot;value&quot;: &quot;PROF&quot;}]}, {&quot;key&quot;: &quot;purchases&quot;, &quot;label&quot;: &quot;매입 세금계산서 받은 공급대가&quot;, &quot;type&quot;: &quot;number&quot;, &quot;default&quot;: 0, &quot;min&quot;: 0, &quot;max&quot;: 500000000}], &quot;tables&quot;: {&quot;rate&quot;: {&quot;type&quot;: &quot;map&quot;, &quot;rows&quot;: {&quot;RETAIL&quot;: 0.15, &quot;MFG&quot;: 0.2, &quot;LODGE&quot;: 0.25, &quot;BUILD&quot;: 0.3, &quot;PROF&quot;: 0.4}, &quot;value_type&quot;: &quot;number&quot;}}, &quot;steps&quot;: {&quot;rate&quot;: {&quot;op&quot;: &quot;lookup&quot;, &quot;table&quot;: &quot;rate&quot;, &quot;key&quot;: {&quot;op&quot;: &quot;var&quot;, &quot;name&quot;: &quot;industry&quot;}}, &quot;tax_base&quot;: {&quot;op&quot;: &quot;mul&quot;, &quot;left&quot;: {&quot;op&quot;: &quot;var&quot;, &quot;name&quot;: &quot;supply&quot;}, &quot;right&quot;: {&quot;op&quot;: &quot;var&quot;, &quot;name&quot;: &quot;rate&quot;}}, &quot;gross_tax&quot;: {&quot;op&quot;: &quot;mul&quot;, &quot;left&quot;: {&quot;op&quot;: &quot;var&quot;, &quot;name&quot;: &quot;tax_base&quot;}, &quot;right&quot;: {&quot;op&quot;: &quot;const&quot;, &quot;value&quot;: 0.1}}, &quot;credit&quot;: {&quot;op&quot;: &quot;if&quot;, &quot;cond&quot;: {&quot;op&quot;: &quot;le&quot;, &quot;left&quot;: {&quot;op&quot;: &quot;var&quot;, &quot;name&quot;: &quot;gross_tax&quot;}, &quot;right&quot;: {&quot;op&quot;: &quot;mul&quot;, &quot;left&quot;: {&quot;op&quot;: &quot;var&quot;, &quot;name&quot;: &quot;purchases&quot;}, &quot;right&quot;: {&quot;op&quot;: &quot;const&quot;, &quot;value&quot;: 0.005}}}, &quot;then&quot;: {&quot;op&quot;: &quot;var&quot;, &quot;name&quot;: &quot;gross_tax&quot;}, &quot;else&quot;: {&quot;op&quot;: &quot;mul&quot;, &quot;left&quot;: {&quot;op&quot;: &quot;var&quot;, &quot;name&quot;: &quot;purchases&quot;}, &quot;right&quot;: {&quot;op&quot;: &quot;const&quot;, &quot;value&quot;: 0.005}}}, &quot;net_tax&quot;: {&quot;op&quot;: &quot;sub&quot;, &quot;left&quot;: {&quot;op&quot;: &quot;var&quot;, &quot;name&quot;: &quot;gross_tax&quot;}, &quot;right&quot;: {&quot;op&quot;: &quot;var&quot;, &quot;name&quot;: &quot;credit&quot;}}, &quot;exempt&quot;: {&quot;op&quot;: &quot;if&quot;, &quot;cond&quot;: {&quot;op&quot;: &quot;le&quot;, &quot;left&quot;: {&quot;op&quot;: &quot;var&quot;, &quot;name&quot;: &quot;supply&quot;}, &quot;right&quot;: {&quot;op&quot;: &quot;const&quot;, &quot;value&quot;: 48000000}}, &quot;then&quot;: {&quot;op&quot;: &quot;const&quot;, &quot;value&quot;: 1}, &quot;else&quot;: {&quot;op&quot;: &quot;const&quot;, &quot;value&quot;: 0}}, &quot;payable&quot;: {&quot;op&quot;: &quot;mul&quot;, &quot;left&quot;: {&quot;op&quot;: &quot;var&quot;, &quot;name&quot;: &quot;net_tax&quot;}, &quot;right&quot;: {&quot;op&quot;: &quot;if&quot;, &quot;cond&quot;: {&quot;op&quot;: &quot;le&quot;, &quot;left&quot;: {&quot;op&quot;: &quot;var&quot;, &quot;name&quot;: &quot;supply&quot;}, &quot;right&quot;: {&quot;op&quot;: &quot;const&quot;, &quot;value&quot;: 48000000}}, &quot;then&quot;: {&quot;op&quot;: &quot;const&quot;, &quot;value&quot;: 0}, &quot;else&quot;: {&quot;op&quot;: &quot;const&quot;, &quot;value&quot;: 1}}}, &quot;eligible&quot;: {&quot;op&quot;: &quot;if&quot;, &quot;cond&quot;: {&quot;op&quot;: &quot;le&quot;, &quot;left&quot;: {&quot;op&quot;: &quot;var&quot;, &quot;name&quot;: &quot;supply&quot;}, &quot;right&quot;: {&quot;op&quot;: &quot;const&quot;, &quot;value&quot;: 104000000}}, &quot;then&quot;: {&quot;op&quot;: &quot;const&quot;, &quot;value&quot;: 1}, &quot;else&quot;: {&quot;op&quot;: &quot;const&quot;, &quot;value&quot;: 0}}}, &quot;outputs&quot;: {&quot;headline&quot;: {&quot;label&quot;: &quot;납부세액&quot;, &quot;value&quot;: {&quot;op&quot;: &quot;var&quot;, &quot;name&quot;: &quot;payable&quot;}, &quot;format&quot;: &quot;krw&quot;}, &quot;rows&quot;: [{&quot;label&quot;: &quot;계산세액(공급대가 × 부가율 × 10%)&quot;, &quot;value&quot;: {&quot;op&quot;: &quot;var&quot;, &quot;name&quot;: &quot;gross_tax&quot;}, &quot;format&quot;: &quot;krw&quot;}, {&quot;label&quot;: &quot;매입 공제(0.5%)&quot;, &quot;value&quot;: {&quot;op&quot;: &quot;var&quot;, &quot;name&quot;: &quot;credit&quot;}, &quot;format&quot;: &quot;krw&quot;}, {&quot;label&quot;: &quot;공제 후 세액&quot;, &quot;value&quot;: {&quot;op&quot;: &quot;var&quot;, &quot;name&quot;: &quot;net_tax&quot;}, &quot;format&quot;: &quot;krw&quot;}, {&quot;label&quot;: &quot;납부면제 여부(1=면제)&quot;, &quot;value&quot;: {&quot;op&quot;: &quot;var&quot;, &quot;name&quot;: &quot;exempt&quot;}, &quot;format&quot;: &quot;num&quot;}, {&quot;label&quot;: &quot;간이과세 적용 여부(1=대상)&quot;, &quot;value&quot;: {&quot;op&quot;: &quot;var&quot;, &quot;name&quot;: &quot;eligible&quot;}, &quot;format&quot;: &quot;num&quot;}], &quot;comparison&quot;: {&quot;type&quot;: &quot;scenarios&quot;, &quot;label&quot;: &quot;연 매출 6,000만·8,000만·1억원, 업종별&quot;, &quot;format&quot;: &quot;krw&quot;, &quot;scenarios&quot;: [{&quot;label&quot;: &quot;6,000만원 소매&quot;, &quot;inputs&quot;: {&quot;supply&quot;: 60000000, &quot;industry&quot;: &quot;RETAIL&quot;, &quot;purchases&quot;: 0}}, {&quot;label&quot;: &quot;8,000만원 소매&quot;, &quot;inputs&quot;: {&quot;supply&quot;: 80000000, &quot;industry&quot;: &quot;RETAIL&quot;, &quot;purchases&quot;: 0}}, {&quot;label&quot;: &quot;1억원 소매&quot;, &quot;inputs&quot;: {&quot;supply&quot;: 100000000, &quot;industry&quot;: &quot;RETAIL&quot;, &quot;purchases&quot;: 0}}]}, &quot;caution&quot;: {&quot;text&quot;: &quot;2027년 7월 과세유형 전환 시 직전연도 매출이 기준이 되고, 신규개업자는 12개월 환산으로 판단한다. 부동산임대업과 과세유흥장소는 4,800만원이 기준이며, 세금계산서 발급의무자는 예정신고(상반기)도 해야 한다. 가산세·전자세금계산서 발급세액공제는 반영하지 않았다.&quot;}, &quot;next_action&quot;: {&quot;title&quot;: &quot;확인할 것&quot;, &quot;items&quot;: [&quot;매출은 부가세 포함 &#x27;공급대가&#x27;로 넣는다&quot;, &quot;업종이 두 개면 업종별로 나눠 계산해 합산한다&quot;, &quot;4,800만원 미만이면 납부의무는 면제되지만 신고·가산세는 별도다&quot;]}}, &quot;test_vectors&quot;: [{&quot;name&quot;: &quot;소매 8,000만원, 매입 없음&quot;, &quot;inputs&quot;: {&quot;supply&quot;: 80000000, &quot;industry&quot;: &quot;RETAIL&quot;, &quot;purchases&quot;: 0}, &quot;expect&quot;: {&quot;headline&quot;: 1200000.0}}, {&quot;name&quot;: &quot;부동산임대 8,000만원&quot;, &quot;inputs&quot;: {&quot;supply&quot;: 80000000, &quot;industry&quot;: &quot;PROF&quot;, &quot;purchases&quot;: 0}, &quot;expect&quot;: {&quot;headline&quot;: 3200000.0}}, {&quot;name&quot;: &quot;제조 4,000만원 (납부면제)&quot;, &quot;inputs&quot;: {&quot;supply&quot;: 40000000, &quot;industry&quot;: &quot;MFG&quot;, &quot;purchases&quot;: 0}, &quot;expect&quot;: {&quot;headline&quot;: 0.0}}, {&quot;name&quot;: &quot;건설 1억 2,000만원 (기준 초과)&quot;, &quot;inputs&quot;: {&quot;supply&quot;: 120000000, &quot;industry&quot;: &quot;BUILD&quot;, &quot;purchases&quot;: 20000000}, &quot;expect&quot;: {&quot;headline&quot;: 3500000.0}}], &quot;id&quot;: &quot;B90025&quot;, &quot;eligibility_gates&quot;: [{&quot;alternative&quot;: &quot;연 공급대가(부가세 포함)를 입력하세요 (0원 이상).&quot;, &quot;id&quot;: &quot;negative_supply&quot;, &quot;reason&quot;: &quot;공급대가는 음수가 될 수 없습니다.&quot;, &quot;when&quot;: {&quot;left&quot;: {&quot;name&quot;: &quot;supply&quot;, &quot;op&quot;: &quot;var&quot;}, &quot;op&quot;: &quot;lt&quot;, &quot;right&quot;: {&quot;op&quot;: &quot;const&quot;, &quot;value&quot;: 0}}}]},root=document.getElementById(&quot;calc-B90025&quot;);
+if(!root)return;
+function ev(n,sc){var op=n.op;
+ if(op===&quot;const&quot;)return n.value;
+ if(op===&quot;var&quot;)return sc[n.name];
+ if(op===&quot;add&quot;)return ev(n.left,sc)+ev(n.right,sc);
+ if(op===&quot;sub&quot;)return ev(n.left,sc)-ev(n.right,sc);
+ if(op===&quot;mul&quot;)return ev(n.left,sc)*ev(n.right,sc);
+ if(op===&quot;div&quot;){var d=ev(n.right,sc);if(!d)throw new Error(&quot;div0&quot;);return ev(n.left,sc)/d;}
+ if(op===&quot;pow&quot;)return Math.pow(ev(n.left,sc),ev(n.right,sc));
+ if(op===&quot;min&quot;)return Math.min.apply(null,n.values.map(function(v){return ev(v,sc);}));
+ if(op===&quot;max&quot;)return Math.max.apply(null,n.values.map(function(v){return ev(v,sc);}));
+ if(op===&quot;and&quot;)return n.values.every(function(v){return !!ev(v,sc);});
+ if(op===&quot;or&quot;)return n.values.some(function(v){return !!ev(v,sc);});
+ if(op===&quot;not&quot;)return !ev(n.value,sc);
+ if(op===&quot;round&quot;){var d=n.digits||0,m=Math.pow(10,d),v=ev(n.value,sc);return Math.sign(v)*Math.round(Math.abs(v)*m)/m;}
+ if(op===&quot;floor&quot;){var d=n.digits||0,m=Math.pow(10,d);return Math.floor(ev(n.value,sc)*m+1e-9)/m;}
+ if(op===&quot;ceil&quot;){var d=n.digits||0,m=Math.pow(10,d);return Math.ceil(ev(n.value,sc)*m-1e-9)/m;}
+ if(op===&quot;abs&quot;)return Math.abs(ev(n.value,sc));
+ if(op===&quot;neg&quot;)return -ev(n.value,sc);
+ if(op===&quot;lt&quot;)return ev(n.left,sc)&lt;ev(n.right,sc);
+ if(op===&quot;le&quot;)return ev(n.left,sc)&lt;=ev(n.right,sc);
+ if(op===&quot;gt&quot;)return ev(n.left,sc)&gt;ev(n.right,sc);
+ if(op===&quot;ge&quot;)return ev(n.left,sc)&gt;=ev(n.right,sc);
+ if(op===&quot;eq&quot;)return ev(n.left,sc)===ev(n.right,sc);
+ if(op===&quot;ne&quot;)return ev(n.left,sc)!==ev(n.right,sc);
+ if(op===&quot;if&quot;)return ev(n.cond,sc)?ev(n.then,sc):ev(n.else,sc);
+ if(op===&quot;lookup&quot;){var t=spec.tables[n.table],k=ev(n.key,sc);
+   if(typeof k===&quot;number&quot;)k=String(Math.round(k));
+   if(!(k in t.rows)){if(&quot;default&quot; in t)return t.default;throw new Error(&quot;lookup &quot;+k);}
+   return t.rows[k];}
+ if(op===&quot;lookup2&quot;){var g=spec.tables[n.table],rk=ev(n.row,sc),ck=ev(n.col,sc);
+   if(typeof rk===&quot;number&quot;)rk=Math.round(rk);if(typeof ck===&quot;number&quot;)ck=Math.round(ck);
+   var ri=g.rows.indexOf(rk),ci=g.cols.indexOf(ck);
+   if(ri&lt;0||ci&lt;0){if(&quot;default&quot; in g)return g.default;throw new Error(&quot;lookup2&quot;);}
+   return g.values[ri][ci];}
+ if(op===&quot;bracket&quot;){var bt=spec.tables[n.table],v=ev(n.value,sc),lo=0;
+   for(var i=0;i&lt;bt.rows.length;i++){var r=bt.rows[i];
+     if(r.up_to===null||r.up_to===undefined||v&lt;=r.up_to)return r.fixed+(v-lo)*r.rate;
+     lo=r.up_to;}
+   throw new Error(&quot;bracket&quot;);}
+ if(op===&quot;clamp&quot;){var cv=ev(n.value,sc);
+   if(n.min!==null&amp;&amp;n.min!==undefined)cv=Math.max(cv,ev(n.min,sc));
+   if(n.max!==null&amp;&amp;n.max!==undefined)cv=Math.min(cv,ev(n.max,sc));
+   return cv;}
+ throw new Error(&quot;op &quot;+op);}
+function fmt(v,f){if(typeof v===&quot;boolean&quot;)return v?&quot;예&quot;:&quot;아니오&quot;;
+ if(typeof v!==&quot;number&quot;)return String(v);
+ if(f===&quot;krw&quot;)return Math.floor(v).toLocaleString(&quot;ko-KR&quot;)+&quot;원&quot;;
+ if(f===&quot;usd&quot;)return &quot;$&quot;+v.toLocaleString(&quot;en-US&quot;,{minimumFractionDigits:2,maximumFractionDigits:2});
+ if(f===&quot;hours&quot;)return (Math.round(v*10)/10).toLocaleString(&quot;ko-KR&quot;)+&quot;시간&quot;;
+ if(f===&quot;pct&quot;)return (Math.round(v*10)/10)+&quot;%&quot;;
+ if(f===&quot;raw&quot;)return v.toLocaleString(&quot;ko-KR&quot;);
+ return v.toLocaleString(&quot;ko-KR&quot;);}
+function text(t,sc){return String(t).replace(/\{([a-z][a-z0-9_]*)(?:\|(raw|pct|krw|usd))?\}/g,
+ function(m,name,mod){var v=sc[name];if(mod===&quot;krw&quot;)return fmt(v,&quot;krw&quot;);
+  if(mod===&quot;usd&quot;)return fmt(v,&quot;usd&quot;);if(mod===&quot;pct&quot;)return fmt(v,&quot;pct&quot;);
+  if(mod===&quot;raw&quot;)return String(v);
+  return typeof v===&quot;number&quot;?v.toLocaleString(&quot;ko-KR&quot;):String(v);});}
+function run(){var sc={};
+ spec.inputs.forEach(function(inp){var el=root.querySelector(&quot;[data-calc-key=&#x27;&quot;+inp.key+&quot;&#x27;]&quot;);
+  var raw=el?el.value:inp.default;
+  if(inp.type===&quot;number&quot;){var n=parseFloat(String(raw).replace(/,/g,&quot;&quot;));
+   if(isNaN(n))n=inp.default;
+   if(inp.min!==undefined)n=Math.max(inp.min,n);
+   if(inp.max!==undefined)n=Math.min(inp.max,n);sc[inp.key]=n;}
+  else if(inp.type===&quot;toggle&quot;){sc[inp.key]=(raw===&quot;true&quot;||raw===&quot;1&quot;||raw===&quot;on&quot;);}
+  else{sc[inp.key]=raw;}});
+ var out=root.querySelector(&quot;[data-calc-out]&quot;);
+ try{
+  var gates=spec.eligibility_gates||[];
+  for(var i=0;i&lt;gates.length;i++){if(ev(gates[i].when,sc)){
+   out.innerHTML=&quot;&lt;strong&gt;&quot;+gates[i].reason+&quot;&lt;/strong&gt;&quot;+
+    (gates[i].alternative?&quot;&lt;br&gt;&quot;+gates[i].alternative:&quot;&quot;);return;}}
+  var full={};Object.keys(sc).forEach(function(k){full[k]=sc[k];});
+  var steps=spec.steps||{};
+  Object.keys(steps).forEach(function(k){full[k]=ev(steps[k],full);});
+  var o=spec.outputs,h=&quot;&lt;div style=&#x27;font-size:15px;&#x27;&gt;&quot;+o.headline.label+&quot;&lt;/div&gt;&quot;+
+   &quot;&lt;div style=&#x27;font-size:30px;font-weight:800;&#x27;&gt;&quot;+fmt(ev(o.headline.value,full),o.headline.format)+&quot;&lt;/div&gt;&quot;;
+  (o.rows||[]).forEach(function(r){h+=&quot;&lt;div style=&#x27;display:flex;justify-content:space-between;gap:12px;border-top:1px solid #334155;padding:6px 0;&#x27;&gt;&lt;span&gt;&quot;+r.label+&quot;&lt;/span&gt;&lt;strong&gt;&quot;+fmt(ev(r.value,full),r.format)+&quot;&lt;/strong&gt;&lt;/div&gt;&quot;;});
+  if(o.caution&amp;&amp;(!o.caution.when||ev(o.caution.when,full)))
+   h+=&quot;&lt;p style=&#x27;color:#fde68a;&#x27;&gt;&quot;+text(o.caution.text,full)+&quot;&lt;/p&gt;&quot;;
+  if(o.next_action){h+=&quot;&lt;p&gt;&lt;strong&gt;&quot;+(o.next_action.title||&quot;다음 단계&quot;)+&quot;&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;&quot;+
+   o.next_action.items.map(function(it){return &quot;&lt;li&gt;&quot;+text(it,full)+&quot;&lt;/li&gt;&quot;;}).join(&quot;&quot;)+&quot;&lt;/ul&gt;&quot;;}
+  out.innerHTML=h;
+ }catch(e){out.innerHTML=&quot;&lt;strong&gt;입력값을 다시 확인해 주세요.&lt;/strong&gt;&quot;;}}
+root.querySelectorAll(&quot;select,input&quot;).forEach(function(el){
+ el.addEventListener(&quot;change&quot;,run);el.addEventListener(&quot;input&quot;,run);});
+run();
+})();
+&lt;/script&gt;&lt;/div&gt;
+&lt;figure&gt;&lt;img src=&quot;https://images.pexels.com/photos/8296970/pexels-photo-8296970.jpeg?auto=compress&amp;amp;amp;cs=tinysrgb&amp;amp;amp;h=650&amp;amp;amp;w=940&amp;amp;amp;auto=compress&amp;amp;amp;cs=tinysrgb&amp;amp;amp;w=1200&quot; alt=&quot;small business owner reviewing tax documents at desk&quot; loading=&quot;lazy&quot; style=&quot;width:100%;height:auto;&quot;&gt;&lt;/figure&gt;
+
+&lt;p&gt;업종이 두 개 이상이면 업종별로 나눠 계산해 합산하는 방식이 안전합니다. 소매 5,000만원과 부동산임대 3,000만원을 한 덩어리로 보고 40%를 적용하면 실제보다 세액이 커질 수 있습니다. 반대로 부동산임대 매출을 소매 15%로 계산하면 세액이 작아 보이지만, 나중에 업종 정정이 필요해질 수 있습니다. 업종 코드는 단순한 편의 항목이 아니라 세액을 바꾸는 입력값입니다.&lt;/p&gt;
+
+&lt;div class=&quot;tbl&quot;&gt;
+  &lt;p&gt;&lt;strong&gt;연 공급대가 8,000만원, 업종별 계산세액&lt;/strong&gt;&lt;/p&gt;
+  &lt;table border=&quot;1&quot; cellpadding=&quot;8&quot; cellspacing=&quot;0&quot;&gt;
+    &lt;thead&gt;
+      &lt;tr&gt;
+        &lt;th&gt;업종&lt;/th&gt;
+        &lt;th&gt;부가율&lt;/th&gt;
+        &lt;th&gt;계산세액&lt;/th&gt;
+      &lt;/tr&gt;
+    &lt;/thead&gt;
+    &lt;tbody&gt;
+      &lt;tr&gt;&lt;td&gt;소매·음식점&lt;/td&gt;&lt;td&gt;15%&lt;/td&gt;&lt;td&gt;120만원&lt;/td&gt;&lt;/tr&gt;
+      &lt;tr&gt;&lt;td&gt;제조·농림어업&lt;/td&gt;&lt;td&gt;20%&lt;/td&gt;&lt;td&gt;160만원&lt;/td&gt;&lt;/tr&gt;
+      &lt;tr&gt;&lt;td&gt;숙박업&lt;/td&gt;&lt;td&gt;25%&lt;/td&gt;&lt;td&gt;200만원&lt;/td&gt;&lt;/tr&gt;
+      &lt;tr&gt;&lt;td&gt;건설·운수·정보통신&lt;/td&gt;&lt;td&gt;30%&lt;/td&gt;&lt;td&gt;240만원&lt;/td&gt;&lt;/tr&gt;
+      &lt;tr&gt;&lt;td&gt;부동산임대·전문서비스&lt;/td&gt;&lt;td&gt;40%&lt;/td&gt;&lt;td&gt;320만원&lt;/td&gt;&lt;/tr&gt;
+    &lt;/tbody&gt;
+  &lt;/table&gt;
+  &lt;p&gt;매입 세금계산서 공제를 반영하지 않은 계산세액입니다. 공제를 반영하면 납부세액은 줄어들 수 있습니다.&lt;/p&gt;
+&lt;/div&gt;
+
+&lt;div class=&quot;chart&quot;&gt;
+  
+&lt;/div&gt;
+
+&lt;h2&gt;3. 4,800만원 미만이면 납부의무가 면제됩니다&lt;/h2&gt;
+
+&lt;p&gt;해당 과세기간 공급대가가 4,800만원 미만이면 납부의무가 면제됩니다. 예를 들어 제조업 공급대가 4,000만원이면 부가율 20%를 적용해 계산세액이 나오더라도 납부세액은 0원입니다. 계산을 하지 않는 것이 아니라, 계산은 하되 납부의무를 면제하는 구조입니다. 그래서 신고 자체가 필요 없는지, 신고는 하되 납부만 면제되는지는 별도로 확인해야 합니다.&lt;/p&gt;
+&lt;figure&gt;&lt;img src=&quot;https://lh3.googleusercontent.com/d/1D9igJnjZ-alUawTHpIwuK1LAf2vgUR5Q&quot; alt=&quot;차트: 연 매출 8,000만원일 때 업종별 부가세 — 소매 120만원, 제조 160만원, 숙박 200만원, 건설 240만원, 부동산임대 320만원(매입공제 제외).&quot; loading=&quot;lazy&quot; referrerpolicy=&quot;no-referrer&quot; style=&quot;width:100%;height:auto;&quot;&gt;&lt;figcaption&gt;소매 120만원, 제조 160만원, 숙박 200만원, 건설 240만원, 부동산임대 320만원(매입공제 제외).&lt;br&gt;자료: 부가가치세법 제63조, 시행령 제111조②&lt;/figcaption&gt;&lt;/figure&gt;
+
+&lt;p&gt;여기서 조심할 점은 4,800만원 미만 기준과 간이과세 적용 기준이 서로 다르다는 것입니다. 간이과세 기준은 직전연도 공급대가 1억 400만원 미만이고, 부동산임대업과 과세유흥장소는 4,800만원 미만입니다. 반면 납부의무 면제는 해당 과세기간 4,800만원 미만입니다. 두 숫자가 같아 보이지만 적용 대상과 시점이 다릅니다. “작년 매출이 1억 400만원 미만이니 간이과세”와 “올해 매출이 4,800만원 미만이니 납부면제”를 같은 판단으로 섞으면 안 됩니다.&lt;/p&gt;
+
+&lt;div class=&quot;photo&quot;&gt;
+  
+&lt;/div&gt;
+
+&lt;h2&gt;4. 매입 세금계산서 공제는 0.5%입니다&lt;/h2&gt;
+
+&lt;p&gt;매입 세금계산서를 받았다면 공급대가의 0.5%를 공제합니다. 예를 들어 매입 세금계산서 공급대가가 2,000만원이면 2,000만원 × 0.5% = 10만원이 공제됩니다. 계산세액이 240만원이라면 공제 후 세액은 230만원입니다. 공제액이 계산세액보다 크면 공제는 계산세액까지만 적용됩니다. 즉 세액이 0원 아래로 내려가 환급되는 구조가 아닙니다.&lt;/p&gt;
+
+&lt;p&gt;건설업 공급대가 1억 2,000만원, 매입 세금계산서 공급대가 2,000만원을 예로 들어보겠습니다. 먼저 계산세액은 1억 2,000만원 × 30% × 10% = 360만원입니다. 매입 공제는 2,000만원 × 0.5% = 10만원입니다. 공제 후 세액은 350만원입니다. 이때 공급대가 1억 2,000만원은 간이과세 기준인 1억 400만원을 넘기 때문에 간이과세 적용 대상이 아닙니다. 계산 구조를 이해하기 위한 예시일 뿐, 실제 적용 여부는 기준금액과 업종을 함께 봐야 합니다.&lt;/p&gt;
+
+&lt;div class=&quot;tbl&quot;&gt;
+  &lt;p&gt;&lt;strong&gt;계산 예시: 건설업 1억 2,000만원, 매입 2,000만원&lt;/strong&gt;&lt;/p&gt;
+&lt;figure&gt;&lt;img src=&quot;https://images.pexels.com/photos/7688524/pexels-photo-7688524.jpeg?auto=compress&amp;amp;amp;cs=tinysrgb&amp;amp;amp;h=650&amp;amp;amp;w=940&amp;amp;amp;auto=compress&amp;amp;amp;cs=tinysrgb&amp;amp;amp;w=1200&quot; alt=&quot;calculator and VAT invoice on wooden table&quot; loading=&quot;lazy&quot; style=&quot;width:100%;height:auto;&quot;&gt;&lt;/figure&gt;
+  &lt;table border=&quot;1&quot; cellpadding=&quot;8&quot; cellspacing=&quot;0&quot;&gt;
+    &lt;thead&gt;
+      &lt;tr&gt;
+        &lt;th&gt;항목&lt;/th&gt;
+        &lt;th&gt;금액&lt;/th&gt;
+      &lt;/tr&gt;
+    &lt;/thead&gt;
+    &lt;tbody&gt;
+      &lt;tr&gt;&lt;td&gt;공급대가&lt;/td&gt;&lt;td&gt;1억 2,000만원&lt;/td&gt;&lt;/tr&gt;
+      &lt;tr&gt;&lt;td&gt;계산세액(30% × 10%)&lt;/td&gt;&lt;td&gt;360만원&lt;/td&gt;&lt;/tr&gt;
+      &lt;tr&gt;&lt;td&gt;매입 공제(0.5%)&lt;/td&gt;&lt;td&gt;10만원&lt;/td&gt;&lt;/tr&gt;
+      &lt;tr&gt;&lt;td&gt;공제 후 세액&lt;/td&gt;&lt;td&gt;350만원&lt;/td&gt;&lt;/tr&gt;
+    &lt;/tbody&gt;
+  &lt;/table&gt;
+&lt;/div&gt;
+
+&lt;div class=&quot;photo&quot;&gt;
+  
+&lt;/div&gt;
+
+&lt;h2&gt;5. 간이과세 대상인지 먼저 판별해야 합니다&lt;/h2&gt;
+
+&lt;p&gt;세액 계산보다 먼저 볼 것은 간이과세 적용 여부입니다. 기준은 직전연도 공급대가 1억 400만원 미만입니다. 부동산임대업과 과세유흥장소는 4,800만원 미만입니다. 신규개업자는 12개월 환산으로 판단합니다. 이 기준을 넘으면 간이과세 계산식 자체를 적용할 수 없습니다. 계산기에서도 공급대가가 1억 400만원을 넘으면 간이과세 적용 여부가 ‘대상 아님’으로 표시됩니다.&lt;/p&gt;
+
+&lt;p&gt;업종이 부동산임대라면 기준이 4,800만원으로 낮아진다는 점도 중요합니다. 소매업으로 8,000만원을 벌면 간이과세 기준 1억 400만원 미만에 들어갈 수 있지만, 부동산임대업으로 8,000만원을 벌면 4,800만원 기준을 넘습니다. 같은 매출이라도 업종에 따라 간이과세 대상 여부가 달라지는 것입니다. 그래서 계산 전에 업종 코드와 기준금액을 먼저 확인해야 합니다.&lt;/p&gt;
+
+&lt;div class=&quot;photo&quot;&gt;
+  
+&lt;/div&gt;
+
+&lt;h2&gt;6. 신고와 납부는 별개입니다&lt;/h2&gt;
+
+&lt;p&gt;납부의무가 면제되어도 신고 의무까지 자동으로 사라지는 것은 아닙니다. 세금계산서 발급의무자는 예정신고를 해야 하고, 가산세나 전자세금계산서 발급세액공제는 계산에 반영되지 않습니다. 계산기는 본세 계산을 빠르게 보여주는 도구이고, 신고 여부와 가산세는 별도 확인 영역입니다. “계산기에서 0원이 나왔으니 아무것도 하지 않아도 된다”라고 단정하면 위험합니다.&lt;/p&gt;
+
+&lt;p&gt;또한 간이과세자는 연 1회 신고 구조를 기본으로 하지만, 세금계산서 발급의무자는 예정신고가 붙습니다. 매입 세금계산서 공제도 모든 매입에 자동 적용되는 것이 아니라 세금계산서를 받은 공급대가에 0.5%를 적용하는 방식입니다. 현금영수증이나 신용카드 매출전표만으로는 같은 공제가 적용되지 않을 수 있으므로, 매입 자료를 유형별로 분리해 두는 것이 좋습니다.&lt;/p&gt;
+&lt;figure&gt;&lt;img src=&quot;https://images.pexels.com/photos/5414060/pexels-photo-5414060.jpeg?auto=compress&amp;amp;amp;cs=tinysrgb&amp;amp;amp;h=650&amp;amp;amp;w=940&amp;amp;amp;auto=compress&amp;amp;amp;cs=tinysrgb&amp;amp;amp;w=1200&quot; alt=&quot;storefront owner checking annual sales ledger&quot; loading=&quot;lazy&quot; style=&quot;width:100%;height:auto;&quot;&gt;&lt;/figure&gt;
+
+&lt;h2&gt;7. 계산기에서 바로 확인할 것&lt;/h2&gt;
+
+&lt;p&gt;계산기에 넣을 값은 세 가지입니다. 연 공급대가(부가세 포함 매출), 업종, 매입 세금계산서 받은 공급대가입니다. 연 공급대가 8,000만원, 업종 소매·음식점(15%), 매입 0원을 넣으면 납부세액 120만원이 나옵니다. 같은 8,000만원에서 업종을 부동산임대·전문서비스(40%)로 바꾸면 320만원이 나옵니다. 여기에 매입 세금계산서 공급대가 2,000만원을 넣으면 10만원이 공제되어 310만원이 됩니다.&lt;/p&gt;
+
+&lt;p&gt;공급대가를 4,000만원으로 낮추고 업종을 제조·농림어업(20%)으로 바꾸면 계산세액은 80만원이지만, 4,800만원 미만이라 납부세액은 0원으로 표시됩니다. 공급대가를 1억 2,000만원으로 올리고 건설·운수·정보통신(30%), 매입 2,000만원을 넣으면 350만원이 나옵니다. 다만 이 경우 간이과세 적용 여부는 ‘대상 아님’으로 표시됩니다. 계산 결과와 적용 여부를 함께 봐야 하는 이유입니다.&lt;/p&gt;
+
+&lt;div class=&quot;photo&quot;&gt;
+  
+&lt;/div&gt;
+
+&lt;h2&gt;자주 묻는 질문&lt;/h2&gt;
+
+&lt;h3&gt;Q1. 매출 8,000만원이면 부가세가 800만원인가요?&lt;/h3&gt;
+&lt;p&gt;아닙니다. 간이과세자는 공급대가 × 부가율 × 10%로 계산합니다. 소매·음식점 15%라면 8,000만원 × 15% × 10% = 120만원입니다. 부동산임대·전문서비스 40%라면 320만원입니다. 매출에 10%를 바로 곱하는 일반과세자 계산과 다릅니다.&lt;/p&gt;
+
+&lt;h3&gt;Q2. 4,800만원 미만이면 신고도 안 해도 되나요?&lt;/h3&gt;
+&lt;p&gt;납부의무는 면제되지만 신고 의무와 가산세는 별도입니다. 세금계산서 발급의무자는 예정신고도 해야 합니다. 계산기 결과가 0원이어도 신고 여부는 국세청 안내와 세무 전문가 확인이 필요합니다.&lt;/p&gt;
+
+&lt;h3&gt;Q3. 매입 세금계산서 공제는 얼마나 되나요?&lt;/h3&gt;
+&lt;p&gt;매입 세금계산서를 받은 공급대가의 0.5%입니다. 매입 공급대가 2,000만원이면 10만원이 공제됩니다. 공제액이 계산세액보다 크면 계산세액까지만 공제되고, 환급되지 않습니다.&lt;/p&gt;
+&lt;figure&gt;&lt;img src=&quot;https://images.pexels.com/photos/5900134/pexels-photo-5900134.jpeg?auto=compress&amp;amp;amp;cs=tinysrgb&amp;amp;amp;h=650&amp;amp;amp;w=940&amp;amp;amp;auto=compress&amp;amp;amp;cs=tinysrgb&amp;amp;amp;w=1200&quot; alt=&quot;laptop showing VAT calculator and receipts&quot; loading=&quot;lazy&quot; style=&quot;width:100%;height:auto;&quot;&gt;&lt;/figure&gt;
+
+&lt;h3&gt;Q4. 업종이 두 개면 어떻게 계산하나요?&lt;/h3&gt;
+&lt;p&gt;업종별로 공급대가와 부가율을 각각 적용해 계산한 뒤 합산하는 방식이 안전합니다. 소매 15% 매출과 부동산임대 40% 매출을 한 업종으로 섞으면 세액이 달라집니다. 업종별 매출 비중을 먼저 나눠야 합니다.&lt;/p&gt;
+
+&lt;h3&gt;Q5. 부동산임대업은 기준이 왜 다른가요?&lt;/h3&gt;
+&lt;p&gt;부동산임대업과 과세유흥장소는 간이과세 기준이 4,800만원 미만입니다. 일반 간이과세 기준인 1억 400만원 미만과 다릅니다. 같은 8,000만원 매출이라도 부동산임대업이면 기준을 넘을 수 있습니다.&lt;/p&gt;
+
+&lt;h2&gt;더 확인할 글&lt;/h2&gt;
+&lt;p&gt;간이과세 계산을 했다면 다음 단계는 신고 구조와 업종 판정입니다. 관련 계산과 기준은 아래 글에서 이어서 확인할 수 있습니다.&lt;/p&gt;
+&lt;ul&gt;
+  &lt;li&gt;&lt;h2&gt;함께 보면 좋은 글&lt;/h2&gt;&lt;p&gt;아래 글도 함께 확인해 보세요.&lt;/p&gt;&lt;ul style=&quot;margin:1em 0;padding:14px 16px;background:#f8fafc;border:1px solid #dbe4f0;border-radius:12px;&quot;&gt;&lt;li&gt;&lt;a href=&quot;https://cashpond.kr/entry/privacy-access-request-guide&quot;&gt;개인정보 열람 청구 시 법제처 법령정보총괄과 연락처 확인&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://cashpond.kr/entry/2026-severance-pay-calculator&quot;&gt;퇴직금 계산 2026: 평균임금 3개월, 1년에 30일분, 365일 비례식&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;h2&gt;지금 할 일&lt;/h2&gt;
+&lt;p&gt;계산기를 열고 연 공급대가(부가세 포함 매출), 업종, 매입 세금계산서 공급대가를 입력하세요. 결과 화면에서 납부세액, 계산세액, 매입 공제, 공제 후 세액, 납부면제 여부, 간이과세 적용 여부를 한 번에 확인할 수 있습니다. 업종이 두 개라면 업종별로 나눠 계산한 뒤 합산하세요.&lt;/p&gt;
+
+&lt;div class=&quot;v2-cta&quot;&gt;&lt;p&gt;&lt;strong&gt;For your business:&lt;/strong&gt; get a free website care report — &lt;a href=&quot;https://website-care-report.pages.dev/?utm_source=kr_cashpond&amp;utm_medium=post&amp;utm_campaign=2026-simplified-vat-calculator&quot; rel=&quot;nofollow noopener noreferrer&quot;&gt;website-care-report.pages.dev&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
+    <category>생활금융·지원금</category>
+    <pubDate>Wed, 16 Dec 2026 05:58:34 +0900</pubDate>
+  </item>
   <item>
     <title>종합소득세 2026: 과세표준 8구간, 산출세액과 지방소득세까지 한 번에</title>
     <link>https://cashpond.kr/entry/2026-income-tax-bracket-calculator-kr</link>
@@ -3952,22 +4224,7 @@ run();
     <category>생활금융·지원금</category>
     <pubDate>Mon, 30 Nov 2026 12:11:56 +0900</pubDate>
   </item>
-  <item>
-    <title>의료급여 175만 원 감액조정, 이의신청 기각됐다면? 행정심판 청구 안내</title>
-    <link>https://cashpond.kr/entry/medical-benefit-cost-reduction-dispute</link>
-    <guid isPermaLink="true">https://cashpond.kr/entry/medical-benefit-cost-reduction-dispute</guid>
-    <description>&lt;figure&gt;&lt;img alt=&quot;의료급여비용 감액조정 사건 — 병원 청구와 심사평가원 감액조정&quot; src=&quot;https://images.pexels.com/photos/18087826/pexels-photo-18087826.jpeg?auto=compress&amp;amp;cs=tinysrgb&amp;amp;h=650&amp;amp;w=940&amp;amp;auto=compress&amp;amp;cs=tinysrgb&amp;amp;w=1200&quot;/&gt;
-&lt;figcaption&gt;의료급여비용 감액조정 사건 — 병원 청구와 심사평가원 감액조정 — Photo by Junsu Park / Pexels&lt;/figcaption&gt;
-&lt;/figure&gt;
-&lt;p data-ke-size=&quot;size16&quot;&gt;병원에서 청구한 의료급여비용 600만 원 중 175만 원이 깎였습니다. 병원이 이의신청을 냈지만 기각됐고, 행정심판까지 청구했지만 결국 기각됐습니다. 왜 175만 원이 깎였고, 어디서 뒤집혔을까요?&lt;/p&gt;
-&lt;p data-ke-size=&quot;size16&quot;&gt;이 글은 국민권익위원회 심판례 2003-12828을 통해 감액조정이 어떻게 결정되고, 이의신청과 행정심판에서 무엇을 따지는지 정리합니다. 감액조정 통보를 받았거나 행정심판을 고민하는 병원 실무자라면, 끝까지 읽어두세요.&lt;/p&gt;
-&lt;p data-ke-size=&quot;size16&quot;&gt;관련 글: 건강보험에서 의료비 본인부담이 어떻게 제한되는지는 &lt;a href=&quot;/entry/%EA%B5%AD%EB%AF%BC%EA%B1%B4%EA%B0%95%EB%B3%B4%ED%97%98-%EB%B3%B8%EC%9D%B8%EB%B6%80%EB%8B%B4-%EC%83%81%ED%95%9C%EC%A0%9C-%EB%82%B4-%EC%A7%80%EA%B0%91%EC%9D%84-%EC%A7%80%ED%82%A4%EB%8A%94-%EB%B2%95%EC%A0%81-%EA%B8%B0%EC%A4%80&quot;&gt;국민건강보험 본인부담 상한제 정리&lt;/a&gt;에서, 건강보험으로 받는 검진의 대상과 비용은 &lt;a href=&quot;/entry/2026%EB%85%84-%EA%B5%AD%EA%B0%80%EA%B1%B4%EA%B0%95%EA%B2%80%EC%A7%84-%EB%8C%80%EC%83%81%EC%9E%90-%ED%99%95%EC%9D%B8%EB%B6%80%ED%84%B0-%EC%98%88%EC%95%BD%EA%B9%8C%EC%A7%80%EF%BD%9C%EA%B2%80%EC%A7%84-%ED%95%AD%EB%AA%A9%C2%B7%EB%B9%84%EC%9A%A9%C2%B7%EB%AF%B8%EC%88%98%EA%B2%80-%EB%B6%88%EC%9D%B4%EC%9D%B5-%EC%B4%9D%EC%A0%95%EB%A6%AC&quot;&gt;2026년 국가건강검진 대상자 확인부터 예약까지&lt;/a&gt;에서 확인할 수 있습니다.&lt;/p&gt;
-&lt;h2 data-ke-size=&quot;size26&quot;&gt;의료급여비용 감액조정이란 무엇인가요?&lt;/h2&gt;
-&lt;blockquote data-ke-style=&quot;style1&quot;&gt;
-&lt;p data-ke-size=&quot;size16&quot;&gt;환자는 고령으로 오랫동안 하배부 동통과 하지</description>
-    <category>생활금융·지원금</category>
-    <pubDate>Mon, 30 Nov 2026 03:24:20 +0900</pubDate>
-  </item>
+
 
 
 
