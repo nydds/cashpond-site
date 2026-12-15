@@ -5,9 +5,217 @@
   <link>https://cashpond.kr/</link>
   <description>한국과 미국의 거시경제·세금·금융 실무 가이드 — 연말정산·청약·대출·배당을 숫자와 출처로 정리합니다</description>
   <language>ko</language>
-  <pubDate>Tue, 15 Dec 2026 21:59:07 +0900</pubDate>
-  <lastBuildDate>Tue, 15 Dec 2026 21:59:07 +0900</lastBuildDate>
+  <pubDate>Wed, 16 Dec 2026 02:00:38 +0900</pubDate>
+  <lastBuildDate>Wed, 16 Dec 2026 02:00:38 +0900</lastBuildDate>
   <managingEditor>Money복사기</managingEditor>
+  <item>
+    <title>종합소득세 2026: 과세표준 8구간, 산출세액과 지방소득세까지 한 번에</title>
+    <link>https://cashpond.kr/entry/2026-income-tax-bracket-calculator-kr</link>
+    <guid isPermaLink="true">https://cashpond.kr/entry/2026-income-tax-bracket-calculator-kr</guid>
+    <description>&lt;h2&gt;종합소득세 2026: 과세표준 8구간, 산출세액과 지방소득세까지 한 번에&lt;/h2&gt;
+&lt;p class=&quot;v2-core-answer&quot;&gt;&lt;strong&gt;과세표준 5,000만원이면 2026년 종합소득세 산출세액은 6,240,000원이고, 한계세율은 15%입니다.&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;여기에 개인지방소득세 10%를 더하면 총부담은 6,864,000원입니다. 이 글의 계산은 소득세법 제55조의 기본세율 8구간을 초과분 방식으로 적용해 산출세액을 내고, 지방세법 제103조의13에 따른 지방소득세 10%를 더하는 데서 출발합니다. 세액공제·감면은 반영하지 않은 ‘산출세액’ 기준이므로, 실제 신고서의 결정세액과는 다를 수 있습니다. 아래 계산기는 과세표준을 넣으면 국세와 지방세를 한 번에 보여주고, 1,400만원 이하 6%부터 10억원 초과 45%까지 어느 구간에 서 있는지 바로 확인하게 해줍니다.&lt;/p&gt;
+
+  &lt;div class=&quot;tldr&quot;&gt;
+    &lt;h2&gt;TLDR&lt;/h2&gt;
+    &lt;ul&gt;
+      &lt;li&gt;과세표준 5,000만원 기준 산출세액은 6,240,000원, 한계세율 15%입니다.&lt;/li&gt;
+      &lt;li&gt;개인지방소득세는 산출세액의 10%입니다. 6,240,000원이면 지방세 624,000원, 총부담 6,864,000원입니다.&lt;/li&gt;
+      &lt;li&gt;계산기는 8구간 누진을 초과분 방식으로 처리해 구간 경계에서도 1원 차이 없이 떨어지는지 검산했습니다.&lt;/li&gt;
+      &lt;li&gt;이 결과는 산출세액이지 결정세액이 아닙니다. 소득공제·세액공제·감면은 별도입니다.&lt;/li&gt;
+      &lt;li&gt;비교 시나리오는 1,000만원·3,000만원·5,000만원·1억원입니다.&lt;/li&gt;
+    &lt;/ul&gt;
+  &lt;/div&gt;
+
+  &lt;h2&gt;구간표보다 먼저 볼 것: 내 과세표준의 산출세액&lt;/h2&gt;
+  &lt;p&gt;종합소득세 글을 찾다 보면 8구간 표를 먼저 만납니다. 1,400만원 이하 6%, 5,000만원 이하 15%, 8,800만원 이하 24%, 1억 5,000만원 이하 35%, 3억원 이하 38%, 5억원 이하 40%, 10억원 이하 42%, 10억원 초과 45%입니다. 하지만 표만 보고 내 상황을 바로 알기는 어렵습니다. 표의 ‘세율’은 구간 전체에 붙는 단일 세율이 아니라, 경계를 넘는 금액에만 붙는 한계세율이기 때문입니다. 그래서 필요한 것은 “내 과세표준이면 얼마”를 계산하는 일입니다.&lt;/p&gt;
+  &lt;p&gt;이 계산기는 과세표준을 넣으면 기본세율 8구간을 초과분 방식으로 적용합니다. 예를 들어 과세표준 5,000만원은 1,400만원까지 6%가 붙고, 1,400만원을 넘는 3,600만원에 15%가 붙는 식입니다. 표의 누진공제를 외우지 않아도 같은 결과가 나오도록 계산 단계를 고정했습니다.&lt;/p&gt;
+&lt;div class=&quot;calc-cta&quot; style=&quot;background:#1e3a8a;border-radius:14px;padding:20px;margin:24px 0;color:#fff;font-family:system-ui,sans-serif;&quot;&gt;&lt;span style=&quot;color:#fbbf24;font-weight:700;&quot;&gt;&amp;#9889; 무료 계산기&lt;/span&gt;&lt;div style=&quot;font-size:20px;font-weight:800;margin:6px 0;&quot;&gt;&lt;a href=&quot;#calc-B90024&quot; style=&quot;color:#fff;&quot;&gt;2026 종합소득세 산출세액 (기본세율 8구간)&lt;/a&gt;&lt;/div&gt;&lt;div&gt;내 숫자를 넣으면 결과가 바로 바뀝니다.&lt;/div&gt;&lt;div id=&quot;calc-B90024&quot;&gt;&lt;label style=&quot;display:block;margin-top:8px;font-weight:700;&quot;&gt;종합소득 과세표준(원)&lt;/label&gt;&lt;input type=&quot;number&quot; data-calc-key=&quot;tax_base&quot; value=&quot;50000000&quot; min=&quot;0&quot; max=&quot;10000000000&quot; style=&quot;width:100%;padding:8px;box-sizing:border-box;&quot;&gt;&lt;div data-calc-out style=&quot;margin-top:14px;background:rgba(255,255,255,.08);border-radius:10px;padding:14px;&quot;&gt;&lt;/div&gt;&lt;/div&gt;&lt;script&gt;
+(function(){
+var spec={&quot;schema&quot;: &quot;calc_spec/v1&quot;, &quot;title&quot;: &quot;2026 종합소득세 산출세액 (기본세율 8구간)&quot;, &quot;description&quot;: &quot;과세표준에 소득세법 제55조 기본세율을 적용해 산출세액을 내고, 개인지방소득세 10%를 더해 총부담을 계산한다. 세액공제·감면은 반영하지 않는다. 10원 미만은 표시 단계에서 절사한다.&quot;, &quot;inputs&quot;: [{&quot;key&quot;: &quot;tax_base&quot;, &quot;label&quot;: &quot;종합소득 과세표준(원)&quot;, &quot;type&quot;: &quot;number&quot;, &quot;default&quot;: 50000000, &quot;min&quot;: 0, &quot;max&quot;: 10000000000}], &quot;tables&quot;: {&quot;brackets_2026&quot;: {&quot;rows&quot;: [{&quot;fixed&quot;: 0, &quot;rate&quot;: 0.06, &quot;up_to&quot;: 14000000}, {&quot;fixed&quot;: 840000, &quot;rate&quot;: 0.15, &quot;up_to&quot;: 50000000}, {&quot;fixed&quot;: 6240000, &quot;rate&quot;: 0.24, &quot;up_to&quot;: 88000000}, {&quot;fixed&quot;: 15360000, &quot;rate&quot;: 0.35, &quot;up_to&quot;: 150000000}, {&quot;fixed&quot;: 37060000, &quot;rate&quot;: 0.38, &quot;up_to&quot;: 300000000}, {&quot;fixed&quot;: 94060000, &quot;rate&quot;: 0.4, &quot;up_to&quot;: 500000000}, {&quot;fixed&quot;: 174060000, &quot;rate&quot;: 0.42, &quot;up_to&quot;: 1000000000}, {&quot;fixed&quot;: 384060000, &quot;rate&quot;: 0.45, &quot;up_to&quot;: null}], &quot;type&quot;: &quot;brackets&quot;}}, &quot;steps&quot;: {&quot;ladder&quot;: {&quot;op&quot;: &quot;bracket&quot;, &quot;table&quot;: &quot;brackets_2026&quot;, &quot;value&quot;: {&quot;name&quot;: &quot;tax_base&quot;, &quot;op&quot;: &quot;var&quot;}}, &quot;tax&quot;: {&quot;op&quot;: &quot;var&quot;, &quot;name&quot;: &quot;ladder&quot;}, &quot;local&quot;: {&quot;op&quot;: &quot;mul&quot;, &quot;left&quot;: {&quot;op&quot;: &quot;var&quot;, &quot;name&quot;: &quot;tax&quot;}, &quot;right&quot;: {&quot;op&quot;: &quot;const&quot;, &quot;value&quot;: 0.1}}, &quot;total&quot;: {&quot;op&quot;: &quot;mul&quot;, &quot;left&quot;: {&quot;op&quot;: &quot;var&quot;, &quot;name&quot;: &quot;tax&quot;}, &quot;right&quot;: {&quot;op&quot;: &quot;const&quot;, &quot;value&quot;: 1.1}}, &quot;marginal&quot;: {&quot;op&quot;: &quot;if&quot;, &quot;cond&quot;: {&quot;op&quot;: &quot;le&quot;, &quot;left&quot;: {&quot;op&quot;: &quot;var&quot;, &quot;name&quot;: &quot;tax_base&quot;}, &quot;right&quot;: {&quot;op&quot;: &quot;const&quot;, &quot;value&quot;: 14000000}}, &quot;then&quot;: {&quot;op&quot;: &quot;const&quot;, &quot;value&quot;: 0.06}, &quot;else&quot;: {&quot;op&quot;: &quot;if&quot;, &quot;cond&quot;: {&quot;op&quot;: &quot;le&quot;, &quot;left&quot;: {&quot;op&quot;: &quot;var&quot;, &quot;name&quot;: &quot;tax_base&quot;}, &quot;right&quot;: {&quot;op&quot;: &quot;const&quot;, &quot;value&quot;: 50000000}}, &quot;then&quot;: {&quot;op&quot;: &quot;const&quot;, &quot;value&quot;: 0.15}, &quot;else&quot;: {&quot;op&quot;: &quot;if&quot;, &quot;cond&quot;: {&quot;op&quot;: &quot;le&quot;, &quot;left&quot;: {&quot;op&quot;: &quot;var&quot;, &quot;name&quot;: &quot;tax_base&quot;}, &quot;right&quot;: {&quot;op&quot;: &quot;const&quot;, &quot;value&quot;: 88000000}}, &quot;then&quot;: {&quot;op&quot;: &quot;const&quot;, &quot;value&quot;: 0.24}, &quot;else&quot;: {&quot;op&quot;: &quot;if&quot;, &quot;cond&quot;: {&quot;op&quot;: &quot;le&quot;, &quot;left&quot;: {&quot;op&quot;: &quot;var&quot;, &quot;name&quot;: &quot;tax_base&quot;}, &quot;right&quot;: {&quot;op&quot;: &quot;const&quot;, &quot;value&quot;: 150000000}}, &quot;then&quot;: {&quot;op&quot;: &quot;const&quot;, &quot;value&quot;: 0.35}, &quot;else&quot;: {&quot;op&quot;: &quot;if&quot;, &quot;cond&quot;: {&quot;op&quot;: &quot;le&quot;, &quot;left&quot;: {&quot;op&quot;: &quot;var&quot;, &quot;name&quot;: &quot;tax_base&quot;}, &quot;right&quot;: {&quot;op&quot;: &quot;const&quot;, &quot;value&quot;: 300000000}}, &quot;then&quot;: {&quot;op&quot;: &quot;const&quot;, &quot;value&quot;: 0.38}, &quot;else&quot;: {&quot;op&quot;: &quot;if&quot;, &quot;cond&quot;: {&quot;op&quot;: &quot;le&quot;, &quot;left&quot;: {&quot;op&quot;: &quot;var&quot;, &quot;name&quot;: &quot;tax_base&quot;}, &quot;right&quot;: {&quot;op&quot;: &quot;const&quot;, &quot;value&quot;: 500000000}}, &quot;then&quot;: {&quot;op&quot;: &quot;const&quot;, &quot;value&quot;: 0.4}, &quot;else&quot;: {&quot;op&quot;: &quot;if&quot;, &quot;cond&quot;: {&quot;op&quot;: &quot;le&quot;, &quot;left&quot;: {&quot;op&quot;: &quot;var&quot;, &quot;name&quot;: &quot;tax_base&quot;}, &quot;right&quot;: {&quot;op&quot;: &quot;const&quot;, &quot;value&quot;: 1000000000}}, &quot;then&quot;: {&quot;op&quot;: &quot;const&quot;, &quot;value&quot;: 0.42}, &quot;else&quot;: {&quot;op&quot;: &quot;const&quot;, &quot;value&quot;: 0.45}}}}}}}}}, &quot;outputs&quot;: {&quot;headline&quot;: {&quot;label&quot;: &quot;산출세액(국세)&quot;, &quot;value&quot;: {&quot;op&quot;: &quot;var&quot;, &quot;name&quot;: &quot;tax&quot;}, &quot;format&quot;: &quot;krw&quot;}, &quot;rows&quot;: [{&quot;label&quot;: &quot;개인지방소득세(10%)&quot;, &quot;value&quot;: {&quot;op&quot;: &quot;var&quot;, &quot;name&quot;: &quot;local&quot;}, &quot;format&quot;: &quot;krw&quot;}, {&quot;label&quot;: &quot;총 부담(국세+지방세)&quot;, &quot;value&quot;: {&quot;op&quot;: &quot;var&quot;, &quot;name&quot;: &quot;total&quot;}, &quot;format&quot;: &quot;krw&quot;}, {&quot;label&quot;: &quot;한계세율&quot;, &quot;value&quot;: {&quot;op&quot;: &quot;var&quot;, &quot;name&quot;: &quot;marginal&quot;}, &quot;format&quot;: &quot;pct&quot;}, {&quot;label&quot;: &quot;과세표준&quot;, &quot;value&quot;: {&quot;op&quot;: &quot;var&quot;, &quot;name&quot;: &quot;tax_base&quot;}, &quot;format&quot;: &quot;krw&quot;}], &quot;comparison&quot;: {&quot;type&quot;: &quot;scenarios&quot;, &quot;label&quot;: &quot;과세표준 1,000만·3,000만·5,000만·1억·3억&quot;, &quot;format&quot;: &quot;krw&quot;, &quot;scenarios&quot;: [{&quot;label&quot;: &quot;1,000만원&quot;, &quot;inputs&quot;: {&quot;tax_base&quot;: 10000000}}, {&quot;label&quot;: &quot;3,000만원&quot;, &quot;inputs&quot;: {&quot;tax_base&quot;: 30000000}}, {&quot;label&quot;: &quot;5,000만원&quot;, &quot;inputs&quot;: {&quot;tax_base&quot;: 50000000}}, {&quot;label&quot;: &quot;1억원&quot;, &quot;inputs&quot;: {&quot;tax_base&quot;: 100000000}}]}, &quot;caution&quot;: {&quot;text&quot;: &quot;산출세액이지 결정세액이 아니다. 근로소득공제·인적공제·연금보험료공제·특별세액공제·표준세액공제와 세액공제(근로소득세액공제, 자녀세액공제 등)를 반영하지 않았다. 실제 신고는 국세청 홈택스 모의계산으로 확인해야 한다.&quot;}, &quot;next_action&quot;: {&quot;title&quot;: &quot;확인할 것&quot;, &quot;items&quot;: [&quot;과세표준은 총수입에서 필요경비·소득공제를 뺀 금액이다&quot;, &quot;지방소득세 10%를 합쳐야 실제 납부액이 된다&quot;, &quot;성실신고확인 대상이면 세액공제·감면이 달라진다&quot;]}}, &quot;test_vectors&quot;: [{&quot;name&quot;: &quot;과세표준 1,000만원 (6%)&quot;, &quot;inputs&quot;: {&quot;tax_base&quot;: 10000000}, &quot;expect&quot;: {&quot;headline&quot;: 600000.0}}, {&quot;name&quot;: &quot;과세표준 5,000만원 (15% 경계)&quot;, &quot;inputs&quot;: {&quot;tax_base&quot;: 50000000}, &quot;expect&quot;: {&quot;headline&quot;: 6240000.0}}, {&quot;name&quot;: &quot;과세표준 1억원 (35%)&quot;, &quot;inputs&quot;: {&quot;tax_base&quot;: 100000000}, &quot;expect&quot;: {&quot;headline&quot;: 19560000.0}}, {&quot;name&quot;: &quot;과세표준 3억원 (38% 경계)&quot;, &quot;inputs&quot;: {&quot;tax_base&quot;: 300000000}, &quot;expect&quot;: {&quot;headline&quot;: 94060000.0}}, {&quot;name&quot;: &quot;과세표준 15억원 (45%)&quot;, &quot;inputs&quot;: {&quot;tax_base&quot;: 1500000000}, &quot;expect&quot;: {&quot;headline&quot;: 609060000.0}}], &quot;id&quot;: &quot;B90024&quot;, &quot;eligibility_gates&quot;: [{&quot;alternative&quot;: &quot;과세표준(소득금액에서 소득공제를 뺀 금액)을 입력하세요 (0원 이상).&quot;, &quot;id&quot;: &quot;negative_base&quot;, &quot;reason&quot;: &quot;과세표준은 음수가 될 수 없습니다.&quot;, &quot;when&quot;: {&quot;left&quot;: {&quot;name&quot;: &quot;tax_base&quot;, &quot;op&quot;: &quot;var&quot;}, &quot;op&quot;: &quot;lt&quot;, &quot;right&quot;: {&quot;op&quot;: &quot;const&quot;, &quot;value&quot;: 0}}}]},root=document.getElementById(&quot;calc-B90024&quot;);
+if(!root)return;
+function ev(n,sc){var op=n.op;
+ if(op===&quot;const&quot;)return n.value;
+ if(op===&quot;var&quot;)return sc[n.name];
+ if(op===&quot;add&quot;)return ev(n.left,sc)+ev(n.right,sc);
+ if(op===&quot;sub&quot;)return ev(n.left,sc)-ev(n.right,sc);
+ if(op===&quot;mul&quot;)return ev(n.left,sc)*ev(n.right,sc);
+ if(op===&quot;div&quot;){var d=ev(n.right,sc);if(!d)throw new Error(&quot;div0&quot;);return ev(n.left,sc)/d;}
+ if(op===&quot;pow&quot;)return Math.pow(ev(n.left,sc),ev(n.right,sc));
+ if(op===&quot;min&quot;)return Math.min.apply(null,n.values.map(function(v){return ev(v,sc);}));
+ if(op===&quot;max&quot;)return Math.max.apply(null,n.values.map(function(v){return ev(v,sc);}));
+ if(op===&quot;and&quot;)return n.values.every(function(v){return !!ev(v,sc);});
+ if(op===&quot;or&quot;)return n.values.some(function(v){return !!ev(v,sc);});
+ if(op===&quot;not&quot;)return !ev(n.value,sc);
+ if(op===&quot;round&quot;){var d=n.digits||0,m=Math.pow(10,d),v=ev(n.value,sc);return Math.sign(v)*Math.round(Math.abs(v)*m)/m;}
+ if(op===&quot;floor&quot;){var d=n.digits||0,m=Math.pow(10,d);return Math.floor(ev(n.value,sc)*m+1e-9)/m;}
+ if(op===&quot;ceil&quot;){var d=n.digits||0,m=Math.pow(10,d);return Math.ceil(ev(n.value,sc)*m-1e-9)/m;}
+ if(op===&quot;abs&quot;)return Math.abs(ev(n.value,sc));
+ if(op===&quot;neg&quot;)return -ev(n.value,sc);
+ if(op===&quot;lt&quot;)return ev(n.left,sc)&lt;ev(n.right,sc);
+ if(op===&quot;le&quot;)return ev(n.left,sc)&lt;=ev(n.right,sc);
+ if(op===&quot;gt&quot;)return ev(n.left,sc)&gt;ev(n.right,sc);
+ if(op===&quot;ge&quot;)return ev(n.left,sc)&gt;=ev(n.right,sc);
+ if(op===&quot;eq&quot;)return ev(n.left,sc)===ev(n.right,sc);
+ if(op===&quot;ne&quot;)return ev(n.left,sc)!==ev(n.right,sc);
+ if(op===&quot;if&quot;)return ev(n.cond,sc)?ev(n.then,sc):ev(n.else,sc);
+ if(op===&quot;lookup&quot;){var t=spec.tables[n.table],k=ev(n.key,sc);
+   if(typeof k===&quot;number&quot;)k=String(Math.round(k));
+   if(!(k in t.rows)){if(&quot;default&quot; in t)return t.default;throw new Error(&quot;lookup &quot;+k);}
+   return t.rows[k];}
+ if(op===&quot;lookup2&quot;){var g=spec.tables[n.table],rk=ev(n.row,sc),ck=ev(n.col,sc);
+   if(typeof rk===&quot;number&quot;)rk=Math.round(rk);if(typeof ck===&quot;number&quot;)ck=Math.round(ck);
+   var ri=g.rows.indexOf(rk),ci=g.cols.indexOf(ck);
+   if(ri&lt;0||ci&lt;0){if(&quot;default&quot; in g)return g.default;throw new Error(&quot;lookup2&quot;);}
+   return g.values[ri][ci];}
+ if(op===&quot;bracket&quot;){var bt=spec.tables[n.table],v=ev(n.value,sc),lo=0;
+   for(var i=0;i&lt;bt.rows.length;i++){var r=bt.rows[i];
+     if(r.up_to===null||r.up_to===undefined||v&lt;=r.up_to)return r.fixed+(v-lo)*r.rate;
+     lo=r.up_to;}
+   throw new Error(&quot;bracket&quot;);}
+ if(op===&quot;clamp&quot;){var cv=ev(n.value,sc);
+   if(n.min!==null&amp;&amp;n.min!==undefined)cv=Math.max(cv,ev(n.min,sc));
+   if(n.max!==null&amp;&amp;n.max!==undefined)cv=Math.min(cv,ev(n.max,sc));
+   return cv;}
+ throw new Error(&quot;op &quot;+op);}
+function fmt(v,f){if(typeof v===&quot;boolean&quot;)return v?&quot;예&quot;:&quot;아니오&quot;;
+ if(typeof v!==&quot;number&quot;)return String(v);
+ if(f===&quot;krw&quot;)return Math.floor(v).toLocaleString(&quot;ko-KR&quot;)+&quot;원&quot;;
+ if(f===&quot;usd&quot;)return &quot;$&quot;+v.toLocaleString(&quot;en-US&quot;,{minimumFractionDigits:2,maximumFractionDigits:2});
+ if(f===&quot;hours&quot;)return (Math.round(v*10)/10).toLocaleString(&quot;ko-KR&quot;)+&quot;시간&quot;;
+ if(f===&quot;pct&quot;)return (Math.round(v*10)/10)+&quot;%&quot;;
+ if(f===&quot;raw&quot;)return v.toLocaleString(&quot;ko-KR&quot;);
+ return v.toLocaleString(&quot;ko-KR&quot;);}
+function text(t,sc){return String(t).replace(/\{([a-z][a-z0-9_]*)(?:\|(raw|pct|krw|usd))?\}/g,
+ function(m,name,mod){var v=sc[name];if(mod===&quot;krw&quot;)return fmt(v,&quot;krw&quot;);
+  if(mod===&quot;usd&quot;)return fmt(v,&quot;usd&quot;);if(mod===&quot;pct&quot;)return fmt(v,&quot;pct&quot;);
+  if(mod===&quot;raw&quot;)return String(v);
+  return typeof v===&quot;number&quot;?v.toLocaleString(&quot;ko-KR&quot;):String(v);});}
+function run(){var sc={};
+ spec.inputs.forEach(function(inp){var el=root.querySelector(&quot;[data-calc-key=&#x27;&quot;+inp.key+&quot;&#x27;]&quot;);
+  var raw=el?el.value:inp.default;
+  if(inp.type===&quot;number&quot;){var n=parseFloat(String(raw).replace(/,/g,&quot;&quot;));
+   if(isNaN(n))n=inp.default;
+   if(inp.min!==undefined)n=Math.max(inp.min,n);
+   if(inp.max!==undefined)n=Math.min(inp.max,n);sc[inp.key]=n;}
+  else if(inp.type===&quot;toggle&quot;){sc[inp.key]=(raw===&quot;true&quot;||raw===&quot;1&quot;||raw===&quot;on&quot;);}
+  else{sc[inp.key]=raw;}});
+ var out=root.querySelector(&quot;[data-calc-out]&quot;);
+ try{
+  var gates=spec.eligibility_gates||[];
+  for(var i=0;i&lt;gates.length;i++){if(ev(gates[i].when,sc)){
+   out.innerHTML=&quot;&lt;strong&gt;&quot;+gates[i].reason+&quot;&lt;/strong&gt;&quot;+
+    (gates[i].alternative?&quot;&lt;br&gt;&quot;+gates[i].alternative:&quot;&quot;);return;}}
+  var full={};Object.keys(sc).forEach(function(k){full[k]=sc[k];});
+  var steps=spec.steps||{};
+  Object.keys(steps).forEach(function(k){full[k]=ev(steps[k],full);});
+  var o=spec.outputs,h=&quot;&lt;div style=&#x27;font-size:15px;&#x27;&gt;&quot;+o.headline.label+&quot;&lt;/div&gt;&quot;+
+   &quot;&lt;div style=&#x27;font-size:30px;font-weight:800;&#x27;&gt;&quot;+fmt(ev(o.headline.value,full),o.headline.format)+&quot;&lt;/div&gt;&quot;;
+  (o.rows||[]).forEach(function(r){h+=&quot;&lt;div style=&#x27;display:flex;justify-content:space-between;gap:12px;border-top:1px solid #334155;padding:6px 0;&#x27;&gt;&lt;span&gt;&quot;+r.label+&quot;&lt;/span&gt;&lt;strong&gt;&quot;+fmt(ev(r.value,full),r.format)+&quot;&lt;/strong&gt;&lt;/div&gt;&quot;;});
+  if(o.caution&amp;&amp;(!o.caution.when||ev(o.caution.when,full)))
+   h+=&quot;&lt;p style=&#x27;color:#fde68a;&#x27;&gt;&quot;+text(o.caution.text,full)+&quot;&lt;/p&gt;&quot;;
+  if(o.next_action){h+=&quot;&lt;p&gt;&lt;strong&gt;&quot;+(o.next_action.title||&quot;다음 단계&quot;)+&quot;&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;&quot;+
+   o.next_action.items.map(function(it){return &quot;&lt;li&gt;&quot;+text(it,full)+&quot;&lt;/li&gt;&quot;;}).join(&quot;&quot;)+&quot;&lt;/ul&gt;&quot;;}
+  out.innerHTML=h;
+ }catch(e){out.innerHTML=&quot;&lt;strong&gt;입력값을 다시 확인해 주세요.&lt;/strong&gt;&quot;;}}
+root.querySelectorAll(&quot;select,input&quot;).forEach(function(el){
+ el.addEventListener(&quot;change&quot;,run);el.addEventListener(&quot;input&quot;,run);});
+run();
+})();
+&lt;/script&gt;&lt;/div&gt;
+&lt;figure&gt;&lt;img src=&quot;https://images.pexels.com/photos/6963000/pexels-photo-6963000.jpeg?auto=compress&amp;amp;amp;cs=tinysrgb&amp;amp;amp;h=650&amp;amp;amp;w=940&amp;amp;amp;auto=compress&amp;amp;amp;cs=tinysrgb&amp;amp;amp;w=1200&quot; alt=&quot;income tax bracket table on desk&quot; loading=&quot;lazy&quot; style=&quot;width:100%;height:auto;&quot;&gt;&lt;/figure&gt;
+
+  &lt;h2&gt;2026년 기본세율 8구간, 숫자로 다시 정리&lt;/h2&gt;
+  &lt;table&gt;
+    &lt;caption&gt;소득세법 제55조 기본세율 8구간&lt;/caption&gt;
+    &lt;thead&gt;
+      &lt;tr&gt;&lt;th&gt;과세표준&lt;/th&gt;&lt;th&gt;세율&lt;/th&gt;&lt;/tr&gt;
+    &lt;/thead&gt;
+    &lt;tbody&gt;
+      &lt;tr&gt;&lt;td&gt;1,400만원 이하&lt;/td&gt;&lt;td&gt;6%&lt;/td&gt;&lt;/tr&gt;
+      &lt;tr&gt;&lt;td&gt;5,000만원 이하&lt;/td&gt;&lt;td&gt;15%&lt;/td&gt;&lt;/tr&gt;
+      &lt;tr&gt;&lt;td&gt;8,800만원 이하&lt;/td&gt;&lt;td&gt;24%&lt;/td&gt;&lt;/tr&gt;
+      &lt;tr&gt;&lt;td&gt;1억 5,000만원 이하&lt;/td&gt;&lt;td&gt;35%&lt;/td&gt;&lt;/tr&gt;
+      &lt;tr&gt;&lt;td&gt;3억원 이하&lt;/td&gt;&lt;td&gt;38%&lt;/td&gt;&lt;/tr&gt;
+      &lt;tr&gt;&lt;td&gt;5억원 이하&lt;/td&gt;&lt;td&gt;40%&lt;/td&gt;&lt;/tr&gt;
+      &lt;tr&gt;&lt;td&gt;10억원 이하&lt;/td&gt;&lt;td&gt;42%&lt;/td&gt;&lt;/tr&gt;
+      &lt;tr&gt;&lt;td&gt;10억원 초과&lt;/td&gt;&lt;td&gt;45%&lt;/td&gt;&lt;/tr&gt;
+    &lt;/tbody&gt;
+  &lt;/table&gt;
+  &lt;p&gt;여기서 ‘이하’의 기준은 과세표준입니다. 총수입이 아닙니다. 총수입에서 필요경비와 소득공제를 뺀 금액이 과세표준이므로, 매출이 5,000만원이라고 해서 곧바로 15% 구간이라고 단정할 수는 없습니다. 이 지점에서 많이 틀립니다. 계산기에 넣을 값은 매출도, 월급 실수령액도 아닌 과세표준입니다.&lt;/p&gt;
+
+  &lt;h2&gt;한계세율 15%와 실제 부담률은 다르다&lt;/h2&gt;
+  &lt;p&gt;과세표준 5,000만원의 한계세율은 15%입니다. 그런데 산출세액 6,240,000원을 과세표준 5,000만원으로 나누면 12.48% 수준입니다. 이 차이가 누진세의 핵심입니다. 15%는 ‘5,000만원 전체에 15%’가 아니라 ‘1,400만원을 넘는 부분에 15%’라는 뜻입니다. 그래서 구간표를 볼 때는 세율과 함께 산출세액을 같이 봐야 합니다.&lt;/p&gt;
+  &lt;p&gt;지방소득세 10%까지 더하면 총부담은 6,864,000원이 됩니다. 국세 6,240,000원에 지방세 624,000원이 붙는 구조입니다. 블로그에서 ‘종합소득세 얼마’라고 할 때 국세만 말하는 경우가 많은데, 실제 납부 고지서를 생각하면 지방소득세 10%를 함께 봐야 합니다.&lt;/p&gt;
+
+  
+
+  &lt;h2&gt;비교 표: 같은 계산, 다른 과세표준&lt;/h2&gt;
+&lt;figure&gt;&lt;img src=&quot;https://lh3.googleusercontent.com/d/1Dr7cjkSGHD6J3jyEyetlSSzPReh57hsG&quot; alt=&quot;차트: 2026 종합소득세 부담 (과세표준별) — 과세표준 5,000만원 624만원, 1억원 1,956만원, 3억원 9,406만원(국세 기준).&quot; loading=&quot;lazy&quot; referrerpolicy=&quot;no-referrer&quot; style=&quot;width:100%;height:auto;&quot;&gt;&lt;figcaption&gt;과세표준 5,000만원 624만원, 1억원 1,956만원, 3억원 9,406만원(국세 기준).&lt;br&gt;자료: 소득세법 제55조, 국세청 기본세율 표, 지방세법 제103조의13&lt;/figcaption&gt;&lt;/figure&gt;
+  &lt;table&gt;
+    &lt;caption&gt;과세표준 1,000만·3,000만·5,000만·1억·3억&lt;/caption&gt;
+    &lt;thead&gt;
+      &lt;tr&gt;&lt;th&gt;Scenario&lt;/th&gt;&lt;th&gt;Headline&lt;/th&gt;&lt;/tr&gt;
+    &lt;/thead&gt;
+    &lt;tbody&gt;
+      &lt;tr&gt;&lt;td&gt;1,000만원&lt;/td&gt;&lt;td&gt;600,000원&lt;/td&gt;&lt;/tr&gt;
+      &lt;tr&gt;&lt;td&gt;3,000만원&lt;/td&gt;&lt;td&gt;3,240,000원&lt;/td&gt;&lt;/tr&gt;
+      &lt;tr&gt;&lt;td&gt;5,000만원&lt;/td&gt;&lt;td&gt;6,240,000원&lt;/td&gt;&lt;/tr&gt;
+      &lt;tr&gt;&lt;td&gt;1억원&lt;/td&gt;&lt;td&gt;19,560,000원&lt;/td&gt;&lt;/tr&gt;
+    &lt;/tbody&gt;
+  &lt;/table&gt;
+  &lt;p&gt;1,000만원은 6% 구간이라 산출세액이 600,000원입니다. 3,000만원은 15% 구간의 초과분 계산으로 3,240,000원, 5,000만원은 6,240,000원, 1억원은 35% 구간에 들어가 19,560,000원입니다. 같은 ‘1,000만원 차이’라도 어느 구간을 넘느냐에 따라 증가 폭이 달라집니다. 이 표의 값은 모두 국세 기준 산출세액입니다.&lt;/p&gt;
+
+  
+
+  &lt;h2&gt;구간 경계에서 1원 차이 없이 떨어지는지&lt;/h2&gt;
+  &lt;p&gt;누진세 계산에서 가장 민감한 곳은 구간 경계입니다. 1,400만원, 5,000만원, 8,800만원, 1억 5,000만원, 3억원, 5억원, 10억원이 그 경계입니다. 계산기는 각 구간의 초과분에만 세율을 적용하고, 이전 구간까지의 세액을 더하는 방식으로 검산했습니다. 그래서 5,000만원 바로 아래와 바로 위가 같은 식으로 이어지고, 경계에서 세액이 튀는 일이 없습니다.&lt;/p&gt;
+  &lt;p&gt;예를 들어 5,000만원은 15% 구간의 끝이면서 24% 구간의 시작 직전입니다. 5,000만원까지는 1,400만원까지 6%, 나머지 3,600만원에 15%가 붙습니다. 5,000만원을 넘는 금액부터 24%가 붙습니다. 이 구조를 ‘초과분 방식’이라고 부르지만, 실무에서는 누진공제를 쓴 표와 같은 결과가 나옵니다. 계산기는 이 둘을 섞지 않고 한 가지 방식으로 고정해 검산했습니다.&lt;/p&gt;
+
+  &lt;h2&gt;산출세액과 결정세액은 다르다&lt;/h2&gt;
+  &lt;p&gt;여기서 나온 6,240,000원은 산출세액입니다. 결정세액이 아닙니다. 근로소득공제, 인적공제, 연금보험료공제, 특별세액공제, 표준세액공제와 근로소득세액공제·자녀세액공제 같은 세액공제는 반영하지 않았습니다. 개인사업자라면 필요경비와 소득공제가, 근로자라면 근로소득공제와 세액공제가 결정세액을 바꿉니다. 그래서 ‘계산기 결과 = 환급액’이 아니라는 점을 먼저 분명히 해야 합니다.&lt;/p&gt;
+  &lt;p&gt;특히 지방소득세 10%는 산출세액에 붙는 구조입니다. 국세를 줄이는 세액공제가 있으면 지방세도 함께 줄어듭니다. 반대로 가산세가 붙으면 국세와 지방세가 함께 달라질 수 있습니다. 이 계산기는 그 이전 단계인 ‘기본세율만 적용한 산출세액’을 보여줍니다.&lt;/p&gt;
+&lt;figure&gt;&lt;img src=&quot;https://images.pexels.com/photos/8927682/pexels-photo-8927682.jpeg?auto=compress&amp;amp;amp;cs=tinysrgb&amp;amp;amp;h=650&amp;amp;amp;w=940&amp;amp;amp;auto=compress&amp;amp;amp;cs=tinysrgb&amp;amp;amp;w=1200&quot; alt=&quot;calculator and tax form close up&quot; loading=&quot;lazy&quot; style=&quot;width:100%;height:auto;&quot;&gt;&lt;/figure&gt;
+
+  
+
+  &lt;h2&gt;1억원과 3억원, 어디서 부담이 커지나&lt;/h2&gt;
+  &lt;p&gt;1억원의 산출세액은 19,560,000원입니다. 5,000만원의 6,240,000원과 비교하면 과세표준은 두 배지만 산출세액은 그보다 더 크게 늘어납니다. 3억원은 94,060,000원으로, 38% 구간의 경계에 해당합니다. 이처럼 구간이 올라갈수록 한계세율이 24%, 35%, 38%로 바뀌기 때문에, 과세표준이 커질수록 산출세액의 증가 속도도 달라집니다.&lt;/p&gt;
+  &lt;p&gt;10억원 초과 구간은 45%입니다. 다만 10억원 전체에 45%가 붙는 것이 아니라, 10억원을 넘는 금액에 45%가 붙습니다. 이 글의 계산기는 10억원 이하 42%와 10억원 초과 45%를 구분해 처리합니다. 과세표준이 10억원을 넘는 경우에도 이전 구간 세액을 그대로 더한 뒤 초과분에만 45%를 적용합니다.&lt;/p&gt;
+
+  &lt;h2&gt;지방소득세 10%를 더한 총부담&lt;/h2&gt;
+  &lt;p&gt;국세 산출세액이 6,240,000원이면 지방소득세는 624,000원, 총부담은 6,864,000원입니다. 19,560,000원이면 지방세 1,956,000원, 총부담 21,516,000원입니다. 94,060,000원이면 지방세 9,406,000원, 총부담 103,466,000원입니다. 글에서 국세만 보여주면 실제 부담을 10%가량 낮게 느낄 수 있으므로, 계산기는 국세와 지방세를 나란히 보여주도록 만들었습니다.&lt;/p&gt;
+  &lt;p&gt;지방소득세 10%는 소득세법 제55조의 세율 자체가 아니라 지방세법 제103조의13에 따른 지방소득세입니다. 그래서 ‘종합소득세 6,240,000원’과 ‘총부담 6,864,000원’은 같은 사건의 다른 숫자입니다. 신고서에서는 국세와 지방세를 따로 보게 되므로, 두 숫자를 모두 기억하는 편이 좋습니다.&lt;/p&gt;
+
+  
+
+  &lt;h2&gt;계산기에 넣을 과세표준을 고르는 법&lt;/h2&gt;
+  &lt;p&gt;과세표준은 총수입에서 필요경비와 소득공제를 뺀 금액입니다. 개인사업자라면 매출에서 필요경비를 빼고, 다시 소득공제를 빼서 과세표준을 구합니다. 근로자라면 총급여에서 근로소득공제를 빼고, 인적공제·연금보험료공제·특별세액공제 등을 반영해 과세표준을 구합니다. 이 계산기는 그중 ‘과세표준’ 하나만 입력받습니다. 그래서 총수입이나 월급을 그대로 넣으면 결과가 실제와 달라집니다.&lt;/p&gt;
+  &lt;p&gt;계산기의 기본값은 5,000만원입니다. 여기에 1,000만원, 3,000만원, 1억원, 3억원을 넣어 비교하면 구간이 바뀔 때 산출세액이 어떻게 달라지는지 볼 수 있습니다. 비교 시나리오는 1,000만·3,000만·5,000만·1억·3억으로 고정되어 있습니다.&lt;/p&gt;
+&lt;figure&gt;&lt;img src=&quot;https://images.pexels.com/photos/6927386/pexels-photo-6927386.jpeg?auto=compress&amp;amp;amp;cs=tinysrgb&amp;amp;amp;h=650&amp;amp;amp;w=940&amp;amp;amp;auto=compress&amp;amp;amp;cs=tinysrgb&amp;amp;amp;w=1200&quot; alt=&quot;desk with tax documents and coffee&quot; loading=&quot;lazy&quot; style=&quot;width:100%;height:auto;&quot;&gt;&lt;/figure&gt;
+
+  &lt;h2&gt;자주 묻는 질문&lt;/h2&gt;
+  &lt;h3&gt;Q1. 5,000만원이면 15%를 5,000만원 전체에 곱하나요?&lt;/h3&gt;
+  &lt;p&gt;아닙니다. 1,400만원까지는 6%, 1,400만원을 넘는 금액에 15%가 붙습니다. 그래서 산출세액은 6,240,000원입니다. 5,000만원 전체에 15%를 곱한 값과 다릅니다.&lt;/p&gt;
+  &lt;h3&gt;Q2. 지방소득세 10%는 어디에 붙나요?&lt;/h3&gt;
+  &lt;p&gt;산출세액에 붙습니다. 6,240,000원이면 지방세 624,000원, 총부담 6,864,000원입니다. 국세와 지방세를 합쳐야 실제 납부액에 가까워집니다.&lt;/p&gt;
+  &lt;h3&gt;Q3. 이 계산기 결과가 환급액인가요?&lt;/h3&gt;
+  &lt;p&gt;아닙니다. 산출세액입니다. 소득공제·세액공제·감면을 반영하지 않았으므로 결정세액과 다릅니다. 실제 신고는 국세청 홈택스 모의계산으로 확인해야 합니다.&lt;/p&gt;
+  &lt;h3&gt;Q4. 1억원이면 한계세율이 얼마인가요?&lt;/h3&gt;
+  &lt;p&gt;1억원은 1억 5,000만원 이하 구간에 들어가 한계세율 35%입니다. 산출세액은 19,560,000원입니다.&lt;/p&gt;
+  &lt;h3&gt;Q5. 3억원은 어떤 구간인가요?&lt;/h3&gt;
+  &lt;p&gt;3억원은 3억원 이하 구간의 끝입니다. 한계세율 38%, 산출세액 94,060,000원입니다.&lt;/p&gt;
+
+  &lt;h2&gt;다음에 확인할 것&lt;/h2&gt;
+  &lt;p&gt;계산기에서 과세표준을 바꿔 보면 내 위치가 바로 보입니다. 5,000만원 기준 6,240,000원, 1억원 기준 19,560,000원, 3억원 기준 94,060,000원이 국세 산출세액입니다. 여기에 지방소득세 10%를 더한 총부담까지 확인하고, 실제 신고 전에는 국세청 홈택스 모의계산으로 소득공제와 세액공제를 반영한 결정세액을 확인하세요.&lt;/p&gt;
+  &lt;p&gt;더 자세한 계산 흐름은 &lt;h2&gt;함께 보면 좋은 글&lt;/h2&gt;&lt;p&gt;아래 글도 함께 확인해 보세요.&lt;/p&gt;&lt;ul style=&quot;margin:1em 0;padding:14px 16px;background:#f8fafc;border:1px solid #dbe4f0;border-radius:12px;&quot;&gt;&lt;li&gt;&lt;a href=&quot;https://cashpond.kr/entry/comprehensive-income-tax-bookkeeping-thresholds&quot;&gt;종합소득세 기장 의무 기준 안내&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://cashpond.kr/entry/national-tax-service-tax-calendar-and-services&quot;&gt;국세청 세무 일정과 납세자 계획&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;에서 이어서 볼 수 있습니다. 근로소득과 사업소득의 공제 차이는 , 지방소득세 신고 절차는 에서 확인할 수 있습니다.&lt;/p&gt;
+  &lt;p&gt;&lt;strong&gt;지금 할 일:&lt;/strong&gt; 계산기에 과세표준 5,000만원을 넣고 산출세액 6,240,000원, 지방소득세 624,000원, 총부담 6,864,000원이 나오는지 확인한 뒤, 본인의 과세표준으로 다시 계산해 보세요.&lt;/p&gt;
+&lt;/div&gt;
+
+</description>
+    <category>생활금융·지원금</category>
+    <pubDate>Wed, 16 Dec 2026 02:00:38 +0900</pubDate>
+  </item>
   <item>
     <title>연차수당 계산 2026: 15일에서 25일까지, 미사용 일수 × 통상임금</title>
     <link>https://cashpond.kr/entry/2026-annual-leave-allowance-calculator</link>
@@ -3760,27 +3968,7 @@ run();
     <category>생활금융·지원금</category>
     <pubDate>Mon, 30 Nov 2026 03:24:20 +0900</pubDate>
   </item>
-  <item>
-    <title>주택금융공사 서비스 활용법: HF톡 챗봇과 가상계좌로 대출 상환하기</title>
-    <link>https://cashpond.kr/entry/korea-housing-finance-corporation-services</link>
-    <guid isPermaLink="true">https://cashpond.kr/entry/korea-housing-finance-corporation-services</guid>
-    <description>&lt;h1&gt;주택금융공사 서비스 활용법: HF톡 챗봇과 가상계좌로 대출 상환하기&lt;/h1&gt;
-&lt;p data-ke-size=&quot;size16&quot;&gt;주택금융공사에서 제공하는 &lt;a href=&quot;https://www.hf.go.kr/ko/sub04/sub04_08.do?mode=view&amp;amp;articleNo=498588&amp;amp;article.offset=210&amp;amp;articleLimit=10&quot; rel=&quot;nofollow noopener noreferrer&quot;&gt;HF톡(카카오톡 채널 &#x27;한국주택금융공사&#x27;)&lt;/a&gt; 챗봇 상담 서비스와 대출 상환용 가상계좌 서비스를 통해 효율적인 금융 관리를 할 수 있습니다. 정책모기지(보금자리론·내집마련 디딤돌대출) 이용자는 물론 신청 전 고객도 챗봇 상담을 이용할 수 있습니다.&lt;/p&gt;
-&lt;h2 data-ke-size=&quot;size26&quot;&gt;핵심 요약&lt;/h2&gt;
-&lt;blockquote data-ke-style=&quot;style1&quot;&gt;
-&lt;p data-ke-size=&quot;size16&quot;&gt;이러한 온라인 채널은 시간과 장소의 제약 없이 대출 관련 업무를 처리할 수 있도록 설계되어 있으며, 복잡한 오프라인 방문 절차 없이도 핵심적인 신청 단계들을 완수할 수 있게 해줍니다. 인터넷 금융서비스 메뉴는 직관적인 구조로 되어 있어, 대출을 처음 이용하는 고객들도 필요한 정보를 쉽게 찾을 수 있도록 구성되어 있습니다. 신청 과정에서 필요한 서류 확인 및 입력 사항들은 모두 이 메뉴 내에서 일관된 흐름으로 진행되며, 이는 업무 처리의 효율성을 높이는 데 기여합니다.&lt;/p&gt;
-&lt;/blockquote&gt;
-&lt;ul data-ke-list-type=&quot;disc&quot; style=&quot;list-style-type: disc;&quot;&gt;
-&lt;li&gt;주택담보대출 프로그램 이용자를 위한 전용 챗봇 상담 서비스 HF톡 운영&lt;/li&gt;
-&lt;li&gt;대출 상환 편의성을 높이기 위한 가상계좌 서비스 제공&lt;/li&gt;
-&lt;li&gt;공식 홈페이지 hf.go.kr에서 서비스 정보 확인 가능&lt;/li&gt;
-&lt;li&gt;상담 및 상환 절차 모두 온라인 기반으로 설계되어 접근성 향상&lt;/li&gt;
-&lt;li&gt;미반환 임대인의 전세보증금반환보증 가입 제한(2026년 9월 7일 발표, 10월 1일 시행) — 전세보증 가입이 거절됐을 때의 조건과 대처법은 &lt;a href=&quot;/entry/%EC%A0%84%EC%84%B8%EB%B3%B4%EC%A6%9D%EB%B3%B4%ED%97%98-%EA%B0%80%EC%9E%85-%EA%B1%B0%EC%A0%88%EB%90%98%EB%A9%B4-%EC%96%B4%EC%A9%8C%EB%82%98-HUG%C2%B7HF%C2%B7SGI-%EC%A1%B0%EA%B1%B4%C2%B7%EB%B3%B4%EC%A6%9D%EB%A3%8C%C2%B7%EB%8C%80%EC%B2%98%EB%B2%95-%EC%B4%9D%EC%A0%95%EB%A6%AC&quot; rel=&quot;nofollow noopener noreferrer&quot;&gt;전세보증보험 가입 거절되면 어쩌나? HUG·HF·SGI 조건·보증료·대처법 총정리&lt;/a&gt;에서 확인할 수 있다&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h2 data-ke-s</description>
-    <category>대출·청약·부동산</category>
-    <pubDate>Mon, 30 Nov 2026 00:03:42 +0900</pubDate>
-  </item>
+
 
 
 
