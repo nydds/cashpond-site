@@ -5,9 +5,236 @@
   <link>https://cashpond.kr/</link>
   <description>한국과 미국의 거시경제·세금·금융 실무 가이드 — 연말정산·청약·대출·배당을 숫자와 출처로 정리합니다</description>
   <language>ko</language>
-  <pubDate>Tue, 15 Dec 2026 05:57:53 +0900</pubDate>
-  <lastBuildDate>Tue, 15 Dec 2026 05:57:53 +0900</lastBuildDate>
+  <pubDate>Tue, 15 Dec 2026 09:59:42 +0900</pubDate>
+  <lastBuildDate>Tue, 15 Dec 2026 09:59:42 +0900</lastBuildDate>
   <managingEditor>Money복사기</managingEditor>
+  <item>
+    <title>퇴직금 계산 2026: 평균임금 3개월, 1년에 30일분, 365일 비례식</title>
+    <link>https://cashpond.kr/entry/2026-severance-pay-calculator</link>
+    <guid isPermaLink="true">https://cashpond.kr/entry/2026-severance-pay-calculator</guid>
+    <description>&lt;h2&gt;퇴직금 계산 2026: 평균임금 3개월, 1년에 30일분, 365일 비례식&lt;/h2&gt;
+&lt;p class=&quot;v2-core-answer&quot;&gt;&lt;strong&gt;1일 평균임금 10만 원, 재직일수 365일이면 세전 퇴직금은 3,000,000원이고, 이는 10년 근속 시 30,000,000원의 10% 수준입니다.&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;퇴직금 계산 2026의 핵심은 “1년에 30일분”이라는 문장을 그대로 외우는 데 있지 않습니다. 먼저 퇴직 전 3개월 임금총액을 그 기간 총일수로 나눠 1일 평균임금을 구하고, 그 값이 통상임금보다 작으면 통상임금을 하한으로 잡습니다. 그다음 30일분에 재직일수/365를 곱합니다. 1년 미만 근속은 법정 퇴직금 대상은 아니지만, 이 비례식 자체는 계산 구조를 이해하는 데 유용합니다. 지급 요건은 계속근로 1년 이상이며, 지급액은 1년에 30일분 이상 평균임금입니다.&lt;/p&gt;
+
+  &lt;div class=&quot;tldr&quot;&gt;
+    &lt;h2&gt;TLDR&lt;/h2&gt;
+    &lt;ul&gt;
+      &lt;li&gt;퇴직금 = 1일 평균임금 × 30일 × (재직일수 ÷ 365)입니다.&lt;/li&gt;
+      &lt;li&gt;1일 평균임금은 퇴직 전 3개월 임금총액 ÷ 그 기간 총일수로 구합니다.&lt;/li&gt;
+      &lt;li&gt;평균임금이 통상임금보다 작으면 통상임금을 적용합니다.&lt;/li&gt;
+      &lt;li&gt;법정 지급 요건은 계속근로 1년 이상이며, 1년 미만은 재직일수/365 비례로 구조를 확인합니다.&lt;/li&gt;
+      &lt;li&gt;퇴직소득세는 별도이므로 세전 금액과 세후 금액을 구분해야 합니다.&lt;/li&gt;
+    &lt;/ul&gt;
+  &lt;/div&gt;
+
+  &lt;p&gt;예를 들어 1일 평균임금 10만 원, 재직일수 1,095일이면 1년분 퇴직금은 3,000,000원이고, 여기에 3년 비례가 적용되어 9,000,000원이 됩니다. 같은 10만 원 기준으로 5년은 15,000,000원, 10년은 30,000,000원입니다. 숫자가 커지는 이유는 평균임금이 올라서가 아니라 재직일수/365가 커지기 때문입니다. 그래서 퇴직금 계산 2026에서는 “내 평균임금”과 “내 재직일수”를 따로 확인해야 합니다.&lt;/p&gt;
+&lt;figure&gt;&lt;img src=&quot;https://images.pexels.com/photos/6963855/pexels-photo-6963855.jpeg?auto=compress&amp;amp;cs=tinysrgb&amp;amp;h=650&amp;amp;w=940&amp;amp;auto=compress&amp;amp;cs=tinysrgb&amp;amp;w=1200&quot; alt=&quot;Focused young woman analyzing financial papers in a modern home setting.&quot; loading=&quot;lazy&quot; style=&quot;width:100%;height:auto;&quot;&gt;&lt;/figure&gt;
+
+  &lt;p&gt;많이 헷갈리는 지점은 1년 미만 근속입니다. 법정 퇴직금은 계속근로 1년 이상에게 적용됩니다. 다만 사용자와 약정으로 1년 미만 근속에도 퇴직금을 지급할 수 있고, 계산기를 쓸 때는 재직일수/365 비례식을 그대로 넣어 구조를 확인할 수 있습니다. 1일 평균임금 8만 원, 재직일수 182일이면 세전 퇴직금은 1,196,712.3288원으로 계산됩니다. 표시 단계에서는 원 단위 미만을 절사합니다.&lt;/p&gt;
+
+  
+
+  &lt;h2&gt;1일 평균임금부터 확인해야 하는 이유&lt;/h2&gt;
+
+  &lt;p&gt;퇴직금에서 가장 먼저 흔들리는 숫자는 총액이 아니라 1일 평균임금입니다. 근로기준법 제2조의 구조대로 퇴직 전 3개월 임금총액을 그 기간 총일수로 나눕니다. 여기서 “3개월”은 달력상 3개월을 뜻하지만, 실제 분모는 그 기간의 총일수입니다. 그래서 2월이 끼는지, 31일이 있는 달이 끼는지에 따라 같은 월급이라도 1일 평균임금이 달라질 수 있습니다.&lt;/p&gt;
+
+  &lt;p&gt;임금총액에는 기본급만 들어가는 것이 아닙니다. 상여금, 각종 수당, 연차수당의 3개월분 포함 여부를 따져야 합니다. 다만 모든 상여금이 기계적으로 들어가는 것은 아니고, 지급 대상과 산정 기준을 확인해야 합니다. 계산기를 쓸 때는 “내가 받은 3개월 임금총액”을 먼저 정리한 뒤 그 기간 총일수로 나누는 순서가 안전합니다.&lt;/p&gt;
+
+  &lt;p&gt;또 하나의 안전장치는 통상임금 하한입니다. 평균임금이 통상임금보다 작으면 통상임금을 사용합니다. 예를 들어 1일 평균임금이 7만 원으로 계산됐지만 통상임금이 9만 원이라면, 계산기는 9만 원을 적용합니다. 5년 근속 기준으로 13,500,000원이 됩니다. 이 하한 규칙을 놓치면 실제 받을 수 있는 금액보다 낮게 계산할 수 있습니다.&lt;/p&gt;
+
+  
+
+  &lt;h2&gt;재직일수와 365일 비례식&lt;/h2&gt;
+&lt;div class=&quot;calc-cta&quot; style=&quot;background:#1e3a8a;border-radius:14px;padding:20px;margin:24px 0;color:#fff;font-family:system-ui,sans-serif;&quot;&gt;&lt;span style=&quot;color:#fbbf24;font-weight:700;&quot;&gt;&amp;#9889; 무료 계산기&lt;/span&gt;&lt;div style=&quot;font-size:20px;font-weight:800;margin:6px 0;&quot;&gt;&lt;a href=&quot;#calc-B90022&quot; style=&quot;color:#fff;&quot;&gt;2026 퇴직금 계산 (평균임금 기준)&lt;/a&gt;&lt;/div&gt;&lt;div&gt;내 숫자를 넣으면 결과가 바로 바뀝니다.&lt;/div&gt;&lt;div id=&quot;calc-B90022&quot;&gt;&lt;label style=&quot;display:block;margin-top:8px;font-weight:700;&quot;&gt;1일 평균임금(원)&lt;/label&gt;&lt;input type=&quot;number&quot; data-calc-key=&quot;avg_daily&quot; value=&quot;100000&quot; min=&quot;0&quot; max=&quot;10000000&quot; style=&quot;width:100%;padding:8px;box-sizing:border-box;&quot;&gt;&lt;label style=&quot;display:block;margin-top:8px;font-weight:700;&quot;&gt;재직일수(입사일~퇴사일)&lt;/label&gt;&lt;input type=&quot;number&quot; data-calc-key=&quot;service_days&quot; value=&quot;1095&quot; min=&quot;0&quot; max=&quot;20000&quot; style=&quot;width:100%;padding:8px;box-sizing:border-box;&quot;&gt;&lt;label style=&quot;display:block;margin-top:8px;font-weight:700;&quot;&gt;통상임금(1일, 선택)&lt;/label&gt;&lt;input type=&quot;number&quot; data-calc-key=&quot;hourly_equiv&quot; value=&quot;0&quot; min=&quot;0&quot; max=&quot;10000000&quot; style=&quot;width:100%;padding:8px;box-sizing:border-box;&quot;&gt;&lt;div data-calc-out style=&quot;margin-top:14px;background:rgba(255,255,255,.08);border-radius:10px;padding:14px;&quot;&gt;&lt;/div&gt;&lt;/div&gt;&lt;script&gt;
+(function(){
+var spec={&quot;schema&quot;: &quot;calc_spec/v1&quot;, &quot;title&quot;: &quot;2026 퇴직금 계산 (평균임금 기준)&quot;, &quot;description&quot;: &quot;1일 평균임금과 재직일수로 퇴직금을 계산한다. 퇴직금 = 1일 평균임금 × 30일 × (재직일수 ÷ 365). 365로 나누는 나눗셈은 1/365 상수 곱으로 처리한다. 원 단위 미만은 표시 단계에서 절사한다.&quot;, &quot;inputs&quot;: [{&quot;key&quot;: &quot;avg_daily&quot;, &quot;label&quot;: &quot;1일 평균임금(원)&quot;, &quot;type&quot;: &quot;number&quot;, &quot;default&quot;: 100000, &quot;min&quot;: 0, &quot;max&quot;: 10000000}, {&quot;key&quot;: &quot;service_days&quot;, &quot;label&quot;: &quot;재직일수(입사일~퇴사일)&quot;, &quot;type&quot;: &quot;number&quot;, &quot;default&quot;: 1095, &quot;min&quot;: 0, &quot;max&quot;: 20000}, {&quot;key&quot;: &quot;hourly_equiv&quot;, &quot;label&quot;: &quot;통상임금(1일, 선택)&quot;, &quot;type&quot;: &quot;number&quot;, &quot;default&quot;: 0, &quot;min&quot;: 0, &quot;max&quot;: 10000000}], &quot;tables&quot;: {}, &quot;steps&quot;: {&quot;floor_wage&quot;: {&quot;op&quot;: &quot;if&quot;, &quot;cond&quot;: {&quot;op&quot;: &quot;le&quot;, &quot;left&quot;: {&quot;op&quot;: &quot;var&quot;, &quot;name&quot;: &quot;hourly_equiv&quot;}, &quot;right&quot;: {&quot;op&quot;: &quot;var&quot;, &quot;name&quot;: &quot;avg_daily&quot;}}, &quot;then&quot;: {&quot;op&quot;: &quot;var&quot;, &quot;name&quot;: &quot;avg_daily&quot;}, &quot;else&quot;: {&quot;op&quot;: &quot;var&quot;, &quot;name&quot;: &quot;hourly_equiv&quot;}}, &quot;years&quot;: {&quot;op&quot;: &quot;mul&quot;, &quot;left&quot;: {&quot;op&quot;: &quot;var&quot;, &quot;name&quot;: &quot;service_days&quot;}, &quot;right&quot;: {&quot;op&quot;: &quot;const&quot;, &quot;value&quot;: 0.0027397260273972603}}, &quot;one_year&quot;: {&quot;op&quot;: &quot;mul&quot;, &quot;left&quot;: {&quot;op&quot;: &quot;var&quot;, &quot;name&quot;: &quot;floor_wage&quot;}, &quot;right&quot;: {&quot;op&quot;: &quot;const&quot;, &quot;value&quot;: 30}}, &quot;severance&quot;: {&quot;op&quot;: &quot;mul&quot;, &quot;left&quot;: {&quot;op&quot;: &quot;mul&quot;, &quot;left&quot;: {&quot;op&quot;: &quot;var&quot;, &quot;name&quot;: &quot;floor_wage&quot;}, &quot;right&quot;: {&quot;op&quot;: &quot;const&quot;, &quot;value&quot;: 30}}, &quot;right&quot;: {&quot;op&quot;: &quot;mul&quot;, &quot;left&quot;: {&quot;op&quot;: &quot;var&quot;, &quot;name&quot;: &quot;service_days&quot;}, &quot;right&quot;: {&quot;op&quot;: &quot;const&quot;, &quot;value&quot;: 0.0027397260273972603}}}, &quot;eligible&quot;: {&quot;op&quot;: &quot;if&quot;, &quot;cond&quot;: {&quot;op&quot;: &quot;le&quot;, &quot;left&quot;: {&quot;op&quot;: &quot;const&quot;, &quot;value&quot;: 365}, &quot;right&quot;: {&quot;op&quot;: &quot;var&quot;, &quot;name&quot;: &quot;service_days&quot;}}, &quot;then&quot;: {&quot;op&quot;: &quot;const&quot;, &quot;value&quot;: 1}, &quot;else&quot;: {&quot;op&quot;: &quot;const&quot;, &quot;value&quot;: 0}}, &quot;shortfall_days&quot;: {&quot;op&quot;: &quot;sub&quot;, &quot;left&quot;: {&quot;op&quot;: &quot;const&quot;, &quot;value&quot;: 365}, &quot;right&quot;: {&quot;op&quot;: &quot;var&quot;, &quot;name&quot;: &quot;service_days&quot;}}}, &quot;outputs&quot;: {&quot;headline&quot;: {&quot;label&quot;: &quot;퇴직금(세전)&quot;, &quot;value&quot;: {&quot;op&quot;: &quot;var&quot;, &quot;name&quot;: &quot;severance&quot;}, &quot;format&quot;: &quot;krw&quot;}, &quot;rows&quot;: [{&quot;label&quot;: &quot;근속연수&quot;, &quot;value&quot;: {&quot;op&quot;: &quot;var&quot;, &quot;name&quot;: &quot;years&quot;}, &quot;format&quot;: &quot;num&quot;}, {&quot;label&quot;: &quot;1년분 퇴직금(30일분)&quot;, &quot;value&quot;: {&quot;op&quot;: &quot;var&quot;, &quot;name&quot;: &quot;one_year&quot;}, &quot;format&quot;: &quot;krw&quot;}, {&quot;label&quot;: &quot;법정 지급 대상 여부(1=대상)&quot;, &quot;value&quot;: {&quot;op&quot;: &quot;var&quot;, &quot;name&quot;: &quot;eligible&quot;}, &quot;format&quot;: &quot;num&quot;}, {&quot;label&quot;: &quot;1년까지 남은 일수(음수면 충족)&quot;, &quot;value&quot;: {&quot;op&quot;: &quot;var&quot;, &quot;name&quot;: &quot;shortfall_days&quot;}, &quot;format&quot;: &quot;num&quot;}], &quot;comparison&quot;: {&quot;type&quot;: &quot;scenarios&quot;, &quot;label&quot;: &quot;평균임금 10만원, 근속 1·3·5·10년&quot;, &quot;format&quot;: &quot;krw&quot;, &quot;scenarios&quot;: [{&quot;label&quot;: &quot;1년&quot;, &quot;inputs&quot;: {&quot;avg_daily&quot;: 100000, &quot;service_days&quot;: 365}}, {&quot;label&quot;: &quot;3년&quot;, &quot;inputs&quot;: {&quot;avg_daily&quot;: 100000, &quot;service_days&quot;: 1095}}, {&quot;label&quot;: &quot;5년&quot;, &quot;inputs&quot;: {&quot;avg_daily&quot;: 100000, &quot;service_days&quot;: 1825}}, {&quot;label&quot;: &quot;10년&quot;, &quot;inputs&quot;: {&quot;avg_daily&quot;: 100000, &quot;service_days&quot;: 3650}}]}, &quot;caution&quot;: {&quot;text&quot;: &quot;평균임금은 퇴직 전 3개월 임금총액을 그 기간 총일수로 나눈 값이며, 육아휴직·산전후휴가·쟁의행위 등 시행령 제2조의 기간은 분모와 분자에서 모두 뺀다. 상여금·연차수당의 3개월분 포함 여부, 퇴직소득세와 지방소득세는 별도다.&quot;}, &quot;next_action&quot;: {&quot;title&quot;: &quot;확인할 것&quot;, &quot;items&quot;: [&quot;3개월 임금총액에 상여·수당·연차수당을 포함해 다시 계산한다&quot;, &quot;평균임금이 통상임금보다 작으면 통상임금으로 계산한다&quot;, &quot;퇴직연금 DC형이면 회사가 납입한 적립금이 기준이다&quot;]}}, &quot;test_vectors&quot;: [{&quot;name&quot;: &quot;평균임금 10만원, 3년&quot;, &quot;inputs&quot;: {&quot;avg_daily&quot;: 100000, &quot;service_days&quot;: 1095, &quot;hourly_equiv&quot;: 0}, &quot;expect&quot;: {&quot;headline&quot;: 9000000.0}}, {&quot;name&quot;: &quot;평균임금 10만원, 1년&quot;, &quot;inputs&quot;: {&quot;avg_daily&quot;: 100000, &quot;service_days&quot;: 365, &quot;hourly_equiv&quot;: 0}, &quot;expect&quot;: {&quot;headline&quot;: 3000000.0}}, {&quot;name&quot;: &quot;평균임금 8만원, 6개월(1년 미만)&quot;, &quot;inputs&quot;: {&quot;avg_daily&quot;: 80000, &quot;service_days&quot;: 182, &quot;hourly_equiv&quot;: 0}, &quot;expect&quot;: {&quot;headline&quot;: 1196712.3287671234}}, {&quot;name&quot;: &quot;평균임금 7만원이나 통상임금 9만원(하한 적용)&quot;, &quot;inputs&quot;: {&quot;avg_daily&quot;: 70000, &quot;service_days&quot;: 1825, &quot;hourly_equiv&quot;: 90000}, &quot;expect&quot;: {&quot;headline&quot;: 13500000.0}}], &quot;id&quot;: &quot;B90022&quot;, &quot;eligibility_gates&quot;: [{&quot;alternative&quot;: &quot;퇴직 전 3개월 임금총액을 그 기간 총일수로 나눈 1일 평균임금을 입력하세요 (0원 이상).&quot;, &quot;id&quot;: &quot;negative_daily&quot;, &quot;reason&quot;: &quot;1일 평균임금은 음수가 될 수 없습니다.&quot;, &quot;when&quot;: {&quot;left&quot;: {&quot;name&quot;: &quot;avg_daily&quot;, &quot;op&quot;: &quot;var&quot;}, &quot;op&quot;: &quot;lt&quot;, &quot;right&quot;: {&quot;op&quot;: &quot;const&quot;, &quot;value&quot;: 0}}}]},root=document.getElementById(&quot;calc-B90022&quot;);
+if(!root)return;
+function ev(n,sc){var op=n.op;
+ if(op===&quot;const&quot;)return n.value;
+ if(op===&quot;var&quot;)return sc[n.name];
+ if(op===&quot;add&quot;)return ev(n.left,sc)+ev(n.right,sc);
+ if(op===&quot;sub&quot;)return ev(n.left,sc)-ev(n.right,sc);
+ if(op===&quot;mul&quot;)return ev(n.left,sc)*ev(n.right,sc);
+ if(op===&quot;div&quot;){var d=ev(n.right,sc);if(!d)throw new Error(&quot;div0&quot;);return ev(n.left,sc)/d;}
+ if(op===&quot;pow&quot;)return Math.pow(ev(n.left,sc),ev(n.right,sc));
+ if(op===&quot;min&quot;)return Math.min.apply(null,n.values.map(function(v){return ev(v,sc);}));
+ if(op===&quot;max&quot;)return Math.max.apply(null,n.values.map(function(v){return ev(v,sc);}));
+ if(op===&quot;and&quot;)return n.values.every(function(v){return !!ev(v,sc);});
+ if(op===&quot;or&quot;)return n.values.some(function(v){return !!ev(v,sc);});
+ if(op===&quot;not&quot;)return !ev(n.value,sc);
+ if(op===&quot;round&quot;){var d=n.digits||0,m=Math.pow(10,d),v=ev(n.value,sc);return Math.sign(v)*Math.round(Math.abs(v)*m)/m;}
+ if(op===&quot;floor&quot;){var d=n.digits||0,m=Math.pow(10,d);return Math.floor(ev(n.value,sc)*m+1e-9)/m;}
+ if(op===&quot;ceil&quot;){var d=n.digits||0,m=Math.pow(10,d);return Math.ceil(ev(n.value,sc)*m-1e-9)/m;}
+ if(op===&quot;abs&quot;)return Math.abs(ev(n.value,sc));
+ if(op===&quot;neg&quot;)return -ev(n.value,sc);
+ if(op===&quot;lt&quot;)return ev(n.left,sc)&lt;ev(n.right,sc);
+ if(op===&quot;le&quot;)return ev(n.left,sc)&lt;=ev(n.right,sc);
+ if(op===&quot;gt&quot;)return ev(n.left,sc)&gt;ev(n.right,sc);
+ if(op===&quot;ge&quot;)return ev(n.left,sc)&gt;=ev(n.right,sc);
+ if(op===&quot;eq&quot;)return ev(n.left,sc)===ev(n.right,sc);
+ if(op===&quot;ne&quot;)return ev(n.left,sc)!==ev(n.right,sc);
+ if(op===&quot;if&quot;)return ev(n.cond,sc)?ev(n.then,sc):ev(n.else,sc);
+ if(op===&quot;lookup&quot;){var t=spec.tables[n.table],k=ev(n.key,sc);
+   if(typeof k===&quot;number&quot;)k=String(Math.round(k));
+   if(!(k in t.rows)){if(&quot;default&quot; in t)return t.default;throw new Error(&quot;lookup &quot;+k);}
+   return t.rows[k];}
+ if(op===&quot;lookup2&quot;){var g=spec.tables[n.table],rk=ev(n.row,sc),ck=ev(n.col,sc);
+   if(typeof rk===&quot;number&quot;)rk=Math.round(rk);if(typeof ck===&quot;number&quot;)ck=Math.round(ck);
+   var ri=g.rows.indexOf(rk),ci=g.cols.indexOf(ck);
+   if(ri&lt;0||ci&lt;0){if(&quot;default&quot; in g)return g.default;throw new Error(&quot;lookup2&quot;);}
+   return g.values[ri][ci];}
+ if(op===&quot;bracket&quot;){var bt=spec.tables[n.table],v=ev(n.value,sc),lo=0;
+   for(var i=0;i&lt;bt.rows.length;i++){var r=bt.rows[i];
+     if(r.up_to===null||r.up_to===undefined||v&lt;=r.up_to)return r.fixed+(v-lo)*r.rate;
+     lo=r.up_to;}
+   throw new Error(&quot;bracket&quot;);}
+ if(op===&quot;clamp&quot;){var cv=ev(n.value,sc);
+   if(n.min!==null&amp;&amp;n.min!==undefined)cv=Math.max(cv,ev(n.min,sc));
+   if(n.max!==null&amp;&amp;n.max!==undefined)cv=Math.min(cv,ev(n.max,sc));
+   return cv;}
+ throw new Error(&quot;op &quot;+op);}
+function fmt(v,f){if(typeof v===&quot;boolean&quot;)return v?&quot;예&quot;:&quot;아니오&quot;;
+ if(typeof v!==&quot;number&quot;)return String(v);
+ if(f===&quot;krw&quot;)return Math.floor(v).toLocaleString(&quot;ko-KR&quot;)+&quot;원&quot;;
+ if(f===&quot;usd&quot;)return &quot;$&quot;+v.toLocaleString(&quot;en-US&quot;,{minimumFractionDigits:2,maximumFractionDigits:2});
+ if(f===&quot;hours&quot;)return (Math.round(v*10)/10).toLocaleString(&quot;ko-KR&quot;)+&quot;시간&quot;;
+ if(f===&quot;pct&quot;)return (Math.round(v*10)/10)+&quot;%&quot;;
+ if(f===&quot;raw&quot;)return v.toLocaleString(&quot;ko-KR&quot;);
+ return v.toLocaleString(&quot;ko-KR&quot;);}
+function text(t,sc){return String(t).replace(/\{([a-z][a-z0-9_]*)(?:\|(raw|pct|krw|usd))?\}/g,
+ function(m,name,mod){var v=sc[name];if(mod===&quot;krw&quot;)return fmt(v,&quot;krw&quot;);
+  if(mod===&quot;usd&quot;)return fmt(v,&quot;usd&quot;);if(mod===&quot;pct&quot;)return fmt(v,&quot;pct&quot;);
+  if(mod===&quot;raw&quot;)return String(v);
+  return typeof v===&quot;number&quot;?v.toLocaleString(&quot;ko-KR&quot;):String(v);});}
+function run(){var sc={};
+ spec.inputs.forEach(function(inp){var el=root.querySelector(&quot;[data-calc-key=&#x27;&quot;+inp.key+&quot;&#x27;]&quot;);
+  var raw=el?el.value:inp.default;
+  if(inp.type===&quot;number&quot;){var n=parseFloat(String(raw).replace(/,/g,&quot;&quot;));
+   if(isNaN(n))n=inp.default;
+   if(inp.min!==undefined)n=Math.max(inp.min,n);
+   if(inp.max!==undefined)n=Math.min(inp.max,n);sc[inp.key]=n;}
+  else if(inp.type===&quot;toggle&quot;){sc[inp.key]=(raw===&quot;true&quot;||raw===&quot;1&quot;||raw===&quot;on&quot;);}
+  else{sc[inp.key]=raw;}});
+ var out=root.querySelector(&quot;[data-calc-out]&quot;);
+ try{
+  var gates=spec.eligibility_gates||[];
+  for(var i=0;i&lt;gates.length;i++){if(ev(gates[i].when,sc)){
+   out.innerHTML=&quot;&lt;strong&gt;&quot;+gates[i].reason+&quot;&lt;/strong&gt;&quot;+
+    (gates[i].alternative?&quot;&lt;br&gt;&quot;+gates[i].alternative:&quot;&quot;);return;}}
+  var full={};Object.keys(sc).forEach(function(k){full[k]=sc[k];});
+  var steps=spec.steps||{};
+  Object.keys(steps).forEach(function(k){full[k]=ev(steps[k],full);});
+  var o=spec.outputs,h=&quot;&lt;div style=&#x27;font-size:15px;&#x27;&gt;&quot;+o.headline.label+&quot;&lt;/div&gt;&quot;+
+   &quot;&lt;div style=&#x27;font-size:30px;font-weight:800;&#x27;&gt;&quot;+fmt(ev(o.headline.value,full),o.headline.format)+&quot;&lt;/div&gt;&quot;;
+  (o.rows||[]).forEach(function(r){h+=&quot;&lt;div style=&#x27;display:flex;justify-content:space-between;gap:12px;border-top:1px solid #334155;padding:6px 0;&#x27;&gt;&lt;span&gt;&quot;+r.label+&quot;&lt;/span&gt;&lt;strong&gt;&quot;+fmt(ev(r.value,full),r.format)+&quot;&lt;/strong&gt;&lt;/div&gt;&quot;;});
+  if(o.caution&amp;&amp;(!o.caution.when||ev(o.caution.when,full)))
+   h+=&quot;&lt;p style=&#x27;color:#fde68a;&#x27;&gt;&quot;+text(o.caution.text,full)+&quot;&lt;/p&gt;&quot;;
+  if(o.next_action){h+=&quot;&lt;p&gt;&lt;strong&gt;&quot;+(o.next_action.title||&quot;다음 단계&quot;)+&quot;&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;&quot;+
+   o.next_action.items.map(function(it){return &quot;&lt;li&gt;&quot;+text(it,full)+&quot;&lt;/li&gt;&quot;;}).join(&quot;&quot;)+&quot;&lt;/ul&gt;&quot;;}
+  out.innerHTML=h;
+ }catch(e){out.innerHTML=&quot;&lt;strong&gt;입력값을 다시 확인해 주세요.&lt;/strong&gt;&quot;;}}
+root.querySelectorAll(&quot;select,input&quot;).forEach(function(el){
+ el.addEventListener(&quot;change&quot;,run);el.addEventListener(&quot;input&quot;,run);});
+run();
+})();
+&lt;/script&gt;&lt;/div&gt;
+&lt;figure&gt;&lt;img src=&quot;https://images.pexels.com/photos/7111512/pexels-photo-7111512.jpeg?auto=compress&amp;amp;cs=tinysrgb&amp;amp;h=650&amp;amp;w=940&amp;amp;auto=compress&amp;amp;cs=tinysrgb&amp;amp;w=1200&quot; alt=&quot;Flat lay of a calculator and folder labeled &amp;#x27;Taxes&amp;#x27; for finance and accounting.&quot; loading=&quot;lazy&quot; style=&quot;width:100%;height:auto;&quot;&gt;&lt;/figure&gt;
+
+  &lt;p&gt;퇴직금은 1년에 30일분 이상 평균임금입니다. 1년을 꽉 채우면 30일분이 그대로 적용되지만, 3년이면 30일분 × 3년, 5년이면 30일분 × 5년처럼 재직일수/365가 붙습니다. 계산 사양에서는 365로 나누는 나눗셈을 1/365 상수 곱으로 처리합니다. 이렇게 하면 중간 반올림 오차를 줄이고, 원 단위 미만은 표시 단계에서 절사할 수 있습니다.&lt;/p&gt;
+
+  &lt;p&gt;재직일수는 입사일부터 퇴사일까지의 일수로 잡습니다. 여기서 “근속연수”와 “재직일수”를 혼동하면 안 됩니다. 근속연수는 계산 결과의 참고 행이고, 실제 곱셈에 들어가는 값은 재직일수입니다. 예를 들어 재직일수 365일은 1년, 1,095일은 3년, 1,825일은 5년, 3,650일은 10년 시나리오로 확인할 수 있습니다.&lt;/p&gt;
+
+  &lt;p&gt;1년 미만 근속은 법정 지급 대상 여부가 0으로 표시됩니다. 계산기는 365일 이상이면 대상 1, 365일 미만이면 대상 0으로 보여 줍니다. 동시에 “1년까지 남은 일수”도 함께 표시합니다. 음수면 이미 1년을 충족했다는 뜻이고, 양수면 남은 일수가 있다는 뜻입니다. 이 두 행을 같이 보면 지급 요건과 계산 구조를 분리해서 이해할 수 있습니다.&lt;/p&gt;
+
+  
+
+  &lt;h2&gt;같은 평균임금, 다른 근속연수 비교&lt;/h2&gt;
+
+  &lt;p&gt;아래 표는 slot_table의 시나리오를 그대로 옮긴 것입니다. 입력은 1일 평균임금 10만 원으로 같고, 재직일수만 365일, 1,095일, 1,825일, 3,650일로 달라집니다. 이 표를 보면 퇴직금에서 근속연수가 얼마나 큰 비중을 차지하는지 바로 확인할 수 있습니다.&lt;/p&gt;
+&lt;figure&gt;&lt;img src=&quot;https://lh3.googleusercontent.com/d/1Khww0kXEAvbVGaQU8NOcwBUdRUOEl0PW&quot; alt=&quot;차트: 근속연수별 퇴직금 (1일 평균임금 10만원) — 1년 300만원, 3년 900만원, 5년 1,500만원, 10년 3,000만원.&quot; loading=&quot;lazy&quot; referrerpolicy=&quot;no-referrer&quot; style=&quot;width:100%;height:auto;&quot;&gt;&lt;figcaption&gt;1년 300만원, 3년 900만원, 5년 1,500만원, 10년 3,000만원.&lt;br&gt;자료: 근로자퇴직급여 보장법 제8조, 근로기준법 제2조&lt;/figcaption&gt;&lt;/figure&gt;
+
+  &lt;table&gt;
+    &lt;caption&gt;평균임금 10만원, 근속 1·3·5·10년&lt;/caption&gt;
+    &lt;thead&gt;
+      &lt;tr&gt;
+        &lt;th&gt;Scenario&lt;/th&gt;
+        &lt;th&gt;Headline&lt;/th&gt;
+      &lt;/tr&gt;
+    &lt;/thead&gt;
+    &lt;tbody&gt;
+      &lt;tr&gt;&lt;td&gt;1년&lt;/td&gt;&lt;td&gt;3,000,000원&lt;/td&gt;&lt;/tr&gt;
+      &lt;tr&gt;&lt;td&gt;3년&lt;/td&gt;&lt;td&gt;9,000,000원&lt;/td&gt;&lt;/tr&gt;
+      &lt;tr&gt;&lt;td&gt;5년&lt;/td&gt;&lt;td&gt;15,000,000원&lt;/td&gt;&lt;/tr&gt;
+      &lt;tr&gt;&lt;td&gt;10년&lt;/td&gt;&lt;td&gt;30,000,000원&lt;/td&gt;&lt;/tr&gt;
+    &lt;/tbody&gt;
+  &lt;/table&gt;
+
+  &lt;p&gt;1년 3,000,000원에서 3년 9,000,000원으로 늘어난 폭은 근속연수 3년의 효과입니다. 5년 15,000,000원, 10년 30,000,000원도 같은 평균임금을 유지한 결과입니다. 즉 평균임금이 고정되어 있다면 퇴직금은 재직일수에 거의 정비례합니다. 반대로 재직일수가 같다면 1일 평균임금이 올라갈수록 총액이 커집니다.&lt;/p&gt;
+
+  
+
+  &lt;h2&gt;계산기에 넣기 전에 정리할 입력값&lt;/h2&gt;
+
+  &lt;p&gt;계산기의 입력값은 세 가지입니다. 1일 평균임금, 재직일수, 통상임금 1일 선택값입니다. 기본값은 1일 평균임금 100,000원, 재직일수 1,095일, 통상임금 0원입니다. 통상임금을 0원으로 두면 평균임금 하한을 적용하지 않고, 통상임금을 입력하면 평균임금과 비교해 더 큰 값을 사용합니다.&lt;/p&gt;
+
+  &lt;p&gt;결과 행은 네 가지입니다. 근속연수, 1년분 퇴직금(30일분), 법정 지급 대상 여부(1=대상), 1년까지 남은 일수(음수면 충족)입니다. 헤드라인은 퇴직금(세전)입니다. 여기서 “세전”이라는 표시를 놓치면 안 됩니다. 퇴직소득세는 별도이므로 계산기 헤드라인은 세전 금액입니다. 세후 금액은 퇴직소득세와 지방소득세를 별도로 계산해야 합니다.&lt;/p&gt;
+
+  &lt;p&gt;계산 사양의 순서는 다음과 같습니다. 먼저 통상임금이 평균임금 이하이면 평균임금을, 그렇지 않으면 통상임금을 고릅니다. 그다음 재직일수에 1/365 상수를 곱해 근속연수를 구합니다. 1년분은 하한 적용 임금 × 30일입니다. 최종 퇴직금은 하한 적용 임금 × 30일 × 재직일수/365입니다. 지급 대상 여부는 365일 이상이면 1, 미만이면 0입니다.&lt;/p&gt;
+&lt;figure&gt;&lt;img src=&quot;https://images.pexels.com/photos/8101767/pexels-photo-8101767.jpeg?auto=compress&amp;amp;cs=tinysrgb&amp;amp;h=650&amp;amp;w=940&amp;amp;auto=compress&amp;amp;cs=tinysrgb&amp;amp;w=1200&quot; alt=&quot;Professional coworkers exchange a handshake in a modern corporate office setting.&quot; loading=&quot;lazy&quot; style=&quot;width:100%;height:auto;&quot;&gt;&lt;/figure&gt;
+
+  
+
+  &lt;h2&gt;평균임금에서 빠지는 기간과 임금&lt;/h2&gt;
+
+  &lt;p&gt;평균임금은 퇴직 전 3개월 임금총액을 그 기간 총일수로 나눈 값입니다. 다만 육아휴직, 산전후휴가, 쟁의행위 등 시행령 제2조의 기간은 분모와 분자에서 모두 뺍니다. 이 처리를 하지 않으면 휴직이나 휴가 기간이 분모에만 들어가 평균임금이 낮아질 수 있습니다. 계산기를 쓸 때는 “3개월 임금총액”과 “그 기간 총일수”를 같은 기준으로 맞춰야 합니다.&lt;/p&gt;
+
+  &lt;p&gt;상여금과 연차수당의 3개월분 포함 여부도 별도로 확인해야 합니다. 모든 지급 항목을 무조건 넣는 것이 아니라, 평균임금 산정 기준에 따라 판단해야 합니다. 이 부분은 회사마다 지급 규정이 다를 수 있으므로 급여명세서와 취업규칙을 함께 보는 것이 좋습니다. 계산기는 입력한 1일 평균임금을 기준으로 하므로, 입력값 자체가 부정확하면 결과도 부정확해집니다.&lt;/p&gt;
+
+  &lt;p&gt;퇴직연금 DC형이면 계산 구조가 달라집니다. 회사가 납입한 적립금이 기준이 되므로, 법정 퇴직금 계산식과 같은 금액이 나오지 않을 수 있습니다. 이 글의 계산기는 평균임금 기준 퇴직금 계산기입니다. DB형이거나 법정 퇴직금인지, DC형인지 먼저 확인한 뒤 계산기를 사용해야 합니다.&lt;/p&gt;
+
+  &lt;h2&gt;퇴직소득세는 별도다&lt;/h2&gt;
+
+  &lt;p&gt;퇴직금 계산기 헤드라인은 세전 금액입니다. 퇴직소득세는 별도이므로, 실제 수령액을 확인하려면 세금 계산을 따로 해야 합니다. 특히 퇴직금이 큰 경우에는 세전 금액과 세후 금액의 차이가 커질 수 있습니다. 계산기 결과를 “내 통장에 들어오는 금액”으로 바로 해석하면 안 됩니다.&lt;/p&gt;
+&lt;figure&gt;&lt;img src=&quot;https://images.pexels.com/photos/8850748/pexels-photo-8850748.jpeg?auto=compress&amp;amp;cs=tinysrgb&amp;amp;h=650&amp;amp;w=940&amp;amp;auto=compress&amp;amp;cs=tinysrgb&amp;amp;w=1200&quot; alt=&quot;Top view of a law book and black notebook on a white surface, perfect for educational themes.&quot; loading=&quot;lazy&quot; style=&quot;width:100%;height:auto;&quot;&gt;&lt;/figure&gt;
+
+  &lt;p&gt;퇴직소득세는 근속연수와 퇴직금 총액, 환산급여 등 여러 요소를 반영합니다. 이 글에서는 세율이나 공제액을 임의로 제시하지 않습니다. 대신 계산기 결과를 세전 기준으로 확인하고, 세후 금액은 별도의 퇴직소득세 계산기나 세무 상담으로 확인하는 순서를 권합니다. 퇴직소득세와 지방소득세는 별도라는 점이 계산 사양의 주의 문구에도 들어 있습니다.&lt;/p&gt;
+
+  
+
+  &lt;h2&gt;자주 묻는 질문&lt;/h2&gt;
+
+  &lt;h3&gt;1. 퇴직금은 1년 미만이면 무조건 못 받나요?&lt;/h3&gt;
+  &lt;p&gt;법정 퇴직금 지급 요건은 계속근로 1년 이상입니다. 따라서 1년 미만은 법정 퇴직금 대상이 아닙니다. 다만 사용자와 약정으로 지급할 수 있습니다. 계산기에서는 1년 미만도 재직일수/365 비례식으로 금액을 보여 주지만, 법정 지급 대상 여부는 0으로 표시됩니다. 지급 요건과 계산 구조를 구분해서 봐야 합니다.&lt;/p&gt;
+
+  &lt;h3&gt;2. 평균임금과 통상임금 중 무엇을 쓰나요?&lt;/h3&gt;
+  &lt;p&gt;원칙은 평균임금입니다. 다만 평균임금이 통상임금보다 작으면 통상임금을 사용합니다. 계산기에서는 통상임금 1일 값을 선택 입력으로 받고, 평균임금과 비교해 더 큰 값을 적용합니다. 통상임금을 0원으로 두면 평균임금만 사용합니다. 1일 평균임금 7만 원, 통상임금 9만 원, 5년 근속이면 13,500,000원이 됩니다.&lt;/p&gt;
+
+  &lt;h3&gt;3. 3개월 임금총액에 상여금도 넣나요?&lt;/h3&gt;
+  &lt;p&gt;상여금과 연차수당의 3개월분 포함 여부는 지급 규정과 산정 기준에 따라 판단해야 합니다. 모든 항목을 무조건 넣거나 빼는 방식이 아니라, 평균임금 산정 대상 임금인지 확인해야 합니다. 급여명세서, 취업규칙, 근로계약서를 함께 보고 입력값을 정리하는 것이 안전합니다.&lt;/p&gt;
+
+  &lt;h3&gt;4. 육아휴직 기간은 어떻게 처리하나요?&lt;/h3&gt;
+  &lt;p&gt;육아휴직, 산전후휴가, 쟁의행위 등 시행령 제2조의 기간은 평균임금 산정에서 분모와 분자 모두에서 뺍니다. 이 처리를 하지 않으면 평균임금이 낮아질 수 있습니다. 계산기를 쓰기 전에 3개월 임금총액과 그 기간 총일수를 같은 기준으로 맞춰야 합니다.&lt;/p&gt;
+&lt;figure&gt;&lt;img src=&quot;https://images.pexels.com/photos/7247406/pexels-photo-7247406.jpeg?auto=compress&amp;amp;cs=tinysrgb&amp;amp;h=650&amp;amp;w=940&amp;amp;auto=compress&amp;amp;cs=tinysrgb&amp;amp;w=1200&quot; alt=&quot;Close-up of hands on tax form with &amp;#x27;scam&amp;#x27; written, highlighting tax fraud.&quot; loading=&quot;lazy&quot; style=&quot;width:100%;height:auto;&quot;&gt;&lt;/figure&gt;
+
+  &lt;h3&gt;5. 퇴직연금 DC형도 같은 계산기로 계산하나요?&lt;/h3&gt;
+  &lt;p&gt;DC형은 회사가 납입한 적립금이 기준이므로 평균임금 기준 퇴직금 계산기와 구조가 다릅니다. 이 계산기는 평균임금 기준 법정 퇴직금 계산용입니다. DB형, DC형, 법정 퇴직금 중 어디에 해당하는지 먼저 확인한 뒤 계산기를 사용해야 합니다.&lt;/p&gt;
+
+  &lt;h3&gt;6. 계산기 결과가 세후 금액인가요?&lt;/h3&gt;
+  &lt;p&gt;아니요. 헤드라인은 퇴직금(세전)입니다. 퇴직소득세와 지방소득세는 별도입니다. 실제 수령액을 확인하려면 세후 계산을 따로 해야 합니다. 계산기 결과는 평균임금과 재직일수로 산출한 세전 퇴직금으로 이해해야 합니다.&lt;/p&gt;
+
+  &lt;h2&gt;지금 바로 확인할 다음 단계&lt;/h2&gt;
+
+  &lt;p&gt;퇴직금 계산 2026에서 가장 중요한 숫자는 “내 1일 평균임금”과 “내 재직일수”입니다. 이 두 값을 넣으면 세전 퇴직금이 바로 나옵니다. 여기에 통상임금 1일 값을 선택으로 넣으면 평균임금 하한도 반영됩니다. 결과 행에서 근속연수, 1년분 퇴직금, 법정 지급 대상 여부, 1년까지 남은 일수를 함께 확인하세요.&lt;/p&gt;
+
+  &lt;p&gt;계산기를 열고 3개월 임금총액에 상여·수당·연차수당을 포함해 다시 계산해 보세요. 평균임금이 통상임금보다 작으면 통상임금으로 계산하고, DC형이면 회사가 납입한 적립금을 기준으로 별도 확인하세요. 퇴직소득세와 지방소득세는 별도이므로 세전 결과와 세후 결과를 구분해 보는 것이 좋습니다.&lt;/p&gt;
+
+  &lt;p&gt;더 자세한 계산 흐름은 &lt;h2&gt;함께 보면 좋은 글&lt;/h2&gt;&lt;p&gt;아래 글도 함께 확인해 보세요.&lt;/p&gt;&lt;ul style=&quot;margin:1em 0;padding:14px 16px;background:#f8fafc;border:1px solid #dbe4f0;border-radius:12px;&quot;&gt;&lt;li&gt;&lt;a href=&quot;https://cashpond.kr/entry/2026-weekly-holiday-pay-calculator&quot;&gt;주휴수당 계산 2026: 주 15시간·개근 조건과 40시간 비례 공식&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://cashpond.kr/entry/privacy-access-request-guide&quot;&gt;개인정보 열람 청구 시 법제처 법령정보총괄과 연락처 확인&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;에서 확인하고, 퇴직소득세는 , 퇴직연금 DC형은 에서 이어서 확인하세요.&lt;/p&gt;
+&lt;/section&gt;
+
+</description>
+    <category>생활금융·지원금</category>
+    <pubDate>Tue, 15 Dec 2026 09:59:42 +0900</pubDate>
+  </item>
   <item>
     <title>2026 최저임금 월급 계산: 시급 10,320원, 209시간, 연장수당까지 실수령 기준</title>
     <link>https://cashpond.kr/entry/2026-minimum-wage-monthly-pay-calculator</link>
@@ -3308,23 +3535,7 @@ run();
     <category>카테고리 없음</category>
     <pubDate>Sun, 29 Nov 2026 07:56:11 +0900</pubDate>
   </item>
-  <item>
-    <title>가상자산 분리과세 실무 정리: 소득금액 계산·취득가액·신고 절차</title>
-    <link>https://cashpond.kr/entry/korea-virtual-asset-tax-guide</link>
-    <guid isPermaLink="true">https://cashpond.kr/entry/korea-virtual-asset-tax-guide</guid>
-    <description>&lt;h2 data-ke-size=&quot;size26&quot;&gt;가상자산 분리과세 실무 정리: 소득금액 계산·취득가액·신고 절차&lt;/h2&gt;
-&lt;p data-ke-size=&quot;size16&quot;&gt;&lt;a href=&quot;https://www.nts.go.kr/nts/cm/cntnts/cntntsView.do?cntntsId=238935&quot; rel=&quot;nofollow noopener noreferrer&quot;&gt;2024년 12월&lt;/a&gt; 소득세법 개정안 통과로 가상자산 소득 과세 시행이 &lt;a href=&quot;https://www.nts.go.kr/nts/cm/cntnts/cntntsView.do?cntntsId=238935&quot; rel=&quot;nofollow noopener noreferrer&quot;&gt;2년&lt;/a&gt; 유예되었습니다. 단, &lt;a href=&quot;https://www.nts.go.kr/nts/cm/cntnts/cntntsView.do?cntntsId=238935&quot; rel=&quot;nofollow noopener noreferrer&quot;&gt;2027년 1월 1일&lt;/a&gt;부터 양도 및 대여 소득에 대해 기타소득으로 분리과세됩니다.&lt;/p&gt;
-&lt;div class=&quot;summary-box&quot;&gt;
-&lt;h3 data-ke-size=&quot;size23&quot;&gt;핵심 요약&lt;/h3&gt;
-&lt;ul data-ke-list-type=&quot;disc&quot; style=&quot;list-style-type: disc;&quot;&gt;
-&lt;li&gt;&lt;a href=&quot;https://www.nts.go.kr/nts/cm/cntnts/cntntsView.do?cntntsId=238935&quot; rel=&quot;nofollow noopener noreferrer&quot;&gt;2027년 1월 1일&lt;/a&gt; 이후 양도·대여분부터 기타소득으로 분리과세&lt;/li&gt;
-&lt;li&gt;소득금액 = 양도·대여 대가 − 실제 취득가액 − 부대비용&lt;/li&gt;
-&lt;li&gt;&lt;a href=&quot;https://www.nts.go.kr/nts/cm/cntnts/cntntsView.do?cntntsId=238935&quot; rel=&quot;nofollow noopener noreferrer&quot;&gt;2027년 1월 1일&lt;/a&gt; 이전 취득분 취득가액 = &lt;a href=&quot;https://www.nts.go.kr/nts/cm/cntnts/cntntsView.do?cntntsId=238935&quot; rel=&quot;nofollow noopener noreferrer&quot;&gt;2026년 12월 31일&lt;/a&gt; 시가와 실제 취득가액 중 큰 금액&lt;/li&gt;
-&lt;li&gt;기본공제 연 &lt;a href=&quot;https://www.nts.go.kr/nts/cm/cntnts/cntntsView.do?cntntsId=238935&quot; rel=&quot;nofollow noopener noreferrer&quot;&gt;250만 원&lt;/a&gt;, 세율 &lt;a href=&quot;https://www.nts.go.kr/nts/cm/cntnts/cntntsView.do?cntntsId=238935&quot; rel=&quot;nofollow noopener noreferrer&quot;&gt;20%&lt;/a&gt;(국세 기준)&lt;/li&gt;
-&lt;li&gt;신고: 다음 해 &lt;a href=&quot;https://www.nts.go.kr/nts/cm/cntnts/cntntsView.</description>
-    <category>생활금융·지원금</category>
-    <pubDate>Sat, 28 Nov 2026 12:29:31 +0900</pubDate>
-  </item>
+
 
 
 
