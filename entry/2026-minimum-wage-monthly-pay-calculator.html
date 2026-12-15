@@ -137,8 +137,8 @@ function ev(n,sc){var op=n.op;
      lo=r.up_to;}
    throw new Error("bracket");}
  if(op==="clamp"){var cv=ev(n.value,sc);
-   if(n.min!==null&amp;&amp;n.min!==undefined)cv=Math.max(cv,ev(n.min,sc));
-   if(n.max!==null&amp;&amp;n.max!==undefined)cv=Math.min(cv,ev(n.max,sc));
+   if(n.min!==null&&n.min!==undefined)cv=Math.max(cv,ev(n.min,sc));
+   if(n.max!==null&&n.max!==undefined)cv=Math.min(cv,ev(n.max,sc));
    return cv;}
  throw new Error("op "+op);}
 function fmt(v,f){if(typeof v==="boolean")return v?"예":"아니오";
@@ -175,7 +175,7 @@ function run(){var sc={};
   var o=spec.outputs,h="<div style='font-size:15px;'>"+o.headline.label+"</div>"+
    "<div style='font-size:30px;font-weight:800;'>"+fmt(ev(o.headline.value,full),o.headline.format)+"</div>";
   (o.rows||[]).forEach(function(r){h+="<div style='display:flex;justify-content:space-between;gap:12px;border-top:1px solid #334155;padding:6px 0;'><span>"+r.label+"</span><strong>"+fmt(ev(r.value,full),r.format)+"</strong></div>";});
-  if(o.caution&amp;&amp;(!o.caution.when||ev(o.caution.when,full)))
+  if(o.caution&&(!o.caution.when||ev(o.caution.when,full)))
    h+="<p style='color:#fde68a;'>"+text(o.caution.text,full)+"</p>";
   if(o.next_action){h+="<p><strong>"+(o.next_action.title||"다음 단계")+"</strong></p><ul>"+
    o.next_action.items.map(function(it){return "<li>"+text(it,full)+"</li>";}).join("")+"</ul>";}
@@ -254,19 +254,13 @@ run();
 
 <p>근로계약서에서 "1주 소정근로시간" 항목을 찾아 숫자를 확인하세요. 실제 근무시간이 계약시간보다 길더라도 계산 기준은 계약서에 적힌 소정근로시간입니다. 그 숫자를 2026 최저임금 월급·연봉 계산기에 넣으면 내 조건의 월 환산 임금, 주급, 주휴수당, 연장수당, 연봉이 한 번에 나옵니다.</p>
 
-<p>관련해서 함께 확인하면 좋은 글: <h2>함께 보면 좋은 글</h2><p>아래 글도 함께 확인해 보세요.</p><ul style="margin:1em 0;padding:14px 16px;background:#f8fafc;border:1px solid #dbe4f0;border-radius:12px;"><li><a href="https://cashpond.kr/entry/2026-weekly-holiday-pay-calculator">주휴수당 계산 2026: 주 15시간·개근 조건과 40시간 비례 공식</a></li><li><a href="https://cashpond.kr/entry/privacy-access-request-guide">개인정보 열람 청구 시 법제처 법령정보총괄과 연락처 확인</a></li></ul>, , </p>
+<p>관련해서 함께 확인하면 좋은 글: <h2>함께 보면 좋은 글</h2><p>아래 글도 함께 확인해 보세요.</p><ul style="margin:1em 0;padding:14px 16px;background:#f8fafc;border:1px solid #dbe4f0;border-radius:12px;"><li><a href="https://cashpond.kr/entry/2026-weekly-holiday-pay-calculator">주휴수당 계산 2026: 주 15시간·개근 조건과 40시간 비례 공식</a></li><li><a href="https://cashpond.kr/entry/privacy-access-request-guide">개인정보 열람 청구 시 법제처 법령정보총괄과 연락처 확인</a></li></ul></p>
 
 <p>계산기에서 주 소정근로시간을 45로 바꿔 연장수당이 붙는 순간 월 환산 임금이 2,493,183원으로 뛰는 것을 직접 확인해 보세요. 그다음 본인 계약서의 시간으로 다시 계산하면, 내가 받아야 할 금액이 고시된 2,156,880원보다 많은지 적은지를 바로 판단할 수 있습니다.</p>
 <figure><img src="https://images.pexels.com/photos/40105114/pexels-photo-40105114.jpeg?auto=compress&amp;cs=tinysrgb&amp;h=650&amp;w=940&amp;auto=compress&amp;cs=tinysrgb&amp;w=1200" alt="Young woman poses casually in denim shorts and plaid shirt against a red brick wall." loading="lazy" style="width:100%;height:auto;"></figure>
 
 </article>
 
-### Structure &amp; Calculation Walkthrough
-
-The article opens with the core answer—2026’s hourly minimum wage of 10,320 won and a monthly equivalent of 2,156,880 won—then immediately flags that 2,156,880 won is a conditional figure, not a universal one. From there, it unpacks the 209-hour formula: (40 + 8) × 4.345 weeks. A comparison table covers weekly hours of 20, 30, and 40, showing how monthly pay scales non-linearly once weekly holiday hours kick in. The piece also explains the 15-hour threshold for weekly holiday pay, the 1.5x overtime premium only for hours beyond 40, and the five-employee rule that limits overtime claims. A dedicated calculator section describes inputting hourly wage and weekly hours to instantly see monthly pay, weekly pay, weekly holiday pay, overtime pay, and annual salary—including an example with 12,000 won per hour yielding 2,508,000 won monthly. Five FAQs close out with targeted answers on part-time vs. full-time, under-15-hour work, small workplaces, the 209-hour basis, and whether the annual figure is pre-tax.
----
-
-**Optimization Tip:** You can replace the  placeholders with actual photos or illustrations that match the article’s tone, and update the  tokens with your live internal URLs before publishing.
 
 </div>
   <div class="ad-slot" data-ad-label="post-bottom"><!-- AdSense manual slot: <ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-9195074800454776" data-ad-slot="SLOT_ID" data-ad-format="auto" data-full-width-responsive="true"></ins><script>(adsbygoogle=window.adsbygoogle||[]).push({});</script> --></div>

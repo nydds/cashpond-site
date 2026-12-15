@@ -63,9 +63,26 @@ def excerpt_of(fragment, limit=200):
     return text
 
 
+_SCRIPT_STYLE_RE = re.compile(r'(<(?:script|style)\b[^>]*>.*?</(?:script|style)>)',
+                              re.S | re.I)
+
+# English writer-meta that must never reach a published entry (B90019 leak).
+META_LEAK_MARKERS = ('Structure & Calculation Walkthrough',
+                     'Structure &amp; Calculation Walkthrough',
+                     'Optimization Tip:')
+
+
 def amp_escape(fragment):
     # Bare & (only in the Pexels query string) -> &amp;; leave entities alone.
-    return re.sub(r'&(?!amp;|lt;|gt;|quot;|apos;|#\d+;|#x[0-9a-fA-F]+;)', '&amp;', fragment)
+    # NEVER touch <script>/<style> bodies: escaping && to &amp;&amp; there is
+    # a SyntaxError that kills the inline calculator (B90019/20/22, 2026-12-14).
+    parts = _SCRIPT_STYLE_RE.split(fragment)
+    for i, part in enumerate(parts):
+        if i % 2 == 0:  # outside script/style
+            parts[i] = re.sub(
+                r'&(?!amp;|lt;|gt;|quot;|apos;|#\d+;|#x[0-9a-fA-F]+;)',
+                '&amp;', part)
+    return ''.join(parts)
 
 
 def enc_url(path):
@@ -274,6 +291,9 @@ def main():
     hero_figure_omitted = bool(args.hero_src and _first_src
                                and args.hero_src == _first_src)
     fragment = amp_escape(fragment_raw)  # entry page only; RSS escapes the raw one
+    for _marker in META_LEAK_MARKERS:
+        if _marker in fragment:
+            fail(f'English meta leak in fragment: {_marker!r} — refusing to publish')
     excerpt = excerpt_of(fragment)
     if not excerpt:
         fail('could not extract an excerpt (no <p> in fragment)')

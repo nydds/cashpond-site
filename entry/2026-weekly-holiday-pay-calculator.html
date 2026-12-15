@@ -119,8 +119,8 @@ function ev(n,sc){var op=n.op;
      lo=r.up_to;}
    throw new Error("bracket");}
  if(op==="clamp"){var cv=ev(n.value,sc);
-   if(n.min!==null&amp;&amp;n.min!==undefined)cv=Math.max(cv,ev(n.min,sc));
-   if(n.max!==null&amp;&amp;n.max!==undefined)cv=Math.min(cv,ev(n.max,sc));
+   if(n.min!==null&&n.min!==undefined)cv=Math.max(cv,ev(n.min,sc));
+   if(n.max!==null&&n.max!==undefined)cv=Math.min(cv,ev(n.max,sc));
    return cv;}
  throw new Error("op "+op);}
 function fmt(v,f){if(typeof v==="boolean")return v?"예":"아니오";
@@ -157,7 +157,7 @@ function run(){var sc={};
   var o=spec.outputs,h="<div style='font-size:15px;'>"+o.headline.label+"</div>"+
    "<div style='font-size:30px;font-weight:800;'>"+fmt(ev(o.headline.value,full),o.headline.format)+"</div>";
   (o.rows||[]).forEach(function(r){h+="<div style='display:flex;justify-content:space-between;gap:12px;border-top:1px solid #334155;padding:6px 0;'><span>"+r.label+"</span><strong>"+fmt(ev(r.value,full),r.format)+"</strong></div>";});
-  if(o.caution&amp;&amp;(!o.caution.when||ev(o.caution.when,full)))
+  if(o.caution&&(!o.caution.when||ev(o.caution.when,full)))
    h+="<p style='color:#fde68a;'>"+text(o.caution.text,full)+"</p>";
   if(o.next_action){h+="<p><strong>"+(o.next_action.title||"다음 단계")+"</strong></p><ul>"+
    o.next_action.items.map(function(it){return "<li>"+text(it,full)+"</li>";}).join("")+"</ul>";}
