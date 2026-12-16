@@ -243,24 +243,11 @@ run();
     &lt;li&gt;교육비 300만 원, 연봉 상승폭 600만 원이면 월 상승폭 50만 원, 회수기간 6개월이다.&lt;/li&gt;
     &lt;li&gt;교육비를 150만 원으로 낮추면 회수기간은 3개월, 상승폭을 1200만 원으로 높여도 회수기간은 3개월이다.&lt;/li&gt;
     &lt;li&gt;회수기간은 독자 가정의 연봉 상승폭에 따라 달라지며, 보고서가 보장하는 수치가 아니다.&lt;/li&gt;
-    &lt;li&gt;지금 할 일은 &lt;h2&gt;함께 보면 좋은 글&lt;/h2&gt;&lt;p&gt;아래 글도 함께 확인해 보세요.&lt;/p&gt;&lt;ul style=&quot;margin:1em 0;padding:14px 16px;background:#f8fafc;border:1px solid #dbe4f0;border-radius:12px;&quot;&gt;&lt;li&gt;&lt;a href=&quot;https://cashpond.kr/entry/privacy-access-request-guide&quot;&gt;개인정보 열람 청구 시 법제처 법령정보총괄과 연락처 확인&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://cashpond.kr/entry/2026-severance-pay-calculator&quot;&gt;퇴직금 계산 2026: 평균임금 3개월, 1년에 30일분, 365일 비례식&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;에서 교육비·상승폭·공부시간을 넣어 회수기간을 직접 계산하는 것이다.&lt;/li&gt;
+    &lt;li&gt;지금 할 일은 아래 계산기에서 교육비·상승폭·공부시간을 넣어 회수기간을 직접 계산하는 것이다.&lt;/li&gt;
   &lt;/ul&gt;
 &lt;/div&gt;
 
 &lt;h2&gt;직종 변화율이 교육비 회수기간에 중요한 이유&lt;/h2&gt;
-&lt;figure&gt;&lt;img src=&quot;https://images.pexels.com/photos/8374246/pexels-photo-8374246.jpeg?auto=compress&amp;amp;cs=tinysrgb&amp;amp;h=650&amp;amp;w=940&amp;amp;auto=compress&amp;amp;cs=tinysrgb&amp;amp;w=1200&quot; alt=&quot;Young adult deeply focused on studying with earphones, writing notes at a desk.&quot; loading=&quot;lazy&quot; style=&quot;width:100%;height:auto;&quot;&gt;&lt;/figure&gt;
-
-&lt;p&gt;교육비 회수기간은 “교육을 마친 뒤 얼마나 빨리 비용을 되찾는가”를 보는 계산이다. 여기서 가장 흔들리는 값은 연봉 상승폭이다. WEF Future of Jobs Report 2027 p.22의 직종 변화율은 고용주가 보는 방향성이다. 웹개발자 -22%와 풀스택 엔지니어 +32%는 같은 개발 직군 안에서도 교육의 목적지를 어디로 잡을지 묻는다. 소프트웨어 테스터 -16%는 자동화·품질 도구를 포함한 실무 역량이 중요해지는 흐름으로 읽을 수 있고, 공정자동화 전문가 +43%, 보안관리 +44%는 인접 직무의 수요 방향을 보여준다.&lt;/p&gt;
-
-&lt;p&gt;중요한 점은 이 수치가 연봉 인상률이 아니라는 것이다. 직종 변화율은 고용주 전망이고, 교육비 회수기간 계산에 들어가는 연봉 상승폭은 독자 가정이다. 그래서 이 글은 “풀스택이 +32%니까 연봉도 +32% 오른다”는 식으로 계산하지 않는다. 대신 교육비 300만 원, 예상 연봉 상승폭 600만 원처럼 독자가 통제 가능한 입력값으로 회수기간을 계산한다. 보고서 수치는 교육 과정을 고르는 방향 필터로 쓰고, 회수기간은 별도 계산으로 확인하는 구조다.&lt;/p&gt;
-
-
-
-&lt;h2&gt;기본 계산: 교육비 300만 원은 몇 개월이면 회수될까&lt;/h2&gt;
-
-&lt;p&gt;회수기간 계산은 단순하다. 교육비를 월 연봉 상승폭으로 나눈다. 예상 연봉 상승폭 600만 원을 12개월로 나누면 월 상승폭은 50만 원이다. 교육비 300만 원을 월 상승폭 50만 원으로 나누면 회수기간은 6개월이다. 같은 조건에서 목표 학습시간 270시간, 주당 공부시간 5시간이면 도달 기간은 54주다. 첫해 순효과는 연봉 상승폭 600만 원에서 교육비 300만 원을 뺀 300만 원이다.&lt;/p&gt;
-
-&lt;p&gt;이 계산에서 독자가 먼저 봐야 할 것은 회수기간 6개월이 아니라 “연봉 상승폭 600만 원이 현실적인가”다. 상승폭이 600만 원이면 월 50만 원이 회수 재원이 된다. 하지만 상승폭이 그보다 작으면 회수기간은 길어지고, 교육비가 커지면 더 길어진다. 계산기의 기본값은 300만 원, 600만 원, 5시간, 270시간으로 설정되어 있으므로, 자신의 상황과 다르면 네 값을 바꿔야 한다. 특히 연봉 상승폭은 채용 공고의 연봉 구간이나 현재 직무의 인상 가능성으로 검증해야 한다.&lt;/p&gt;
 &lt;div class=&quot;calc-cta&quot; style=&quot;background:#1e3a8a;border-radius:14px;padding:20px;margin:24px 0;color:#fff;font-family:system-ui,sans-serif;&quot;&gt;&lt;span style=&quot;color:#fbbf24;font-weight:700;&quot;&gt;&amp;#9889; 무료 계산기&lt;/span&gt;&lt;div style=&quot;font-size:20px;font-weight:800;margin:6px 0;&quot;&gt;&lt;a href=&quot;#calc-B90027&quot; style=&quot;color:#fff;&quot;&gt;교육비 회수기간 계산&lt;/a&gt;&lt;/div&gt;&lt;div&gt;내 숫자를 넣으면 결과가 바로 바뀝니다.&lt;/div&gt;&lt;div id=&quot;calc-B90027&quot;&gt;&lt;label style=&quot;display:block;margin-top:8px;font-weight:700;&quot;&gt;교육비(원)&lt;/label&gt;&lt;input type=&quot;number&quot; data-calc-key=&quot;cost&quot; value=&quot;3000000&quot; min=&quot;0&quot; max=&quot;100000000&quot; style=&quot;width:100%;padding:8px;box-sizing:border-box;&quot;&gt;&lt;label style=&quot;display:block;margin-top:8px;font-weight:700;&quot;&gt;예상 연봉 상승폭(원)&lt;/label&gt;&lt;input type=&quot;number&quot; data-calc-key=&quot;raise_annual&quot; value=&quot;6000000&quot; min=&quot;1&quot; max=&quot;100000000&quot; style=&quot;width:100%;padding:8px;box-sizing:border-box;&quot;&gt;&lt;label style=&quot;display:block;margin-top:8px;font-weight:700;&quot;&gt;주당 공부시간&lt;/label&gt;&lt;input type=&quot;number&quot; data-calc-key=&quot;hours_week&quot; value=&quot;5&quot; min=&quot;1&quot; max=&quot;40&quot; style=&quot;width:100%;padding:8px;box-sizing:border-box;&quot;&gt;&lt;label style=&quot;display:block;margin-top:8px;font-weight:700;&quot;&gt;목표 학습시간&lt;/label&gt;&lt;input type=&quot;number&quot; data-calc-key=&quot;target_hours&quot; value=&quot;270&quot; min=&quot;1&quot; max=&quot;2000&quot; style=&quot;width:100%;padding:8px;box-sizing:border-box;&quot;&gt;&lt;div data-calc-out style=&quot;margin-top:14px;background:rgba(255,255,255,.08);border-radius:10px;padding:14px;&quot;&gt;&lt;/div&gt;&lt;/div&gt;&lt;script&gt;
 (function(){
 var spec={&quot;schema&quot;: &quot;calc_spec/v1&quot;, &quot;title&quot;: &quot;교육비 회수기간 계산&quot;, &quot;description&quot;: &quot;교육비를 월 연봉 상승폭으로 나눠 회수기간을 계산한다.&quot;, &quot;inputs&quot;: [{&quot;key&quot;: &quot;cost&quot;, &quot;label&quot;: &quot;교육비(원)&quot;, &quot;type&quot;: &quot;number&quot;, &quot;default&quot;: 3000000, &quot;min&quot;: 0, &quot;max&quot;: 100000000}, {&quot;key&quot;: &quot;raise_annual&quot;, &quot;label&quot;: &quot;예상 연봉 상승폭(원)&quot;, &quot;type&quot;: &quot;number&quot;, &quot;default&quot;: 6000000, &quot;min&quot;: 1, &quot;max&quot;: 100000000}, {&quot;key&quot;: &quot;hours_week&quot;, &quot;label&quot;: &quot;주당 공부시간&quot;, &quot;type&quot;: &quot;number&quot;, &quot;default&quot;: 5, &quot;min&quot;: 1, &quot;max&quot;: 40}, {&quot;key&quot;: &quot;target_hours&quot;, &quot;label&quot;: &quot;목표 학습시간&quot;, &quot;type&quot;: &quot;number&quot;, &quot;default&quot;: 270, &quot;min&quot;: 1, &quot;max&quot;: 2000}], &quot;tables&quot;: {}, &quot;steps&quot;: {&quot;monthly_gain&quot;: {&quot;op&quot;: &quot;div&quot;, &quot;left&quot;: {&quot;op&quot;: &quot;var&quot;, &quot;name&quot;: &quot;raise_annual&quot;}, &quot;right&quot;: {&quot;op&quot;: &quot;const&quot;, &quot;value&quot;: 12}}, &quot;payback_months&quot;: {&quot;op&quot;: &quot;div&quot;, &quot;left&quot;: {&quot;op&quot;: &quot;var&quot;, &quot;name&quot;: &quot;cost&quot;}, &quot;right&quot;: {&quot;op&quot;: &quot;var&quot;, &quot;name&quot;: &quot;monthly_gain&quot;}}, &quot;weeks_needed&quot;: {&quot;op&quot;: &quot;div&quot;, &quot;left&quot;: {&quot;op&quot;: &quot;var&quot;, &quot;name&quot;: &quot;target_hours&quot;}, &quot;right&quot;: {&quot;op&quot;: &quot;var&quot;, &quot;name&quot;: &quot;hours_week&quot;}}, &quot;first_year_net&quot;: {&quot;op&quot;: &quot;sub&quot;, &quot;left&quot;: {&quot;op&quot;: &quot;var&quot;, &quot;name&quot;: &quot;raise_annual&quot;}, &quot;right&quot;: {&quot;op&quot;: &quot;var&quot;, &quot;name&quot;: &quot;cost&quot;}}}, &quot;outputs&quot;: {&quot;headline&quot;: {&quot;label&quot;: &quot;회수기간(개월)&quot;, &quot;value&quot;: {&quot;op&quot;: &quot;var&quot;, &quot;name&quot;: &quot;payback_months&quot;}, &quot;format&quot;: &quot;raw&quot;}, &quot;rows&quot;: [{&quot;label&quot;: &quot;월 상승폭&quot;, &quot;value&quot;: {&quot;op&quot;: &quot;var&quot;, &quot;name&quot;: &quot;monthly_gain&quot;}, &quot;format&quot;: &quot;krw&quot;}, {&quot;label&quot;: &quot;도달 기간(주)&quot;, &quot;value&quot;: {&quot;op&quot;: &quot;var&quot;, &quot;name&quot;: &quot;weeks_needed&quot;}, &quot;format&quot;: &quot;raw&quot;}, {&quot;label&quot;: &quot;첫해 순효과&quot;, &quot;value&quot;: {&quot;op&quot;: &quot;var&quot;, &quot;name&quot;: &quot;first_year_net&quot;}, &quot;format&quot;: &quot;krw&quot;}], &quot;comparison&quot;: {&quot;type&quot;: &quot;scenarios&quot;, &quot;label&quot;: &quot;교육비 회수기간 계산&quot;, &quot;format&quot;: &quot;raw&quot;, &quot;scenarios&quot;: [{&quot;label&quot;: &quot;기본&quot;, &quot;inputs&quot;: {}}, {&quot;label&quot;: &quot;교육비 절반&quot;, &quot;inputs&quot;: {&quot;cost&quot;: 1500000}}, {&quot;label&quot;: &quot;상승폭 2배&quot;, &quot;inputs&quot;: {&quot;raise_annual&quot;: 12000000}}]}, &quot;caution&quot;: {&quot;text&quot;: &quot;연봉 상승폭은 독자 가정이며 보고서가 보장하지 않는다. 직종 변화율은 고용주 전망이다.&quot;}, &quot;next_action&quot;: {&quot;title&quot;: &quot;Next steps&quot;, &quot;items&quot;: [&quot;교육 과정이 풀스택·자동화 실무를 포함하는지 확인한다&quot;, &quot;상승폭은 채용 공고 연봉 구간으로 검증한다&quot;]}}, &quot;test_vectors&quot;: [{&quot;name&quot;: &quot;기본&quot;, &quot;inputs&quot;: {}, &quot;expect&quot;: {&quot;headline&quot;: 6.0}}, {&quot;name&quot;: &quot;교육비 절반&quot;, &quot;inputs&quot;: {&quot;cost&quot;: 1500000}, &quot;expect&quot;: {&quot;headline&quot;: 3.0}}], &quot;id&quot;: &quot;B90027&quot;, &quot;eligibility_gates&quot;: [{&quot;id&quot;: &quot;gate_raise_annual&quot;, &quot;when&quot;: {&quot;op&quot;: &quot;le&quot;, &quot;left&quot;: {&quot;op&quot;: &quot;var&quot;, &quot;name&quot;: &quot;raise_annual&quot;}, &quot;right&quot;: {&quot;op&quot;: &quot;const&quot;, &quot;value&quot;: 0}}, &quot;reason&quot;: &quot;연봉 상승폭이 0이면 회수기간이 없다.&quot;, &quot;alternative&quot;: &quot;상승폭 가정을 채용 공고로 검증하세요.&quot;}]},root=document.getElementById(&quot;calc-B90027&quot;);
@@ -354,33 +341,86 @@ root.querySelectorAll(&quot;select,input&quot;).forEach(function(el){
 run();
 })();
 &lt;/script&gt;&lt;/div&gt;
-&lt;figure&gt;&lt;img src=&quot;https://images.pexels.com/photos/7988752/pexels-photo-7988752.jpeg?auto=compress&amp;amp;cs=tinysrgb&amp;amp;h=650&amp;amp;w=940&amp;amp;auto=compress&amp;amp;cs=tinysrgb&amp;amp;w=1200&quot; alt=&quot;Two Asian men collaborating on a project using computers in an office.&quot; loading=&quot;lazy&quot; style=&quot;width:100%;height:auto;&quot;&gt;&lt;/figure&gt;
+&lt;figure&gt;&lt;img src=&quot;https://images.pexels.com/photos/7429462/pexels-photo-7429462.jpeg?auto=compress&amp;amp;amp;amp;cs=tinysrgb&amp;amp;amp;amp;h=650&amp;amp;amp;amp;w=940&amp;amp;amp;amp;auto=compress&amp;amp;amp;amp;cs=tinysrgb&amp;amp;amp;amp;w=1200&quot; alt=&quot;developer studying at desk&quot; loading=&quot;lazy&quot; style=&quot;width:100%;height:auto;&quot;&gt;&lt;/figure&gt;
+
+&lt;p&gt;교육비 회수기간은 “교육을 마친 뒤 얼마나 빨리 비용을 되찾는가”를 보는 계산이다. 여기서 가장 흔들리는 값은 연봉 상승폭이다. WEF Future of Jobs Report 2027 p.22의 직종 변화율은 고용주가 보는 방향성이다. 웹개발자 -22%와 풀스택 엔지니어 +32%는 같은 개발 직군 안에서도 교육의 목적지를 어디로 잡을지 묻는다. 소프트웨어 테스터 -16%는 자동화·품질 도구를 포함한 실무 역량이 중요해지는 흐름으로 읽을 수 있고, 공정자동화 전문가 +43%, 보안관리 +44%는 인접 직무의 수요 방향을 보여준다.&lt;/p&gt;
+
+&lt;p&gt;중요한 점은 이 수치가 연봉 인상률이 아니라는 것이다. 직종 변화율은 고용주 전망이고, 교육비 회수기간 계산에 들어가는 연봉 상승폭은 독자 가정이다. 그래서 이 글은 “풀스택이 +32%니까 연봉도 +32% 오른다”는 식으로 계산하지 않는다. 대신 교육비 300만 원, 예상 연봉 상승폭 600만 원처럼 독자가 통제 가능한 입력값으로 회수기간을 계산한다. 보고서 수치는 교육 과정을 고르는 방향 필터로 쓰고, 회수기간은 별도 계산으로 확인하는 구조다.&lt;/p&gt;
+
+
+
+&lt;h2&gt;기본 계산: 교육비 300만 원은 몇 개월이면 회수될까&lt;/h2&gt;
+
+&lt;p&gt;회수기간 계산은 단순하다. 교육비를 월 연봉 상승폭으로 나눈다. 예상 연봉 상승폭 600만 원을 12개월로 나누면 월 상승폭은 50만 원이다. 교육비 300만 원을 월 상승폭 50만 원으로 나누면 회수기간은 6개월이다. 같은 조건에서 목표 학습시간 270시간, 주당 공부시간 5시간이면 도달 기간은 54주다. 첫해 순효과는 연봉 상승폭 600만 원에서 교육비 300만 원을 뺀 300만 원이다.&lt;/p&gt;
+
+&lt;p&gt;이 계산에서 독자가 먼저 봐야 할 것은 회수기간 6개월이 아니라 “연봉 상승폭 600만 원이 현실적인가”다. 상승폭이 600만 원이면 월 50만 원이 회수 재원이 된다. 하지만 상승폭이 그보다 작으면 회수기간은 길어지고, 교육비가 커지면 더 길어진다. 계산기의 기본값은 300만 원, 600만 원, 5시간, 270시간으로 설정되어 있으므로, 자신의 상황과 다르면 네 값을 바꿔야 한다. 특히 연봉 상승폭은 채용 공고의 연봉 구간이나 현재 직무의 인상 가능성으로 검증해야 한다.&lt;/p&gt;
+&lt;div class=&quot;ocd19-chart ocd19-split_compare&quot; style=&quot;text-align:left;background:#f8fafc;border:1px solid #e2e8f0;border-radius:12px;padding:18px 20px;margin:26px 0;&quot;&gt;
+&lt;p style=&quot;margin:0 0 4px;font-size:15px;font-weight:700;color:#0f172a;line-height:1.35;&quot;&gt;직종 변화율 (고용주 전망) — 최저 vs 최고&lt;/p&gt;
+&lt;div style=&quot;display:flex;flex-wrap:wrap;gap:12px;&quot;&gt;
+&lt;div style=&quot;flex:1 1 240px;min-width:0;background:#ffffff;border:1px solid #dbe3f0;border-radius:10px;overflow:hidden;&quot;&gt;
+&lt;div style=&quot;background:#10b981;color:#ffffff;padding:10px 14px;font-size:13.5px;font-weight:700;line-height:1.3;&quot;&gt;웹개발자&lt;/div&gt;
+&lt;div style=&quot;padding:12px 14px;&quot;&gt;
+&lt;div style=&quot;font-size:12.5px;line-height:1.5;color:#334155;padding:6px 0;border-top:1px solid #eef2f7;&quot;&gt;&lt;span style=&quot;font-weight:700;color:#0f172a;&quot;&gt;값&lt;/span&gt; -22%&lt;/div&gt;
+&lt;div style=&quot;font-size:12.5px;line-height:1.5;color:#334155;padding:6px 0;border-top:1px solid #eef2f7;&quot;&gt;&lt;span style=&quot;font-weight:700;color:#0f172a;&quot;&gt;중앙값&lt;/span&gt; 32%&lt;/div&gt;
+&lt;/div&gt;&lt;/div&gt;
+&lt;div style=&quot;flex:1 1 240px;min-width:0;background:#ffffff;border:1px solid #dbe3f0;border-radius:10px;overflow:hidden;&quot;&gt;
+&lt;div style=&quot;background:#1d4ed8;color:#ffffff;padding:10px 14px;font-size:13.5px;font-weight:700;line-height:1.3;&quot;&gt;보안관리&lt;/div&gt;
+&lt;div style=&quot;padding:12px 14px;&quot;&gt;
+&lt;div style=&quot;font-size:12.5px;line-height:1.5;color:#334155;padding:6px 0;border-top:1px solid #eef2f7;&quot;&gt;&lt;span style=&quot;font-weight:700;color:#0f172a;&quot;&gt;값&lt;/span&gt; 44%&lt;/div&gt;
+&lt;div style=&quot;font-size:12.5px;line-height:1.5;color:#334155;padding:6px 0;border-top:1px solid #eef2f7;&quot;&gt;&lt;span style=&quot;font-weight:700;color:#0f172a;&quot;&gt;최저 대비&lt;/span&gt; -200%&lt;/div&gt;
+&lt;div style=&quot;font-size:12.5px;line-height:1.5;color:#334155;padding:6px 0;border-top:1px solid #eef2f7;&quot;&gt;&lt;span style=&quot;font-weight:700;color:#0f172a;&quot;&gt;중앙값&lt;/span&gt; 32%&lt;/div&gt;
+&lt;/div&gt;&lt;/div&gt;
+&lt;/div&gt;
+&lt;p style=&quot;margin:12px 0 0;font-size:11.5px;line-height:1.5;color:#64748b;&quot;&gt;자료: &lt;a href=&quot;https://www.weforum.org&quot; rel=&quot;nofollow noopener noreferrer&quot;&gt;WEF Future of Jobs Report 2027 p.22&lt;/a&gt;&lt;/p&gt;
+&lt;/div&gt;
+
+
 
 &lt;table&gt;
   &lt;caption&gt;교육비 회수기간 계산&lt;/caption&gt;
   &lt;thead&gt;
     &lt;tr&gt;
-      &lt;th&gt;Scenario&lt;/th&gt;
-      &lt;th&gt;Headline&lt;/th&gt;
+      &lt;th&gt;시나리오&lt;/th&gt;
+      &lt;th&gt;회수기간&lt;/th&gt;
     &lt;/tr&gt;
   &lt;/thead&gt;
   &lt;tbody&gt;
     &lt;tr&gt;
       &lt;td&gt;기본&lt;/td&gt;
-      &lt;td&gt;6.0&lt;/td&gt;
+      &lt;td&gt;6.0개월&lt;/td&gt;
     &lt;/tr&gt;
     &lt;tr&gt;
       &lt;td&gt;교육비 절반&lt;/td&gt;
-      &lt;td&gt;3.0&lt;/td&gt;
+      &lt;td&gt;3.0개월&lt;/td&gt;
     &lt;/tr&gt;
     &lt;tr&gt;
       &lt;td&gt;상승폭 2배&lt;/td&gt;
-      &lt;td&gt;3.0&lt;/td&gt;
+      &lt;td&gt;3.0개월&lt;/td&gt;
     &lt;/tr&gt;
   &lt;/tbody&gt;
 &lt;/table&gt;
 
 &lt;p&gt;표는 같은 계산식을 쓰되 입력값만 바꾼 비교다. 기본은 교육비 300만 원, 연봉 상승폭 600만 원일 때 회수기간 6.0개월이다. 교육비를 절반인 150만 원으로 낮추면 회수기간은 3.0개월이 된다. 연봉 상승폭을 2배인 1200만 원으로 높여도 회수기간은 3.0개월이다. 즉 교육비를 줄이는 것과 상승폭을 키우는 것은 회수기간을 짧게 만드는 서로 다른 레버다. 다만 상승폭 1200만 원은 독자 가정이므로, 채용 공고와 협상 가능성으로 확인하지 않으면 계산만 좋아지고 현실성은 떨어진다.&lt;/p&gt;
+&lt;div class=&quot;ocd19-chart ocd19-gauge&quot; style=&quot;text-align:left;background:#f8fafc;border:1px solid #e2e8f0;border-radius:12px;padding:18px 20px;margin:26px 0;&quot;&gt;
+&lt;p style=&quot;margin:0 0 4px;font-size:15px;font-weight:700;color:#0f172a;line-height:1.35;&quot;&gt;직종 변화율 (고용주 전망) — 전체 범위에서 중앙값의 위치&lt;/p&gt;
+&lt;p style=&quot;margin:0 0 16px;font-size:12.5px;line-height:1.5;color:#64748b;&quot;&gt;최저 -22% · 최고 44%&lt;/p&gt;
+&lt;div style=&quot;position:relative;margin:26px 0 0;&quot;&gt;
+&lt;div style=&quot;display:flex;width:100%;height:26px;border-radius:6px;overflow:hidden;background:#e8eefc;&quot;&gt;
+&lt;div style=&quot;width:33.3%;background:#10b981;&quot;&gt;&lt;/div&gt;
+&lt;div style=&quot;width:33.4%;background:#f59e0b;&quot;&gt;&lt;/div&gt;
+&lt;div style=&quot;width:33.3%;background:#dc2626;&quot;&gt;&lt;/div&gt;
+&lt;/div&gt;
+&lt;div style=&quot;position:absolute;top:-6px;left:calc(81.8% - 1px);width:2px;height:38px;background:#0f172a;&quot;&gt;&lt;/div&gt;
+&lt;/div&gt;
+&lt;div style=&quot;display:flex;flex-wrap:wrap;gap:10px;margin:15px 0 0;&quot;&gt;
+&lt;div style=&quot;flex:1 1 96px;min-width:0;font-size:11.5px;line-height:1.4;color:#334155;&quot;&gt;&lt;span style=&quot;display:inline-block;width:10px;height:10px;border-radius:2px;background:#10b981;margin-right:6px;&quot;&gt;&lt;/span&gt;&lt;span style=&quot;font-weight:700;color:#0f172a;&quot;&gt;하위 3분의 1&lt;/span&gt;&lt;/div&gt;
+&lt;div style=&quot;flex:1 1 96px;min-width:0;font-size:11.5px;line-height:1.4;color:#334155;&quot;&gt;&lt;span style=&quot;display:inline-block;width:10px;height:10px;border-radius:2px;background:#f59e0b;margin-right:6px;&quot;&gt;&lt;/span&gt;&lt;span style=&quot;font-weight:700;color:#0f172a;&quot;&gt;중간 3분의 1&lt;/span&gt;&lt;/div&gt;
+&lt;div style=&quot;flex:1 1 96px;min-width:0;font-size:11.5px;line-height:1.4;color:#334155;&quot;&gt;&lt;span style=&quot;display:inline-block;width:10px;height:10px;border-radius:2px;background:#dc2626;margin-right:6px;&quot;&gt;&lt;/span&gt;&lt;span style=&quot;font-weight:700;color:#0f172a;&quot;&gt;상위 3분의 1&lt;/span&gt;&lt;/div&gt;
+&lt;/div&gt;
+&lt;p style=&quot;margin:12px 0 0;font-size:12.5px;line-height:1.5;color:#0f172a;&quot;&gt;중앙값 32% — 전체 5개 사례의 중간값입니다.&lt;/p&gt;
+&lt;p style=&quot;margin:12px 0 0;font-size:11.5px;line-height:1.5;color:#64748b;&quot;&gt;자료: WEF Future of Jobs Report 2027 p.22&lt;/p&gt;
+&lt;/div&gt;
+
 
 
 
@@ -388,7 +428,7 @@ run();
 
 &lt;p&gt;웹개발자 -22%는 교육을 “기존 웹개발자 역할의 범위를 넓히는 쪽”으로 잡을지, 아니면 “풀스택·자동화·보안 쪽으로 이동하는 쪽”으로 잡을지 결정하게 만든다. 풀스택 엔지니어 +32%는 프론트엔드와 백엔드를 함께 다루는 실무형 역할의 방향성을 보여준다. 그러나 이 +32%를 연봉 상승폭 600만 원으로 바로 환산할 수는 없다. 보고서의 직종 변화율은 고용주 전망이고, 교육비 회수기간의 분자는 교육비, 분모는 월 연봉 상승폭이기 때문이다.&lt;/p&gt;
 
-&lt;p&gt;같은 교육비 300만 원을 쓰더라도 과정이 웹개발자 역할만 강화하면 상승폭 가정을 보수적으로 잡아야 한다. 반대로 풀스택 엔지니어, 공정자동화 전문가, 보안관리처럼 +32%, +43%, +44%로 표시된 인접 직무의 실무를 포함하면 상승폭 가정을 더 높게 잡을 여지가 있다. 여기서 “여지”라는 표현이 중요하다. 계산기는 상승폭을 보장하지 않는다. 교육 과정이 풀스택·자동화 실무를 포함하는지 확인하고, 상승폭은 채용 공고 연봉 구간으로 검증해야 한다.&lt;/p&gt;
+&lt;p&gt;같은 교육비 300만 원을 쓰더라도 과정이 웹개발자 역할만 강화하면 상승폭 가정을 보수적으로 잡아야 한다. 반대로 풀스택 엔지니어·공정자동화 전문가·보안관리처럼 +32%, +43%, +44%로 표시된 인접 직무의 실무를 포함하면 상승폭 가정을 더 높게 잡을 여지가 있다. 여기서 “여지”라는 표현이 중요하다. 계산기는 상승폭을 보장하지 않는다. 교육 과정이 풀스택·자동화 실무를 포함하는지 확인하고, 상승폭은 채용 공고 연봉 구간으로 검증해야 한다.&lt;/p&gt;
 &lt;figure&gt;&lt;img src=&quot;https://lh3.googleusercontent.com/d/1A72m4sUYWm__qAzSgwHhhzCTBA4mOsM0&quot; alt=&quot;차트: 직종 변화율 (고용주 전망) — 직종 변화율 (고용주 전망)&quot; loading=&quot;lazy&quot; referrerpolicy=&quot;no-referrer&quot; style=&quot;width:100%;height:auto;&quot;&gt;&lt;figcaption&gt;직종 변화율 (고용주 전망)&lt;br&gt;자료: WEF Future of Jobs Report 2027 p.22&lt;/figcaption&gt;&lt;/figure&gt;
 
 
@@ -406,7 +446,7 @@ run();
 &lt;p&gt;예상 연봉 상승폭을 1200만 원으로 높이면 월 상승폭은 100만 원이 된다. 교육비 300만 원을 월 상승폭 100만 원으로 나누면 회수기간은 3.0개월이다. 표의 “상승폭 2배” 시나리오와 같은 결과다. 이 계산은 상승폭이 회수기간에 얼마나 민감한지 보여준다. 교육비를 절반으로 줄이는 것과 상승폭을 2배로 높이는 것이 모두 회수기간 3.0개월로 끝나지만, 전자는 비용을 줄이는 선택이고 후자는 기대 상승폭을 높이는 선택이다.&lt;/p&gt;
 
 &lt;p&gt;상승폭을 높게 잡을수록 계산은 좋아지지만, 현실성 검증은 더 어려워진다. 연봉 상승폭 1200만 원은 독자 가정이며 보고서가 보장하지 않는다. 채용 공고의 연봉 구간, 현재 직무의 인상 가능성, 교육 후 지원할 직무의 요구 역량을 함께 봐야 한다. 특히 풀스택 +32%라는 숫자를 연봉 인상률로 오해하면 계산이 과대해질 수 있다. 직종 변화율은 고용주 전망이고, 회수기간 계산의 상승폭은 별도 가정이라는 점을 분리해서 봐야 한다.&lt;/p&gt;
-&lt;figure&gt;&lt;img src=&quot;https://images.pexels.com/photos/4964795/pexels-photo-4964795.jpeg?auto=compress&amp;amp;cs=tinysrgb&amp;amp;h=650&amp;amp;w=940&amp;amp;auto=compress&amp;amp;cs=tinysrgb&amp;amp;w=1200&quot; alt=&quot;Two business professionals in formal attire reviewing documents outdoors, showcasing teamwork.&quot; loading=&quot;lazy&quot; style=&quot;width:100%;height:auto;&quot;&gt;&lt;/figure&gt;
+&lt;figure&gt;&lt;img src=&quot;https://images.pexels.com/photos/7845041/pexels-photo-7845041.jpeg?auto=compress&amp;amp;amp;amp;cs=tinysrgb&amp;amp;amp;amp;h=650&amp;amp;amp;amp;w=940&amp;amp;amp;amp;auto=compress&amp;amp;amp;amp;cs=tinysrgb&amp;amp;amp;amp;w=1200&quot; alt=&quot;salary negotiation documents&quot; loading=&quot;lazy&quot; style=&quot;width:100%;height:auto;&quot;&gt;&lt;/figure&gt;
 
 &lt;h2&gt;주당 공부시간 5시간, 목표 270시간이면 54주&lt;/h2&gt;
 
@@ -422,8 +462,8 @@ run();
 &lt;p&gt;아니다. WEF Future of Jobs Report 2027 p.22의 -22%는 직종 변화율이며 고용주 전망이다. 연봉 인상률이나 교육비 회수기간의 분모로 바로 쓸 수 없다. 교육비 회수기간 계산에서는 예상 연봉 상승폭을 별도 입력값으로 두고, 그 값을 채용 공고 연봉 구간으로 검증해야 한다.&lt;/p&gt;
 
 &lt;h3&gt;풀스택 +32%면 교육비 300만 원은 몇 개월이면 회수되나?&lt;/h3&gt;
-&lt;p&gt;+32%를 연봉 상승폭으로 환산하지 않는다. 기본 계산은 교육비 300만 원, 예상 연봉 상승폭 600만 원, 월 상승폭 50만 원, 회수기간 6개월이다. 교육비를 150만 원으로 낮추면 3.0개월, 상승폭을 1200만 원으로 높이면 3.0개월이 된다. 풀스택 +32%는 교육 방향을 고르는 참고 수치로 쓰고, 회수기간은 에서 직접 계산한다.&lt;/p&gt;
-&lt;figure&gt;&lt;img src=&quot;https://images.pexels.com/photos/9159076/pexels-photo-9159076.jpeg?auto=compress&amp;amp;cs=tinysrgb&amp;amp;h=650&amp;amp;w=940&amp;amp;auto=compress&amp;amp;cs=tinysrgb&amp;amp;w=1200&quot; alt=&quot;Students focused on laptops and notes in a bright classroom setting.&quot; loading=&quot;lazy&quot; style=&quot;width:100%;height:auto;&quot;&gt;&lt;/figure&gt;
+&lt;p&gt;+32%를 연봉 상승폭으로 환산하지 않는다. 기본 계산은 교육비 300만 원, 예상 연봉 상승폭 600만 원, 월 상승폭 50만 원, 회수기간 6개월이다. 교육비를 150만 원으로 낮추면 3.0개월, 상승폭을 1200만 원으로 높이면 3.0개월이 된다. 풀스택 +32%는 교육 방향을 고르는 참고 수치로 쓰고, 회수기간은 아래 계산기에서 직접 계산한다.&lt;/p&gt;
+&lt;figure&gt;&lt;img src=&quot;https://images.pexels.com/photos/8423037/pexels-photo-8423037.jpeg?auto=compress&amp;amp;amp;amp;cs=tinysrgb&amp;amp;amp;amp;h=650&amp;amp;amp;amp;w=940&amp;amp;amp;amp;auto=compress&amp;amp;amp;amp;cs=tinysrgb&amp;amp;amp;amp;w=1200&quot; alt=&quot;classroom laptop&quot; loading=&quot;lazy&quot; style=&quot;width:100%;height:auto;&quot;&gt;&lt;/figure&gt;
 
 &lt;h3&gt;교육비 회수기간 계산에서 가장 먼저 바꿔야 할 값은?&lt;/h3&gt;
 &lt;p&gt;예상 연봉 상승폭이다. 교육비 300만 원과 월 상승폭 50만 원이 만나 6개월이 되는 구조이므로, 상승폭이 작아지면 회수기간은 길어진다. 교육비를 절반으로 줄이면 3.0개월, 상승폭을 2배로 높이면 3.0개월이 되지만, 상승폭은 독자 가정이므로 채용 공고 연봉 구간으로 검증해야 한다.&lt;/p&gt;
@@ -435,9 +475,10 @@ run();
 
 &lt;p&gt;교육비 300만 원, 연봉 상승폭 600만 원, 주당 공부시간 5시간, 목표 학습시간 270시간을 넣으면 회수기간 6개월, 월 상승폭 50만 원, 도달 기간 54주, 첫해 순효과 300만 원이 나온다. 여기서 교육비를 150만 원으로 바꾸면 회수기간 3.0개월, 상승폭을 1200만 원으로 바꾸면 3.0개월이 된다. 이 차이를 확인한 뒤, 교육 과정이 풀스택·자동화 실무를 포함하는지 보고, 상승폭은 채용 공고 연봉 구간으로 검증한다.&lt;/p&gt;
 
-&lt;p&gt;다음 행동은 에서 네 값을 직접 입력해 회수기간을 확인하는 것이다. 그다음  같은 연봉 협상 계산으로 상승폭 가정을 점검하고, 에서 직종 변화율의 방향을 다시 확인한다. 계산기는 교육비를 보장하지 않지만, 어떤 가정을 바꿔야 회수기간이 줄어드는지는 즉시 보여준다.&lt;/p&gt;
 
-</description>
+
+
+&lt;h2&gt;함께 보면 좋은 글&lt;/h2&gt;&lt;p&gt;아래 글도 함께 확인해 보세요.&lt;/p&gt;&lt;ul style=&quot;margin:1em 0;padding:14px 16px;background:#f8fafc;border:1px solid #dbe4f0;border-radius:12px;&quot;&gt;&lt;li&gt;&lt;a href=&quot;https://cashpond.kr/entry/korea-training-gap-self-fund-calculator&quot;&gt;한국 근로자 100명 중 16명은 훈련을 못 받을 수 있다 — 월 30만 원씩 모으면 교육비 얼마까지 버틸까&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;</description>
     <category>생활금융·지원금</category>
     <pubDate>Thu, 17 Dec 2026 01:59:44 +0900</pubDate>
   </item>
