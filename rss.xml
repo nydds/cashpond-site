@@ -5,9 +5,218 @@
   <link>https://cashpond.kr/</link>
   <description>한국과 미국의 거시경제·세금·금융 실무 가이드 — 연말정산·청약·대출·배당을 숫자와 출처로 정리합니다</description>
   <language>ko</language>
-  <pubDate>Wed, 16 Dec 2026 05:58:34 +0900</pubDate>
-  <lastBuildDate>Wed, 16 Dec 2026 05:58:34 +0900</lastBuildDate>
+  <pubDate>Wed, 16 Dec 2026 10:00:03 +0900</pubDate>
+  <lastBuildDate>Wed, 16 Dec 2026 10:00:03 +0900</lastBuildDate>
   <managingEditor>Money복사기</managingEditor>
+  <item>
+    <title>한국 근로자 100명 중 16명은 훈련을 못 받을 수 있다 — 월 30만 원씩 모으면 교육비 얼마까지 버틸까</title>
+    <link>https://cashpond.kr/entry/korea-training-gap-self-fund-calculator</link>
+    <guid isPermaLink="true">https://cashpond.kr/entry/korea-training-gap-self-fund-calculator</guid>
+    <description>&lt;h2&gt;한국 근로자 100명 중 16명은 훈련을 못 받을 수 있다 — 월 30만 원씩 모으면 교육비 얼마까지 버틸까&lt;/h2&gt;
+&lt;p class=&quot;v2-core-answer&quot;&gt;&lt;strong&gt;교육비 300만 원을 회사 지원 없이 월 30만 원씩 모으면 10개월이 걸리는데, 한국은 100명 중 16명이 훈련을 못 받을 수 있다고 고용주가 본다(전 세계 14%).&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;이 숫자가 중요한 이유는 순서 때문이다. 훈련이 필요한 사람은 100명 중 64명인데, 훈련을 제공하기 어렵다고 응답한 비율이 16%다. 필요는 64명에게서 발생하고, 공백은 16명 지점에서 생긴다. 회사 지원을 기다리는 사람 입장에서는 “내가 64명 안에 들었다”는 사실만으로는 아무것도 보장되지 않는다. 16명 지점에 걸리면 지원은 끊기고, 그때 자기 돈과 자기 시간으로 메워야 한다. 문제는 그 자기 돈을 언제, 얼마나 모아야 하는지가 머릿속에 숫자로 없다는 점이다. 그 숫자를 만드는 것이 이 글의 목적이다.&lt;/p&gt;
+
+&lt;h2&gt;16%와 14% — 2%포인트 차이가 만드는 착시&lt;/h2&gt;
+
+&lt;p&gt;먼저 16%를 정확히 읽어야 한다. 이 값은 “한국 근로자 16%가 훈련을 못 받는다”는 관측치가 아니라, &lt;strong&gt;고용주가 향후 훈련 제공 여건을 어떻게 보는지&lt;/strong&gt;에 대한 전망이다. 보고서 p.208의 표현을 그대로 옮기면, 한국 고용주는 훈련을 제공하기 어려운 근로자 비중을 16%로, 전 세계 고용주 평균은 14%로 본다. 두 값의 차이는 2%포인트다. 절대 크기로 보면 작아 보이지만, 방향은 분명하다. 한국이 전 세계 평균보다 훈련 공백 위험을 조금 더 크게 본다는 뜻이다.&lt;/p&gt;
+
+&lt;p&gt;2%포인트를 작게 느끼는 순간이 위험하다. 이 값은 “평균”이기 때문이다. 기업 규모, 업종, 고용 형태에 따라 분포는 평균보다 훨씬 넓게 벌어진다. 평균 16%는 어떤 집단에서 5%, 어떤 집단에서 40%가 될 수 있다. 내가 속한 집단이 어느 쪽인지는 보고서가 알려주지 않는다. 그래서 이 숫자는 “내가 안전한가”를 판정하는 데 쓰는 것이 아니라, &lt;strong&gt;내가 안전하지 않을 경우를 대비해 얼마를 언제까지 모아야 하는가&lt;/strong&gt;를 계산하는 데 써야 한다.&lt;/p&gt;
+&lt;figure&gt;&lt;img src=&quot;https://images.pexels.com/photos/31260151/pexels-photo-31260151.png?auto=compress&amp;amp;amp;cs=tinysrgb&amp;amp;amp;h=650&amp;amp;amp;w=940&amp;amp;amp;auto=compress&amp;amp;amp;cs=tinysrgb&amp;amp;amp;w=1200&quot; alt=&quot;직장인 야간 강의실&quot; loading=&quot;lazy&quot; style=&quot;width:100%;height:auto;&quot;&gt;&lt;/figure&gt;
+
+
+
+&lt;p&gt;차트를 보면 100명이 네 칸으로 갈린다. 훈련이 필요 없다고 고용주가 보는 사람이 43명, 업스킬링 대상이 24명, 재배치 대상이 17명, 훈련이 어렵다고 보는 사람이 16명이다. 24+17+16=57, 여기에 훈련 필요 응답을 겹쳐 읽으면 “훈련 필요 100명 중 64명”이라는 수치와 만난다. 즉 64명은 훈련 또는 재배치가 필요한 사람이고, 그중 16명 지점에서 훈련 제공 자체가 어려워진다. 이 16명은 회사 안에서 해결되지 않을 수 있고, 그 순간 개인 지출로 넘어온다.&lt;/p&gt;
+
+
+
+&lt;h2&gt;핵심 스킬 변화율 38% — 왜 훈련이 밀리면 손실이 커지는가&lt;/h2&gt;
+
+&lt;p&gt;한국의 핵심 스킬 변화율은 38%다. 지금 가진 핵심 스킬의 상당 부분이 향후 몇 년 안에 바뀐다는 뜻이다. 이 숫자와 앞의 16%를 겹쳐놓으면 구조가 보인다. 바뀌는 스킬은 38%인데, 그 변화를 따라가기 위한 훈련에서 16%가 어려움을 겪는다. 변화 속도보다 지원 속도가 느린 구간이 생긴다는 이야기다.&lt;/p&gt;
+
+&lt;p&gt;이 구간에서 벌어지는 일은 대개 비슷하다. 첫째, 회사가 훈련을 못 준다는 사실이 통보되지 않는다. 조용히 예산이 줄고, 조용히 우선순위에서 밀린다. 둘째, 개인은 “언젠가 해주겠지” 상태로 몇 달을 흘려보낸다. 셋째, 어느 시점에 이직이나 부서 이동을 결심하는데, 그때 필요한 교육을 이미 끝내둔 동료와 격차가 벌어져 있다. 이 격차는 교육비 300만 원으로 환산되는 것이 아니라, &lt;strong&gt;지원이 끊긴 뒤의 공백 개월 × 월 소득&lt;/strong&gt;으로 환산된다. 그래서 계산기를 교육비만 보는 도구로 쓰면 절반만 계산하는 셈이 된다.&lt;/p&gt;
+&lt;div class=&quot;calc-cta&quot; style=&quot;background:#1e3a8a;border-radius:14px;padding:20px;margin:24px 0;color:#fff;font-family:system-ui,sans-serif;&quot;&gt;&lt;span style=&quot;color:#fbbf24;font-weight:700;&quot;&gt;&amp;#9889; 무료 계산기&lt;/span&gt;&lt;div style=&quot;font-size:20px;font-weight:800;margin:6px 0;&quot;&gt;&lt;a href=&quot;#calc-B90026&quot; style=&quot;color:#fff;&quot;&gt;자비 교육비 마련 기간 계산&lt;/a&gt;&lt;/div&gt;&lt;div&gt;내 숫자를 넣으면 결과가 바로 바뀝니다.&lt;/div&gt;&lt;div id=&quot;calc-B90026&quot;&gt;&lt;label style=&quot;display:block;margin-top:8px;font-weight:700;&quot;&gt;목표 교육비(원)&lt;/label&gt;&lt;input type=&quot;number&quot; data-calc-key=&quot;goal&quot; value=&quot;3000000&quot; min=&quot;0&quot; max=&quot;100000000&quot; style=&quot;width:100%;padding:8px;box-sizing:border-box;&quot;&gt;&lt;label style=&quot;display:block;margin-top:8px;font-weight:700;&quot;&gt;월 저축액(원)&lt;/label&gt;&lt;input type=&quot;number&quot; data-calc-key=&quot;monthly&quot; value=&quot;300000&quot; min=&quot;10000&quot; max=&quot;10000000&quot; style=&quot;width:100%;padding:8px;box-sizing:border-box;&quot;&gt;&lt;label style=&quot;display:block;margin-top:8px;font-weight:700;&quot;&gt;회사 지원 비율(%)&lt;/label&gt;&lt;input type=&quot;number&quot; data-calc-key=&quot;support_pct&quot; value=&quot;0&quot; min=&quot;0&quot; max=&quot;100&quot; style=&quot;width:100%;padding:8px;box-sizing:border-box;&quot;&gt;&lt;label style=&quot;display:block;margin-top:8px;font-weight:700;&quot;&gt;전환 공백(개월)&lt;/label&gt;&lt;input type=&quot;number&quot; data-calc-key=&quot;gap_months&quot; value=&quot;3&quot; min=&quot;0&quot; max=&quot;24&quot; style=&quot;width:100%;padding:8px;box-sizing:border-box;&quot;&gt;&lt;label style=&quot;display:block;margin-top:8px;font-weight:700;&quot;&gt;월 소득(원)&lt;/label&gt;&lt;input type=&quot;number&quot; data-calc-key=&quot;income&quot; value=&quot;3000000&quot; min=&quot;0&quot; max=&quot;50000000&quot; style=&quot;width:100%;padding:8px;box-sizing:border-box;&quot;&gt;&lt;div data-calc-out style=&quot;margin-top:14px;background:rgba(255,255,255,.08);border-radius:10px;padding:14px;&quot;&gt;&lt;/div&gt;&lt;/div&gt;&lt;script&gt;
+(function(){
+var spec={&quot;schema&quot;: &quot;calc_spec/v1&quot;, &quot;title&quot;: &quot;자비 교육비 마련 기간 계산&quot;, &quot;description&quot;: &quot;목표 교육비에서 회사 지원을 뺀 금액을 월 저축액으로 나눠 마련 기간을, 공백 개월로 소득 손실을 계산한다.&quot;, &quot;inputs&quot;: [{&quot;key&quot;: &quot;goal&quot;, &quot;label&quot;: &quot;목표 교육비(원)&quot;, &quot;type&quot;: &quot;number&quot;, &quot;default&quot;: 3000000, &quot;min&quot;: 0, &quot;max&quot;: 100000000}, {&quot;key&quot;: &quot;monthly&quot;, &quot;label&quot;: &quot;월 저축액(원)&quot;, &quot;type&quot;: &quot;number&quot;, &quot;default&quot;: 300000, &quot;min&quot;: 10000, &quot;max&quot;: 10000000}, {&quot;key&quot;: &quot;support_pct&quot;, &quot;label&quot;: &quot;회사 지원 비율(%)&quot;, &quot;type&quot;: &quot;number&quot;, &quot;default&quot;: 0, &quot;min&quot;: 0, &quot;max&quot;: 100}, {&quot;key&quot;: &quot;gap_months&quot;, &quot;label&quot;: &quot;전환 공백(개월)&quot;, &quot;type&quot;: &quot;number&quot;, &quot;default&quot;: 3, &quot;min&quot;: 0, &quot;max&quot;: 24}, {&quot;key&quot;: &quot;income&quot;, &quot;label&quot;: &quot;월 소득(원)&quot;, &quot;type&quot;: &quot;number&quot;, &quot;default&quot;: 3000000, &quot;min&quot;: 0, &quot;max&quot;: 50000000}], &quot;tables&quot;: {}, &quot;steps&quot;: {&quot;self_cost&quot;: {&quot;op&quot;: &quot;mul&quot;, &quot;left&quot;: {&quot;op&quot;: &quot;var&quot;, &quot;name&quot;: &quot;goal&quot;}, &quot;right&quot;: {&quot;op&quot;: &quot;sub&quot;, &quot;left&quot;: {&quot;op&quot;: &quot;const&quot;, &quot;value&quot;: 1}, &quot;right&quot;: {&quot;op&quot;: &quot;div&quot;, &quot;left&quot;: {&quot;op&quot;: &quot;var&quot;, &quot;name&quot;: &quot;support_pct&quot;}, &quot;right&quot;: {&quot;op&quot;: &quot;const&quot;, &quot;value&quot;: 100}}}}, &quot;months_needed&quot;: {&quot;op&quot;: &quot;div&quot;, &quot;left&quot;: {&quot;op&quot;: &quot;var&quot;, &quot;name&quot;: &quot;self_cost&quot;}, &quot;right&quot;: {&quot;op&quot;: &quot;var&quot;, &quot;name&quot;: &quot;monthly&quot;}}, &quot;gap_loss&quot;: {&quot;op&quot;: &quot;mul&quot;, &quot;left&quot;: {&quot;op&quot;: &quot;var&quot;, &quot;name&quot;: &quot;income&quot;}, &quot;right&quot;: {&quot;op&quot;: &quot;var&quot;, &quot;name&quot;: &quot;gap_months&quot;}}, &quot;total_burden&quot;: {&quot;op&quot;: &quot;add&quot;, &quot;left&quot;: {&quot;op&quot;: &quot;var&quot;, &quot;name&quot;: &quot;self_cost&quot;}, &quot;right&quot;: {&quot;op&quot;: &quot;var&quot;, &quot;name&quot;: &quot;gap_loss&quot;}}}, &quot;outputs&quot;: {&quot;headline&quot;: {&quot;label&quot;: &quot;교육비 마련 기간(개월)&quot;, &quot;value&quot;: {&quot;op&quot;: &quot;var&quot;, &quot;name&quot;: &quot;months_needed&quot;}, &quot;format&quot;: &quot;raw&quot;}, &quot;rows&quot;: [{&quot;label&quot;: &quot;자비 부담 교육비&quot;, &quot;value&quot;: {&quot;op&quot;: &quot;var&quot;, &quot;name&quot;: &quot;self_cost&quot;}, &quot;format&quot;: &quot;krw&quot;}, {&quot;label&quot;: &quot;공백기 소득 손실&quot;, &quot;value&quot;: {&quot;op&quot;: &quot;var&quot;, &quot;name&quot;: &quot;gap_loss&quot;}, &quot;format&quot;: &quot;krw&quot;}, {&quot;label&quot;: &quot;총 부담&quot;, &quot;value&quot;: {&quot;op&quot;: &quot;var&quot;, &quot;name&quot;: &quot;total_burden&quot;}, &quot;format&quot;: &quot;krw&quot;}], &quot;comparison&quot;: {&quot;type&quot;: &quot;scenarios&quot;, &quot;label&quot;: &quot;자비 교육비 마련 기간 계산&quot;, &quot;format&quot;: &quot;raw&quot;, &quot;scenarios&quot;: [{&quot;label&quot;: &quot;월 30만 원·지원 없음&quot;, &quot;inputs&quot;: {&quot;monthly&quot;: 300000, &quot;support_pct&quot;: 0}}, {&quot;label&quot;: &quot;월 50만 원·지원 없음&quot;, &quot;inputs&quot;: {&quot;monthly&quot;: 500000, &quot;support_pct&quot;: 0}}, {&quot;label&quot;: &quot;월 30만 원·지원 50%&quot;, &quot;inputs&quot;: {&quot;monthly&quot;: 300000, &quot;support_pct&quot;: 50}}]}, &quot;caution&quot;: {&quot;text&quot;: &quot;제목의 월 30만 원은 독자 입력 예시이며 보고서 수치가 아니다. 훈련 어려움 16%는 고용주 전망이다.&quot;}, &quot;next_action&quot;: {&quot;title&quot;: &quot;Next steps&quot;, &quot;items&quot;: [&quot;회사 교육 지원 규정과 내일배움카드 한도를 먼저 확인한다&quot;, &quot;공백 개월은 재교육 기간과 구직 기간을 합쳐 잡는다&quot;]}}, &quot;test_vectors&quot;: [{&quot;name&quot;: &quot;기본&quot;, &quot;inputs&quot;: {}, &quot;expect&quot;: {&quot;headline&quot;: 10.0}}, {&quot;name&quot;: &quot;월 50만&quot;, &quot;inputs&quot;: {&quot;monthly&quot;: 500000}, &quot;expect&quot;: {&quot;headline&quot;: 6.0}}, {&quot;name&quot;: &quot;지원 50%&quot;, &quot;inputs&quot;: {&quot;support_pct&quot;: 50}, &quot;expect&quot;: {&quot;headline&quot;: 5.0}}], &quot;id&quot;: &quot;B90026&quot;, &quot;eligibility_gates&quot;: [{&quot;id&quot;: &quot;gate_monthly&quot;, &quot;when&quot;: {&quot;op&quot;: &quot;le&quot;, &quot;left&quot;: {&quot;op&quot;: &quot;var&quot;, &quot;name&quot;: &quot;monthly&quot;}, &quot;right&quot;: {&quot;op&quot;: &quot;const&quot;, &quot;value&quot;: 0}}, &quot;reason&quot;: &quot;월 저축액이 0이면 마련 기간을 계산할 수 없다.&quot;, &quot;alternative&quot;: &quot;월 저축액을 입력하거나 회사 지원 비율을 먼저 확인하세요.&quot;}]},root=document.getElementById(&quot;calc-B90026&quot;);
+if(!root)return;
+function ev(n,sc){var op=n.op;
+ if(op===&quot;const&quot;)return n.value;
+ if(op===&quot;var&quot;)return sc[n.name];
+ if(op===&quot;add&quot;)return ev(n.left,sc)+ev(n.right,sc);
+ if(op===&quot;sub&quot;)return ev(n.left,sc)-ev(n.right,sc);
+ if(op===&quot;mul&quot;)return ev(n.left,sc)*ev(n.right,sc);
+ if(op===&quot;div&quot;){var d=ev(n.right,sc);if(!d)throw new Error(&quot;div0&quot;);return ev(n.left,sc)/d;}
+ if(op===&quot;pow&quot;)return Math.pow(ev(n.left,sc),ev(n.right,sc));
+ if(op===&quot;min&quot;)return Math.min.apply(null,n.values.map(function(v){return ev(v,sc);}));
+ if(op===&quot;max&quot;)return Math.max.apply(null,n.values.map(function(v){return ev(v,sc);}));
+ if(op===&quot;and&quot;)return n.values.every(function(v){return !!ev(v,sc);});
+ if(op===&quot;or&quot;)return n.values.some(function(v){return !!ev(v,sc);});
+ if(op===&quot;not&quot;)return !ev(n.value,sc);
+ if(op===&quot;round&quot;){var d=n.digits||0,m=Math.pow(10,d),v=ev(n.value,sc);return Math.sign(v)*Math.round(Math.abs(v)*m)/m;}
+ if(op===&quot;floor&quot;){var d=n.digits||0,m=Math.pow(10,d);return Math.floor(ev(n.value,sc)*m+1e-9)/m;}
+ if(op===&quot;ceil&quot;){var d=n.digits||0,m=Math.pow(10,d);return Math.ceil(ev(n.value,sc)*m-1e-9)/m;}
+ if(op===&quot;abs&quot;)return Math.abs(ev(n.value,sc));
+ if(op===&quot;neg&quot;)return -ev(n.value,sc);
+ if(op===&quot;lt&quot;)return ev(n.left,sc)&lt;ev(n.right,sc);
+ if(op===&quot;le&quot;)return ev(n.left,sc)&lt;=ev(n.right,sc);
+ if(op===&quot;gt&quot;)return ev(n.left,sc)&gt;ev(n.right,sc);
+ if(op===&quot;ge&quot;)return ev(n.left,sc)&gt;=ev(n.right,sc);
+ if(op===&quot;eq&quot;)return ev(n.left,sc)===ev(n.right,sc);
+ if(op===&quot;ne&quot;)return ev(n.left,sc)!==ev(n.right,sc);
+ if(op===&quot;if&quot;)return ev(n.cond,sc)?ev(n.then,sc):ev(n.else,sc);
+ if(op===&quot;lookup&quot;){var t=spec.tables[n.table],k=ev(n.key,sc);
+   if(typeof k===&quot;number&quot;)k=String(Math.round(k));
+   if(!(k in t.rows)){if(&quot;default&quot; in t)return t.default;throw new Error(&quot;lookup &quot;+k);}
+   return t.rows[k];}
+ if(op===&quot;lookup2&quot;){var g=spec.tables[n.table],rk=ev(n.row,sc),ck=ev(n.col,sc);
+   if(typeof rk===&quot;number&quot;)rk=Math.round(rk);if(typeof ck===&quot;number&quot;)ck=Math.round(ck);
+   var ri=g.rows.indexOf(rk),ci=g.cols.indexOf(ck);
+   if(ri&lt;0||ci&lt;0){if(&quot;default&quot; in g)return g.default;throw new Error(&quot;lookup2&quot;);}
+   return g.values[ri][ci];}
+ if(op===&quot;bracket&quot;){var bt=spec.tables[n.table],v=ev(n.value,sc),lo=0;
+   for(var i=0;i&lt;bt.rows.length;i++){var r=bt.rows[i];
+     if(r.up_to===null||r.up_to===undefined||v&lt;=r.up_to)return r.fixed+(v-lo)*r.rate;
+     lo=r.up_to;}
+   throw new Error(&quot;bracket&quot;);}
+ if(op===&quot;clamp&quot;){var cv=ev(n.value,sc);
+   if(n.min!==null&amp;&amp;n.min!==undefined)cv=Math.max(cv,ev(n.min,sc));
+   if(n.max!==null&amp;&amp;n.max!==undefined)cv=Math.min(cv,ev(n.max,sc));
+   return cv;}
+ throw new Error(&quot;op &quot;+op);}
+function fmt(v,f){if(typeof v===&quot;boolean&quot;)return v?&quot;예&quot;:&quot;아니오&quot;;
+ if(typeof v!==&quot;number&quot;)return String(v);
+ if(f===&quot;krw&quot;)return Math.floor(v).toLocaleString(&quot;ko-KR&quot;)+&quot;원&quot;;
+ if(f===&quot;usd&quot;)return &quot;$&quot;+v.toLocaleString(&quot;en-US&quot;,{minimumFractionDigits:2,maximumFractionDigits:2});
+ if(f===&quot;hours&quot;)return (Math.round(v*10)/10).toLocaleString(&quot;ko-KR&quot;)+&quot;시간&quot;;
+ if(f===&quot;pct&quot;)return (Math.round(v*10)/10)+&quot;%&quot;;
+ if(f===&quot;raw&quot;)return v.toLocaleString(&quot;ko-KR&quot;);
+ return v.toLocaleString(&quot;ko-KR&quot;);}
+function text(t,sc){return String(t).replace(/\{([a-z][a-z0-9_]*)(?:\|(raw|pct|krw|usd))?\}/g,
+ function(m,name,mod){var v=sc[name];if(mod===&quot;krw&quot;)return fmt(v,&quot;krw&quot;);
+  if(mod===&quot;usd&quot;)return fmt(v,&quot;usd&quot;);if(mod===&quot;pct&quot;)return fmt(v,&quot;pct&quot;);
+  if(mod===&quot;raw&quot;)return String(v);
+  return typeof v===&quot;number&quot;?v.toLocaleString(&quot;ko-KR&quot;):String(v);});}
+function run(){var sc={};
+ spec.inputs.forEach(function(inp){var el=root.querySelector(&quot;[data-calc-key=&#x27;&quot;+inp.key+&quot;&#x27;]&quot;);
+  var raw=el?el.value:inp.default;
+  if(inp.type===&quot;number&quot;){var n=parseFloat(String(raw).replace(/,/g,&quot;&quot;));
+   if(isNaN(n))n=inp.default;
+   if(inp.min!==undefined)n=Math.max(inp.min,n);
+   if(inp.max!==undefined)n=Math.min(inp.max,n);sc[inp.key]=n;}
+  else if(inp.type===&quot;toggle&quot;){sc[inp.key]=(raw===&quot;true&quot;||raw===&quot;1&quot;||raw===&quot;on&quot;);}
+  else{sc[inp.key]=raw;}});
+ var out=root.querySelector(&quot;[data-calc-out]&quot;);
+ try{
+  var gates=spec.eligibility_gates||[];
+  for(var i=0;i&lt;gates.length;i++){if(ev(gates[i].when,sc)){
+   out.innerHTML=&quot;&lt;strong&gt;&quot;+gates[i].reason+&quot;&lt;/strong&gt;&quot;+
+    (gates[i].alternative?&quot;&lt;br&gt;&quot;+gates[i].alternative:&quot;&quot;);return;}}
+  var full={};Object.keys(sc).forEach(function(k){full[k]=sc[k];});
+  var steps=spec.steps||{};
+  Object.keys(steps).forEach(function(k){full[k]=ev(steps[k],full);});
+  var o=spec.outputs,h=&quot;&lt;div style=&#x27;font-size:15px;&#x27;&gt;&quot;+o.headline.label+&quot;&lt;/div&gt;&quot;+
+   &quot;&lt;div style=&#x27;font-size:30px;font-weight:800;&#x27;&gt;&quot;+fmt(ev(o.headline.value,full),o.headline.format)+&quot;&lt;/div&gt;&quot;;
+  (o.rows||[]).forEach(function(r){h+=&quot;&lt;div style=&#x27;display:flex;justify-content:space-between;gap:12px;border-top:1px solid #334155;padding:6px 0;&#x27;&gt;&lt;span&gt;&quot;+r.label+&quot;&lt;/span&gt;&lt;strong&gt;&quot;+fmt(ev(r.value,full),r.format)+&quot;&lt;/strong&gt;&lt;/div&gt;&quot;;});
+  if(o.caution&amp;&amp;(!o.caution.when||ev(o.caution.when,full)))
+   h+=&quot;&lt;p style=&#x27;color:#fde68a;&#x27;&gt;&quot;+text(o.caution.text,full)+&quot;&lt;/p&gt;&quot;;
+  if(o.next_action){h+=&quot;&lt;p&gt;&lt;strong&gt;&quot;+(o.next_action.title||&quot;다음 단계&quot;)+&quot;&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;&quot;+
+   o.next_action.items.map(function(it){return &quot;&lt;li&gt;&quot;+text(it,full)+&quot;&lt;/li&gt;&quot;;}).join(&quot;&quot;)+&quot;&lt;/ul&gt;&quot;;}
+  out.innerHTML=h;
+ }catch(e){out.innerHTML=&quot;&lt;strong&gt;입력값을 다시 확인해 주세요.&lt;/strong&gt;&quot;;}}
+root.querySelectorAll(&quot;select,input&quot;).forEach(function(el){
+ el.addEventListener(&quot;change&quot;,run);el.addEventListener(&quot;input&quot;,run);});
+run();
+})();
+&lt;/script&gt;&lt;/div&gt;
+&lt;figure&gt;&lt;img src=&quot;https://images.pexels.com/photos/5538321/pexels-photo-5538321.jpeg?auto=compress&amp;amp;amp;cs=tinysrgb&amp;amp;amp;h=650&amp;amp;amp;w=940&amp;amp;amp;auto=compress&amp;amp;amp;cs=tinysrgb&amp;amp;amp;w=1200&quot; alt=&quot;노트북으로 온라인 강의 수강&quot; loading=&quot;lazy&quot; style=&quot;width:100%;height:auto;&quot;&gt;&lt;/figure&gt;
+
+
+
+&lt;h2&gt;자비 교육비 마련 기간 계산 — 숫자로 바꾸는 방법&lt;/h2&gt;
+
+&lt;p&gt;계산 구조는 단순하다. 목표 교육비에서 회사 지원 비율만큼을 뺀 값이 &lt;strong&gt;자비 부담 교육비&lt;/strong&gt;다. 그 값을 월 저축액으로 나누면 &lt;strong&gt;마련 기간&lt;/strong&gt;이 나온다. 따로 &lt;strong&gt;공백기 소득 손실&lt;/strong&gt;은 월 소득 × 전환 공백 개월로 계산한다. 마지막으로 자비 부담 교육비와 공백기 소득 손실을 더하면 &lt;strong&gt;총 부담&lt;/strong&gt;이 된다. 이 세 줄이 계산기의 전부다.&lt;/p&gt;
+
+&lt;p&gt;기본값으로 한 번 돌려보자. 목표 교육비 300만 원, 월 저축액 30만 원, 회사 지원 0%, 전환 공백 3개월, 월 소득 300만 원을 넣으면 이렇게 나온다.&lt;/p&gt;
+
+&lt;ul&gt;
+&lt;li&gt;자비 부담 교육비: &lt;strong&gt;3,000,000원&lt;/strong&gt; (지원 0%이므로 목표액 전액)&lt;/li&gt;
+&lt;li&gt;교육비 마련 기간: &lt;strong&gt;10개월&lt;/strong&gt; (3,000,000 ÷ 300,000)&lt;/li&gt;
+&lt;li&gt;공백기 소득 손실: &lt;strong&gt;9,000,000원&lt;/strong&gt; (3,000,000 × 3개월)&lt;/li&gt;
+&lt;li&gt;총 부담: &lt;strong&gt;12,000,000원&lt;/strong&gt; (3,000,000 + 9,000,000)&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;p&gt;여기서 눈에 들어와야 하는 줄은 마지막 줄이다. 교육비 300만 원을 10개월에 걸쳐 모으는 동안, 공백이 3개월 생기면 소득 손실 900만 원이 추가된다. 교육비의 세 배다. 즉 “교육비를 모을 수 있느냐”는 질문은 사실 “공백을 몇 개월로 줄일 수 있느냐”는 질문에 가깝다. 저축 속도만 올리는 것으로는 이 구조를 바꾸기 어렵다.&lt;/p&gt;
+&lt;figure&gt;&lt;img src=&quot;https://lh3.googleusercontent.com/d/17BkH2WUbbLPQiNtwLHRhd08DkTc42UU2&quot; alt=&quot;차트: 훈련 전망 100명 구성 (한국, 고용주 전망) — 훈련 전망 100명 구성 (한국, 고용주 전망)&quot; loading=&quot;lazy&quot; referrerpolicy=&quot;no-referrer&quot; style=&quot;width:100%;height:auto;&quot;&gt;&lt;figcaption&gt;훈련 전망 100명 구성 (한국, 고용주 전망)&lt;br&gt;자료: WEF Future of Jobs Report 2027 p.208&lt;/figcaption&gt;&lt;/figure&gt;
+
+&lt;h2&gt;같은 기본값, 세 가지 시나리오 비교&lt;/h2&gt;
+
+&lt;p&gt;같은 입력에서 월 저축액과 회사 지원 비율만 바꿔보면 마련 기간이 어떻게 달라지는지 바로 보인다. 아래 표는 목표 교육비 300만 원, 전환 공백 3개월, 월 소득 300만 원을 고정한 상태에서 저축액과 지원 비율만 이동시킨 결과다.&lt;/p&gt;
+
+&lt;table&gt;
+&lt;caption&gt;자비 교육비 마련 기간 계산 — 시나리오 비교&lt;/caption&gt;
+&lt;thead&gt;
+&lt;tr&gt;&lt;th&gt;시나리오&lt;/th&gt;&lt;th&gt;자비 부담 교육비&lt;/th&gt;&lt;th&gt;마련 기간(개월)&lt;/th&gt;&lt;/tr&gt;
+&lt;/thead&gt;
+&lt;tbody&gt;
+&lt;tr&gt;&lt;td&gt;월 30만 원·지원 없음&lt;/td&gt;&lt;td&gt;3,000,000원&lt;/td&gt;&lt;td&gt;10.0&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td&gt;월 50만 원·지원 없음&lt;/td&gt;&lt;td&gt;3,000,000원&lt;/td&gt;&lt;td&gt;6.0&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td&gt;월 30만 원·지원 50%&lt;/td&gt;&lt;td&gt;1,500,000원&lt;/td&gt;&lt;td&gt;5.0&lt;/td&gt;&lt;/tr&gt;
+&lt;/tbody&gt;
+&lt;/table&gt;
+
+&lt;p&gt;읽는 방법은 세 가지다. 첫째, 저축액을 30만 원에서 50만 원으로 올리면 10개월이 6개월이 된다. 4개월을 벌었다. 둘째, 저축액은 그대로 두고 회사 지원 50%만 확보하면 10개월이 5개월이 된다. 역시 5개월을 벌었다. 셋째, 두 방법을 동시에 쓰면 표에 없는 조합이지만 자비 부담이 150만 원으로 줄고 저축액이 50만 원이 되므로 기간은 더 짧아진다. 여기서 실무적으로 중요한 것은 &lt;strong&gt;회사 지원 50% 한 줄이 저축액 20만 원 인상과 비슷한 효과를 낸다&lt;/strong&gt;는 점이다. 매달 20만 원을 더 벌어내는 일은 어렵지만, 지원 규정을 확인하고 신청서를 넣는 일은 훨씬 쉽다. 순서를 바꿔야 하는 이유가 여기에 있다.&lt;/p&gt;
+&lt;figure&gt;&lt;img src=&quot;https://images.pexels.com/photos/10031556/pexels-photo-10031556.jpeg?auto=compress&amp;amp;amp;cs=tinysrgb&amp;amp;amp;h=650&amp;amp;amp;w=940&amp;amp;amp;auto=compress&amp;amp;amp;cs=tinysrgb&amp;amp;amp;w=1200&quot; alt=&quot;저축 통장과 가계부&quot; loading=&quot;lazy&quot; style=&quot;width:100%;height:auto;&quot;&gt;&lt;/figure&gt;
+
+
+
+&lt;h2&gt;공백 3개월을 그냥 두면 안 되는 이유&lt;/h2&gt;
+
+&lt;p&gt;기본값에서 공백 3개월은 관습적으로 쓰는 숫자에 가깝다. 실제로는 재교육 기간과 구직 기간이 합쳐진 값이다. 이 값을 6개월로 늘려보면 소득 손실은 1,800만 원이 되고 총 부담은 2,100만 원이 된다. 12개월이면 소득 손실 3,600만 원, 총 부담 3,900만 원이다. 교육비 300만 원은 이 표에서 사실상 배경으로 밀려난다.&lt;/p&gt;
+
+&lt;p&gt;그래서 공백 개월을 잡을 때는 낙관적으로 잡으면 안 된다. 재교육 기간을 실제 수강 기간으로 잡고, 구직 기간을 별도로 더해야 한다. 이직이 성사되는 시점은 내가 준비를 끝낸 시점이 아니라 회사가 채용을 확정한 시점이기 때문이다. 계산기 입력란에서 공백 개월을 3으로 둘지 6으로 둘지 고민된다면, 6으로 두고 결과를 본 뒤 줄이는 편이 안전하다. 반대 방향으로 틀리면 계획 자체가 무너진다.&lt;/p&gt;
+
+&lt;p&gt;한 가지 더 붙이면, 공백 손실은 세전 소득 기준으로 계산된다. 실제 통장에서 빠져나가는 체감은 월 소득 전액이 아니라 그보다 적을 수 있고, 반대로 생활비는 그대로 나가므로 체감 압박은 더 클 수 있다. 계산기는 이 차이를 반영하지 않는다. 숫자는 방향을 잡는 도구로 쓰고, 세부 조정은 본인 가계부로 해야 한다.&lt;/p&gt;
+
+
+
+&lt;h2&gt;회사 지원을 확인하는 순서 — 돈보다 먼저 할 일&lt;/h2&gt;
+
+&lt;p&gt;계산기를 돌리기 전에 확인할 것이 두 가지 있다. 첫째, 회사 교육 지원 규정이다. 연간 지원 한도, 승인 절차, 대상 과정의 범위, 재직 의무 조건이 보통 네 칸으로 나뉘어 있다. 여기서 지원 비율이 0%인지 50%인지가 결정되므로, 이 확인 하나가 표의 두 번째 행과 세 번째 행을 갈라놓는다. 둘째, 내일배움카드 같은 외부 제도의 한도다. 회사 지원과 중복이 되는지, 안 되는지에 따라 실제 자비 부담이 달라진다. 이 두 가지를 확인하지 않고 저축 계획부터 세우면, 이미 받을 수 있었던 지원을 놓친 채로 몇 달을 더 모으게 된다.&lt;/p&gt;
+&lt;figure&gt;&lt;img src=&quot;https://images.pexels.com/photos/40344194/pexels-photo-40344194.jpeg?auto=compress&amp;amp;amp;cs=tinysrgb&amp;amp;amp;h=650&amp;amp;amp;w=940&amp;amp;amp;auto=compress&amp;amp;amp;cs=tinysrgb&amp;amp;amp;w=1200&quot; alt=&quot;이력서와 면접 준비&quot; loading=&quot;lazy&quot; style=&quot;width:100%;height:auto;&quot;&gt;&lt;/figure&gt;
+
+&lt;p&gt;지원 규정을 확인했을 때 자주 나오는 결론은 “지원은 있는데 내 과정이 대상이 아니다”이다. 이 경우 선택지는 세 가지다. 대상 과정으로 목표를 바꾸는 방법, 대상이 아닌 부분만 자비로 메우는 방법, 지원이 되는 시점까지 교육을 미루고 그 사이 공백 손실을 줄이는 방법이다. 세 번째가 가장 위험하다. 미루는 기간만큼 스킬 변화율 38%는 그대로 진행되기 때문이다.&lt;/p&gt;
+
+
+
+&lt;h2&gt;자주 묻는 질문&lt;/h2&gt;
+
+&lt;p&gt;&lt;strong&gt;Q1. 16%는 한국 근로자 16%가 훈련을 못 받는다는 뜻인가요?&lt;/strong&gt;&lt;br&gt;
+아니다. 고용주가 향후 훈련 제공 여건을 어떻게 보는지에 대한 전망값이다. 보고서 p.208에서 한국 16%, 전 세계 14%로 제시된다. 관측된 수급 실적이 아니라 전망이라는 점을 감안해서 읽어야 한다.&lt;/p&gt;
+
+&lt;p&gt;&lt;strong&gt;Q2. 훈련 필요 100명 중 64명과 16%는 어떻게 다른가요?&lt;/strong&gt;&lt;br&gt;
+64명은 훈련이 필요한 사람의 규모이고, 16%는 훈련 제공이 어려운 지점의 규모다. 차트 기준으로 보면 훈련 불필요 43명, 업스킬링 24명, 재배치 17명, 어려움 16명으로 100명이 구성된다. 필요는 넓게, 공백은 좁게 발생하는 구조다.&lt;/p&gt;
+
+&lt;p&gt;&lt;strong&gt;Q3. 제목의 월 30만 원은 보고서 수치인가요?&lt;/strong&gt;&lt;br&gt;
+아니다. 계산기 입력 예시일 뿐이고 보고서 수치가 아니다. 보고서에서 온 숫자는 16%, 14%, 100명 중 64명, 38%, 업스킬링 24명, 재배치 17명이다. 저축액과 소득은 본인 값으로 바꿔 넣어야 한다.&lt;/p&gt;
+
+&lt;p&gt;&lt;strong&gt;Q4. 공백 개월은 몇으로 잡아야 하나요?&lt;/strong&gt;&lt;br&gt;
+&lt;figure&gt;&lt;img src=&quot;https://images.pexels.com/photos/7845464/pexels-photo-7845464.jpeg?auto=compress&amp;amp;amp;cs=tinysrgb&amp;amp;amp;h=650&amp;amp;amp;w=940&amp;amp;amp;auto=compress&amp;amp;amp;cs=tinysrgb&amp;amp;amp;w=1200&quot; alt=&quot;사무실 책상에서 상사와 면담&quot; loading=&quot;lazy&quot; style=&quot;width:100%;height:auto;&quot;&gt;&lt;/figure&gt;
+재교육 기간과 구직 기간을 합쳐서 잡는다. 기본값 3개월은 출발점일 뿐이고, 최대 24개월까지 넣어볼 수 있다. 6개월과 12개월을 각각 넣어 총 부담이 얼마나 뛰는지 먼저 확인하는 편이 좋다.&lt;/p&gt;
+
+&lt;p&gt;&lt;strong&gt;Q5. 회사 지원 50%를 받으면 기간이 얼마나 줄어드나요?&lt;/strong&gt;&lt;br&gt;
+목표 교육비 300만 원, 월 저축액 30만 원 기준에서 지원 0%일 때 10개월, 지원 50%일 때 5개월이다. 같은 조건에서 월 저축액을 50만 원으로 올린 것과 같은 5개월 단축 효과가 나온다.&lt;/p&gt;
+
+&lt;h2&gt;지금 할 일&lt;/h2&gt;
+
+&lt;p&gt;순서를 정하자. 먼저 회사 교육 지원 규정과 내일배움카드 한도를 확인해 지원 비율 칸에 들어갈 값을 확정한다. 다음으로 재교육 기간과 구직 기간을 합쳐 공백 개월을 잡는다. 마지막으로 아래 계산기에 목표 교육비, 월 저축액, 지원 비율, 공백 개월, 월 소득을 넣고 마련 기간과 총 부담을 확인한다. 결과에서 총 부담이 자비 부담 교육비보다 크게 나온다면, 줄여야 할 값은 저축액이 아니라 공백 개월이다.&lt;/p&gt;
+
+&lt;p&gt;관련해서 함께 보면 좋은 글: &lt;h2&gt;함께 보면 좋은 글&lt;/h2&gt;&lt;p&gt;아래 글도 함께 확인해 보세요.&lt;/p&gt;&lt;ul style=&quot;margin:1em 0;padding:14px 16px;background:#f8fafc;border:1px solid #dbe4f0;border-radius:12px;&quot;&gt;&lt;li&gt;&lt;a href=&quot;https://cashpond.kr/entry/bank-of-korea-raises-base-rate-to-3-25&quot;&gt;한국은행 기준금리 3.25% 인상, 내 대출이자에 미치는 영향&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://cashpond.kr/entry/korea-indemnity-medical-insurance-by-generation&quot;&gt;세대별 실손의료보험 가입 시기 및 특징 비교&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt; ·  · &lt;/p&gt;
+
+&lt;p&gt;계산기 링크는 이 글 상단의 &lt;strong&gt;자비 교육비 마련 기간 계산&lt;/strong&gt; 블록에 있다. 지금 목표 교육비 300만 원, 월 저축액 30만 원, 지원 0%, 공백 3개월, 월 소득 300만 원을 그대로 넣어 10개월과 총 부담 1,200만 원이 나오는지 먼저 확인하고, 그다음 본인 숫자로 한 칸씩 바꿔 넣어라.&lt;/p&gt;
+
+</description>
+    <category>생활금융·지원금</category>
+    <pubDate>Wed, 16 Dec 2026 10:00:03 +0900</pubDate>
+  </item>
   <item>
     <title>간이과세 부가세 2026: 연 매출 1억 400만원 기준, 업종 부가율 15~40%</title>
     <link>https://cashpond.kr/entry/2026-simplified-vat-calculator</link>
@@ -4177,53 +4386,7 @@ run();
     <category>생활금융·지원금</category>
     <pubDate>Mon, 30 Nov 2026 15:15:34 +0900</pubDate>
   </item>
-  <item>
-    <title>한국장애인개발원 연구 보고서 확인 방법</title>
-    <link>https://cashpond.kr/entry/korea-disability-development-institute-research-publications</link>
-    <guid isPermaLink="true">https://cashpond.kr/entry/korea-disability-development-institute-research-publications</guid>
-    <description>&lt;h1&gt;한국장애인개발원 연구 보고서 확인 방법&lt;/h1&gt;
-&lt;p data-ke-size=&quot;size16&quot;&gt;한국장애인개발원은 2026년에 장애인 소통 지원을 위한 AI 기술 연구 보고서를 발행하였습니다. 단, 해당 연구는 서원선 연구자가 주도한 경우에 한합니다.&lt;/p&gt;
-&lt;h2 data-ke-size=&quot;size26&quot;&gt;핵심 요약&lt;/h2&gt;
-&lt;blockquote data-ke-style=&quot;style1&quot;&gt;
-&lt;p data-ke-size=&quot;size16&quot;&gt;보고서는 Ⅰ장 서론, Ⅱ장 뇌병변 및 청각장애인 대상 AI 기술 영역과 교육 사례, Ⅲ장 의사소통 장애인의 AI 기술 활용 설문조사, Ⅳ장 당사자의 AI 기술·앱 활용 의사소통 경험 탐색, Ⅴ장 결론 및 제언의 다섯 장으로 이뤄져 있습니다. 이 보고서는 AI기술을 활용해 의사소통 장애가 있는 뇌병변장애인과 청각장애인의 일상생활을 지원하는 방안을 모색하는 것을 목적으로 하며, 국내외 기술·정책 동향을 분석하고 당사자의 이용 경험과 요구를 조사해 정책적·제도적 지원 방안을 제시합니다.&lt;/p&gt;
-&lt;/blockquote&gt;
-&lt;ul data-ke-list-type=&quot;disc&quot; style=&quot;list-style-type: disc;&quot;&gt;
-&lt;li&gt;발행 연도: 2026년&lt;/li&gt;
-&lt;li&gt;연구 주제: 장애인 소통 지원을 위한 AI 기술&lt;/li&gt;
-&lt;li&gt;책임 연구원: 서원선&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h2 data-ke-size=&quot;size26&quot;&gt;어떤 연구 보고서가 발행되었나요?&lt;/h2&gt;
-&lt;p data-ke-size=&quot;size16&quot;&gt;한국장애인개발원에서는 2026년에 장애인을 위한 소통 지원 AI 기술에 관한 연구 보고서를 공개하였습니다.&lt;/p&gt;
-&lt;table border=&quot;1&quot; data-ke-align=&quot;alignLeft&quot;&gt;
-&lt;tbody&gt;
-&lt;tr&gt;
-&lt;th&gt;구분&lt;/th&gt;
-&lt;th&gt;내용&lt;/th&gt;
-&lt;/tr&gt;
-&lt;tr&gt;
-&lt;td&gt;발행 연도&lt;/td&gt;
-&lt;td&gt;2026년&lt;/td&gt;
-&lt;/tr&gt;
-&lt;tr&gt;
-&lt;td&gt;연구 주제&lt;/td&gt;
-&lt;td&gt;장애인 소통 지원 AI 기술&lt;/td&gt;
-&lt;/tr&gt;
-&lt;/tbody&gt;
-&lt;/table&gt;
-&lt;figure&gt;&lt;img alt=&quot;차트: 2026년 연구 보고서 8건, 2025년의 4배 — 이 글에서 다룬 보고서 10건 중 2026년 8건, 2025년 2건 — 한국장애인개발원 연구보고서 게시판 기준&quot; src=&quot;https://lh3.googleusercontent.com/d/1u8rFH0Vcvd-36OnbRkCPEWF4I51Kcb-P&quot; style=&quot;width: 100%; height: auto;&quot;/&gt;
-&lt;figcaption&gt;이 글에서 다룬 보고서 10건 중 2026년 8건, 2025년 2건 — 한국장애인개발원 연구보고서 게시판 기준&lt;/figcaption&gt;
-&lt;br/&gt;
-&lt;figcaption&gt;자료: 한국장애인개발원 연구보고서 게시판(koddi.or.kr)&lt;/figcaption&gt;
-&lt;/figure&gt;
-&lt;table border=&quot;1&quot; data-ke-align=&quot;alignLeft&quot;&gt;
-&lt;tbody&gt;
-&lt;tr&gt;
-&lt;th&gt;구분&lt;/th&gt;
-&lt;th&gt;연구 보고서 건수&lt;/th&gt;
-&lt;/</description>
-    <category>생활금융·지원금</category>
-    <pubDate>Mon, 30 Nov 2026 12:11:56 +0900</pubDate>
-  </item>
+
 
 
 
