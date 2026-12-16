@@ -13,6 +13,16 @@ Usage:
   python3 publish_entry.py --fragment <prepared.html> --slug <slug> \
       --title <title> --category <category> --hero <local.jpg> [--hero-name <name>]
 
+  --repair (2026-12-16): replace an ALREADY-PUBLISHED entry in place —
+  same slug/title/category required, datePublished + post-meta date +
+  prev/next nav + related section preserved verbatim, dateModified
+  bumped. Cards are replaced in place (no cascade insert), the RSS
+  item (if still in the top 30) gets the new body with its original
+  pubDate, sitemap entry lastmod is refreshed, latest.html rebuilt.
+  Nothing is added: no new card, RSS item, or sitemap URL, so a repair
+  can never masquerade as a new publish. Without --repair an existing
+  slug still hard-fails (slug collision), exactly as before.
+
   --slug: file name without .html, e.g. 의료관리사-자격-및-인력-기준-실무-가이드
   --hero: local JPEG to copy into assets/images/ (md5[:16].jpg by default)
   --hero-name: override the assets file name (default: md5[:16] of the bytes + .jpg)
@@ -252,6 +262,243 @@ def hero_used_by_other_entry(root, hero_name, slug):
     return None
 
 
+def repair_main(args):
+    """Replace an already-published entry in place (see module docstring).
+
+    Fail-closed: every parse/validation runs BEFORE any file is written,
+    so a rejected repair leaves the tree untouched. The caller
+    (p2_publish_tick --repair) additionally whitelists the resulting
+    git diff before committing, and rolls the tree back on any failure.
+    """
+    slug, title, category = args.slug, args.title, args.category
+    entry_path = ROOT / 'entry' / f'{slug}.html'
+    if not entry_path.exists():
+        fail(f'repair target does not exist: {entry_path} '
+             '(repair replaces, never creates)')
+    old = entry_path.read_text(encoding='utf-8')
+
+    def _need(pattern, what, flags=re.S):
+        m = re.search(pattern, old, flags)
+        if not m:
+            fail(f'repair: {what} not found in existing {entry_path}')
+        return m
+
+    old_title = html.unescape(_need(
+        r'<h1 class="post-title">(.*?)</h1>', 'post-title').group(1))
+    if old_title != title:
+        fail(f'repair title mismatch: existing {old_title!r} != --title {title!r}')
+    old_cat = _need(r'<nav class="breadcrumb">.*?<a href="/category/(.*?)/">',
+                    'breadcrumb category').group(1)
+    if html.unescape(old_cat) != category:
+        fail(f'repair category mismatch: existing {old_cat!r} != --category {category!r}')
+    date_published = _need(r'"datePublished":\s*"([^"]+)"',
+                           'datePublished').group(1)
+    meta_m = _need(r'<time datetime="([^"]+)">([^<]+)</time>', 'post-meta time')
+    meta_dt, date_ko = meta_m.group(1), meta_m.group(2)
+    nav_html = _need(r'<nav class="post-nav">.*?</nav>', 'post-nav').group(0)
+    related_html = _need(r'<section class="related">.*?</section>',
+                         'related section').group(0)
+    hero_old_m = re.search(
+        r'property="og:image" content="[^"]*/assets/images/([^"]+)"', old)
+    hero_old = hero_old_m.group(1) if hero_old_m else None
+
+    now = datetime.now(KST)
+    iso = now.strftime('%Y-%m-%dT%H:%M:%S+09:00')
+
+    fragment_raw = Path(args.fragment).read_text(encoding='utf-8')
+    _first_img = re.search(r'<img[^>]*src="([^"]+)"', fragment_raw)
+    _first_src = (_first_img.group(1).replace('&amp;', '&')
+                  if _first_img else None)
+    hero_figure_omitted = bool(args.hero_src and _first_src
+                               and args.hero_src == _first_src)
+    fragment = amp_escape(fragment_raw)
+    for _marker in META_LEAK_MARKERS:
+        if _marker in fragment:
+            fail(f'English meta leak in fragment: {_marker!r} — refusing to publish')
+    excerpt = excerpt_of(fragment)
+    if not excerpt:
+        fail('could not extract an excerpt (no <p> in fragment)')
+
+    hero_bytes = Path(args.hero).read_bytes()
+    if hero_bytes[:3] != b'\xff\xd8\xff':
+        fail('hero is not a JPEG')
+    hero_name = args.hero_name or (hashlib.md5(hero_bytes).hexdigest()[:16] + '.jpg')
+    # hero_used_by_other_entry already skips this slug, so reusing the
+    # post's own hero is fine and any hit is a real cross-post clash.
+    clash = hero_used_by_other_entry(ROOT, hero_name, slug)
+    if clash:
+        fail(f'hero already used by another post: {hero_name} in entry/{clash}.html')
+    hero_dest = ROOT / 'assets' / 'images' / hero_name
+    if hero_dest.exists() and hero_dest.read_bytes() != hero_bytes:
+        fail(f'hero name collision with different bytes: {hero_dest}')
+
+    index_text = (ROOT / 'index.html').read_text(encoding='utf-8')
+    header = re.search(r'<header class="site-header">.*?</header>', index_text, re.S)
+    footer = re.search(r'<footer class="site-footer">.*?</footer>', index_text, re.S)
+    if not header or not footer:
+        fail('header/footer not found in index.html')
+    header, footer = header.group(0), footer.group(0)
+
+    esc_title = html.escape(title, quote=True)
+    json_ld = {
+        '@context': 'https://schema.org',
+        '@type': 'BlogPosting',
+        'mainEntityOfPage': {'@type': 'WebPage', '@id': enc_url('/entry/' + slug)},
+        'headline': title,
+        'url': enc_url('/entry/' + slug),
+        'datePublished': date_published,
+        'dateModified': iso,
+        'author': {'@type': 'Person', 'name': AUTHOR},
+        'publisher': {'@type': 'Organization', 'name': '머니 저수지'},
+        'articleSection': category,
+        'image': f'{SITE}/assets/images/{hero_name}',
+    }
+    hero_figure = ('' if hero_figure_omitted else
+                   f'<figure class="hero"><img src="/assets/images/{hero_name}" '
+                   f'alt="{esc_title}" width="1200" height="630"/></figure>')
+    # Template mirrors main()'s entry template; keep the two in sync.
+    # Differences are exactly the preserved fields: datePublished,
+    # post-meta datetime/date, post-nav, related section.
+    entry_html = f'''<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>{esc_title}</title>
+<meta name="description" content="{html.escape(excerpt, quote=True)}"/>
+<meta property="og:type" content="website"/>
+<meta property="og:site_name" content="머니 저수지"/>
+<meta property="og:title" content="{esc_title}"/>
+<meta property="og:description" content="{html.escape(excerpt, quote=True)}"/>
+<meta property="og:url" content="{enc_url('/entry/' + slug)}"/>
+<meta property="og:image" content="{SITE}/assets/images/{hero_name}"/>
+<meta name="twitter:card" content="summary_large_image"/>
+<meta name="twitter:title" content="{esc_title}"/>
+<meta name="twitter:description" content="{html.escape(excerpt, quote=True)}"/>
+<meta name="twitter:image" content="{SITE}/assets/images/{hero_name}"/>
+<link rel="icon" href="https://cashpond.kr/favicon.ico" sizes="any"/>
+<link rel="icon" type="image/png" href="https://cashpond.kr/assets/favicon.png"/>
+<link rel="canonical" href="{enc_url('/entry/' + slug)}"/>
+<link rel="alternate" type="application/rss+xml" title="머니 저수지" href="/rss.xml"/>
+<link rel="stylesheet" href="/assets/style.css"/>
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client={ADS_CLIENT}" crossorigin="anonymous"></script>
+<script type="application/ld+json">{json.dumps(json_ld, ensure_ascii=False)}</script>
+</head>
+<body class="single">
+<a class="skip" href="#main">본문 바로가기</a>
+{header}
+<main id="main" class="wrap">
+<article class="post">
+  <nav class="breadcrumb"><a href="/">홈</a> › <a href="/category/{category}/">{html.escape(category)}</a></nav>
+  <h1 class="post-title">{html.escape(title)}</h1>
+  <p class="post-meta"><span class="by">{AUTHOR}</span><time datetime="{meta_dt}">{date_ko}</time></p>
+  <div class="ad-slot" data-ad-label="post-top"><!-- AdSense manual slot: <ins class="adsbygoogle" style="display:block" data-ad-client="{ADS_CLIENT}" data-ad-slot="SLOT_ID" data-ad-format="auto" data-full-width-responsive="true"></ins><script>(adsbygoogle=window.adsbygoogle||[]).push({{}});</script> --></div>
+  {hero_figure}
+  <div class="entry-content">{fragment}</div>
+  <div class="ad-slot" data-ad-label="post-bottom"><!-- AdSense manual slot: <ins class="adsbygoogle" style="display:block" data-ad-client="{ADS_CLIENT}" data-ad-slot="SLOT_ID" data-ad-format="auto" data-full-width-responsive="true"></ins><script>(adsbygoogle=window.adsbygoogle||[]).push({{}});</script> --></div>
+  {nav_html}
+  {related_html}
+</article>
+</main>
+{footer}
+<script src="/assets/app.js" defer></script>
+</body>
+</html>
+'''
+
+    # Cards in place: same position, new hero/excerpt, original date.
+    card = card_html(slug, title, category, hero_name, excerpt, date_ko)
+    card_writes = []  # (path, new_text)
+    cards_replaced = {}
+    for label, chain in (
+            ('home', page_chain(ROOT / 'index.html', ROOT / 'page')),
+            ('category', page_chain(ROOT / 'category' / category / 'index.html',
+                                    ROOT / 'category' / category / 'page'))):
+        n_chain = 0
+        for p in chain:
+            text = p.read_text(encoding='utf-8')
+            hits = [c for c in CARD_RE.findall(text)
+                    if f'href="/entry/{slug}"' in c]
+            if not hits:
+                continue
+            new_text = text
+            for hit in hits:
+                new_text = new_text.replace(hit, card, 1)
+                n_chain += 1
+            card_writes.append((p, new_text))
+        cards_replaced[label] = n_chain
+        if n_chain == 0:
+            fail(f'repair: no {label} card found for /entry/{slug} '
+                 '(refusing partial repair)')
+
+    # RSS: update the existing item's body in place, original pubDate
+    # kept, channel dates untouched. Absent (aged out of top 30) ->
+    # leave the feed alone; re-adding would bump it like a new post.
+    rss_text = (ROOT / 'rss.xml').read_text(encoding='utf-8')
+    rss_new, rss_updated = rss_text, False
+    for it in ITEM_RE.findall(rss_text):
+        link_m = re.search(r'<link>(.*?)</link>', it, re.S)
+        if not link_m:
+            continue
+        if unquote(urlparse(html.unescape(link_m.group(1))).path) != '/entry/' + slug:
+            continue
+        new_it, n = re.subn(
+            r'<description>.*?</description>',
+            lambda m: f'<description>{html.escape(fragment_raw)}</description>',
+            it, count=1, flags=re.S)
+        if n != 1:
+            fail('repair: RSS item has no <description> to replace')
+        rss_new = rss_text.replace(it, new_it, 1)
+        rss_updated = True
+        break
+    if rss_updated:
+        ET.fromstring(rss_new.encode('utf-8'))
+
+    # Sitemap: refresh this entry's lastmod only; never add a second URL.
+    sm_text = (ROOT / 'sitemap.xml').read_text(encoding='utf-8')
+    sm_new, n = re.subn(
+        r'(<url><loc>' + re.escape(enc_url('/entry/' + slug)) +
+        r'</loc>)<lastmod>[^<]*</lastmod>',
+        r'\g<1>' + f'<lastmod>{iso}</lastmod>', sm_text, count=1)
+    if n != 1:
+        fail(f'repair: sitemap entry not found for /entry/{slug}')
+    ET.fromstring(sm_new.encode('utf-8'))
+
+    # All validation passed — now write.
+    hero_dest.write_bytes(hero_bytes)
+    entry_path.write_text(entry_html, encoding='utf-8')
+    for p, new_text in card_writes:
+        p.write_text(new_text, encoding='utf-8')
+    if rss_updated:
+        (ROOT / 'rss.xml').write_text(rss_new, encoding='utf-8')
+    (ROOT / 'sitemap.xml').write_text(sm_new, encoding='utf-8')
+
+    # latest.html embeds the newest cards; rebuild so a repaired card
+    # does not go stale there. TODAY stamp is NOT touched (not a publish).
+    r = subprocess.run([sys.executable, 'build_latest.py'], cwd=ROOT,
+                       capture_output=True, text=True)
+    if r.returncode != 0:
+        print(r.stdout)
+        print(r.stderr, file=sys.stderr)
+        fail('build_latest.py failed')
+
+    print(json.dumps({
+        'repair': True,
+        'entry': str(entry_path.relative_to(ROOT)),
+        'url': enc_url('/entry/' + slug),
+        'hero': f'assets/images/{hero_name}',
+        'hero_old': f'assets/images/{hero_old}' if hero_old else None,
+        'hero_figure': ('omitted (first body photo == hero-src)'
+                        if hero_figure_omitted else 'emitted'),
+        'datePublished': date_published,
+        'dateModified': iso,
+        'cards_replaced': cards_replaced,
+        'rss_updated': rss_updated,
+        'sitemap_lastmod': iso,
+        'build_latest': r.stdout.strip(),
+    }, ensure_ascii=False, indent=2))
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument('--fragment', required=True)
@@ -265,6 +512,9 @@ def main():
                     'when it equals the fragment first <img> src, the top hero '
                     '<figure> is omitted (og:image stays) so the same photo '
                     'does not appear twice at the top')
+    ap.add_argument('--repair', action='store_true',
+                    help='replace an already-published entry in place '
+                    '(same slug/title/category; dates/nav/related preserved)')
     args = ap.parse_args()
 
     slug = args.slug
@@ -272,6 +522,9 @@ def main():
     category = args.category
     if '/' in slug or slug.endswith('.html'):
         fail('slug must be a plain file name without / or .html')
+    if args.repair:
+        repair_main(args)
+        return
     entry_path = ROOT / 'entry' / f'{slug}.html'
     if entry_path.exists():
         fail(f'slug collision: {entry_path} already exists')
