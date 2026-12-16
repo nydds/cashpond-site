@@ -23,7 +23,7 @@
 &lt;li&gt;강의비만 보면 안 된다. 학습시간 × 본인 시급이 기회비용으로 붙고, 그 합이 총 비용이다. &lt;strong&gt;아래 계산기에서 본인 숫자로 바로 확인할 수 있다.&lt;/strong&gt;&lt;/li&gt;
 &lt;/ul&gt;
 &lt;/div&gt;
-&lt;figure&gt;&lt;img src=&quot;https://images.pexels.com/photos/12719340/pexels-photo-12719340.jpeg?auto=compress&amp;amp;amp;cs=tinysrgb&amp;amp;amp;h=650&amp;amp;amp;w=940&amp;amp;amp;auto=compress&amp;amp;amp;cs=tinysrgb&amp;amp;amp;w=1200&quot; alt=&quot;ai course curriculum page&quot; loading=&quot;lazy&quot; style=&quot;width:100%;height:auto;&quot;&gt;&lt;/figure&gt;
+&lt;figure&gt;&lt;img src=&quot;https://images.pexels.com/photos/31309519/pexels-photo-31309519.jpeg?auto=compress&amp;amp;amp;cs=tinysrgb&amp;amp;amp;h=650&amp;amp;amp;w=940&amp;amp;amp;auto=compress&amp;amp;amp;cs=tinysrgb&amp;amp;amp;w=1200&quot; alt=&quot;ai course curriculum page&quot; loading=&quot;lazy&quot; style=&quot;width:100%;height:auto;&quot;&gt;&lt;/figure&gt;
 
 &lt;p&gt;강의를 고를 때 우리가 비교하는 것은 거의 항상 가격이다. 49,000원이면 싸고, 500,000원이면 비싸다. 그런데 49,000원짜리가 요구하는 학습시간이 270시간이고 500,000원짜리가 요구하는 시간이 20시간이라면, 가격 비교는 이미 틀린 비교다. 단가를 시간으로 나눠야 상품이 보인다. 이 글은 그 나눗셈을 직접 해보는 글이다.&lt;/p&gt;
 
@@ -36,6 +36,43 @@
 
 
 &lt;p&gt;강의 상세페이지에서 확인해야 할 것은 커리큘럼 목차가 아니라 이 계단 위 어디에 서 있는가다. &quot;AI 기초부터 실무까지&quot;라고 적힌 페이지가 7시간 분량이면 그것은 리터러시 초급 상품이다. 나쁜 상품이 아니다. 다만 실무 활용을 기대하고 결제했다면 상품을 잘못 골랐을 뿐이다.&lt;/p&gt;
+&lt;div class=&quot;ocd19-chart ocd19-gauge&quot; style=&quot;text-align:left;background:#f8fafc;border:1px solid #e2e8f0;border-radius:12px;padding:18px 20px;margin:26px 0;&quot;&gt;
+&lt;p style=&quot;margin:0 0 4px;font-size:15px;font-weight:700;color:#0f172a;line-height:1.35;&quot;&gt;학습시간 계단 — 전체 범위에서 중앙값의 위치&lt;/p&gt;
+&lt;p style=&quot;margin:0 0 16px;font-size:12.5px;line-height:1.5;color:#64748b;&quot;&gt;최저 7 시간 · 최고 270 시간&lt;/p&gt;
+&lt;div style=&quot;position:relative;margin:26px 0 0;&quot;&gt;
+&lt;div style=&quot;display:flex;width:100%;height:26px;border-radius:6px;overflow:hidden;background:#e8eefc;&quot;&gt;
+&lt;div style=&quot;width:33.3%;background:#10b981;&quot;&gt;&lt;/div&gt;
+&lt;div style=&quot;width:33.4%;background:#f59e0b;&quot;&gt;&lt;/div&gt;
+&lt;div style=&quot;width:33.3%;background:#dc2626;&quot;&gt;&lt;/div&gt;
+&lt;/div&gt;
+&lt;div style=&quot;position:absolute;top:-6px;left:calc(27.0% - 1px);width:2px;height:38px;background:#0f172a;&quot;&gt;&lt;/div&gt;
+&lt;/div&gt;
+&lt;div style=&quot;display:flex;flex-wrap:wrap;gap:10px;margin:15px 0 0;&quot;&gt;
+&lt;div style=&quot;flex:1 1 96px;min-width:0;font-size:11.5px;line-height:1.4;color:#334155;&quot;&gt;&lt;span style=&quot;display:inline-block;width:10px;height:10px;border-radius:2px;background:#10b981;margin-right:6px;&quot;&gt;&lt;/span&gt;&lt;span style=&quot;font-weight:700;color:#0f172a;&quot;&gt;하위 3분의 1&lt;/span&gt;&lt;/div&gt;
+&lt;div style=&quot;flex:1 1 96px;min-width:0;font-size:11.5px;line-height:1.4;color:#334155;&quot;&gt;&lt;span style=&quot;display:inline-block;width:10px;height:10px;border-radius:2px;background:#f59e0b;margin-right:6px;&quot;&gt;&lt;/span&gt;&lt;span style=&quot;font-weight:700;color:#0f172a;&quot;&gt;중간 3분의 1&lt;/span&gt;&lt;/div&gt;
+&lt;div style=&quot;flex:1 1 96px;min-width:0;font-size:11.5px;line-height:1.4;color:#334155;&quot;&gt;&lt;span style=&quot;display:inline-block;width:10px;height:10px;border-radius:2px;background:#dc2626;margin-right:6px;&quot;&gt;&lt;/span&gt;&lt;span style=&quot;font-weight:700;color:#0f172a;&quot;&gt;상위 3분의 1&lt;/span&gt;&lt;/div&gt;
+&lt;/div&gt;
+&lt;p style=&quot;margin:12px 0 0;font-size:12.5px;line-height:1.5;color:#0f172a;&quot;&gt;중앙값 78 시간 — 전체 4개 사례의 중간값입니다.&lt;/p&gt;
+&lt;p style=&quot;margin:12px 0 0;font-size:11.5px;line-height:1.5;color:#64748b;&quot;&gt;자료: &lt;a href=&quot;https://www.weforum.org&quot; rel=&quot;nofollow noopener noreferrer&quot;&gt;WEF Future of Jobs Report 2027 p.38&lt;/a&gt;&lt;/p&gt;
+&lt;/div&gt;
+
+
+
+
+
+&lt;h2&gt;53%와 13%가 말하는 것&lt;/h2&gt;
+
+&lt;p&gt;같은 페이지에서 응답자들에게 물은 것이 하나 더 있다. 어떤 역량이 핵심 스킬로 지목됐는가. AI 리터러시를 꼽은 비율은 53%, 프로그래밍은 13%다. AI 리터러시가 프로그래밍보다 훨씬 넓게 지목됐다는 뜻이다.&lt;/p&gt;
+
+&lt;p&gt;이 비율은 강의 시장의 상품 구성을 설명해준다. 수요의 절반이 리터러시 쪽에 몰려 있으니, 시장에는 7시간·20시간짜리 상품이 넘친다. 문제는 소비자 쪽이다. 리터러시 상품을 사놓고 활용 결과를 기대하는 순간, 7시간과 270시간 사이의 263시간이 설명되지 않은 채 남는다.&lt;/p&gt;
+
+
+
+&lt;p&gt;여기서 흔한 착각이 하나 나온다. &quot;AI 강의를 들었는데 업무가 편해지지 않는다&quot;는 후기. 그 후기는 강의 품질에 대한 것이 아니라 대개 시간 배분에 대한 것이다. 270시간짜리 결과물을 20시간짜리 상품으로 기대했기 때문이다. 숫자를 먼저 확인했으면 애초에 생기지 않았을 실망이다.&lt;/p&gt;
+
+&lt;h2&gt;도달 기간: 54주라는 숫자를 계산기로 확인한다&lt;/h2&gt;
+
+&lt;p&gt;학습시간을 안다면 다음 질문은 &quot;몇 주 걸리는가&quot;다. 주당 공부 가능한 시간으로 나누면 된다. 270시간짜리는 주 5시간씩 공부하면 54주가 걸린다. 개월로 환산하면 약 12.4개월. 1년이 넘는다. 같은 조건에서 20시간짜리는 4주, 136시간짜리는 27.2주다.&lt;/p&gt;
 &lt;div class=&quot;calc-cta&quot; style=&quot;background:#1e3a8a;border-radius:14px;padding:20px;margin:24px 0;color:#fff;font-family:system-ui,sans-serif;&quot;&gt;&lt;span style=&quot;color:#fbbf24;font-weight:700;&quot;&gt;&amp;#9889; 무료 계산기&lt;/span&gt;&lt;div style=&quot;font-size:20px;font-weight:800;margin:6px 0;&quot;&gt;&lt;a href=&quot;#calc-B90028&quot; style=&quot;color:#fff;&quot;&gt;AI 학습시간 도달 기간 계산&lt;/a&gt;&lt;/div&gt;&lt;div&gt;내 숫자를 넣으면 결과가 바로 바뀝니다.&lt;/div&gt;&lt;div id=&quot;calc-B90028&quot;&gt;&lt;label style=&quot;display:block;margin-top:8px;font-weight:700;&quot;&gt;주당 공부시간&lt;/label&gt;&lt;input type=&quot;number&quot; data-calc-key=&quot;weekly&quot; value=&quot;5&quot; min=&quot;1&quot; max=&quot;40&quot; style=&quot;width:100%;padding:8px;box-sizing:border-box;&quot;&gt;&lt;label style=&quot;display:block;margin-top:8px;font-weight:700;&quot;&gt;목표 학습시간&lt;/label&gt;&lt;input type=&quot;number&quot; data-calc-key=&quot;target&quot; value=&quot;270&quot; min=&quot;1&quot; max=&quot;2000&quot; style=&quot;width:100%;padding:8px;box-sizing:border-box;&quot;&gt;&lt;label style=&quot;display:block;margin-top:8px;font-weight:700;&quot;&gt;본인 시급(원)&lt;/label&gt;&lt;input type=&quot;number&quot; data-calc-key=&quot;hourly&quot; value=&quot;15000&quot; min=&quot;0&quot; max=&quot;500000&quot; style=&quot;width:100%;padding:8px;box-sizing:border-box;&quot;&gt;&lt;label style=&quot;display:block;margin-top:8px;font-weight:700;&quot;&gt;강의비(원)&lt;/label&gt;&lt;input type=&quot;number&quot; data-calc-key=&quot;course_cost&quot; value=&quot;500000&quot; min=&quot;0&quot; max=&quot;50000000&quot; style=&quot;width:100%;padding:8px;box-sizing:border-box;&quot;&gt;&lt;div data-calc-out style=&quot;margin-top:14px;background:rgba(255,255,255,.08);border-radius:10px;padding:14px;&quot;&gt;&lt;/div&gt;&lt;/div&gt;&lt;script&gt;
 (function(){
 var spec={&quot;schema&quot;: &quot;calc_spec/v1&quot;, &quot;title&quot;: &quot;AI 학습시간 도달 기간 계산&quot;, &quot;description&quot;: &quot;목표 학습시간을 주당 공부시간으로 나눠 도달 기간과 기회비용을 계산한다.&quot;, &quot;inputs&quot;: [{&quot;key&quot;: &quot;weekly&quot;, &quot;label&quot;: &quot;주당 공부시간&quot;, &quot;type&quot;: &quot;number&quot;, &quot;default&quot;: 5, &quot;min&quot;: 1, &quot;max&quot;: 40}, {&quot;key&quot;: &quot;target&quot;, &quot;label&quot;: &quot;목표 학습시간&quot;, &quot;type&quot;: &quot;number&quot;, &quot;default&quot;: 270, &quot;min&quot;: 1, &quot;max&quot;: 2000}, {&quot;key&quot;: &quot;hourly&quot;, &quot;label&quot;: &quot;본인 시급(원)&quot;, &quot;type&quot;: &quot;number&quot;, &quot;default&quot;: 15000, &quot;min&quot;: 0, &quot;max&quot;: 500000}, {&quot;key&quot;: &quot;course_cost&quot;, &quot;label&quot;: &quot;강의비(원)&quot;, &quot;type&quot;: &quot;number&quot;, &quot;default&quot;: 500000, &quot;min&quot;: 0, &quot;max&quot;: 50000000}], &quot;tables&quot;: {}, &quot;steps&quot;: {&quot;weeks&quot;: {&quot;op&quot;: &quot;div&quot;, &quot;left&quot;: {&quot;op&quot;: &quot;var&quot;, &quot;name&quot;: &quot;target&quot;}, &quot;right&quot;: {&quot;op&quot;: &quot;var&quot;, &quot;name&quot;: &quot;weekly&quot;}}, &quot;months&quot;: {&quot;op&quot;: &quot;div&quot;, &quot;left&quot;: {&quot;op&quot;: &quot;var&quot;, &quot;name&quot;: &quot;weeks&quot;}, &quot;right&quot;: {&quot;op&quot;: &quot;const&quot;, &quot;value&quot;: 4.345}}, &quot;opportunity&quot;: {&quot;op&quot;: &quot;mul&quot;, &quot;left&quot;: {&quot;op&quot;: &quot;var&quot;, &quot;name&quot;: &quot;target&quot;}, &quot;right&quot;: {&quot;op&quot;: &quot;var&quot;, &quot;name&quot;: &quot;hourly&quot;}}, &quot;total_cost&quot;: {&quot;op&quot;: &quot;add&quot;, &quot;left&quot;: {&quot;op&quot;: &quot;var&quot;, &quot;name&quot;: &quot;opportunity&quot;}, &quot;right&quot;: {&quot;op&quot;: &quot;var&quot;, &quot;name&quot;: &quot;course_cost&quot;}}}, &quot;outputs&quot;: {&quot;headline&quot;: {&quot;label&quot;: &quot;도달 기간(주)&quot;, &quot;value&quot;: {&quot;op&quot;: &quot;var&quot;, &quot;name&quot;: &quot;weeks&quot;}, &quot;format&quot;: &quot;raw&quot;}, &quot;rows&quot;: [{&quot;label&quot;: &quot;도달 기간(개월)&quot;, &quot;value&quot;: {&quot;op&quot;: &quot;var&quot;, &quot;name&quot;: &quot;months&quot;}, &quot;format&quot;: &quot;raw&quot;}, {&quot;label&quot;: &quot;기회비용&quot;, &quot;value&quot;: {&quot;op&quot;: &quot;var&quot;, &quot;name&quot;: &quot;opportunity&quot;}, &quot;format&quot;: &quot;krw&quot;}, {&quot;label&quot;: &quot;총 비용&quot;, &quot;value&quot;: {&quot;op&quot;: &quot;var&quot;, &quot;name&quot;: &quot;total_cost&quot;}, &quot;format&quot;: &quot;krw&quot;}], &quot;comparison&quot;: {&quot;type&quot;: &quot;scenarios&quot;, &quot;label&quot;: &quot;AI 학습시간 도달 기간 계산&quot;, &quot;format&quot;: &quot;raw&quot;, &quot;scenarios&quot;: [{&quot;label&quot;: &quot;리터러시 고급 20시간&quot;, &quot;inputs&quot;: {&quot;target&quot;: 20}}, {&quot;label&quot;: &quot;활용 초급 136시간&quot;, &quot;inputs&quot;: {&quot;target&quot;: 136}}, {&quot;label&quot;: &quot;활용 중급 270시간&quot;, &quot;inputs&quot;: {&quot;target&quot;: 270}}]}, &quot;caution&quot;: {&quot;text&quot;: &quot;학습시간은 고용주·교육기관 추정치이며 개인차가 크다.&quot;}, &quot;next_action&quot;: {&quot;title&quot;: &quot;Next steps&quot;, &quot;items&quot;: [&quot;목표가 리터러시인지 실무 활용인지 먼저 정한다&quot;, &quot;강의 커리큘럼 실습 시간을 확인한다&quot;]}}, &quot;test_vectors&quot;: [{&quot;name&quot;: &quot;기본&quot;, &quot;inputs&quot;: {}, &quot;expect&quot;: {&quot;headline&quot;: 54.0}}, {&quot;name&quot;: &quot;20시간&quot;, &quot;inputs&quot;: {&quot;target&quot;: 20}, &quot;expect&quot;: {&quot;headline&quot;: 4.0}}], &quot;id&quot;: &quot;B90028&quot;, &quot;eligibility_gates&quot;: [{&quot;id&quot;: &quot;gate_weekly&quot;, &quot;when&quot;: {&quot;op&quot;: &quot;le&quot;, &quot;left&quot;: {&quot;op&quot;: &quot;var&quot;, &quot;name&quot;: &quot;weekly&quot;}, &quot;right&quot;: {&quot;op&quot;: &quot;const&quot;, &quot;value&quot;: 0}}, &quot;reason&quot;: &quot;주당 공부시간이 0이면 도달할 수 없다.&quot;, &quot;alternative&quot;: &quot;주당 확보 가능한 시간을 먼저 정하세요.&quot;}]},root=document.getElementById(&quot;calc-B90028&quot;);
@@ -129,31 +166,14 @@ root.querySelectorAll(&quot;select,input&quot;).forEach(function(el){
 run();
 })();
 &lt;/script&gt;&lt;/div&gt;
-&lt;figure&gt;&lt;img src=&quot;https://images.pexels.com/photos/3933589/pexels-photo-3933589.jpeg?auto=compress&amp;amp;amp;cs=tinysrgb&amp;amp;amp;h=650&amp;amp;amp;w=940&amp;amp;amp;auto=compress&amp;amp;amp;cs=tinysrgb&amp;amp;amp;w=1200&quot; alt=&quot;online course marketplace listing&quot; loading=&quot;lazy&quot; style=&quot;width:100%;height:auto;&quot;&gt;&lt;/figure&gt;
-
-
-
-&lt;h2&gt;53%와 13%가 말하는 것&lt;/h2&gt;
-
-&lt;p&gt;같은 페이지에서 응답자들에게 물은 것이 하나 더 있다. 어떤 역량이 핵심 스킬로 지목됐는가. AI 리터러시를 꼽은 비율은 53%, 프로그래밍은 13%다. AI 리터러시가 프로그래밍보다 훨씬 넓게 지목됐다는 뜻이다.&lt;/p&gt;
-
-&lt;p&gt;이 비율은 강의 시장의 상품 구성을 설명해준다. 수요의 절반이 리터러시 쪽에 몰려 있으니, 시장에는 7시간·20시간짜리 상품이 넘친다. 문제는 소비자 쪽이다. 리터러시 상품을 사놓고 활용 결과를 기대하는 순간, 7시간과 270시간 사이의 263시간이 설명되지 않은 채 남는다.&lt;/p&gt;
-
-
-
-&lt;p&gt;여기서 흔한 착각이 하나 나온다. &quot;AI 강의를 들었는데 업무가 편해지지 않는다&quot;는 후기. 그 후기는 강의 품질에 대한 것이 아니라 대개 시간 배분에 대한 것이다. 270시간짜리 결과물을 20시간짜리 상품으로 기대했기 때문이다. 숫자를 먼저 확인했으면 애초에 생기지 않았을 실망이다.&lt;/p&gt;
-
-&lt;h2&gt;도달 기간: 54주라는 숫자를 계산기로 확인한다&lt;/h2&gt;
-
-&lt;p&gt;학습시간을 안다면 다음 질문은 &quot;몇 주 걸리는가&quot;다. 주당 공부 가능한 시간으로 나누면 된다. 270시간을 주 5시간으로 나누면 54주다. 개월로 환산하면 약 12.4개월. 1년이 넘는다. 같은 조건에서 20시간짜리는 4주, 136시간짜리는 27.2주다.&lt;/p&gt;
-&lt;figure&gt;&lt;img src=&quot;https://images.pexels.com/photos/7845066/pexels-photo-7845066.jpeg?auto=compress&amp;amp;amp;cs=tinysrgb&amp;amp;amp;h=650&amp;amp;amp;w=940&amp;amp;amp;auto=compress&amp;amp;amp;cs=tinysrgb&amp;amp;amp;w=1200&quot; alt=&quot;study calendar weekly plan&quot; loading=&quot;lazy&quot; style=&quot;width:100%;height:auto;&quot;&gt;&lt;/figure&gt;
+&lt;figure&gt;&lt;img src=&quot;https://images.pexels.com/photos/5124873/pexels-photo-5124873.jpeg?auto=compress&amp;amp;amp;cs=tinysrgb&amp;amp;amp;h=650&amp;amp;amp;w=940&amp;amp;amp;auto=compress&amp;amp;amp;cs=tinysrgb&amp;amp;amp;w=1200&quot; alt=&quot;study calendar weekly plan&quot; loading=&quot;lazy&quot; style=&quot;width:100%;height:auto;&quot;&gt;&lt;/figure&gt;
 
 &lt;p&gt;아래 표는 같은 입력, 즉 주 5시간·본인 시급과 강의비를 고정한 상태에서 목표 학습시간만 바꾼 결과다. 계산기의 기본값 그대로다.&lt;/p&gt;
 
 &lt;table&gt;
 &lt;caption&gt;AI 학습시간 도달 기간 계산&lt;/caption&gt;
 &lt;thead&gt;
-&lt;tr&gt;&lt;th&gt;Scenario&lt;/th&gt;&lt;th&gt;Headline&lt;/th&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;th&gt;시나리오&lt;/th&gt;&lt;th&gt;도달 기간&lt;/th&gt;&lt;/tr&gt;
 &lt;/thead&gt;
 &lt;tbody&gt;
 &lt;tr&gt;&lt;td&gt;리터러시 고급 20시간&lt;/td&gt;&lt;td&gt;4.0주&lt;/td&gt;&lt;/tr&gt;
@@ -180,7 +200,7 @@ run();
 &lt;h2&gt;리터러시 20시간과 활용 270시간, 무엇을 먼저 살 것인가&lt;/h2&gt;
 
 &lt;p&gt;순서는 대개 리터러시가 먼저다. 7시간과 20시간은 270시간에 비해 압도적으로 짧고, 무엇을 모르는지 파악하는 데는 그 정도로 충분하다는 것이 p.38의 구분이다. 문제는 여기서 멈추는 사람이 많다는 것이다. 리터러시 고급 20시간을 끝내고 &quot;AI 강의 들었다&quot;고 말하지만, 그 상태에서 가능한 것은 개념 설명이지 실무 산출물이 아니다.&lt;/p&gt;
-&lt;figure&gt;&lt;img src=&quot;https://images.pexels.com/photos/7540965/pexels-photo-7540965.jpeg?auto=compress&amp;amp;amp;cs=tinysrgb&amp;amp;amp;h=650&amp;amp;amp;w=940&amp;amp;amp;auto=compress&amp;amp;amp;cs=tinysrgb&amp;amp;amp;w=1200&quot; alt=&quot;time investment cost breakdown&quot; loading=&quot;lazy&quot; style=&quot;width:100%;height:auto;&quot;&gt;&lt;/figure&gt;
+
 
 &lt;p&gt;실무 산출물이 필요하면 136시간 아니면 270시간을 각오해야 한다. 그리고 이 각오는 결제 전에 숫자로 확인되어야 한다. 주 5시간이면 54주. 주 5시간을 낼 수 없는 사람에게 270시간 상품은 상품이 아니다. 그 사람에게는 136시간 상품이 현실적인 상한이고, 어쩌면 20시간 상품을 제대로 끝내는 편이 낫다.&lt;/p&gt;
 
@@ -189,6 +209,26 @@ run();
 &lt;h2&gt;강의 상세페이지에서 확인할 세 가지&lt;/h2&gt;
 
 &lt;p&gt;첫째, 총 학습시간이 숫자로 적혀 있는가. &quot;약 30시간 분량&quot;처럼 적혀 있으면 그건 리터러시 구간이다. 둘째, 그 시간 안에 실습이 몇 시간인가. 영상 시청 시간과 직접 만들어보는 시간은 같은 시간이 아니다. 270시간 상품을 표방하면서 실습이 10시간이면, 남은 260시간은 무엇인지 물어야 한다. 셋째, 수료 후 무엇을 만들 수 있는지가 산출물로 적혀 있는가. &quot;이해도 향상&quot;은 산출물이 아니다.&lt;/p&gt;
+&lt;div class=&quot;ocd19-chart ocd19-split_compare&quot; style=&quot;text-align:left;background:#f8fafc;border:1px solid #e2e8f0;border-radius:12px;padding:18px 20px;margin:26px 0;&quot;&gt;
+&lt;p style=&quot;margin:0 0 4px;font-size:15px;font-weight:700;color:#0f172a;line-height:1.35;&quot;&gt;학습시간 계단 — 최저 vs 최고&lt;/p&gt;
+&lt;div style=&quot;display:flex;flex-wrap:wrap;gap:12px;&quot;&gt;
+&lt;div style=&quot;flex:1 1 240px;min-width:0;background:#ffffff;border:1px solid #dbe3f0;border-radius:10px;overflow:hidden;&quot;&gt;
+&lt;div style=&quot;background:#10b981;color:#ffffff;padding:10px 14px;font-size:13.5px;font-weight:700;line-height:1.3;&quot;&gt;리터러시 초급&lt;/div&gt;
+&lt;div style=&quot;padding:12px 14px;&quot;&gt;
+&lt;div style=&quot;font-size:12.5px;line-height:1.5;color:#334155;padding:6px 0;border-top:1px solid #eef2f7;&quot;&gt;&lt;span style=&quot;font-weight:700;color:#0f172a;&quot;&gt;값&lt;/span&gt; 7 시간&lt;/div&gt;
+&lt;div style=&quot;font-size:12.5px;line-height:1.5;color:#334155;padding:6px 0;border-top:1px solid #eef2f7;&quot;&gt;&lt;span style=&quot;font-weight:700;color:#0f172a;&quot;&gt;중앙값&lt;/span&gt; 78 시간&lt;/div&gt;
+&lt;/div&gt;&lt;/div&gt;
+&lt;div style=&quot;flex:1 1 240px;min-width:0;background:#ffffff;border:1px solid #dbe3f0;border-radius:10px;overflow:hidden;&quot;&gt;
+&lt;div style=&quot;background:#1d4ed8;color:#ffffff;padding:10px 14px;font-size:13.5px;font-weight:700;line-height:1.3;&quot;&gt;활용 중급&lt;/div&gt;
+&lt;div style=&quot;padding:12px 14px;&quot;&gt;
+&lt;div style=&quot;font-size:12.5px;line-height:1.5;color:#334155;padding:6px 0;border-top:1px solid #eef2f7;&quot;&gt;&lt;span style=&quot;font-weight:700;color:#0f172a;&quot;&gt;값&lt;/span&gt; 270 시간&lt;/div&gt;
+&lt;div style=&quot;font-size:12.5px;line-height:1.5;color:#334155;padding:6px 0;border-top:1px solid #eef2f7;&quot;&gt;&lt;span style=&quot;font-weight:700;color:#0f172a;&quot;&gt;최저 대비&lt;/span&gt; 3857%&lt;/div&gt;
+&lt;div style=&quot;font-size:12.5px;line-height:1.5;color:#334155;padding:6px 0;border-top:1px solid #eef2f7;&quot;&gt;&lt;span style=&quot;font-weight:700;color:#0f172a;&quot;&gt;중앙값&lt;/span&gt; 78 시간&lt;/div&gt;
+&lt;/div&gt;&lt;/div&gt;
+&lt;/div&gt;
+&lt;p style=&quot;margin:12px 0 0;font-size:11.5px;line-height:1.5;color:#64748b;&quot;&gt;자료: WEF Future of Jobs Report 2027 p.38&lt;/p&gt;
+&lt;/div&gt;
+
 
 &lt;p&gt;이 세 가지를 확인하는 데 걸리는 시간은 10분도 안 된다. 그 10분이 4,550,000원짜리 결정의 89%를 좌우한다.&lt;/p&gt;
 
@@ -198,7 +238,7 @@ run();
 
 &lt;h3&gt;Q1. 270시간은 하루 몇 시간씩 잡아야 하나요?&lt;/h3&gt;
 &lt;p&gt;정해진 답은 없고, 계산기가 주당 시간을 입력받는 이유가 여기 있다. 주 5시간이면 54주, 주 10시간이면 27주, 주 20시간이면 13.5주다. 본인 생활에서 지속 가능한 주당 시간을 먼저 정하고 나서 목표 시간을 넣는 순서가 맞다. 반대로 목표를 먼저 정하고 주당 시간을 억지로 맞추면 3주 안에 무너진다.&lt;/p&gt;
-&lt;figure&gt;&lt;img src=&quot;https://images.pexels.com/photos/33779088/pexels-photo-33779088.jpeg?auto=compress&amp;amp;amp;cs=tinysrgb&amp;amp;amp;h=650&amp;amp;amp;w=940&amp;amp;amp;auto=compress&amp;amp;amp;cs=tinysrgb&amp;amp;amp;w=1200&quot; alt=&quot;learner progress dashboard&quot; loading=&quot;lazy&quot; style=&quot;width:100%;height:auto;&quot;&gt;&lt;/figure&gt;
+
 
 &lt;h3&gt;Q2. 리터러시 고급 20시간만 들어도 실무가 되나요?&lt;/h3&gt;
 &lt;p&gt;p.38의 구분상 리터러시와 활용은 별개 단계다. 20시간은 136시간·270시간과 같은 상품이 아니다. 다만 20시간을 먼저 채우고 나서 136시간으로 넘어가는 경로는 합리적이다. 순서를 건너뛰는 것보다 단계를 밟는 편이 중간에 포기할 확률이 낮다.&lt;/p&gt;
@@ -210,7 +250,7 @@ run();
 &lt;p&gt;핵심 스킬로 AI 리터러시를 지목한 비율이 53%, 프로그래밍을 지목한 비율이 13%라는 뜻이다(p.38). 시장에 리터러시 상품이 많은 이유를 설명하는 숫자다. 동시에, 수요가 많은 상품이 곧 실무 도달 상품은 아니라는 경고이기도 하다.&lt;/p&gt;
 
 &lt;h3&gt;Q5. 강의비가 비싸면 무조건 손해인가요?&lt;/h3&gt;
-&lt;figure&gt;&lt;img src=&quot;https://images.pexels.com/photos/7190944/pexels-photo-7190944.jpeg?auto=compress&amp;amp;amp;cs=tinysrgb&amp;amp;amp;h=650&amp;amp;amp;w=940&amp;amp;amp;auto=compress&amp;amp;amp;cs=tinysrgb&amp;amp;amp;w=1200&quot; alt=&quot;course detail checkout screen&quot; loading=&quot;lazy&quot; style=&quot;width:100%;height:auto;&quot;&gt;&lt;/figure&gt;
+&lt;figure&gt;&lt;img src=&quot;https://images.pexels.com/photos/7191166/pexels-photo-7191166.jpeg?auto=compress&amp;amp;amp;cs=tinysrgb&amp;amp;amp;h=650&amp;amp;amp;w=940&amp;amp;amp;auto=compress&amp;amp;amp;cs=tinysrgb&amp;amp;amp;w=1200&quot; alt=&quot;course detail checkout screen&quot; loading=&quot;lazy&quot; style=&quot;width:100%;height:auto;&quot;&gt;&lt;/figure&gt;
 &lt;p&gt;총 비용 구조를 보면 아니다. 시급 15,000원·270시간 기준으로 기회비용 4,050,000원에 강의비 500,000원이 붙어 총 4,550,000원이다. 강의비를 0원으로 낮춰도 총 비용은 4,050,000원이다. 강의비를 아끼려다 학습시간이 늘어나면 총 비용은 오히려 커진다. 비교해야 할 것은 강의 가격이 아니라 총 비용이다.&lt;/p&gt;
 
 &lt;h3&gt;Q6. 계산기 결과가 54주로 나왔는데 너무 깁니다.&lt;/h3&gt;
@@ -224,7 +264,7 @@ run();
 
 
 
-&lt;h2&gt;함께 보면 좋은 글&lt;/h2&gt;&lt;p&gt;아래 글도 함께 확인해 보세요.&lt;/p&gt;&lt;ul style=&quot;margin:1em 0;padding:14px 16px;background:#f8fafc;border:1px solid #dbe4f0;border-radius:12px;&quot;&gt;&lt;li&gt;&lt;a href=&quot;https://cashpond.kr/entry/bill-payment-fee-rates-and-service-hours&quot;&gt;카드사 고지서 수수료율과 서비스 시간 확인법&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://cashpond.kr/entry/privacy-access-request-guide&quot;&gt;개인정보 열람 청구 시 법제처 법령정보총괄과 연락처 확인&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;</description>
+&lt;h2&gt;함께 보면 좋은 글&lt;/h2&gt;&lt;p&gt;아래 글도 함께 확인해 보세요.&lt;/p&gt;&lt;ul style=&quot;margin:1em 0;padding:14px 16px;background:#f8fafc;border:1px solid #dbe4f0;border-radius:12px;&quot;&gt;&lt;li&gt;&lt;a href=&quot;https://cashpond.kr/entry/bill-payment-fee-rates-and-service-hours&quot;&gt;카드사 고지서 수수료율과 서비스 시간 확인법&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://cashpond.kr/entry/understanding-exchange-rates-and-market-structure&quot;&gt;뉴스 환율과 환전 환율이 다른 이유: 오후 3시 고시와 24시간 외환시장 구조&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;</description>
     <category>생활금융·지원금</category>
     <pubDate>Thu, 17 Dec 2026 05:58:23 +0900</pubDate>
   </item>
