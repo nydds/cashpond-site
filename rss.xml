@@ -929,7 +929,7 @@ root.querySelectorAll(&quot;select,input&quot;).forEach(function(el){
 run();
 })();
 &lt;/script&gt;&lt;/div&gt;
-&lt;figure&gt;&lt;img src=&quot;https://images.pexels.com/photos/31260151/pexels-photo-31260151.png?auto=compress&amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;cs=tinysrgb&amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;h=650&amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;w=940&amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;auto=compress&amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;cs=tinysrgb&amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;w=1200&quot; alt=&quot;훈련 교육 강의실 직장인&quot; loading=&quot;lazy&quot; style=&quot;width:100%;height:auto;&quot;&gt;&lt;/figure&gt;
+&lt;figure&gt;&lt;img src=&quot;https://images.pexels.com/photos/31260151/pexels-photo-31260151.png?auto=compress&amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;cs=tinysrgb&amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;h=650&amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;w=940&amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;auto=compress&amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;cs=tinysrgb&amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;w=1200&quot; alt=&quot;훈련 교육 강의실 직장인&quot; loading=&quot;lazy&quot; style=&quot;width:100%;height:auto;&quot;&gt;&lt;/figure&gt;
 
 
 
@@ -942,11 +942,22 @@ run();
 &lt;p&gt;한국의 핵심 스킬 변화율은 38%다. 지금 가진 핵심 스킬의 상당 부분이 향후 몇 년 안에 바뀐다는 뜻이다. 이 숫자와 앞의 16%를 겹쳐놓으면 구조가 보인다. 바뀌는 스킬은 38%인데, 그 변화를 따라가기 위한 훈련에서 16%가 어려움을 겪는다. 변화 속도보다 지원 속도가 느린 구간이 생긴다는 이야기다.&lt;/p&gt;
 
 &lt;p&gt;이 구간에서 벌어지는 일은 대개 비슷하다. 첫째, 회사가 훈련을 못 준다는 사실이 통보되지 않는다. 조용히 예산이 줄고, 조용히 우선순위에서 밀린다. 둘째, 개인은 “언젠가 해주겠지” 상태로 몇 달을 흘려보낸다. 셋째, 어느 시점에 이직이나 부서 이동을 결심하는데, 그때 필요한 교육을 이미 끝내둔 동료와 격차가 벌어져 있다. 이 격차는 교육비 300만 원으로 환산되는 것이 아니라, &lt;strong&gt;지원이 끊긴 뒤의 공백 개월 × 월 소득&lt;/strong&gt;으로 환산된다. 그래서 계산기를 교육비만 보는 도구로 쓰면 절반만 계산하는 셈이 된다.&lt;/p&gt;
-&lt;div class=&quot;ocd19-chart ocd19-threshold&quot; data-vp-dataset=&quot;2d767dbba34e&quot; data-vp-intent=&quot;threshold&quot; style=&quot;text-align:left;background:#f8fafc;border:1px solid #e2e8f0;border-radius:12px;padding:18px 20px;margin:26px 0;&quot;&gt;
-&lt;p style=&quot;margin:0 0 4px;font-size:15px;font-weight:700;color:#0f172a;line-height:1.35;&quot;&gt;계산기가 답을 거부하는 경우&lt;/p&gt;
-&lt;p style=&quot;margin:0 0 16px;font-size:12.5px;line-height:1.5;color:#64748b;&quot;&gt;월 저축액이 0이면 마련 기간을 계산할 수 없다.&lt;/p&gt;
-&lt;div style=&quot;display:flex;flex-wrap:wrap;gap:8px;&quot;&gt;&lt;div style=&quot;flex:1 1 110px;min-width:0;background:#ffffff;border:1px solid #dbe3f0;border-top:4px solid #10b981;border-radius:8px;padding:10px 12px;&quot;&gt;&lt;div style=&quot;font-size:11px;font-weight:700;color:#64748b;line-height:1.35;margin:0 0 3px;&quot;&gt;정상 입력&lt;/div&gt;&lt;div style=&quot;font-size:12px;color:#334155;line-height:1.4;margin:0 0 5px;&quot;&gt;&lt;/div&gt;&lt;div style=&quot;font-size:15px;font-weight:700;color:#0f172a;line-height:1.3;&quot;&gt;교육비 마련 기간(개월)&lt;/div&gt;&lt;/div&gt;&lt;div style=&quot;flex:1 1 110px;min-width:0;background:#ffffff;border:1px solid #dbe3f0;border-top:4px solid #dc2626;border-radius:8px;padding:10px 12px;&quot;&gt;&lt;div style=&quot;font-size:11px;font-weight:700;color:#64748b;line-height:1.35;margin:0 0 3px;&quot;&gt;게이트 밖 입력&lt;/div&gt;&lt;div style=&quot;font-size:12px;color:#334155;line-height:1.4;margin:0 0 5px;&quot;&gt;&lt;/div&gt;&lt;div style=&quot;font-size:15px;font-weight:700;color:#0f172a;line-height:1.3;&quot;&gt;월 저축액을 입력하거나 회사 지원 비율을 먼저 확인하세요.&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;
-&lt;p style=&quot;margin:12px 0 0;font-size:12.5px;line-height:1.5;color:#b91c1c;font-weight:700;&quot;&gt;&amp;#9888; 월 저축액이 0이면 마련 기간을 계산할 수 없다.&lt;/p&gt;
+&lt;div class=&quot;ocd19-chart ocd19-split_compare&quot; data-vp-dataset=&quot;45e0733c831e&quot; data-vp-intent=&quot;scenario&quot; style=&quot;text-align:left;background:#f8fafc;border:1px solid #e2e8f0;border-radius:12px;padding:18px 20px;margin:26px 0;&quot;&gt;
+&lt;p style=&quot;margin:0 0 4px;font-size:15px;font-weight:700;color:#0f172a;line-height:1.35;&quot;&gt;자비 교육비 마련 기간 계산 — 시나리오 비교 — 마련 기간(개월) — 최저 vs 최고&lt;/p&gt;
+&lt;div style=&quot;display:flex;flex-wrap:wrap;gap:12px;&quot;&gt;
+&lt;div style=&quot;flex:1 1 240px;min-width:0;background:#ffffff;border:1px solid #dbe3f0;border-radius:10px;overflow:hidden;&quot;&gt;
+&lt;div style=&quot;background:#10b981;color:#ffffff;padding:10px 14px;font-size:13.5px;font-weight:700;line-height:1.3;&quot;&gt;월 30만 원·지원 50%&lt;/div&gt;
+&lt;div style=&quot;padding:12px 14px;&quot;&gt;
+&lt;div style=&quot;font-size:12.5px;line-height:1.5;color:#334155;padding:6px 0;border-top:1px solid #eef2f7;&quot;&gt;&lt;span style=&quot;font-weight:700;color:#0f172a;&quot;&gt;값&lt;/span&gt; 5&lt;/div&gt;
+&lt;/div&gt;&lt;/div&gt;
+&lt;div style=&quot;flex:1 1 240px;min-width:0;background:#ffffff;border:1px solid #dbe3f0;border-radius:10px;overflow:hidden;&quot;&gt;
+&lt;div style=&quot;background:#1d4ed8;color:#ffffff;padding:10px 14px;font-size:13.5px;font-weight:700;line-height:1.3;&quot;&gt;월 30만 원·지원 없음&lt;/div&gt;
+&lt;div style=&quot;padding:12px 14px;&quot;&gt;
+&lt;div style=&quot;font-size:12.5px;line-height:1.5;color:#334155;padding:6px 0;border-top:1px solid #eef2f7;&quot;&gt;&lt;span style=&quot;font-weight:700;color:#0f172a;&quot;&gt;값&lt;/span&gt; 10&lt;/div&gt;
+&lt;div style=&quot;font-size:12.5px;line-height:1.5;color:#334155;padding:6px 0;border-top:1px solid #eef2f7;&quot;&gt;&lt;span style=&quot;font-weight:700;color:#0f172a;&quot;&gt;최저 대비&lt;/span&gt; 200%&lt;/div&gt;
+&lt;/div&gt;&lt;/div&gt;
+&lt;/div&gt;
+&lt;p style=&quot;margin:12px 0 0;font-size:11.5px;line-height:1.5;color:#64748b;&quot;&gt;본문 표의 수치를 그대로 옮긴 것&lt;/p&gt;
 &lt;/div&gt;
 
 
@@ -986,7 +997,7 @@ run();
 &lt;/table&gt;
 
 &lt;p&gt;읽는 방법은 세 가지다. 첫째, 저축액을 30만 원에서 50만 원으로 올리면 10개월이 6개월이 된다. 4개월을 벌었다. 둘째, 저축액은 그대로 두고 회사 지원 50%만 확보하면 10개월이 5개월이 된다. 역시 5개월을 벌었다. 셋째, 두 방법을 동시에 쓰면 표에 없는 조합이지만 자비 부담이 150만 원으로 줄고 저축액이 50만 원이 되므로 기간은 더 짧아진다. 여기서 실무적으로 중요한 것은 &lt;strong&gt;회사 지원 50% 한 줄이 저축액 20만 원 인상과 비슷한 효과를 낸다&lt;/strong&gt;는 점이다. 매달 20만 원을 더 벌어내는 일은 어렵지만, 지원 규정을 확인하고 신청서를 넣는 일은 훨씬 쉽다. 순서를 바꿔야 하는 이유가 여기에 있다.&lt;/p&gt;
-&lt;figure&gt;&lt;img src=&quot;https://images.pexels.com/photos/5538321/pexels-photo-5538321.jpeg?auto=compress&amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;cs=tinysrgb&amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;h=650&amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;w=940&amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;auto=compress&amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;cs=tinysrgb&amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;w=1200&quot; alt=&quot;온라인 훈련 강의 수강&quot; loading=&quot;lazy&quot; style=&quot;width:100%;height:auto;&quot;&gt;&lt;/figure&gt;
+&lt;figure&gt;&lt;img src=&quot;https://images.pexels.com/photos/5538321/pexels-photo-5538321.jpeg?auto=compress&amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;cs=tinysrgb&amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;h=650&amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;w=940&amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;auto=compress&amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;cs=tinysrgb&amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;w=1200&quot; alt=&quot;온라인 훈련 강의 수강&quot; loading=&quot;lazy&quot; style=&quot;width:100%;height:auto;&quot;&gt;&lt;/figure&gt;
 
 
 
@@ -1039,7 +1050,7 @@ run();
 아니다. 계산기 입력 예시일 뿐이고 보고서 수치가 아니다. 보고서에서 온 숫자는 16%, 14%, 100명 중 64명, 38%, 업스킬링 24명, 재배치 17명이다. 저축액과 소득은 본인 값으로 바꿔 넣어야 한다.&lt;/p&gt;
 
 &lt;p&gt;&lt;strong&gt;Q4. 공백 개월은 몇으로 잡아야 하나요?&lt;/strong&gt;&lt;br&gt;
-&lt;figure&gt;&lt;img src=&quot;https://images.pexels.com/photos/10031556/pexels-photo-10031556.jpeg?auto=compress&amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;cs=tinysrgb&amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;h=650&amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;w=940&amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;auto=compress&amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;cs=tinysrgb&amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;w=1200&quot; alt=&quot;교육비 저축 통장 가계부&quot; loading=&quot;lazy&quot; style=&quot;width:100%;height:auto;&quot;&gt;&lt;/figure&gt;
+&lt;figure&gt;&lt;img src=&quot;https://images.pexels.com/photos/10031556/pexels-photo-10031556.jpeg?auto=compress&amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;cs=tinysrgb&amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;h=650&amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;w=940&amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;auto=compress&amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;cs=tinysrgb&amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;w=1200&quot; alt=&quot;교육비 저축 통장 가계부&quot; loading=&quot;lazy&quot; style=&quot;width:100%;height:auto;&quot;&gt;&lt;/figure&gt;
 재교육 기간과 구직 기간을 합쳐서 잡는다. 기본값 3개월은 출발점일 뿐이고, 최대 24개월까지 넣어볼 수 있다. 6개월과 12개월을 각각 넣어 총 부담이 얼마나 뛰는지 먼저 확인하는 편이 좋다.&lt;/p&gt;
 
 &lt;p&gt;&lt;strong&gt;Q5. 회사 지원 50%를 받으면 기간이 얼마나 줄어드나요?&lt;/strong&gt;&lt;br&gt;
