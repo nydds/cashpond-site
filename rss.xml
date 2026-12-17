@@ -884,7 +884,7 @@ root.querySelectorAll(&quot;select,input&quot;).forEach(function(el){
 run();
 })();
 &lt;/script&gt;&lt;/div&gt;
-&lt;figure&gt;&lt;img src=&quot;https://images.pexels.com/photos/5835019/pexels-photo-5835019.jpeg?auto=compress&amp;amp;amp;amp;amp;cs=tinysrgb&amp;amp;amp;amp;amp;h=650&amp;amp;amp;amp;amp;w=940&amp;amp;amp;amp;amp;auto=compress&amp;amp;amp;amp;amp;cs=tinysrgb&amp;amp;amp;amp;amp;w=1200&quot; alt=&quot;small retail shop owner checking receipts&quot; loading=&quot;lazy&quot; style=&quot;width:100%;height:auto;&quot;&gt;&lt;/figure&gt;
+&lt;figure&gt;&lt;img src=&quot;https://images.pexels.com/photos/5835019/pexels-photo-5835019.jpeg?auto=compress&amp;amp;amp;amp;amp;amp;cs=tinysrgb&amp;amp;amp;amp;amp;amp;h=650&amp;amp;amp;amp;amp;amp;w=940&amp;amp;amp;amp;amp;amp;auto=compress&amp;amp;amp;amp;amp;amp;cs=tinysrgb&amp;amp;amp;amp;amp;amp;w=1200&quot; alt=&quot;small retail shop owner checking receipts&quot; loading=&quot;lazy&quot; style=&quot;width:100%;height:auto;&quot;&gt;&lt;/figure&gt;
 
 &lt;p&gt;여기서 많이 하는 착각이 “매출 8,000만원의 10%니까 800만원”이라고 계산하는 것입니다. 간이과세자는 그렇게 계산하지 않습니다. 공급대가 8,000만원 × 부가율 15% = 1,200만원, 다시 × 10% = 120만원입니다. 부가율이 낮은 업종은 실제 부가세 부담이 매출의 1.5% 수준이고, 부가율 40% 업종은 매출의 4% 수준으로 올라갑니다. 이 차이를 모르고 업종을 잘못 선택하면 계산 자체가 달라집니다.&lt;/p&gt;
 
@@ -981,7 +981,7 @@ run();
 
 &lt;div class=&quot;tbl&quot;&gt;
   &lt;p&gt;&lt;strong&gt;계산 예시: 건설업 1억 2,000만원, 매입 2,000만원&lt;/strong&gt;&lt;/p&gt;
-&lt;figure&gt;&lt;img src=&quot;https://images.pexels.com/photos/8296970/pexels-photo-8296970.jpeg?auto=compress&amp;amp;amp;amp;amp;cs=tinysrgb&amp;amp;amp;amp;amp;h=650&amp;amp;amp;amp;amp;w=940&amp;amp;amp;amp;amp;auto=compress&amp;amp;amp;amp;amp;cs=tinysrgb&amp;amp;amp;amp;amp;w=1200&quot; alt=&quot;calculator and VAT invoice on wooden table&quot; loading=&quot;lazy&quot; style=&quot;width:100%;height:auto;&quot;&gt;&lt;/figure&gt;
+&lt;figure&gt;&lt;img src=&quot;https://images.pexels.com/photos/8296970/pexels-photo-8296970.jpeg?auto=compress&amp;amp;amp;amp;amp;amp;cs=tinysrgb&amp;amp;amp;amp;amp;amp;h=650&amp;amp;amp;amp;amp;amp;w=940&amp;amp;amp;amp;amp;amp;auto=compress&amp;amp;amp;amp;amp;amp;cs=tinysrgb&amp;amp;amp;amp;amp;amp;w=1200&quot; alt=&quot;calculator and VAT invoice on wooden table&quot; loading=&quot;lazy&quot; style=&quot;width:100%;height:auto;&quot;&gt;&lt;/figure&gt;
   &lt;table border=&quot;1&quot; cellpadding=&quot;8&quot; cellspacing=&quot;0&quot;&gt;
     &lt;thead&gt;
       &lt;tr&gt;
@@ -1059,7 +1059,7 @@ run();
 
 &lt;h3&gt;Q3. 매입 세금계산서 공제는 얼마나 되나요?&lt;/h3&gt;
 &lt;p&gt;매입 세금계산서를 받은 공급대가의 0.5%입니다. 매입 공급대가 2,000만원이면 10만원이 공제됩니다. 공제액이 계산세액보다 크면 계산세액까지만 공제되고, 환급되지 않습니다.&lt;/p&gt;
-&lt;figure&gt;&lt;img src=&quot;https://images.pexels.com/photos/7688524/pexels-photo-7688524.jpeg?auto=compress&amp;amp;amp;amp;amp;cs=tinysrgb&amp;amp;amp;amp;amp;h=650&amp;amp;amp;amp;amp;w=940&amp;amp;amp;amp;amp;auto=compress&amp;amp;amp;amp;amp;cs=tinysrgb&amp;amp;amp;amp;amp;w=1200&quot; alt=&quot;laptop showing VAT calculator and receipts&quot; loading=&quot;lazy&quot; style=&quot;width:100%;height:auto;&quot;&gt;&lt;/figure&gt;
+&lt;figure&gt;&lt;img src=&quot;https://images.pexels.com/photos/7688524/pexels-photo-7688524.jpeg?auto=compress&amp;amp;amp;amp;amp;amp;cs=tinysrgb&amp;amp;amp;amp;amp;amp;h=650&amp;amp;amp;amp;amp;amp;w=940&amp;amp;amp;amp;amp;amp;auto=compress&amp;amp;amp;amp;amp;amp;cs=tinysrgb&amp;amp;amp;amp;amp;amp;w=1200&quot; alt=&quot;laptop showing VAT calculator and receipts&quot; loading=&quot;lazy&quot; style=&quot;width:100%;height:auto;&quot;&gt;&lt;/figure&gt;
 
 &lt;h3&gt;Q4. 업종이 두 개면 어떻게 계산하나요?&lt;/h3&gt;
 &lt;p&gt;업종별로 공급대가와 부가율을 각각 적용해 계산한 뒤 합산하는 방식이 안전합니다. 소매 15% 매출과 부동산임대 40% 매출을 한 업종으로 섞으면 세액이 달라집니다. 업종별 매출 비중을 먼저 나눠야 합니다.&lt;/p&gt;
