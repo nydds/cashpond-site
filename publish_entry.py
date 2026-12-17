@@ -95,6 +95,43 @@ def amp_escape(fragment):
     return ''.join(parts)
 
 
+# Link-spam hard gate (2026-12-17, ORDER SURI-BENCHMARK-FIXES-20261217-01).
+# The Dec-4 static rebuild imported Tistory bodies verbatim and shipped
+# posts with 199-323 external anchors (one anchor per number), bypassing
+# the draft-lane link gate. publish_entry is the choke point every KR
+# publish/repair passes through, so the cap lives here too: >15 external
+# anchors or >10 distinct external URLs refuses the publish. Citation
+# anchors (data-cite="1") are exempt, matching link_sanitizer.
+_LINK_SPAM_MAX_TOTAL = 15
+_LINK_SPAM_MAX_UNIQUE = 10
+_LINK_INTERNAL_SUBSTR = ("cashpond.kr", "blogspot.com", "nydds.tistory.com")
+_ANCHOR_TAG_RE = re.compile(r"<a\b[^>]*>", re.IGNORECASE)
+_HREF_ATTR_RE = re.compile(r'href\s*=\s*["\'](https?://[^"\']+)["\']',
+                           re.IGNORECASE)
+
+
+def link_spam_guard(fragment):
+    """Fail closed on external-link spam in a publish fragment."""
+    urls = []
+    for tag in _ANCHOR_TAG_RE.findall(fragment):
+        if 'data-cite="1"' in tag or "data-cite='1'" in tag:
+            continue
+        m = _HREF_ATTR_RE.search(tag)
+        if not m:
+            continue
+        url = m.group(1)
+        if any(dom in url.lower() for dom in _LINK_INTERNAL_SUBSTR):
+            continue
+        urls.append(url)
+    if len(urls) > _LINK_SPAM_MAX_TOTAL or \
+            len(set(urls)) > _LINK_SPAM_MAX_UNIQUE:
+        fail(f"EXTERNAL_LINK_SPAM: external={len(urls)}/"
+             f"{_LINK_SPAM_MAX_TOTAL} unique={len(set(urls))}/"
+             f"{_LINK_SPAM_MAX_UNIQUE} — refusing to publish "
+             f"(run link_sanitizer first)")
+    return len(urls), len(set(urls))
+
+
 def enc_url(path):
     return SITE + quote(path)
 
@@ -315,6 +352,7 @@ def repair_main(args):
     for _marker in META_LEAK_MARKERS:
         if _marker in fragment:
             fail(f'English meta leak in fragment: {_marker!r} — refusing to publish')
+    link_spam_guard(fragment)
     excerpt = excerpt_of(fragment)
     if not excerpt:
         fail('could not extract an excerpt (no <p> in fragment)')
@@ -547,6 +585,7 @@ def main():
     for _marker in META_LEAK_MARKERS:
         if _marker in fragment:
             fail(f'English meta leak in fragment: {_marker!r} — refusing to publish')
+    link_spam_guard(fragment)
     excerpt = excerpt_of(fragment)
     if not excerpt:
         fail('could not extract an excerpt (no <p> in fragment)')
