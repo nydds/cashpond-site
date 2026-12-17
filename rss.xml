@@ -294,7 +294,7 @@ run();
 &lt;li&gt;강의비만 보면 안 된다. 학습시간 × 본인 시급이 기회비용으로 붙고, 그 합이 총 비용이다. &lt;strong&gt;아래 계산기에서 본인 숫자로 바로 확인할 수 있다.&lt;/strong&gt;&lt;/li&gt;
 &lt;/ul&gt;
 &lt;/div&gt;
-&lt;figure&gt;&lt;img src=&quot;https://images.pexels.com/photos/31309519/pexels-photo-31309519.jpeg?auto=compress&amp;amp;amp;amp;cs=tinysrgb&amp;amp;amp;amp;h=650&amp;amp;amp;amp;w=940&amp;amp;amp;amp;auto=compress&amp;amp;amp;amp;cs=tinysrgb&amp;amp;amp;amp;w=1200&quot; alt=&quot;ai course curriculum page&quot; loading=&quot;lazy&quot; style=&quot;width:100%;height:auto;&quot;&gt;&lt;/figure&gt;
+&lt;figure&gt;&lt;img src=&quot;https://images.pexels.com/photos/31309519/pexels-photo-31309519.jpeg?auto=compress&amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;cs=tinysrgb&amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;h=650&amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;w=940&amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;auto=compress&amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;cs=tinysrgb&amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;w=1200&quot; alt=&quot;ai course curriculum page&quot; loading=&quot;lazy&quot; style=&quot;width:100%;height:auto;&quot;&gt;&lt;/figure&gt;
 
 &lt;p&gt;강의를 고를 때 우리가 비교하는 것은 거의 항상 가격이다. 49,000원이면 싸고, 500,000원이면 비싸다. 그런데 49,000원짜리가 요구하는 학습시간이 270시간이고 500,000원짜리가 요구하는 시간이 20시간이라면, 가격 비교는 이미 틀린 비교다. 단가를 시간으로 나눠야 상품이 보인다. 이 글은 그 나눗셈을 직접 해보는 글이다.&lt;/p&gt;
 
@@ -307,24 +307,33 @@ run();
 
 
 &lt;p&gt;강의 상세페이지에서 확인해야 할 것은 커리큘럼 목차가 아니라 이 계단 위 어디에 서 있는가다. &quot;AI 기초부터 실무까지&quot;라고 적힌 페이지가 7시간 분량이면 그것은 리터러시 초급 상품이다. 나쁜 상품이 아니다. 다만 실무 활용을 기대하고 결제했다면 상품을 잘못 골랐을 뿐이다.&lt;/p&gt;
-&lt;div class=&quot;ocd19-chart ocd19-gauge&quot; style=&quot;text-align:left;background:#f8fafc;border:1px solid #e2e8f0;border-radius:12px;padding:18px 20px;margin:26px 0;&quot;&gt;
-&lt;p style=&quot;margin:0 0 4px;font-size:15px;font-weight:700;color:#0f172a;line-height:1.35;&quot;&gt;학습시간 계단 — 전체 범위에서 중앙값의 위치&lt;/p&gt;
-&lt;p style=&quot;margin:0 0 16px;font-size:12.5px;line-height:1.5;color:#64748b;&quot;&gt;최저 7 시간 · 최고 270 시간&lt;/p&gt;
-&lt;div style=&quot;position:relative;margin:26px 0 0;&quot;&gt;
-&lt;div style=&quot;display:flex;width:100%;height:26px;border-radius:6px;overflow:hidden;background:#e8eefc;&quot;&gt;
-&lt;div style=&quot;width:33.3%;background:#10b981;&quot;&gt;&lt;/div&gt;
-&lt;div style=&quot;width:33.4%;background:#f59e0b;&quot;&gt;&lt;/div&gt;
-&lt;div style=&quot;width:33.3%;background:#dc2626;&quot;&gt;&lt;/div&gt;
+&lt;div class=&quot;ocd19-chart ocd19-scenario&quot; data-vp-dataset=&quot;2c297271ead3&quot; data-vp-intent=&quot;scenario&quot; style=&quot;text-align:left;background:#f8fafc;border:1px solid #e2e8f0;border-radius:12px;padding:18px 20px;margin:26px 0;&quot;&gt;
+&lt;p style=&quot;margin:0 0 4px;font-size:15px;font-weight:700;color:#0f172a;line-height:1.35;&quot;&gt;AI 학습시간 도달 기간 계산&lt;/p&gt;
+&lt;p style=&quot;margin:0 0 16px;font-size:12.5px;line-height:1.5;color:#64748b;&quot;&gt;행을 눌러 최저 사례와 비교한 수치를 확인하세요.&lt;/p&gt;
+&lt;details style=&quot;background:#ffffff;border:1px solid #dbe3f0;border-radius:10px;padding:10px 14px;margin:0 0 8px;&quot;&gt;
+&lt;summary style=&quot;cursor:pointer;font-size:13px;font-weight:700;color:#0f172a;line-height:1.45;list-style-position:outside;&quot;&gt;리터러시 고급 20시간&lt;/summary&gt;
+&lt;div style=&quot;margin:10px 0 0;border-top:1px solid #eef2f7;padding-top:8px;&quot;&gt;
+&lt;div style=&quot;display:flex;justify-content:space-between;gap:12px;font-size:12.5px;line-height:1.5;color:#334155;padding:3px 0;&quot;&gt;&lt;span&gt;값&lt;/span&gt; &lt;span style=&quot;font-weight:700;color:#0f172a;white-space:nowrap;&quot;&gt;4&lt;/span&gt;&lt;/div&gt;
 &lt;/div&gt;
-&lt;div style=&quot;position:absolute;top:-6px;left:calc(27.0% - 1px);width:2px;height:38px;background:#0f172a;&quot;&gt;&lt;/div&gt;
+&lt;p style=&quot;margin:8px 0 0;font-size:12px;line-height:1.5;color:#64748b;&quot;&gt;리터러시 고급 20시간: 4 — 같은 입력에서 이 가정만 바꾼 경우입니다.&lt;/p&gt;
+&lt;/details&gt;
+&lt;details style=&quot;background:#ffffff;border:1px solid #dbe3f0;border-radius:10px;padding:10px 14px;margin:0 0 8px;&quot;&gt;
+&lt;summary style=&quot;cursor:pointer;font-size:13px;font-weight:700;color:#0f172a;line-height:1.45;list-style-position:outside;&quot;&gt;활용 초급 136시간&lt;/summary&gt;
+&lt;div style=&quot;margin:10px 0 0;border-top:1px solid #eef2f7;padding-top:8px;&quot;&gt;
+&lt;div style=&quot;display:flex;justify-content:space-between;gap:12px;font-size:12.5px;line-height:1.5;color:#334155;padding:3px 0;&quot;&gt;&lt;span&gt;값&lt;/span&gt; &lt;span style=&quot;font-weight:700;color:#0f172a;white-space:nowrap;&quot;&gt;27.2&lt;/span&gt;&lt;/div&gt;
+&lt;div style=&quot;display:flex;justify-content:space-between;gap:12px;font-size:12.5px;line-height:1.5;color:#334155;padding:3px 0;&quot;&gt;&lt;span&gt;최저 대비&lt;/span&gt; &lt;span style=&quot;font-weight:700;color:#0f172a;white-space:nowrap;&quot;&gt;680%&lt;/span&gt;&lt;/div&gt;
 &lt;/div&gt;
-&lt;div style=&quot;display:flex;flex-wrap:wrap;gap:10px;margin:15px 0 0;&quot;&gt;
-&lt;div style=&quot;flex:1 1 96px;min-width:0;font-size:11.5px;line-height:1.4;color:#334155;&quot;&gt;&lt;span style=&quot;display:inline-block;width:10px;height:10px;border-radius:2px;background:#10b981;margin-right:6px;&quot;&gt;&lt;/span&gt;&lt;span style=&quot;font-weight:700;color:#0f172a;&quot;&gt;하위 3분의 1&lt;/span&gt;&lt;/div&gt;
-&lt;div style=&quot;flex:1 1 96px;min-width:0;font-size:11.5px;line-height:1.4;color:#334155;&quot;&gt;&lt;span style=&quot;display:inline-block;width:10px;height:10px;border-radius:2px;background:#f59e0b;margin-right:6px;&quot;&gt;&lt;/span&gt;&lt;span style=&quot;font-weight:700;color:#0f172a;&quot;&gt;중간 3분의 1&lt;/span&gt;&lt;/div&gt;
-&lt;div style=&quot;flex:1 1 96px;min-width:0;font-size:11.5px;line-height:1.4;color:#334155;&quot;&gt;&lt;span style=&quot;display:inline-block;width:10px;height:10px;border-radius:2px;background:#dc2626;margin-right:6px;&quot;&gt;&lt;/span&gt;&lt;span style=&quot;font-weight:700;color:#0f172a;&quot;&gt;상위 3분의 1&lt;/span&gt;&lt;/div&gt;
+&lt;p style=&quot;margin:8px 0 0;font-size:12px;line-height:1.5;color:#64748b;&quot;&gt;활용 초급 136시간: 27.2 — 같은 입력에서 이 가정만 바꾼 경우입니다.&lt;/p&gt;
+&lt;/details&gt;
+&lt;details style=&quot;background:#ffffff;border:1px solid #dbe3f0;border-radius:10px;padding:10px 14px;margin:0 0 8px;&quot;&gt;
+&lt;summary style=&quot;cursor:pointer;font-size:13px;font-weight:700;color:#0f172a;line-height:1.45;list-style-position:outside;&quot;&gt;활용 중급 270시간&lt;/summary&gt;
+&lt;div style=&quot;margin:10px 0 0;border-top:1px solid #eef2f7;padding-top:8px;&quot;&gt;
+&lt;div style=&quot;display:flex;justify-content:space-between;gap:12px;font-size:12.5px;line-height:1.5;color:#334155;padding:3px 0;&quot;&gt;&lt;span&gt;값&lt;/span&gt; &lt;span style=&quot;font-weight:700;color:#0f172a;white-space:nowrap;&quot;&gt;54&lt;/span&gt;&lt;/div&gt;
+&lt;div style=&quot;display:flex;justify-content:space-between;gap:12px;font-size:12.5px;line-height:1.5;color:#334155;padding:3px 0;&quot;&gt;&lt;span&gt;최저 대비&lt;/span&gt; &lt;span style=&quot;font-weight:700;color:#0f172a;white-space:nowrap;&quot;&gt;1350%&lt;/span&gt;&lt;/div&gt;
 &lt;/div&gt;
-&lt;p style=&quot;margin:12px 0 0;font-size:12.5px;line-height:1.5;color:#0f172a;&quot;&gt;중앙값 78 시간 — 전체 4개 사례의 중간값입니다.&lt;/p&gt;
-&lt;p style=&quot;margin:12px 0 0;font-size:11.5px;line-height:1.5;color:#64748b;&quot;&gt;자료: &lt;a href=&quot;https://www.weforum.org&quot; rel=&quot;nofollow noopener noreferrer&quot;&gt;WEF Future of Jobs Report 2027 p.38&lt;/a&gt;&lt;/p&gt;
+&lt;p style=&quot;margin:8px 0 0;font-size:12px;line-height:1.5;color:#64748b;&quot;&gt;활용 중급 270시간: 54 — 같은 입력에서 이 가정만 바꾼 경우입니다.&lt;/p&gt;
+&lt;/details&gt;
+&lt;p style=&quot;margin:12px 0 0;font-size:11.5px;line-height:1.5;color:#64748b;&quot;&gt;본문 표의 수치를 그대로 옮긴 것&lt;/p&gt;
 &lt;/div&gt;
 
 
@@ -437,7 +446,7 @@ root.querySelectorAll(&quot;select,input&quot;).forEach(function(el){
 run();
 })();
 &lt;/script&gt;&lt;/div&gt;
-&lt;figure&gt;&lt;img src=&quot;https://images.pexels.com/photos/5124873/pexels-photo-5124873.jpeg?auto=compress&amp;amp;amp;amp;cs=tinysrgb&amp;amp;amp;amp;h=650&amp;amp;amp;amp;w=940&amp;amp;amp;amp;auto=compress&amp;amp;amp;amp;cs=tinysrgb&amp;amp;amp;amp;w=1200&quot; alt=&quot;study calendar weekly plan&quot; loading=&quot;lazy&quot; style=&quot;width:100%;height:auto;&quot;&gt;&lt;/figure&gt;
+&lt;figure&gt;&lt;img src=&quot;https://images.pexels.com/photos/5124873/pexels-photo-5124873.jpeg?auto=compress&amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;cs=tinysrgb&amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;h=650&amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;w=940&amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;auto=compress&amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;cs=tinysrgb&amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;w=1200&quot; alt=&quot;study calendar weekly plan&quot; loading=&quot;lazy&quot; style=&quot;width:100%;height:auto;&quot;&gt;&lt;/figure&gt;
 
 &lt;p&gt;아래 표는 같은 입력, 즉 주 5시간·본인 시급과 강의비를 고정한 상태에서 목표 학습시간만 바꾼 결과다. 계산기의 기본값 그대로다.&lt;/p&gt;
 
@@ -460,7 +469,7 @@ run();
 &lt;h2&gt;기회비용: 강의비보다 학습시간이 비싸다&lt;/h2&gt;
 
 &lt;p&gt;270시간을 투자한다는 것은 그 시간에 다른 일을 하지 못한다는 뜻이다. 계산기는 이걸 기회비용으로 환산한다. 목표 학습시간 × 본인 시급이다. 시급 15,000원이면 270시간 × 15,000원 = 4,050,000원이 기회비용으로 잡힌다. 여기에 강의비 500,000원을 더하면 총 비용 4,550,000원이다.&lt;/p&gt;
-&lt;figure&gt;&lt;img src=&quot;https://lh3.googleusercontent.com/d/1AtOBwZcTetp42uEEAxMDZreTJwLp6dFT&quot; alt=&quot;차트: 학습시간 계단 — 학습시간 계단&quot; loading=&quot;lazy&quot; referrerpolicy=&quot;no-referrer&quot; style=&quot;width:100%;height:auto;&quot;&gt;&lt;figcaption&gt;학습시간 계단&lt;br&gt;자료: WEF Future of Jobs Report 2027 p.38&lt;/figcaption&gt;&lt;/figure&gt;
+&lt;figure&gt;&lt;img src=&quot;https://lh3.googleusercontent.com/d/1AtOBwZcTetp42uEEAxMDZreTJwLp6dFT&quot; alt=&quot;차트: 학습시간 계단 — 학습시간 계단&quot; loading=&quot;lazy&quot; referrerpolicy=&quot;no-referrer&quot; style=&quot;width:100%;height:auto;&quot;&gt;&lt;figcaption&gt;학습시간 계단&lt;br&gt;자료: &lt;a href=&quot;https://www.weforum.org&quot; rel=&quot;nofollow noopener noreferrer&quot;&gt;WEF&lt;/a&gt; Future of Jobs Report 2027 p.38&lt;/figcaption&gt;&lt;/figure&gt;
 
 &lt;p&gt;주목할 것은 비율이 아니라 순서다. 이 예시에서 강의비는 총 비용의 약 11%다. 나머지 89%는 학습에 쓴 시간의 값이다. 강의를 고를 때 가격표를 100번 비교해도 실제로 새는 돈은 나머지 89%에서 나온다.&lt;/p&gt;
 
@@ -480,22 +489,23 @@ run();
 &lt;h2&gt;강의 상세페이지에서 확인할 세 가지&lt;/h2&gt;
 
 &lt;p&gt;첫째, 총 학습시간이 숫자로 적혀 있는가. &quot;약 30시간 분량&quot;처럼 적혀 있으면 그건 리터러시 구간이다. 둘째, 그 시간 안에 실습이 몇 시간인가. 영상 시청 시간과 직접 만들어보는 시간은 같은 시간이 아니다. 270시간 상품을 표방하면서 실습이 10시간이면, 남은 260시간은 무엇인지 물어야 한다. 셋째, 수료 후 무엇을 만들 수 있는지가 산출물로 적혀 있는가. &quot;이해도 향상&quot;은 산출물이 아니다.&lt;/p&gt;
-&lt;div class=&quot;ocd19-chart ocd19-split_compare&quot; style=&quot;text-align:left;background:#f8fafc;border:1px solid #e2e8f0;border-radius:12px;padding:18px 20px;margin:26px 0;&quot;&gt;
-&lt;p style=&quot;margin:0 0 4px;font-size:15px;font-weight:700;color:#0f172a;line-height:1.35;&quot;&gt;학습시간 계단 — 최저 vs 최고&lt;/p&gt;
-&lt;div style=&quot;display:flex;flex-wrap:wrap;gap:12px;&quot;&gt;
-&lt;div style=&quot;flex:1 1 240px;min-width:0;background:#ffffff;border:1px solid #dbe3f0;border-radius:10px;overflow:hidden;&quot;&gt;
-&lt;div style=&quot;background:#10b981;color:#ffffff;padding:10px 14px;font-size:13.5px;font-weight:700;line-height:1.3;&quot;&gt;리터러시 초급&lt;/div&gt;
-&lt;div style=&quot;padding:12px 14px;&quot;&gt;
-&lt;div style=&quot;font-size:12.5px;line-height:1.5;color:#334155;padding:6px 0;border-top:1px solid #eef2f7;&quot;&gt;&lt;span style=&quot;font-weight:700;color:#0f172a;&quot;&gt;값&lt;/span&gt; 7 시간&lt;/div&gt;
-&lt;div style=&quot;font-size:12.5px;line-height:1.5;color:#334155;padding:6px 0;border-top:1px solid #eef2f7;&quot;&gt;&lt;span style=&quot;font-weight:700;color:#0f172a;&quot;&gt;중앙값&lt;/span&gt; 78 시간&lt;/div&gt;
-&lt;/div&gt;&lt;/div&gt;
-&lt;div style=&quot;flex:1 1 240px;min-width:0;background:#ffffff;border:1px solid #dbe3f0;border-radius:10px;overflow:hidden;&quot;&gt;
-&lt;div style=&quot;background:#1d4ed8;color:#ffffff;padding:10px 14px;font-size:13.5px;font-weight:700;line-height:1.3;&quot;&gt;활용 중급&lt;/div&gt;
-&lt;div style=&quot;padding:12px 14px;&quot;&gt;
-&lt;div style=&quot;font-size:12.5px;line-height:1.5;color:#334155;padding:6px 0;border-top:1px solid #eef2f7;&quot;&gt;&lt;span style=&quot;font-weight:700;color:#0f172a;&quot;&gt;값&lt;/span&gt; 270 시간&lt;/div&gt;
-&lt;div style=&quot;font-size:12.5px;line-height:1.5;color:#334155;padding:6px 0;border-top:1px solid #eef2f7;&quot;&gt;&lt;span style=&quot;font-weight:700;color:#0f172a;&quot;&gt;최저 대비&lt;/span&gt; 3857%&lt;/div&gt;
-&lt;div style=&quot;font-size:12.5px;line-height:1.5;color:#334155;padding:6px 0;border-top:1px solid #eef2f7;&quot;&gt;&lt;span style=&quot;font-weight:700;color:#0f172a;&quot;&gt;중앙값&lt;/span&gt; 78 시간&lt;/div&gt;
-&lt;/div&gt;&lt;/div&gt;
+&lt;div class=&quot;ocd19-chart ocd19-horizontal_bar&quot; data-vp-dataset=&quot;3ea08f83b36e&quot; data-vp-intent=&quot;compare&quot; style=&quot;text-align:left;background:#f8fafc;border:1px solid #e2e8f0;border-radius:12px;padding:18px 20px;margin:26px 0;&quot;&gt;
+&lt;p style=&quot;margin:0 0 4px;font-size:15px;font-weight:700;color:#0f172a;line-height:1.35;&quot;&gt;학습시간 계단&lt;/p&gt;
+&lt;div style=&quot;margin:0 0 11px;&quot;&gt;
+&lt;div style=&quot;display:flex;justify-content:space-between;align-items:baseline;gap:10px;font-size:13px;color:#334155;line-height:1.35;margin:0 0 4px;&quot;&gt;&lt;span style=&quot;flex:1 1 auto;&quot;&gt;리터러시 초급&lt;/span&gt; &lt;span style=&quot;flex:0 0 auto;font-weight:700;color:#0f172a;white-space:nowrap;&quot;&gt;7 시간&lt;/span&gt;&lt;/div&gt;
+&lt;div style=&quot;background:#e8eefc;border-radius:4px;height:14px;overflow:hidden;&quot;&gt;&lt;div style=&quot;width:2.6%;height:14px;background:#1d4ed8;border-radius:4px;&quot;&gt;&lt;/div&gt;&lt;/div&gt;
+&lt;/div&gt;
+&lt;div style=&quot;margin:0 0 11px;&quot;&gt;
+&lt;div style=&quot;display:flex;justify-content:space-between;align-items:baseline;gap:10px;font-size:13px;color:#334155;line-height:1.35;margin:0 0 4px;&quot;&gt;&lt;span style=&quot;flex:1 1 auto;&quot;&gt;리터러시 고급&lt;/span&gt; &lt;span style=&quot;flex:0 0 auto;font-weight:700;color:#0f172a;white-space:nowrap;&quot;&gt;20 시간&lt;/span&gt;&lt;/div&gt;
+&lt;div style=&quot;background:#e8eefc;border-radius:4px;height:14px;overflow:hidden;&quot;&gt;&lt;div style=&quot;width:7.4%;height:14px;background:#0ea5e9;border-radius:4px;&quot;&gt;&lt;/div&gt;&lt;/div&gt;
+&lt;/div&gt;
+&lt;div style=&quot;margin:0 0 11px;&quot;&gt;
+&lt;div style=&quot;display:flex;justify-content:space-between;align-items:baseline;gap:10px;font-size:13px;color:#334155;line-height:1.35;margin:0 0 4px;&quot;&gt;&lt;span style=&quot;flex:1 1 auto;&quot;&gt;활용 초급&lt;/span&gt; &lt;span style=&quot;flex:0 0 auto;font-weight:700;color:#0f172a;white-space:nowrap;&quot;&gt;136 시간&lt;/span&gt;&lt;/div&gt;
+&lt;div style=&quot;background:#e8eefc;border-radius:4px;height:14px;overflow:hidden;&quot;&gt;&lt;div style=&quot;width:50.4%;height:14px;background:#10b981;border-radius:4px;&quot;&gt;&lt;/div&gt;&lt;/div&gt;
+&lt;/div&gt;
+&lt;div style=&quot;margin:0 0 11px;&quot;&gt;
+&lt;div style=&quot;display:flex;justify-content:space-between;align-items:baseline;gap:10px;font-size:13px;color:#334155;line-height:1.35;margin:0 0 4px;&quot;&gt;&lt;span style=&quot;flex:1 1 auto;&quot;&gt;활용 중급&lt;/span&gt; &lt;span style=&quot;flex:0 0 auto;font-weight:700;color:#0f172a;white-space:nowrap;&quot;&gt;270 시간&lt;/span&gt;&lt;/div&gt;
+&lt;div style=&quot;background:#e8eefc;border-radius:4px;height:14px;overflow:hidden;&quot;&gt;&lt;div style=&quot;width:100.0%;height:14px;background:#f59e0b;border-radius:4px;&quot;&gt;&lt;/div&gt;&lt;/div&gt;
 &lt;/div&gt;
 &lt;p style=&quot;margin:12px 0 0;font-size:11.5px;line-height:1.5;color:#64748b;&quot;&gt;자료: WEF Future of Jobs Report 2027 p.38&lt;/p&gt;
 &lt;/div&gt;
@@ -521,7 +531,7 @@ run();
 &lt;p&gt;핵심 스킬로 AI 리터러시를 지목한 비율이 53%, 프로그래밍을 지목한 비율이 13%라는 뜻이다(p.38). 시장에 리터러시 상품이 많은 이유를 설명하는 숫자다. 동시에, 수요가 많은 상품이 곧 실무 도달 상품은 아니라는 경고이기도 하다.&lt;/p&gt;
 
 &lt;h3&gt;Q5. 강의비가 비싸면 무조건 손해인가요?&lt;/h3&gt;
-&lt;figure&gt;&lt;img src=&quot;https://images.pexels.com/photos/7191166/pexels-photo-7191166.jpeg?auto=compress&amp;amp;amp;amp;cs=tinysrgb&amp;amp;amp;amp;h=650&amp;amp;amp;amp;w=940&amp;amp;amp;amp;auto=compress&amp;amp;amp;amp;cs=tinysrgb&amp;amp;amp;amp;w=1200&quot; alt=&quot;course detail checkout screen&quot; loading=&quot;lazy&quot; style=&quot;width:100%;height:auto;&quot;&gt;&lt;/figure&gt;
+&lt;figure&gt;&lt;img src=&quot;https://images.pexels.com/photos/7191166/pexels-photo-7191166.jpeg?auto=compress&amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;cs=tinysrgb&amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;h=650&amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;w=940&amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;auto=compress&amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;cs=tinysrgb&amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;w=1200&quot; alt=&quot;course detail checkout screen&quot; loading=&quot;lazy&quot; style=&quot;width:100%;height:auto;&quot;&gt;&lt;/figure&gt;
 &lt;p&gt;총 비용 구조를 보면 아니다. 시급 15,000원·270시간 기준으로 기회비용 4,050,000원에 강의비 500,000원이 붙어 총 4,550,000원이다. 강의비를 0원으로 낮춰도 총 비용은 4,050,000원이다. 강의비를 아끼려다 학습시간이 늘어나면 총 비용은 오히려 커진다. 비교해야 할 것은 강의 가격이 아니라 총 비용이다.&lt;/p&gt;
 
 &lt;h3&gt;Q6. 계산기 결과가 54주로 나왔는데 너무 깁니다.&lt;/h3&gt;
