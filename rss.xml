@@ -1157,7 +1157,7 @@ root.querySelectorAll(&quot;select,input&quot;).forEach(function(el){
 run();
 })();
 &lt;/script&gt;&lt;/div&gt;
-
+&lt;figure&gt;&lt;img src=&quot;https://images.pexels.com/photos/8296970/pexels-photo-8296970.jpeg?auto=compress&amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;cs=tinysrgb&amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;h=650&amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;w=940&amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;auto=compress&amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;cs=tinysrgb&amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;w=1200&quot; alt=&quot;small retail shop owner checking receipts&quot; loading=&quot;lazy&quot; style=&quot;width:100%;height:auto;&quot;&gt;&lt;/figure&gt;
 
 &lt;p&gt;여기서 많이 하는 착각이 “매출 8,000만원의 10%니까 800만원”이라고 계산하는 것입니다. 간이과세자는 그렇게 계산하지 않습니다. 공급대가 8,000만원 × 부가율 15% = 1,200만원, 다시 × 10% = 120만원입니다. 부가율이 낮은 업종은 실제 부가세 부담이 매출의 1.5% 수준이고, 부가율 40% 업종은 매출의 4% 수준으로 올라갑니다. 이 차이를 모르고 업종을 잘못 선택하면 계산 자체가 달라집니다.&lt;/p&gt;
 
@@ -1189,114 +1189,30 @@ run();
 
 
 &lt;p&gt;업종이 두 개 이상이면 업종별로 나눠 계산해 합산하는 방식이 안전합니다. 소매 5,000만원과 부동산임대 3,000만원을 한 덩어리로 보고 40%를 적용하면 실제보다 세액이 커질 수 있습니다. 반대로 부동산임대 매출을 소매 15%로 계산하면 세액이 작아 보이지만, 나중에 업종 정정이 필요해질 수 있습니다. 업종 코드는 단순한 편의 항목이 아니라 세액을 바꾸는 입력값입니다.&lt;/p&gt;
-&lt;div class=&quot;ocd19-chart ocd19-matrix&quot; data-vp-dataset=&quot;5d28ab91c885&quot; data-vp-intent=&quot;compare&quot; style=&quot;text-align:left;background:#f8fafc;border:1px solid #e2e8f0;border-radius:12px;padding:18px 20px;margin:26px 0;&quot;&gt;
-&lt;p style=&quot;margin:0 0 4px;font-size:15px;font-weight:700;color:#0f172a;line-height:1.35;&quot;&gt;연 매출 8,000만원일 때 업종별 부가세 — 한눈에 보기&lt;/p&gt;
-&lt;table style=&quot;width:100%;border-collapse:collapse;table-layout:fixed;font-size:12px;line-height:1.4;&quot;&gt;
-&lt;thead&gt;&lt;tr&gt;
-&lt;th style=&quot;width:56%;text-align:left;padding:8px 6px;background:#eef3ff;border:1px solid #dbe3f0;font-weight:700;color:#0f172a;&quot;&gt;사례&lt;/th&gt;
-&lt;th style=&quot;text-align:left;padding:8px 6px;background:#eef3ff;border:1px solid #dbe3f0;font-weight:700;color:#0f172a;font-size:11.5px;&quot;&gt;계산세액(원)&lt;/th&gt;
-&lt;/tr&gt;&lt;/thead&gt;&lt;tbody&gt;
-&lt;tr&gt;
-&lt;td style=&quot;padding:8px 6px;border:1px solid #e6edf7;font-weight:700;color:#0f172a;background:#ffffff;&quot;&gt;소매 15%&lt;/td&gt;
-&lt;td style=&quot;padding:8px 6px;border:1px solid #e6edf7;color:#334155;background:#ffffff;&quot;&gt;1,200,000원&lt;/td&gt;
-&lt;/tr&gt;
-&lt;tr&gt;
-&lt;td style=&quot;padding:8px 6px;border:1px solid #e6edf7;font-weight:700;color:#0f172a;background:#fbfdff;&quot;&gt;제조 20%&lt;/td&gt;
-&lt;td style=&quot;padding:8px 6px;border:1px solid #e6edf7;color:#334155;background:#fbfdff;&quot;&gt;1,600,000원&lt;/td&gt;
-&lt;/tr&gt;
-&lt;tr&gt;
-&lt;td style=&quot;padding:8px 6px;border:1px solid #e6edf7;font-weight:700;color:#0f172a;background:#ffffff;&quot;&gt;숙박 25%&lt;/td&gt;
-&lt;td style=&quot;padding:8px 6px;border:1px solid #e6edf7;color:#334155;background:#ffffff;&quot;&gt;2,000,000원&lt;/td&gt;
-&lt;/tr&gt;
-&lt;tr&gt;
-&lt;td style=&quot;padding:8px 6px;border:1px solid #e6edf7;font-weight:700;color:#0f172a;background:#fbfdff;&quot;&gt;건설 30%&lt;/td&gt;
-&lt;td style=&quot;padding:8px 6px;border:1px solid #e6edf7;color:#334155;background:#fbfdff;&quot;&gt;2,400,000원&lt;/td&gt;
-&lt;/tr&gt;
-&lt;tr&gt;
-&lt;td style=&quot;padding:8px 6px;border:1px solid #e6edf7;font-weight:700;color:#0f172a;background:#ffffff;&quot;&gt;부동산임대 40%&lt;/td&gt;
-&lt;td style=&quot;padding:8px 6px;border:1px solid #e6edf7;color:#334155;background:#ffffff;&quot;&gt;3,200,000원&lt;/td&gt;
-&lt;/tr&gt;
-&lt;/tbody&gt;&lt;/table&gt;
+&lt;div class=&quot;ocd19-chart ocd19-horizontal_bar&quot; data-vp-dataset=&quot;5d28ab91c885&quot; data-vp-intent=&quot;compare&quot; style=&quot;text-align:left;background:#f8fafc;border:1px solid #e2e8f0;border-radius:12px;padding:18px 20px;margin:26px 0;&quot;&gt;
+&lt;p style=&quot;margin:0 0 4px;font-size:15px;font-weight:700;color:#0f172a;line-height:1.35;&quot;&gt;연 매출 8,000만원일 때 업종별 부가세&lt;/p&gt;
+&lt;div style=&quot;margin:0 0 11px;&quot;&gt;
+&lt;div style=&quot;display:flex;justify-content:space-between;align-items:baseline;gap:10px;font-size:13px;color:#334155;line-height:1.35;margin:0 0 4px;&quot;&gt;&lt;span style=&quot;flex:1 1 auto;&quot;&gt;소매 15%&lt;/span&gt; &lt;span style=&quot;flex:0 0 auto;font-weight:700;color:#0f172a;white-space:nowrap;&quot;&gt;1,200,000원&lt;/span&gt;&lt;/div&gt;
+&lt;div style=&quot;background:#e8eefc;border-radius:4px;height:14px;overflow:hidden;&quot;&gt;&lt;div style=&quot;width:37.5%;height:14px;background:#1d4ed8;border-radius:4px;&quot;&gt;&lt;/div&gt;&lt;/div&gt;
+&lt;/div&gt;
+&lt;div style=&quot;margin:0 0 11px;&quot;&gt;
+&lt;div style=&quot;display:flex;justify-content:space-between;align-items:baseline;gap:10px;font-size:13px;color:#334155;line-height:1.35;margin:0 0 4px;&quot;&gt;&lt;span style=&quot;flex:1 1 auto;&quot;&gt;제조 20%&lt;/span&gt; &lt;span style=&quot;flex:0 0 auto;font-weight:700;color:#0f172a;white-space:nowrap;&quot;&gt;1,600,000원&lt;/span&gt;&lt;/div&gt;
+&lt;div style=&quot;background:#e8eefc;border-radius:4px;height:14px;overflow:hidden;&quot;&gt;&lt;div style=&quot;width:50.0%;height:14px;background:#0ea5e9;border-radius:4px;&quot;&gt;&lt;/div&gt;&lt;/div&gt;
+&lt;/div&gt;
+&lt;div style=&quot;margin:0 0 11px;&quot;&gt;
+&lt;div style=&quot;display:flex;justify-content:space-between;align-items:baseline;gap:10px;font-size:13px;color:#334155;line-height:1.35;margin:0 0 4px;&quot;&gt;&lt;span style=&quot;flex:1 1 auto;&quot;&gt;숙박 25%&lt;/span&gt; &lt;span style=&quot;flex:0 0 auto;font-weight:700;color:#0f172a;white-space:nowrap;&quot;&gt;2,000,000원&lt;/span&gt;&lt;/div&gt;
+&lt;div style=&quot;background:#e8eefc;border-radius:4px;height:14px;overflow:hidden;&quot;&gt;&lt;div style=&quot;width:62.5%;height:14px;background:#10b981;border-radius:4px;&quot;&gt;&lt;/div&gt;&lt;/div&gt;
+&lt;/div&gt;
+&lt;div style=&quot;margin:0 0 11px;&quot;&gt;
+&lt;div style=&quot;display:flex;justify-content:space-between;align-items:baseline;gap:10px;font-size:13px;color:#334155;line-height:1.35;margin:0 0 4px;&quot;&gt;&lt;span style=&quot;flex:1 1 auto;&quot;&gt;건설 30%&lt;/span&gt; &lt;span style=&quot;flex:0 0 auto;font-weight:700;color:#0f172a;white-space:nowrap;&quot;&gt;2,400,000원&lt;/span&gt;&lt;/div&gt;
+&lt;div style=&quot;background:#e8eefc;border-radius:4px;height:14px;overflow:hidden;&quot;&gt;&lt;div style=&quot;width:75.0%;height:14px;background:#f59e0b;border-radius:4px;&quot;&gt;&lt;/div&gt;&lt;/div&gt;
+&lt;/div&gt;
+&lt;div style=&quot;margin:0 0 11px;&quot;&gt;
+&lt;div style=&quot;display:flex;justify-content:space-between;align-items:baseline;gap:10px;font-size:13px;color:#334155;line-height:1.35;margin:0 0 4px;&quot;&gt;&lt;span style=&quot;flex:1 1 auto;&quot;&gt;부동산임대 40%&lt;/span&gt; &lt;span style=&quot;flex:0 0 auto;font-weight:700;color:#0f172a;white-space:nowrap;&quot;&gt;3,200,000원&lt;/span&gt;&lt;/div&gt;
+&lt;div style=&quot;background:#e8eefc;border-radius:4px;height:14px;overflow:hidden;&quot;&gt;&lt;div style=&quot;width:100.0%;height:14px;background:#f97316;border-radius:4px;&quot;&gt;&lt;/div&gt;&lt;/div&gt;
+&lt;/div&gt;
 &lt;p style=&quot;margin:12px 0 0;font-size:11.5px;line-height:1.5;color:#64748b;&quot;&gt;자료: 부가가치세법 제63조, 시행령 제111조②&lt;/p&gt;
 &lt;/div&gt;
-&lt;div class=&quot;ocd19-chart ocd19-scenario&quot; data-vp-dataset=&quot;6d6388e38807&quot; data-vp-intent=&quot;scenario&quot; style=&quot;text-align:left;background:#f8fafc;border:1px solid #e2e8f0;border-radius:12px;padding:18px 20px;margin:26px 0;&quot;&gt;
-&lt;p style=&quot;margin:0 0 4px;font-size:15px;font-weight:700;color:#0f172a;line-height:1.35;&quot;&gt;계산기가 알려주는 값&lt;/p&gt;
-&lt;p style=&quot;margin:0 0 16px;font-size:12.5px;line-height:1.5;color:#64748b;&quot;&gt;행을 눌러 최저 사례와 비교한 수치를 확인하세요.&lt;/p&gt;
-&lt;details style=&quot;background:#ffffff;border:1px solid #dbe3f0;border-radius:10px;padding:10px 14px;margin:0 0 8px;&quot;&gt;
-&lt;summary style=&quot;cursor:pointer;font-size:13px;font-weight:700;color:#0f172a;line-height:1.45;list-style-position:outside;&quot;&gt;납부세액&lt;/summary&gt;
-&lt;div style=&quot;margin:10px 0 0;border-top:1px solid #eef2f7;padding-top:8px;&quot;&gt;
-&lt;div style=&quot;display:flex;justify-content:space-between;gap:12px;font-size:12.5px;line-height:1.5;color:#334155;padding:3px 0;&quot;&gt;&lt;span&gt;결과&lt;/span&gt; &lt;span style=&quot;font-weight:700;color:#0f172a;white-space:nowrap;&quot;&gt;&lt;/span&gt;&lt;/div&gt;
-&lt;/div&gt;
-&lt;p style=&quot;margin:8px 0 0;font-size:12px;line-height:1.5;color:#64748b;&quot;&gt;납부세액&lt;/p&gt;
-&lt;/details&gt;
-&lt;details style=&quot;background:#ffffff;border:1px solid #dbe3f0;border-radius:10px;padding:10px 14px;margin:0 0 8px;&quot;&gt;
-&lt;summary style=&quot;cursor:pointer;font-size:13px;font-weight:700;color:#0f172a;line-height:1.45;list-style-position:outside;&quot;&gt;계산세액(공급대가 × 부가율 × 10%)&lt;/summary&gt;
-&lt;div style=&quot;margin:10px 0 0;border-top:1px solid #eef2f7;padding-top:8px;&quot;&gt;
-&lt;div style=&quot;display:flex;justify-content:space-between;gap:12px;font-size:12.5px;line-height:1.5;color:#334155;padding:3px 0;&quot;&gt;&lt;span&gt;결과&lt;/span&gt; &lt;span style=&quot;font-weight:700;color:#0f172a;white-space:nowrap;&quot;&gt;&lt;/span&gt;&lt;/div&gt;
-&lt;/div&gt;
-&lt;p style=&quot;margin:8px 0 0;font-size:12px;line-height:1.5;color:#64748b;&quot;&gt;계산세액(공급대가 × 부가율 × 10%)&lt;/p&gt;
-&lt;/details&gt;
-&lt;details style=&quot;background:#ffffff;border:1px solid #dbe3f0;border-radius:10px;padding:10px 14px;margin:0 0 8px;&quot;&gt;
-&lt;summary style=&quot;cursor:pointer;font-size:13px;font-weight:700;color:#0f172a;line-height:1.45;list-style-position:outside;&quot;&gt;매입 공제(0.5%)&lt;/summary&gt;
-&lt;div style=&quot;margin:10px 0 0;border-top:1px solid #eef2f7;padding-top:8px;&quot;&gt;
-&lt;div style=&quot;display:flex;justify-content:space-between;gap:12px;font-size:12.5px;line-height:1.5;color:#334155;padding:3px 0;&quot;&gt;&lt;span&gt;결과&lt;/span&gt; &lt;span style=&quot;font-weight:700;color:#0f172a;white-space:nowrap;&quot;&gt;&lt;/span&gt;&lt;/div&gt;
-&lt;/div&gt;
-&lt;p style=&quot;margin:8px 0 0;font-size:12px;line-height:1.5;color:#64748b;&quot;&gt;매입 공제(0.5%)&lt;/p&gt;
-&lt;/details&gt;
-&lt;details style=&quot;background:#ffffff;border:1px solid #dbe3f0;border-radius:10px;padding:10px 14px;margin:0 0 8px;&quot;&gt;
-&lt;summary style=&quot;cursor:pointer;font-size:13px;font-weight:700;color:#0f172a;line-height:1.45;list-style-position:outside;&quot;&gt;공제 후 세액&lt;/summary&gt;
-&lt;div style=&quot;margin:10px 0 0;border-top:1px solid #eef2f7;padding-top:8px;&quot;&gt;
-&lt;div style=&quot;display:flex;justify-content:space-between;gap:12px;font-size:12.5px;line-height:1.5;color:#334155;padding:3px 0;&quot;&gt;&lt;span&gt;결과&lt;/span&gt; &lt;span style=&quot;font-weight:700;color:#0f172a;white-space:nowrap;&quot;&gt;&lt;/span&gt;&lt;/div&gt;
-&lt;/div&gt;
-&lt;p style=&quot;margin:8px 0 0;font-size:12px;line-height:1.5;color:#64748b;&quot;&gt;공제 후 세액&lt;/p&gt;
-&lt;/details&gt;
-&lt;details style=&quot;background:#ffffff;border:1px solid #dbe3f0;border-radius:10px;padding:10px 14px;margin:0 0 8px;&quot;&gt;
-&lt;summary style=&quot;cursor:pointer;font-size:13px;font-weight:700;color:#0f172a;line-height:1.45;list-style-position:outside;&quot;&gt;납부면제 여부(1=면제)&lt;/summary&gt;
-&lt;div style=&quot;margin:10px 0 0;border-top:1px solid #eef2f7;padding-top:8px;&quot;&gt;
-&lt;div style=&quot;display:flex;justify-content:space-between;gap:12px;font-size:12.5px;line-height:1.5;color:#334155;padding:3px 0;&quot;&gt;&lt;span&gt;결과&lt;/span&gt; &lt;span style=&quot;font-weight:700;color:#0f172a;white-space:nowrap;&quot;&gt;&lt;/span&gt;&lt;/div&gt;
-&lt;/div&gt;
-&lt;p style=&quot;margin:8px 0 0;font-size:12px;line-height:1.5;color:#64748b;&quot;&gt;납부면제 여부(1=면제)&lt;/p&gt;
-&lt;/details&gt;
-&lt;details style=&quot;background:#ffffff;border:1px solid #dbe3f0;border-radius:10px;padding:10px 14px;margin:0 0 8px;&quot;&gt;
-&lt;summary style=&quot;cursor:pointer;font-size:13px;font-weight:700;color:#0f172a;line-height:1.45;list-style-position:outside;&quot;&gt;간이과세 적용 여부(1=대상)&lt;/summary&gt;
-&lt;div style=&quot;margin:10px 0 0;border-top:1px solid #eef2f7;padding-top:8px;&quot;&gt;
-&lt;div style=&quot;display:flex;justify-content:space-between;gap:12px;font-size:12.5px;line-height:1.5;color:#334155;padding:3px 0;&quot;&gt;&lt;span&gt;결과&lt;/span&gt; &lt;span style=&quot;font-weight:700;color:#0f172a;white-space:nowrap;&quot;&gt;&lt;/span&gt;&lt;/div&gt;
-&lt;/div&gt;
-&lt;p style=&quot;margin:8px 0 0;font-size:12px;line-height:1.5;color:#64748b;&quot;&gt;간이과세 적용 여부(1=대상)&lt;/p&gt;
-&lt;/details&gt;
-&lt;/div&gt;
-
-&lt;div class=&quot;ocd19-chart ocd19-flow&quot; data-vp-dataset=&quot;ad0585e17107&quot; data-vp-intent=&quot;process&quot; data-vp-steps=&quot;3&quot; style=&quot;text-align:left;background:#f8fafc;border:1px solid #e2e8f0;border-radius:12px;padding:18px 20px;margin:26px 0;&quot;&gt;
-&lt;p style=&quot;margin:0 0 4px;font-size:15px;font-weight:700;color:#0f172a;line-height:1.35;&quot;&gt;순서가 중요한 절차&lt;/p&gt;
-&lt;p style=&quot;margin:0 0 16px;font-size:12.5px;line-height:1.5;color:#64748b;&quot;&gt;간이과세 대상인지 먼저 판별 → 신고와 납부는 별개 → 계산기에서 바로 확인&lt;/p&gt;
-&lt;div style=&quot;display:flex;flex-wrap:wrap;align-items:stretch;gap:8px;&quot;&gt;
-&lt;div style=&quot;flex:1 1 150px;min-width:0;background:#ffffff;border:1px solid #dbe3f0;border-radius:10px;padding:12px 12px 14px;&quot;&gt;
-&lt;div style=&quot;font-size:10.5px;font-weight:700;letter-spacing:0.05em;text-transform:uppercase;color:#1d4ed8;margin:0 0 4px;&quot;&gt;단계 1&lt;/div&gt;
-&lt;div style=&quot;font-size:13px;font-weight:700;color:#0f172a;line-height:1.3;margin:0 0 4px;&quot;&gt;간이과세 대상인지 먼저 판별&lt;/div&gt;
-&lt;div style=&quot;font-size:11.5px;color:#334155;line-height:1.45;&quot;&gt;&lt;/div&gt;
-&lt;/div&gt;
-&lt;div style=&quot;flex:0 0 auto;align-self:center;font-size:15px;line-height:1;color:#cbd5e1;&quot;&gt;&amp;rarr;&lt;/div&gt;
-&lt;div style=&quot;flex:1 1 150px;min-width:0;background:#ffffff;border:1px solid #dbe3f0;border-radius:10px;padding:12px 12px 14px;&quot;&gt;
-&lt;div style=&quot;font-size:10.5px;font-weight:700;letter-spacing:0.05em;text-transform:uppercase;color:#1d4ed8;margin:0 0 4px;&quot;&gt;단계 2&lt;/div&gt;
-&lt;div style=&quot;font-size:13px;font-weight:700;color:#0f172a;line-height:1.3;margin:0 0 4px;&quot;&gt;신고와 납부는 별개&lt;/div&gt;
-&lt;div style=&quot;font-size:11.5px;color:#334155;line-height:1.45;&quot;&gt;&lt;/div&gt;
-&lt;/div&gt;
-&lt;div style=&quot;flex:0 0 auto;align-self:center;font-size:15px;line-height:1;color:#cbd5e1;&quot;&gt;&amp;rarr;&lt;/div&gt;
-&lt;div style=&quot;flex:1 1 150px;min-width:0;background:#ffffff;border:1px solid #dbe3f0;border-radius:10px;padding:12px 12px 14px;&quot;&gt;
-&lt;div style=&quot;font-size:10.5px;font-weight:700;letter-spacing:0.05em;text-transform:uppercase;color:#1d4ed8;margin:0 0 4px;&quot;&gt;단계 3&lt;/div&gt;
-&lt;div style=&quot;font-size:13px;font-weight:700;color:#0f172a;line-height:1.3;margin:0 0 4px;&quot;&gt;계산기에서 바로 확인&lt;/div&gt;
-&lt;div style=&quot;font-size:11.5px;color:#334155;line-height:1.45;&quot;&gt;&lt;/div&gt;
-&lt;/div&gt;
-&lt;/div&gt;
-&lt;/div&gt;
-
-&lt;div class=&quot;ocd19-chart ocd19-threshold&quot; data-vp-dataset=&quot;572c1c8775b2&quot; data-vp-intent=&quot;threshold&quot; style=&quot;text-align:left;background:#f8fafc;border:1px solid #e2e8f0;border-radius:12px;padding:18px 20px;margin:26px 0;&quot;&gt;
-&lt;p style=&quot;margin:0 0 4px;font-size:15px;font-weight:700;color:#0f172a;line-height:1.35;&quot;&gt;계산기가 답을 거부하는 경우&lt;/p&gt;
-&lt;p style=&quot;margin:0 0 16px;font-size:12.5px;line-height:1.5;color:#64748b;&quot;&gt;공급대가는 음수가 될 수 없습니다.&lt;/p&gt;
-&lt;div style=&quot;display:flex;flex-wrap:wrap;gap:8px;&quot;&gt;&lt;div style=&quot;flex:1 1 110px;min-width:0;background:#ffffff;border:1px solid #dbe3f0;border-top:4px solid #10b981;border-radius:8px;padding:10px 12px;&quot;&gt;&lt;div style=&quot;font-size:11px;font-weight:700;color:#64748b;line-height:1.35;margin:0 0 3px;&quot;&gt;정상 입력&lt;/div&gt;&lt;div style=&quot;font-size:12px;color:#334155;line-height:1.4;margin:0 0 5px;&quot;&gt;&lt;/div&gt;&lt;div style=&quot;font-size:15px;font-weight:700;color:#0f172a;line-height:1.3;&quot;&gt;납부세액&lt;/div&gt;&lt;/div&gt;&lt;div style=&quot;flex:1 1 110px;min-width:0;background:#ffffff;border:1px solid #dbe3f0;border-top:4px solid #dc2626;border-radius:8px;padding:10px 12px;&quot;&gt;&lt;div style=&quot;font-size:11px;font-weight:700;color:#64748b;line-height:1.35;margin:0 0 3px;&quot;&gt;게이트 밖 입력&lt;/div&gt;&lt;div style=&quot;font-size:12px;color:#334155;line-height:1.4;margin:0 0 5px;&quot;&gt;&lt;/div&gt;&lt;div style=&quot;font-size:15px;font-weight:700;color:#0f172a;line-height:1.3;&quot;&gt;연 공급대가(부가세 포함)를 입력하세요 (0원 이상).&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;
-&lt;p style=&quot;margin:12px 0 0;font-size:12.5px;line-height:1.5;color:#b91c1c;font-weight:700;&quot;&gt;&amp;#9888; 공급대가는 음수가 될 수 없습니다.&lt;/p&gt;
-&lt;/div&gt;
-
 
 
 &lt;div class=&quot;tbl&quot;&gt;
@@ -1320,9 +1236,7 @@ run();
   &lt;p&gt;매입 세금계산서 공제를 반영하지 않은 계산세액입니다. 공제를 반영하면 납부세액은 줄어들 수 있습니다.&lt;/p&gt;
 &lt;/div&gt;
 
-&lt;div class=&quot;chart&quot;&gt;
-  
-&lt;/div&gt;
+
 
 &lt;h2&gt;3. 4,800만원 미만이면 납부의무가 면제됩니다&lt;/h2&gt;
 
@@ -1343,7 +1257,7 @@ run();
 
 &lt;div class=&quot;tbl&quot;&gt;
   &lt;p&gt;&lt;strong&gt;계산 예시: 건설업 1억 2,000만원, 매입 2,000만원&lt;/strong&gt;&lt;/p&gt;
-&lt;figure&gt;&lt;img src=&quot;https://images.pexels.com/photos/8296970/pexels-photo-8296970.jpeg?auto=compress&amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;cs=tinysrgb&amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;h=650&amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;w=940&amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;auto=compress&amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;cs=tinysrgb&amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;w=1200&quot; alt=&quot;calculator and VAT invoice on wooden table&quot; loading=&quot;lazy&quot; style=&quot;width:100%;height:auto;&quot;&gt;&lt;/figure&gt;
+&lt;figure&gt;&lt;img src=&quot;https://images.pexels.com/photos/5835019/pexels-photo-5835019.jpeg?auto=compress&amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;cs=tinysrgb&amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;h=650&amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;w=940&amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;auto=compress&amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;cs=tinysrgb&amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;w=1200&quot; alt=&quot;calculator and VAT invoice on wooden table&quot; loading=&quot;lazy&quot; style=&quot;width:100%;height:auto;&quot;&gt;&lt;/figure&gt;
   &lt;table border=&quot;1&quot; cellpadding=&quot;8&quot; cellspacing=&quot;0&quot;&gt;
     &lt;thead&gt;
       &lt;tr&gt;
@@ -1379,13 +1293,29 @@ run();
 &lt;p&gt;납부의무가 면제되어도 신고 의무까지 자동으로 사라지는 것은 아닙니다. 세금계산서 발급의무자는 예정신고를 해야 하고, 가산세나 전자세금계산서 발급세액공제는 계산에 반영되지 않습니다. 계산기는 본세 계산을 빠르게 보여주는 도구이고, 신고 여부와 가산세는 별도 확인 영역입니다. “계산기에서 0원이 나왔으니 아무것도 하지 않아도 된다”라고 단정하면 위험합니다.&lt;/p&gt;
 
 &lt;p&gt;또한 간이과세자는 연 1회 신고 구조를 기본으로 하지만, 세금계산서 발급의무자는 예정신고가 붙습니다. 매입 세금계산서 공제도 모든 매입에 자동 적용되는 것이 아니라 세금계산서를 받은 공급대가에 0.5%를 적용하는 방식입니다. 현금영수증이나 신용카드 매출전표만으로는 같은 공제가 적용되지 않을 수 있으므로, 매입 자료를 유형별로 분리해 두는 것이 좋습니다.&lt;/p&gt;
-&lt;figure&gt;&lt;img src=&quot;https://images.pexels.com/photos/5835019/pexels-photo-5835019.jpeg?auto=compress&amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;cs=tinysrgb&amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;h=650&amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;w=940&amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;auto=compress&amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;cs=tinysrgb&amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;w=1200&quot; alt=&quot;small retail shop owner checking receipts&quot; loading=&quot;lazy&quot; style=&quot;width:100%;height:auto;&quot;&gt;&lt;/figure&gt;
-
-
-
-
-
-
+&lt;div class=&quot;ocd19-chart ocd19-flow&quot; data-vp-dataset=&quot;ad0585e17107&quot; data-vp-intent=&quot;process&quot; data-vp-steps=&quot;3&quot; style=&quot;text-align:left;background:#f8fafc;border:1px solid #e2e8f0;border-radius:12px;padding:18px 20px;margin:26px 0;&quot;&gt;
+&lt;p style=&quot;margin:0 0 4px;font-size:15px;font-weight:700;color:#0f172a;line-height:1.35;&quot;&gt;순서가 중요한 절차&lt;/p&gt;
+&lt;p style=&quot;margin:0 0 16px;font-size:12.5px;line-height:1.5;color:#64748b;&quot;&gt;간이과세 대상인지 먼저 판별 → 신고와 납부는 별개 → 계산기에서 바로 확인&lt;/p&gt;
+&lt;div style=&quot;display:flex;flex-wrap:wrap;align-items:stretch;gap:8px;&quot;&gt;
+&lt;div style=&quot;flex:1 1 150px;min-width:0;background:#ffffff;border:1px solid #dbe3f0;border-radius:10px;padding:12px 12px 14px;&quot;&gt;
+&lt;div style=&quot;font-size:10.5px;font-weight:700;letter-spacing:0.05em;text-transform:uppercase;color:#1d4ed8;margin:0 0 4px;&quot;&gt;단계 1&lt;/div&gt;
+&lt;div style=&quot;font-size:13px;font-weight:700;color:#0f172a;line-height:1.3;margin:0 0 4px;&quot;&gt;간이과세 대상인지 먼저 판별&lt;/div&gt;
+&lt;div style=&quot;font-size:11.5px;color:#334155;line-height:1.45;&quot;&gt;&lt;/div&gt;
+&lt;/div&gt;
+&lt;div style=&quot;flex:0 0 auto;align-self:center;font-size:15px;line-height:1;color:#cbd5e1;&quot;&gt;&amp;rarr;&lt;/div&gt;
+&lt;div style=&quot;flex:1 1 150px;min-width:0;background:#ffffff;border:1px solid #dbe3f0;border-radius:10px;padding:12px 12px 14px;&quot;&gt;
+&lt;div style=&quot;font-size:10.5px;font-weight:700;letter-spacing:0.05em;text-transform:uppercase;color:#1d4ed8;margin:0 0 4px;&quot;&gt;단계 2&lt;/div&gt;
+&lt;div style=&quot;font-size:13px;font-weight:700;color:#0f172a;line-height:1.3;margin:0 0 4px;&quot;&gt;신고와 납부는 별개&lt;/div&gt;
+&lt;div style=&quot;font-size:11.5px;color:#334155;line-height:1.45;&quot;&gt;&lt;/div&gt;
+&lt;/div&gt;
+&lt;div style=&quot;flex:0 0 auto;align-self:center;font-size:15px;line-height:1;color:#cbd5e1;&quot;&gt;&amp;rarr;&lt;/div&gt;
+&lt;div style=&quot;flex:1 1 150px;min-width:0;background:#ffffff;border:1px solid #dbe3f0;border-radius:10px;padding:12px 12px 14px;&quot;&gt;
+&lt;div style=&quot;font-size:10.5px;font-weight:700;letter-spacing:0.05em;text-transform:uppercase;color:#1d4ed8;margin:0 0 4px;&quot;&gt;단계 3&lt;/div&gt;
+&lt;div style=&quot;font-size:13px;font-weight:700;color:#0f172a;line-height:1.3;margin:0 0 4px;&quot;&gt;계산기에서 바로 확인&lt;/div&gt;
+&lt;div style=&quot;font-size:11.5px;color:#334155;line-height:1.45;&quot;&gt;&lt;/div&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;/div&gt;
 
 
 
@@ -1409,7 +1339,7 @@ run();
 
 &lt;h3&gt;Q3. 매입 세금계산서 공제는 얼마나 되나요?&lt;/h3&gt;
 &lt;p&gt;매입 세금계산서를 받은 공급대가의 0.5%입니다. 매입 공급대가 2,000만원이면 10만원이 공제됩니다. 공제액이 계산세액보다 크면 계산세액까지만 공제되고, 환급되지 않습니다.&lt;/p&gt;
-&lt;figure&gt;&lt;img src=&quot;https://images.pexels.com/photos/7688524/pexels-photo-7688524.jpeg?auto=compress&amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;cs=tinysrgb&amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;h=650&amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;w=940&amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;auto=compress&amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;cs=tinysrgb&amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;w=1200&quot; alt=&quot;laptop showing VAT calculator and receipts&quot; loading=&quot;lazy&quot; style=&quot;width:100%;height:auto;&quot;&gt;&lt;/figure&gt;
+&lt;figure&gt;&lt;img src=&quot;https://images.pexels.com/photos/7688524/pexels-photo-7688524.jpeg?auto=compress&amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;cs=tinysrgb&amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;h=650&amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;w=940&amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;auto=compress&amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;cs=tinysrgb&amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;w=1200&quot; alt=&quot;laptop showing VAT calculator and receipts&quot; loading=&quot;lazy&quot; style=&quot;width:100%;height:auto;&quot;&gt;&lt;/figure&gt;
 
 &lt;h3&gt;Q4. 업종이 두 개면 어떻게 계산하나요?&lt;/h3&gt;
 &lt;p&gt;업종별로 공급대가와 부가율을 각각 적용해 계산한 뒤 합산하는 방식이 안전합니다. 소매 15% 매출과 부동산임대 40% 매출을 한 업종으로 섞으면 세액이 달라집니다. 업종별 매출 비중을 먼저 나눠야 합니다.&lt;/p&gt;
