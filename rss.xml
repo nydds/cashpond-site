@@ -5,9 +5,269 @@
   <link>https://cashpond.kr/</link>
   <description>한국과 미국의 거시경제·세금·금융 실무 가이드 — 연말정산·청약·대출·배당을 숫자와 출처로 정리합니다</description>
   <language>ko</language>
-  <pubDate>Thu, 17 Dec 2026 09:59:27 +0900</pubDate>
-  <lastBuildDate>Thu, 17 Dec 2026 09:59:27 +0900</lastBuildDate>
+  <pubDate>Thu, 17 Dec 2026 21:58:27 +0900</pubDate>
+  <lastBuildDate>Thu, 17 Dec 2026 21:58:27 +0900</lastBuildDate>
   <managingEditor>Money복사기</managingEditor>
+  <item>
+    <title>한국 고용주 54%는 인력을 늘린다는데 왜 내 자리는 불안할까 — 채용 증가와 직무 소멸이 동시에 오는 구조</title>
+    <link>https://cashpond.kr/entry/korea-hiring-54-job-transition-cost-calculator</link>
+    <guid isPermaLink="true">https://cashpond.kr/entry/korea-hiring-54-job-transition-cost-calculator</guid>
+    <description>&lt;h2&gt;한국 고용주 54%는 인력을 늘린다는데 왜 내 자리는 불안할까 — 채용 증가와 직무 소멸이 동시에 오는 구조&lt;/h2&gt;
+&lt;p class=&quot;v2-core-answer&quot;&gt;&lt;strong&gt;기본 조건의 직무 전환 총비용은 12,000,000원이며, 한국 고용주 54%의 채용 증가 전망과 직무 재설계 계획 59%는 동시에 읽어야 합니다.&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;한국 인력 증가 전망은 54%로, 전 세계 49%보다 높습니다. 그러나 한국 고용주의 직무 재설계 계획은 59%이고, 내부 전환 계획은 50%입니다. 즉 인력을 늘리는 회사와 직무를 바꾸는 회사가 같은 보고서 안에 있습니다. 채용 공고 숫자가 늘어도 내가 하던 일의 이름과 범위가 바뀔 수 있다는 뜻입니다. 성장 직무 경로의 약 60%는 직무군 이동이 필요하다는 점도 함께 봐야 합니다. “내 자리”는 고용주 전망 54%만으로 지켜지지 않고, 내 스킬이 재설계된 직무에 맞는지로 판가름 납니다.&lt;/p&gt;
+&lt;h2&gt;TLDR&lt;/h2&gt;
+
+&lt;ul&gt;
+  &lt;li&gt;한국 인력 증가 전망은 54%, 전 세계는 49%입니다. 채용 증가 뉴스만으로 개인 직무 안전을 보장할 수는 없습니다.&lt;/li&gt;
+  &lt;li&gt;한국 고용주의 직무 재설계 계획은 59%, 내부 전환은 50%, 한국 AI 지목은 48%입니다. 채용과 재설계가 동시에 진행됩니다.&lt;/li&gt;
+  &lt;li&gt;성장 직무 경로의 약 60%는 직무군 이동이 필요합니다. 전환 교육비와 공백 손실을 함께 계산해야 합니다.&lt;/li&gt;
+  &lt;li&gt;기본 계산은 전환 교육비 3,000,000원, 월 소득 3,000,000원, 공백 3개월, 보유 성장 스킬 4개에서 총비용 12,000,000원입니다.&lt;/li&gt;
+  &lt;li&gt;공백 없음은 3,000,000원, 공백 6개월은 21,000,000원입니다. 같은 교육도 공백 개월에 따라 총비용이 달라집니다.&lt;/li&gt;
+&lt;/ul&gt;
+
+
+&lt;p&gt;이 글의 계산기는 교육비와 공백기 소득 손실을 더해 전환 총비용을 보여줍니다. 기본값은 전환 교육비 3,000,000원, 월 소득 3,000,000원, 공백 3개월, 보유 성장 스킬 4개입니다. 이 조합에서 공백 손실은 9,000,000원, 총비용은 12,000,000원입니다. 스킬 교체 비율은 10개 중 4개를 보유했으므로 6개를 새로 채워야 한다는 의미로 계산됩니다. 12개월 준비 시 월 저축액은 1,000,000원입니다. 숫자를 보고 “비싸다”에서 멈추지 말고, 공백을 줄일지 교육비를 쪼갤지 결정하는 데 쓰는 것이 핵심입니다.&lt;/p&gt;
+
+
+
+&lt;h2&gt;한국 54%와 전 세계 49%의 차이를 읽는 법&lt;/h2&gt;
+&lt;div class=&quot;calc-cta&quot; style=&quot;background:#1e3a8a;border-radius:14px;padding:20px;margin:24px 0;color:#fff;font-family:system-ui,sans-serif;&quot;&gt;&lt;span style=&quot;color:#fbbf24;font-weight:700;&quot;&gt;&amp;#9889; 무료 계산기&lt;/span&gt;&lt;div style=&quot;font-size:20px;font-weight:800;margin:6px 0;&quot;&gt;&lt;a href=&quot;#calc-B90031&quot; style=&quot;color:#fff;&quot;&gt;직무 전환 총비용 계산&lt;/a&gt;&lt;/div&gt;&lt;div&gt;내 숫자를 넣으면 결과가 바로 바뀝니다.&lt;/div&gt;&lt;div id=&quot;calc-B90031&quot;&gt;&lt;label style=&quot;display:block;margin-top:8px;font-weight:700;&quot;&gt;전환 교육비(원)&lt;/label&gt;&lt;input type=&quot;number&quot; data-calc-key=&quot;edu_cost&quot; value=&quot;3000000&quot; min=&quot;0&quot; max=&quot;100000000&quot; style=&quot;width:100%;padding:8px;box-sizing:border-box;&quot;&gt;&lt;label style=&quot;display:block;margin-top:8px;font-weight:700;&quot;&gt;월 소득(원)&lt;/label&gt;&lt;input type=&quot;number&quot; data-calc-key=&quot;income&quot; value=&quot;3000000&quot; min=&quot;0&quot; max=&quot;50000000&quot; style=&quot;width:100%;padding:8px;box-sizing:border-box;&quot;&gt;&lt;label style=&quot;display:block;margin-top:8px;font-weight:700;&quot;&gt;공백 개월&lt;/label&gt;&lt;input type=&quot;number&quot; data-calc-key=&quot;gap_months&quot; value=&quot;3&quot; min=&quot;0&quot; max=&quot;24&quot; style=&quot;width:100%;padding:8px;box-sizing:border-box;&quot;&gt;&lt;label style=&quot;display:block;margin-top:8px;font-weight:700;&quot;&gt;보유 성장 스킬 개수(10개 중)&lt;/label&gt;&lt;input type=&quot;number&quot; data-calc-key=&quot;growth_skills&quot; value=&quot;4&quot; min=&quot;0&quot; max=&quot;10&quot; style=&quot;width:100%;padding:8px;box-sizing:border-box;&quot;&gt;&lt;div data-calc-out style=&quot;margin-top:14px;background:rgba(255,255,255,.08);border-radius:10px;padding:14px;&quot;&gt;&lt;/div&gt;&lt;/div&gt;&lt;script&gt;
+(function(){
+var spec={&quot;schema&quot;: &quot;calc_spec/v1&quot;, &quot;title&quot;: &quot;직무 전환 총비용 계산&quot;, &quot;description&quot;: &quot;교육비에 공백기 소득 손실을 더하고 스킬 교체 비율을 계산한다.&quot;, &quot;inputs&quot;: [{&quot;key&quot;: &quot;edu_cost&quot;, &quot;label&quot;: &quot;전환 교육비(원)&quot;, &quot;type&quot;: &quot;number&quot;, &quot;default&quot;: 3000000, &quot;min&quot;: 0, &quot;max&quot;: 100000000}, {&quot;key&quot;: &quot;income&quot;, &quot;label&quot;: &quot;월 소득(원)&quot;, &quot;type&quot;: &quot;number&quot;, &quot;default&quot;: 3000000, &quot;min&quot;: 0, &quot;max&quot;: 50000000}, {&quot;key&quot;: &quot;gap_months&quot;, &quot;label&quot;: &quot;공백 개월&quot;, &quot;type&quot;: &quot;number&quot;, &quot;default&quot;: 3, &quot;min&quot;: 0, &quot;max&quot;: 24}, {&quot;key&quot;: &quot;growth_skills&quot;, &quot;label&quot;: &quot;보유 성장 스킬 개수(10개 중)&quot;, &quot;type&quot;: &quot;number&quot;, &quot;default&quot;: 4, &quot;min&quot;: 0, &quot;max&quot;: 10}], &quot;tables&quot;: {}, &quot;steps&quot;: {&quot;gap_loss&quot;: {&quot;op&quot;: &quot;mul&quot;, &quot;left&quot;: {&quot;op&quot;: &quot;var&quot;, &quot;name&quot;: &quot;income&quot;}, &quot;right&quot;: {&quot;op&quot;: &quot;var&quot;, &quot;name&quot;: &quot;gap_months&quot;}}, &quot;total_cost&quot;: {&quot;op&quot;: &quot;add&quot;, &quot;left&quot;: {&quot;op&quot;: &quot;var&quot;, &quot;name&quot;: &quot;edu_cost&quot;}, &quot;right&quot;: {&quot;op&quot;: &quot;var&quot;, &quot;name&quot;: &quot;gap_loss&quot;}}, &quot;replace_ratio&quot;: {&quot;op&quot;: &quot;div&quot;, &quot;left&quot;: {&quot;op&quot;: &quot;sub&quot;, &quot;left&quot;: {&quot;op&quot;: &quot;const&quot;, &quot;value&quot;: 10}, &quot;right&quot;: {&quot;op&quot;: &quot;var&quot;, &quot;name&quot;: &quot;growth_skills&quot;}}, &quot;right&quot;: {&quot;op&quot;: &quot;const&quot;, &quot;value&quot;: 10}}, &quot;monthly_saving_12&quot;: {&quot;op&quot;: &quot;div&quot;, &quot;left&quot;: {&quot;op&quot;: &quot;var&quot;, &quot;name&quot;: &quot;total_cost&quot;}, &quot;right&quot;: {&quot;op&quot;: &quot;const&quot;, &quot;value&quot;: 12}}}, &quot;outputs&quot;: {&quot;headline&quot;: {&quot;label&quot;: &quot;전환 총비용(원)&quot;, &quot;value&quot;: {&quot;op&quot;: &quot;var&quot;, &quot;name&quot;: &quot;total_cost&quot;}, &quot;format&quot;: &quot;krw&quot;}, &quot;rows&quot;: [{&quot;label&quot;: &quot;공백 손실&quot;, &quot;value&quot;: {&quot;op&quot;: &quot;var&quot;, &quot;name&quot;: &quot;gap_loss&quot;}, &quot;format&quot;: &quot;krw&quot;}, {&quot;label&quot;: &quot;스킬 교체 비율&quot;, &quot;value&quot;: {&quot;op&quot;: &quot;var&quot;, &quot;name&quot;: &quot;replace_ratio&quot;}, &quot;format&quot;: &quot;raw&quot;}, {&quot;label&quot;: &quot;12개월 준비 시 월 저축&quot;, &quot;value&quot;: {&quot;op&quot;: &quot;var&quot;, &quot;name&quot;: &quot;monthly_saving_12&quot;}, &quot;format&quot;: &quot;krw&quot;}], &quot;comparison&quot;: {&quot;type&quot;: &quot;scenarios&quot;, &quot;label&quot;: &quot;직무 전환 총비용 계산&quot;, &quot;format&quot;: &quot;krw&quot;, &quot;scenarios&quot;: [{&quot;label&quot;: &quot;공백 3개월&quot;, &quot;inputs&quot;: {}}, {&quot;label&quot;: &quot;공백 없음&quot;, &quot;inputs&quot;: {&quot;gap_months&quot;: 0}}, {&quot;label&quot;: &quot;공백 6개월&quot;, &quot;inputs&quot;: {&quot;gap_months&quot;: 6}}]}, &quot;caution&quot;: {&quot;text&quot;: &quot;한국 인력 증가 54%는 고용주 전망이며 개인 직무 안전을 보장하지 않는다.&quot;}, &quot;next_action&quot;: {&quot;title&quot;: &quot;확인할 것&quot;, &quot;items&quot;: [&quot;내 직무가 재설계 대상인지 공고 변화로 확인한다&quot;, &quot;성장 스킬 목록과 보유 스킬을 대조한다&quot;]}}, &quot;test_vectors&quot;: [{&quot;name&quot;: &quot;기본&quot;, &quot;inputs&quot;: {}, &quot;expect&quot;: {&quot;headline&quot;: 12000000}}, {&quot;name&quot;: &quot;공백 없음&quot;, &quot;inputs&quot;: {&quot;gap_months&quot;: 0}, &quot;expect&quot;: {&quot;headline&quot;: 3000000}}], &quot;id&quot;: &quot;B90031&quot;, &quot;eligibility_gates&quot;: [{&quot;id&quot;: &quot;gate_income&quot;, &quot;when&quot;: {&quot;op&quot;: &quot;le&quot;, &quot;left&quot;: {&quot;op&quot;: &quot;var&quot;, &quot;name&quot;: &quot;income&quot;}, &quot;right&quot;: {&quot;op&quot;: &quot;const&quot;, &quot;value&quot;: 0}}, &quot;reason&quot;: &quot;월 소득이 0이면 공백 손실을 계산할 수 없다.&quot;, &quot;alternative&quot;: &quot;월 소득을 입력하세요.&quot;}]},root=document.getElementById(&quot;calc-B90031&quot;);
+if(!root)return;
+function ev(n,sc){var op=n.op;
+ if(op===&quot;const&quot;)return n.value;
+ if(op===&quot;var&quot;)return sc[n.name];
+ if(op===&quot;add&quot;)return ev(n.left,sc)+ev(n.right,sc);
+ if(op===&quot;sub&quot;)return ev(n.left,sc)-ev(n.right,sc);
+ if(op===&quot;mul&quot;)return ev(n.left,sc)*ev(n.right,sc);
+ if(op===&quot;div&quot;){var d=ev(n.right,sc);if(!d)throw new Error(&quot;div0&quot;);return ev(n.left,sc)/d;}
+ if(op===&quot;pow&quot;)return Math.pow(ev(n.left,sc),ev(n.right,sc));
+ if(op===&quot;min&quot;)return Math.min.apply(null,n.values.map(function(v){return ev(v,sc);}));
+ if(op===&quot;max&quot;)return Math.max.apply(null,n.values.map(function(v){return ev(v,sc);}));
+ if(op===&quot;and&quot;)return n.values.every(function(v){return !!ev(v,sc);});
+ if(op===&quot;or&quot;)return n.values.some(function(v){return !!ev(v,sc);});
+ if(op===&quot;not&quot;)return !ev(n.value,sc);
+ if(op===&quot;round&quot;){var d=n.digits||0,m=Math.pow(10,d),v=ev(n.value,sc);return Math.sign(v)*Math.round(Math.abs(v)*m)/m;}
+ if(op===&quot;floor&quot;){var d=n.digits||0,m=Math.pow(10,d);return Math.floor(ev(n.value,sc)*m+1e-9)/m;}
+ if(op===&quot;ceil&quot;){var d=n.digits||0,m=Math.pow(10,d);return Math.ceil(ev(n.value,sc)*m-1e-9)/m;}
+ if(op===&quot;abs&quot;)return Math.abs(ev(n.value,sc));
+ if(op===&quot;neg&quot;)return -ev(n.value,sc);
+ if(op===&quot;lt&quot;)return ev(n.left,sc)&lt;ev(n.right,sc);
+ if(op===&quot;le&quot;)return ev(n.left,sc)&lt;=ev(n.right,sc);
+ if(op===&quot;gt&quot;)return ev(n.left,sc)&gt;ev(n.right,sc);
+ if(op===&quot;ge&quot;)return ev(n.left,sc)&gt;=ev(n.right,sc);
+ if(op===&quot;eq&quot;)return ev(n.left,sc)===ev(n.right,sc);
+ if(op===&quot;ne&quot;)return ev(n.left,sc)!==ev(n.right,sc);
+ if(op===&quot;if&quot;)return ev(n.cond,sc)?ev(n.then,sc):ev(n.else,sc);
+ if(op===&quot;lookup&quot;){var t=spec.tables[n.table],k=ev(n.key,sc);
+   if(typeof k===&quot;number&quot;)k=String(Math.round(k));
+   if(!(k in t.rows)){if(&quot;default&quot; in t)return t.default;throw new Error(&quot;lookup &quot;+k);}
+   return t.rows[k];}
+ if(op===&quot;lookup2&quot;){var g=spec.tables[n.table],rk=ev(n.row,sc),ck=ev(n.col,sc);
+   if(typeof rk===&quot;number&quot;)rk=Math.round(rk);if(typeof ck===&quot;number&quot;)ck=Math.round(ck);
+   var ri=g.rows.indexOf(rk),ci=g.cols.indexOf(ck);
+   if(ri&lt;0||ci&lt;0){if(&quot;default&quot; in g)return g.default;throw new Error(&quot;lookup2&quot;);}
+   return g.values[ri][ci];}
+ if(op===&quot;bracket&quot;){var bt=spec.tables[n.table],v=ev(n.value,sc),lo=0;
+   for(var i=0;i&lt;bt.rows.length;i++){var r=bt.rows[i];
+     if(r.up_to===null||r.up_to===undefined||v&lt;=r.up_to)return r.fixed+(v-lo)*r.rate;
+     lo=r.up_to;}
+   throw new Error(&quot;bracket&quot;);}
+ if(op===&quot;clamp&quot;){var cv=ev(n.value,sc);
+   if(n.min!==null&amp;&amp;n.min!==undefined)cv=Math.max(cv,ev(n.min,sc));
+   if(n.max!==null&amp;&amp;n.max!==undefined)cv=Math.min(cv,ev(n.max,sc));
+   return cv;}
+ throw new Error(&quot;op &quot;+op);}
+function fmt(v,f){if(typeof v===&quot;boolean&quot;)return v?&quot;예&quot;:&quot;아니오&quot;;
+ if(typeof v!==&quot;number&quot;)return String(v);
+ if(f===&quot;krw&quot;)return Math.floor(v).toLocaleString(&quot;ko-KR&quot;)+&quot;원&quot;;
+ if(f===&quot;usd&quot;)return &quot;$&quot;+v.toLocaleString(&quot;en-US&quot;,{minimumFractionDigits:2,maximumFractionDigits:2});
+ if(f===&quot;hours&quot;)return (Math.round(v*10)/10).toLocaleString(&quot;ko-KR&quot;)+&quot;시간&quot;;
+ if(f===&quot;pct&quot;)return (Math.round(v*10)/10)+&quot;%&quot;;
+ if(f===&quot;raw&quot;)return v.toLocaleString(&quot;ko-KR&quot;);
+ return v.toLocaleString(&quot;ko-KR&quot;);}
+function text(t,sc){return String(t).replace(/\{([a-z][a-z0-9_]*)(?:\|(raw|pct|krw|usd))?\}/g,
+ function(m,name,mod){var v=sc[name];if(mod===&quot;krw&quot;)return fmt(v,&quot;krw&quot;);
+  if(mod===&quot;usd&quot;)return fmt(v,&quot;usd&quot;);if(mod===&quot;pct&quot;)return fmt(v,&quot;pct&quot;);
+  if(mod===&quot;raw&quot;)return String(v);
+  return typeof v===&quot;number&quot;?v.toLocaleString(&quot;ko-KR&quot;):String(v);});}
+function run(){var sc={};
+ spec.inputs.forEach(function(inp){var el=root.querySelector(&quot;[data-calc-key=&#x27;&quot;+inp.key+&quot;&#x27;]&quot;);
+  var raw=el?el.value:inp.default;
+  if(inp.type===&quot;number&quot;){var n=parseFloat(String(raw).replace(/,/g,&quot;&quot;));
+   if(isNaN(n))n=inp.default;
+   if(inp.min!==undefined)n=Math.max(inp.min,n);
+   if(inp.max!==undefined)n=Math.min(inp.max,n);sc[inp.key]=n;}
+  else if(inp.type===&quot;toggle&quot;){sc[inp.key]=(raw===&quot;true&quot;||raw===&quot;1&quot;||raw===&quot;on&quot;);}
+  else{sc[inp.key]=raw;}});
+ var out=root.querySelector(&quot;[data-calc-out]&quot;);
+ try{
+  var gates=spec.eligibility_gates||[];
+  for(var i=0;i&lt;gates.length;i++){if(ev(gates[i].when,sc)){
+   out.innerHTML=&quot;&lt;strong&gt;&quot;+gates[i].reason+&quot;&lt;/strong&gt;&quot;+
+    (gates[i].alternative?&quot;&lt;br&gt;&quot;+gates[i].alternative:&quot;&quot;);return;}}
+  var full={};Object.keys(sc).forEach(function(k){full[k]=sc[k];});
+  var steps=spec.steps||{};
+  Object.keys(steps).forEach(function(k){full[k]=ev(steps[k],full);});
+  var o=spec.outputs,h=&quot;&lt;div style=&#x27;font-size:15px;&#x27;&gt;&quot;+o.headline.label+&quot;&lt;/div&gt;&quot;+
+   &quot;&lt;div style=&#x27;font-size:30px;font-weight:800;&#x27;&gt;&quot;+fmt(ev(o.headline.value,full),o.headline.format)+&quot;&lt;/div&gt;&quot;;
+  (o.rows||[]).forEach(function(r){h+=&quot;&lt;div style=&#x27;display:flex;justify-content:space-between;gap:12px;border-top:1px solid #334155;padding:6px 0;&#x27;&gt;&lt;span&gt;&quot;+r.label+&quot;&lt;/span&gt;&lt;strong&gt;&quot;+fmt(ev(r.value,full),r.format)+&quot;&lt;/strong&gt;&lt;/div&gt;&quot;;});
+  if(o.caution&amp;&amp;(!o.caution.when||ev(o.caution.when,full)))
+   h+=&quot;&lt;p style=&#x27;color:#fde68a;&#x27;&gt;&quot;+text(o.caution.text,full)+&quot;&lt;/p&gt;&quot;;
+  if(o.next_action){h+=&quot;&lt;p&gt;&lt;strong&gt;&quot;+(o.next_action.title||&quot;다음 단계&quot;)+&quot;&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;&quot;+
+   o.next_action.items.map(function(it){return &quot;&lt;li&gt;&quot;+text(it,full)+&quot;&lt;/li&gt;&quot;;}).join(&quot;&quot;)+&quot;&lt;/ul&gt;&quot;;}
+  out.innerHTML=h;
+ }catch(e){out.innerHTML=&quot;&lt;strong&gt;입력값을 다시 확인해 주세요.&lt;/strong&gt;&quot;;}}
+root.querySelectorAll(&quot;select,input&quot;).forEach(function(el){
+ el.addEventListener(&quot;change&quot;,run);el.addEventListener(&quot;input&quot;,run);});
+run();
+})();
+&lt;/script&gt;&lt;/div&gt;
+&lt;figure&gt;&lt;img src=&quot;https://images.pexels.com/photos/7988117/pexels-photo-7988117.jpeg?auto=compress&amp;amp;amp;cs=tinysrgb&amp;amp;amp;h=650&amp;amp;amp;w=940&amp;amp;amp;auto=compress&amp;amp;amp;cs=tinysrgb&amp;amp;amp;w=1200&quot; alt=&quot;office worker reviewing job postings on laptop&quot; loading=&quot;lazy&quot; style=&quot;width:100%;height:auto;&quot;&gt;&lt;/figure&gt;
+
+&lt;p&gt;한국 인력 증가 54%는 고용주의 전망입니다. 전 세계 49%와 비교하면 한국 쪽 기대가 더 높지만, 이 숫자만으로 개인의 직무 안전을 보장할 수는 없습니다. 같은 보고서에서 한국의 AI 지목은 48%입니다. 고용주가 인력을 늘리겠다고 답한 동시에 AI를 직무 변화의 핵심 요인으로 지목했다는 뜻입니다. 채용 증가와 직무 소멸은 서로 반대 방향의 뉴스가 아니라, 한 회사 안에서 동시에 일어나는 재설계의 두 얼굴입니다.&lt;/p&gt;
+
+&lt;p&gt;직무 재설계 계획 59%는 인력 증가 54%보다 높습니다. 이 차이를 개인 차원에서 해석하면 이렇습니다. 회사는 사람을 더 뽑을 수 있지만, 그 사람에게 예전과 같은 일을 맡기지 않을 수 있습니다. 내부 전환 50%도 같은 맥락입니다. 회사가 외부 채용만 하지 않고 내부 인력을 다른 직무로 돌릴 계획을 절반 수준으로 갖고 있다는 의미입니다. 내가 그 50% 안에 들려면 교육비와 공백을 어떻게 배분할지 먼저 계산해야 합니다.&lt;/p&gt;
+
+
+
+&lt;p&gt;차트의 한국 프로필 응답에서 인력 증가 54%, AI 지목 48%, 반도체 33%, 물리 자동화 33%를 볼 수 있습니다. 여기서 중요한 것은 54%가 “모두에게 새 일자리가 생긴다”는 뜻이 아니라는 점입니다. 인력 증가와 AI 지목이 동시에 높으면, 새로 생기는 일자리의 요건이 이전과 다를 가능성이 커집니다. 내 직무가 재설계 대상인지 확인하려면 채용 공고의 직무명만 보지 말고, 요구 스킬과 업무 범위가 바뀌었는지 대조해야 합니다.&lt;/p&gt;
+
+&lt;h2&gt;직무 전환 총비용 12,000,000원은 어떻게 나오나&lt;/h2&gt;
+
+&lt;p&gt;계산기는 세 단계로 움직입니다. 첫째, 공백 손실은 월 소득 3,000,000원에 공백 3개월을 곱해 9,000,000원이 됩니다. 둘째, 전환 총비용은 전환 교육비 3,000,000원과 공백 손실 9,000,000원을 더해 12,000,000원입니다. 셋째, 스킬 교체 비율은 10개 중 보유 성장 스킬 4개를 빼고 10으로 나누어 6개를 새로 채워야 한다는 비율로 표시됩니다. 12개월 준비 시 월 저축액은 총비용 12,000,000원을 12로 나눈 1,000,000원입니다.&lt;/p&gt;
+
+
+&lt;p&gt;여기서 공백 손실 9,000,000원은 “일을 쉬는 동안 줄어드는 소득”입니다. 교육비 3,000,000원보다 큽니다. 그래서 전환 비용을 줄이는 가장 빠른 방법은 교육비를 깎는 것이 아니라 공백 개월을 줄이는 것입니다. 물론 공백 없이 준비하면 총비용은 교육비 3,000,000원까지 내려갑니다. 반대로 공백 6개월이면 공백 손실 18,000,000원에 교육비 3,000,000원이 더해져 총비용 21,000,000원이 됩니다. 같은 교육을 받아도 공백이 길어지면 비용 구조가 완전히 달라집니다.&lt;/p&gt;
+
+
+
+&lt;h2&gt;같은 입력, 다른 시나리오 비교&lt;/h2&gt;
+
+&lt;p&gt;아래 표는 아래 시나리오를 그대로 사용합니다. 입력은 전환 교육비 3,000,000원, 월 소득 3,000,000원, 보유 성장 스킬 4개로 같고, 공백 개월만 3개월, 0개월, 6개월로 달리한 결과입니다. 같은 사람이 같은 교육을 받아도 공백이 없으면 3,000,000원, 공백 3개월이면 12,000,000원, 공백 6개월이면 21,000,000원입니다.&lt;/p&gt;
+
+&lt;table&gt;
+  &lt;caption&gt;직무 전환 총비용 계산&lt;/caption&gt;
+  &lt;thead&gt;
+    &lt;tr&gt;
+      &lt;th&gt;Scenario&lt;/th&gt;
+      &lt;th&gt;Headline&lt;/th&gt;
+    &lt;/tr&gt;
+  &lt;/thead&gt;
+  &lt;tbody&gt;
+    &lt;tr&gt;
+      &lt;td&gt;공백 3개월&lt;/td&gt;
+      &lt;td&gt;12,000,000&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;공백 없음&lt;/td&gt;
+      &lt;td&gt;3,000,000&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;공백 6개월&lt;/td&gt;
+      &lt;td&gt;21,000,000&lt;/td&gt;
+    &lt;/tr&gt;
+  &lt;/tbody&gt;
+&lt;/table&gt;
+&lt;div class=&quot;ocd19-chart ocd19-split_compare&quot; data-vp-dataset=&quot;79138c562fdc&quot; data-vp-intent=&quot;compare&quot; style=&quot;text-align:left;background:#f8fafc;border:1px solid #e2e8f0;border-radius:12px;padding:18px 20px;margin:26px 0;&quot;&gt;
+&lt;p style=&quot;margin:0 0 4px;font-size:15px;font-weight:700;color:#0f172a;line-height:1.35;&quot;&gt;직무 전환 총비용 계산 — Headline — 최저 vs 최고&lt;/p&gt;
+&lt;div style=&quot;display:flex;flex-wrap:wrap;gap:12px;&quot;&gt;
+&lt;div style=&quot;flex:1 1 240px;min-width:0;background:#ffffff;border:1px solid #dbe3f0;border-radius:10px;overflow:hidden;&quot;&gt;
+&lt;div style=&quot;background:#10b981;color:#ffffff;padding:10px 14px;font-size:13.5px;font-weight:700;line-height:1.3;&quot;&gt;공백 없음&lt;/div&gt;
+&lt;div style=&quot;padding:12px 14px;&quot;&gt;
+&lt;div style=&quot;font-size:12.5px;line-height:1.5;color:#334155;padding:6px 0;border-top:1px solid #eef2f7;&quot;&gt;&lt;span style=&quot;font-weight:700;color:#0f172a;&quot;&gt;값&lt;/span&gt; 3,000,000&lt;/div&gt;
+&lt;/div&gt;&lt;/div&gt;
+&lt;div style=&quot;flex:1 1 240px;min-width:0;background:#ffffff;border:1px solid #dbe3f0;border-radius:10px;overflow:hidden;&quot;&gt;
+&lt;div style=&quot;background:#1d4ed8;color:#ffffff;padding:10px 14px;font-size:13.5px;font-weight:700;line-height:1.3;&quot;&gt;공백 6개월&lt;/div&gt;
+&lt;div style=&quot;padding:12px 14px;&quot;&gt;
+&lt;div style=&quot;font-size:12.5px;line-height:1.5;color:#334155;padding:6px 0;border-top:1px solid #eef2f7;&quot;&gt;&lt;span style=&quot;font-weight:700;color:#0f172a;&quot;&gt;값&lt;/span&gt; 21,000,000&lt;/div&gt;
+&lt;div style=&quot;font-size:12.5px;line-height:1.5;color:#334155;padding:6px 0;border-top:1px solid #eef2f7;&quot;&gt;&lt;span style=&quot;font-weight:700;color:#0f172a;&quot;&gt;최저 대비&lt;/span&gt; 700%&lt;/div&gt;
+&lt;/div&gt;&lt;/div&gt;
+&lt;/div&gt;
+&lt;p style=&quot;margin:12px 0 0;font-size:11.5px;line-height:1.5;color:#64748b;&quot;&gt;본문 표의 수치를 그대로 옮긴 것&lt;/p&gt;
+&lt;/div&gt;
+
+&lt;figure&gt;&lt;img src=&quot;https://images.pexels.com/photos/6170173/pexels-photo-6170173.jpeg?auto=compress&amp;amp;amp;cs=tinysrgb&amp;amp;amp;h=650&amp;amp;amp;w=940&amp;amp;amp;auto=compress&amp;amp;amp;cs=tinysrgb&amp;amp;amp;w=1200&quot; alt=&quot;person comparing skill checklists on desk&quot; loading=&quot;lazy&quot; style=&quot;width:100%;height:auto;&quot;&gt;&lt;/figure&gt;
+
+&lt;p&gt;표를 읽을 때는 총비용만 보지 말고 공백 손실과 스킬 교체 비율을 같이 봐야 합니다. 공백 없음 시나리오의 총비용 3,000,000원은 교육비만 남긴 숫자입니다. 공백 3개월의 총비용 12,000,000원 중 9,000,000원이 공백 손실입니다. 공백 6개월의 총비용 21,000,000원 중 18,000,000원이 공백 손실입니다. 즉 공백 개월이 늘어날수록 교육비보다 소득 손실이 더 크게 움직입니다. 전환 계획을 세울 때 “몇 개월 안에 끝낼 수 있는가”가 예산보다 먼저 나오는 이유입니다.&lt;/p&gt;
+
+
+
+&lt;h2&gt;직무 재설계 59% 시대, 내 자리 불안의 정체&lt;/h2&gt;
+
+&lt;p&gt;직무 재설계 계획 59%는 고용주가 직무의 내용을 바꿀 계획을 갖고 있다는 뜻입니다. 내 자리 불안은 채용 감소 뉴스만으로 생기지 않습니다. 채용이 늘어도 직무 요건이 바뀌면 기존 스킬의 가치가 달라집니다. 한국 AI 지목 48%는 그 변화의 방향을 보여줍니다. AI가 모든 직무를 없앤다는 뜻이 아니라, AI를 전제로 직무가 다시 설계될 수 있다는 신호입니다. 내부 전환 50%는 회사가 그 재설계를 외부 채용만으로 해결하지 않겠다는 뜻이기도 합니다.&lt;/p&gt;
+
+&lt;p&gt;성장 직무 경로의 약 60%가 직무군 이동을 필요로 한다는 점도 중요합니다. 직무군 이동은 같은 회사 안에서 부서만 바뀌는 수준이 아닐 수 있습니다. 요구 스킬의 묶음이 달라지는 이동입니다. 이때 발생하는 비용이 교육비와 공백 손실입니다. 계산기의 스킬 교체 비율은 10개 중 보유 성장 스킬 4개를 기준으로 6개를 새로 채워야 한다는 식으로 보여줍니다. 숫자가 높을수록 전환 교육의 양이 많아지고, 공백이 길어질 가능성도 커집니다.&lt;/p&gt;
+&lt;p&gt;자료: &lt;a href=&quot;https://www.weforum.org&quot; rel=&quot;nofollow noopener noreferrer&quot;&gt;WEF Future of Jobs Report 2027 p.207&lt;/a&gt;&lt;/p&gt;
+
+
+
+&lt;h2&gt;전환 비용을 줄이는 현실적인 순서&lt;/h2&gt;
+
+&lt;p&gt;첫 번째는 공백을 줄이는 것입니다. 기본 계산에서 공백 3개월은 9,000,000원의 소득 손실을 만듭니다. 공백 없음 시나리오의 총비용 3,000,000원과 비교하면 차이가 큽니다. 물론 모든 전환을 재직 중에 끝낼 수는 없습니다. 그러나 교육 기간을 자르는 것이 아니라, 교육과 지원을 겹쳐 공백 개월을 줄이는 방식이 비용에 더 직접적으로 영향을 줍니다. 계산기에서 공백 개월을 0으로 바꾸면 총비용이 3,000,000원으로 내려가는 것을 바로 확인할 수 있습니다.&lt;/p&gt;
+
+&lt;p&gt;두 번째는 스킬 교체 비율을 낮추는 것이 아니라, 교체할 스킬을 좁히는 것입니다. 보유 성장 스킬 4개를 10개 중 몇 개로 볼 것인지는 계산기의 입력값입니다. 이 값을 올리려면 내가 가진 스킬을 성장 스킬 목록과 대조해야 합니다. 직무 재설계 59%와 내부 전환 50%는 회사가 이미 직무 전환을 계획하고 있을 가능성을 보여줍니다. 그 계획 안에서 내가 어떤 스킬을 인정받을 수 있는지 확인하는 것이 교육비를 쓰기 전에 할 일입니다.&lt;/p&gt;
+&lt;div class=&quot;ocd19-chart ocd19-threshold&quot; data-vp-dataset=&quot;44aef2d32e44&quot; data-vp-intent=&quot;threshold&quot; style=&quot;text-align:left;background:#f8fafc;border:1px solid #e2e8f0;border-radius:12px;padding:18px 20px;margin:26px 0;&quot;&gt;
+&lt;p style=&quot;margin:0 0 4px;font-size:15px;font-weight:700;color:#0f172a;line-height:1.35;&quot;&gt;계산기가 답을 거부하는 경우&lt;/p&gt;
+&lt;p style=&quot;margin:0 0 16px;font-size:12.5px;line-height:1.5;color:#64748b;&quot;&gt;월 소득이 0이면 공백 손실을 계산할 수 없다.&lt;/p&gt;
+&lt;div style=&quot;display:flex;flex-wrap:wrap;gap:8px;&quot;&gt;&lt;div style=&quot;flex:1 1 110px;min-width:0;background:#ffffff;border:1px solid #dbe3f0;border-top:4px solid #10b981;border-radius:8px;padding:10px 12px;&quot;&gt;&lt;div style=&quot;font-size:11px;font-weight:700;color:#64748b;line-height:1.35;margin:0 0 3px;&quot;&gt;정상 입력&lt;/div&gt;&lt;div style=&quot;font-size:12px;color:#334155;line-height:1.4;margin:0 0 5px;&quot;&gt;&lt;/div&gt;&lt;div style=&quot;font-size:15px;font-weight:700;color:#0f172a;line-height:1.3;&quot;&gt;전환 총비용(원)&lt;/div&gt;&lt;/div&gt;&lt;div style=&quot;flex:1 1 110px;min-width:0;background:#ffffff;border:1px solid #dbe3f0;border-top:4px solid #dc2626;border-radius:8px;padding:10px 12px;&quot;&gt;&lt;div style=&quot;font-size:11px;font-weight:700;color:#64748b;line-height:1.35;margin:0 0 3px;&quot;&gt;게이트 밖 입력&lt;/div&gt;&lt;div style=&quot;font-size:12px;color:#334155;line-height:1.4;margin:0 0 5px;&quot;&gt;&lt;/div&gt;&lt;div style=&quot;font-size:15px;font-weight:700;color:#0f172a;line-height:1.3;&quot;&gt;월 소득을 입력하세요.&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;
+&lt;p style=&quot;margin:12px 0 0;font-size:12.5px;line-height:1.5;color:#b91c1c;font-weight:700;&quot;&gt;&amp;#9888; 월 소득이 0이면 공백 손실을 계산할 수 없다.&lt;/p&gt;
+&lt;/div&gt;
+
+
+&lt;p&gt;세 번째는 12개월 준비 시 월 저축액 1,000,000원을 기준으로 현금 흐름을 짜는 것입니다. 총비용 12,000,000원을 12로 나눈 값입니다. 이 금액은 교육비와 공백 손실을 함께 고려한 월 부담입니다. 월 소득 3,000,000원인 사람에게 1,000,000원은 작지 않습니다. 그래서 전환을 “결심”의 문제로 두지 말고, 공백을 줄일 달, 교육비를 나눌 달, 스킬 검증을 끝낼 달로 쪼개야 합니다.&lt;/p&gt;
+
+
+
+&lt;h2&gt;채용 증가 54%를 내 기회로 바꾸는 확인법&lt;/h2&gt;
+
+
+&lt;p&gt;한국 인력 증가 54%는 전체 고용주 전망입니다. 내 회사가 그 54% 안에 있는지는 별도 문제입니다. 확인할 것은 채용 공고의 변화입니다. 같은 직무명의 공고가 올라와도 요구 스킬이 달라졌는지, 업무 범위에 새로운 도구나 협업 방식이 들어갔는지 봐야 합니다. 직무 재설계 계획 59%는 이런 변화가 우연이 아니라 계획된 움직임일 수 있음을 보여줍니다. 내 자리 불안을 줄이는 첫 단계는 뉴스의 54%를 내 직무의 공고 문장과 대조하는 것입니다.&lt;/p&gt;
+
+&lt;p&gt;두 번째 확인은 성장 스킬 목록과 보유 스킬의 대조입니다. 계산기에서 보유 성장 스킬 4개를 넣으면 스킬 교체 비율이 계산됩니다. 이 비율은 “내가 부족한 스킬 개수”를 보여주는 신호입니다. 약 60%의 성장 직무 경로가 직무군 이동을 필요로 한다면, 같은 직무군 안에서만 스킬을 쌓는 것으로는 부족할 수 있습니다. 내부 전환 50%가 열려 있는 회사라면, 이동 가능한 직무군을 먼저 확인하고 그에 맞는 교육비를 배분해야 합니다.&lt;/p&gt;
+
+
+
+
+
+
+&lt;h2&gt;FAQ&lt;/h2&gt;
+
+&lt;h3&gt;한국 고용주 54%가 인력을 늘린다는데 왜 내 자리는 불안할까요?&lt;/h3&gt;
+
+&lt;p&gt;54%는 고용주 전망이고, 같은 보고서의 직무 재설계 계획은 59%입니다. 인력을 늘리는 회사도 직무 내용을 바꿀 수 있습니다. 내 자리 불안은 채용 숫자 하나가 아니라 직무 재설계와 스킬 요건 변화에서 나옵니다. 내부 전환 50%와 한국 AI 지목 48%도 함께 보면, 채용 증가와 직무 변화가 동시에 오는 구조를 확인할 수 있습니다.&lt;/p&gt;
+
+&lt;h3&gt;직무 전환 총비용 12,000,000원은 어떤 조건인가요?&lt;/h3&gt;
+
+&lt;p&gt;전환 교육비 3,000,000원, 월 소득 3,000,000원, 공백 3개월, 보유 성장 스킬 4개를 기본값으로 넣은 결과입니다. 공백 손실은 월 소득 3,000,000원에 공백 3개월을 곱한 9,000,000원이고, 여기에 교육비 3,000,000원을 더해 총비용 12,000,000원이 됩니다. 12개월 준비 시 월 저축액은 1,000,000원입니다.&lt;/p&gt;
+
+&lt;h3&gt;공백을 줄이면 비용이 얼마나 달라지나요?&lt;/h3&gt;
+
+&lt;p&gt;공백 없음 시나리오의 총비용은 3,000,000원입니다. 공백 3개월은 12,000,000원, 공백 6개월은 21,000,000원입니다. 같은 교육비 3,000,000원을 쓰더라도 공백 손실이 0원, 9,000,000원, 18,000,000원으로 달라지기 때문입니다. 전환 비용을 줄이려면 교육비만 보지 말고 공백 개월을 먼저 조정해야 합니다.&lt;/p&gt;
+
+&lt;h3&gt;스킬 교체 비율은 어떻게 읽어야 하나요?&lt;/h3&gt;
+&lt;figure&gt;&lt;img src=&quot;https://images.pexels.com/photos/5668852/pexels-photo-5668852.jpeg?auto=compress&amp;amp;amp;cs=tinysrgb&amp;amp;amp;h=650&amp;amp;amp;w=940&amp;amp;amp;auto=compress&amp;amp;amp;cs=tinysrgb&amp;amp;amp;w=1200&quot; alt=&quot;job interview preparation with notebook and laptop&quot; loading=&quot;lazy&quot; style=&quot;width:100%;height:auto;&quot;&gt;&lt;/figure&gt;
+
+&lt;p&gt;10개 중 보유 성장 스킬 4개를 기준으로 하면 6개를 새로 채워야 한다는 비율이 계산됩니다. 이 값은 교육 계획의 범위를 보여줍니다. 성장 직무 경로의 약 60%가 직무군 이동을 필요로 한다는 점을 감안하면, 보유 스킬 4개만으로 같은 직무군에 머무르기 어려울 수 있습니다. 계산기에서 보유 성장 스킬 개수를 바꾸면 교체 비율이 바로 달라집니다.&lt;/p&gt;
+
+&lt;h3&gt;직무 재설계 59%는 개인에게 어떤 의미인가요?&lt;/h3&gt;
+
+&lt;p&gt;고용주가 직무를 다시 설계할 계획을 갖고 있다는 뜻입니다. 내 직무가 그 대상인지 확인하려면 채용 공고의 요구 스킬과 업무 범위 변화를 봐야 합니다. 한국 AI 지목 48%는 AI가 직무 변화의 요인으로 지목되고 있음을 보여줍니다. 내부 전환 50%가 있는 회사라면, 외부 지원 전에 사내 이동 가능성을 먼저 확인하는 편이 비용을 낮출 수 있습니다.&lt;/p&gt;
+
+&lt;h2&gt;지금 확인할 것&lt;/h2&gt;
+
+&lt;p&gt;첫째, 내 직무가 재설계 대상인지 채용 공고 변화로 확인합니다. 둘째, 성장 스킬 목록과 보유 스킬을 대조합니다. 셋째, 전환 교육비와 공백 개월을 계산기에 넣어 총비용을 확인합니다. 계산기에서 공백 3개월, 공백 없음, 공백 6개월을 차례로 바꿔 보면 12,000,000원, 3,000,000원, 21,000,000원의 차이를 바로 볼 수 있습니다. 내 숫자로 다시 계산할 때 비로소 54% 뉴스가 내 직무의 결정으로 바뀝니다.&lt;/p&gt;
+
+
+
+
+
+
+&lt;h2&gt;함께 보면 좋은 글&lt;/h2&gt;&lt;p&gt;아래 글도 함께 확인해 보세요.&lt;/p&gt;&lt;ul style=&quot;margin:1em 0;padding:14px 16px;background:#f8fafc;border:1px solid #dbe4f0;border-radius:12px;&quot;&gt;&lt;li&gt;&lt;a href=&quot;https://cashpond.kr/entry/korea-training-gap-self-fund-calculator&quot;&gt;한국 근로자 100명 중 16명은 훈련을 못 받을 수 있다 — 월 30만 원씩 모으면 교육비 얼마까지 버틸까&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://cashpond.kr/entry/bank-of-korea-raises-base-rate-to-3-25&quot;&gt;한국은행 기준금리 3.25% 인상, 내 대출이자에 미치는 영향&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;</description>
+    <category>생활금융·지원금</category>
+    <pubDate>Thu, 17 Dec 2026 21:58:27 +0900</pubDate>
+  </item>
   <item>
     <title>캐셔 1,100만 개 감소 전망 — 계산대 뒤 월급이 끊기기 전에 필요한 비상금 개월 수</title>
     <link>https://cashpond.kr/entry/cashier-decline-runway-calculator</link>
@@ -5523,21 +5783,7 @@ run();
     <category>생활금융·지원금</category>
     <pubDate>Tue, 01 Dec 2026 09:17:15 +0900</pubDate>
   </item>
-  <item>
-    <title>개인정보 열람 청구 시 법제처 법령정보총괄과 연락처 확인</title>
-    <link>https://cashpond.kr/entry/privacy-access-request-guide</link>
-    <guid isPermaLink="true">https://cashpond.kr/entry/privacy-access-request-guide</guid>
-    <description>&lt;h1&gt;개인정보 열람 청구 시 법제처 법령정보총괄과 연락처 확인&lt;/h1&gt;
-&lt;p data-ke-size=&quot;size16&quot;&gt;개인정보 열람 청구는 법제처 법령정보총괄과에 문의하면 됩니다. 담당자는 양원준, 전화 &lt;a href=&quot;https://www.easylaw.go.kr/CSP/CnpClsMainBtr.laf?ccfNo=3&amp;amp;cciNo=2&amp;amp;cnpClsNo=1&amp;amp;csmSeq=1771&amp;amp;menuType=cnpcls&amp;amp;popMenu=ov&quot; rel=&quot;nofollow noopener noreferrer&quot;&gt;044-200-6781&lt;/a&gt;, 팩스 &lt;a href=&quot;https://www.easylaw.go.kr/CSP/CnpClsMainBtr.laf?ccfNo=3&amp;amp;cciNo=2&amp;amp;cnpClsNo=1&amp;amp;csmSeq=1771&amp;amp;menuType=cnpcls&amp;amp;popMenu=ov&quot; rel=&quot;nofollow noopener noreferrer&quot;&gt;044-200-6974&lt;/a&gt;, 이메일 &lt;a href=&quot;mailto:wjyang81@korea.kr&quot;&gt;wjyang81@korea.kr&lt;/a&gt;입니다. 전화는 실시간 문의와 진행 상황 확인에, 팩스는 청구서와 동의서 같은 서면 제출에 사용합니다. 분쟁이 생기면 개인정보분쟁조정위원회 &lt;a href=&quot;https://www.kopico.go.kr/main.do&quot; rel=&quot;nofollow noopener noreferrer&quot;&gt;1833-6972&lt;/a&gt;, 침해가 의심되면 침해신고센터 &lt;a href=&quot;https://www.privacy.go.kr&quot; rel=&quot;nofollow noopener noreferrer&quot;&gt;118&lt;/a&gt;에 연락하고, 범죄가 개입되면 경찰 &lt;a href=&quot;https://ecrm.police.go.kr&quot; rel=&quot;nofollow noopener noreferrer&quot;&gt;182&lt;/a&gt;, 행정 처분에 불복하면 중앙행정심판위원회 &lt;a href=&quot;https://www.simpan.go.kr&quot; rel=&quot;nofollow noopener noreferrer&quot;&gt;110&lt;/a&gt;으로 구제받을 수 있습니다. 아래에서 연락처별 용도와 절차를 순서대로 확인해 주세요.&lt;/p&gt;
-&lt;h3 data-ke-size=&quot;size23&quot;&gt;핵심 요약&lt;/h3&gt;
-&lt;ul data-ke-list-type=&quot;disc&quot; style=&quot;list-style-type: disc;&quot;&gt;
-&lt;li&gt;담당 부서: 법제처 법령정보총괄과, 담당자 양원준 — 전화 044-200-6781, 팩스 044-200-6974, 이메일 &lt;a href=&quot;mailto:wjyang81@korea.kr&quot;&gt;wjyang81@korea.kr&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;전화는 실시간 문의와 진행 상황 확인에, 팩스는 청구서와 동의서 같은 서면 제출에 사용한다&lt;/li&gt;
-&lt;li&gt;처리 기한: 열람·정정·삭제·처리정지 요구는 모두 요구를 받은 날부터 10일 안에 처리 결과를 통지받는다&lt;/li&gt;
-&lt;li&gt;분쟁 조정: 개인정보분쟁조정위원회 &lt;a href=&quot;https://www.kopico.go</description>
-    <category>생활금융·지원금</category>
-    <pubDate>Tue, 01 Dec 2026 08:51:40 +0900</pubDate>
-  </item>
+
 
 
 
