@@ -2699,6 +2699,30 @@ run();
 &lt;p&gt;주휴수당 계산 2026의 핵심은 “법 조문에 금액식이 없다”는 점입니다. 근로기준법 제55조의 유급휴일과 시행령 별표 2의 단시간근로자 1일 소정근로시간 규정을 조합해야 금액이 나옵니다. 그래서 인터넷에 떠도는 “주 15시간 이상이면 무조건 하루치”라는 말만으로는 부족합니다. 내 주 소정근로시간, 통상근로자의 1주 소정근로일수, 그 주 개근 여부를 함께 넣어야 합니다.&lt;/p&gt;
 
 &lt;p&gt;먼저 지급 조건입니다. 4주 평균 1주 소정근로 15시간 이상이어야 하고, 그 주 소정근로일을 개근해야 합니다. 여기서 중요한 말은 “실제 근무시간”이 아니라 “계약으로 정한 소정근로시간”입니다. 계약서에 주 15시간으로 적혀 있으면 실제로 더 일한 주가 있더라도 계산의 기준은 계약서의 소정근로시간입니다. 반대로 계약서에 시간이 없으면 근무표나 문자로 정해진 시간을 확인해야 합니다.&lt;/p&gt;
+&lt;div class=&quot;ocd19-chart ocd19-flow&quot; data-vp-dataset=&quot;ea6d08d55088&quot; data-vp-intent=&quot;process&quot; data-vp-steps=&quot;3&quot; style=&quot;text-align:left;background:#f8fafc;border:1px solid #e2e8f0;border-radius:12px;padding:18px 20px;margin:26px 0;&quot;&gt;
+&lt;p style=&quot;margin:0 0 4px;font-size:15px;font-weight:700;color:#0f172a;line-height:1.35;&quot;&gt;계산기가 내 숫자로 하는 일&lt;/p&gt;
+&lt;p style=&quot;margin:0 0 16px;font-size:12.5px;line-height:1.5;color:#64748b;&quot;&gt;입력, 계산, 핵심 결과 순서&lt;/p&gt;
+&lt;div style=&quot;display:flex;flex-wrap:wrap;align-items:stretch;gap:8px;&quot;&gt;
+&lt;div style=&quot;flex:1 1 150px;min-width:0;background:#ffffff;border:1px solid #dbe3f0;border-radius:10px;padding:12px 12px 14px;&quot;&gt;
+&lt;div style=&quot;font-size:10.5px;font-weight:700;letter-spacing:0.05em;text-transform:uppercase;color:#1d4ed8;margin:0 0 4px;&quot;&gt;단계 1&lt;/div&gt;
+&lt;div style=&quot;font-size:13px;font-weight:700;color:#0f172a;line-height:1.3;margin:0 0 4px;&quot;&gt;입력값 넣기&lt;/div&gt;
+&lt;div style=&quot;font-size:11.5px;color:#334155;line-height:1.45;&quot;&gt;시급(원) · 1주 소정근로시간 · 통상근로자의 1주 소정근로일수&lt;/div&gt;
+&lt;/div&gt;
+&lt;div style=&quot;flex:0 0 auto;align-self:center;font-size:15px;line-height:1;color:#cbd5e1;&quot;&gt;&amp;rarr;&lt;/div&gt;
+&lt;div style=&quot;flex:1 1 150px;min-width:0;background:#ffffff;border:1px solid #dbe3f0;border-radius:10px;padding:12px 12px 14px;&quot;&gt;
+&lt;div style=&quot;font-size:10.5px;font-weight:700;letter-spacing:0.05em;text-transform:uppercase;color:#1d4ed8;margin:0 0 4px;&quot;&gt;단계 2&lt;/div&gt;
+&lt;div style=&quot;font-size:13px;font-weight:700;color:#0f172a;line-height:1.3;margin:0 0 4px;&quot;&gt;계산 실행&lt;/div&gt;
+&lt;div style=&quot;font-size:11.5px;color:#334155;line-height:1.45;&quot;&gt;2026 주휴수당 계산&lt;/div&gt;
+&lt;/div&gt;
+&lt;div style=&quot;flex:0 0 auto;align-self:center;font-size:15px;line-height:1;color:#cbd5e1;&quot;&gt;&amp;rarr;&lt;/div&gt;
+&lt;div style=&quot;flex:1 1 150px;min-width:0;background:#ffffff;border:1px solid #dbe3f0;border-radius:10px;padding:12px 12px 14px;&quot;&gt;
+&lt;div style=&quot;font-size:10.5px;font-weight:700;letter-spacing:0.05em;text-transform:uppercase;color:#1d4ed8;margin:0 0 4px;&quot;&gt;단계 3&lt;/div&gt;
+&lt;div style=&quot;font-size:13px;font-weight:700;color:#0f172a;line-height:1.3;margin:0 0 4px;&quot;&gt;결과 확인&lt;/div&gt;
+&lt;div style=&quot;font-size:11.5px;color:#334155;line-height:1.45;&quot;&gt;주휴수당(1주)&lt;/div&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+
 
 &lt;p&gt;주 15시간 미만은 근로기준법 제18조③에 따라 주휴수당 대상에서 아예 제외됩니다. 그래서 주 14시간은 0원입니다. 주 15시간 경계는 대상이 되며, 2026년 시급 10,320원 기준 주 15시간 주휴수당은 30,960원입니다. “한 주만 15시간을 넘었다”가 아니라 “4주 평균”으로 15시간을 넘는지 봐야 한다는 점도 놓치기 쉽습니다.&lt;/p&gt;
 
@@ -2728,9 +2752,9 @@ function ev(n,sc){var op=n.op;
  if(op===&quot;and&quot;)return n.values.every(function(v){return !!ev(v,sc);});
  if(op===&quot;or&quot;)return n.values.some(function(v){return !!ev(v,sc);});
  if(op===&quot;not&quot;)return !ev(n.value,sc);
- if(op===&quot;round&quot;)return Math.round(ev(n.value,sc));
- if(op===&quot;floor&quot;)return Math.floor(ev(n.value,sc));
- if(op===&quot;ceil&quot;)return Math.ceil(ev(n.value,sc));
+ if(op===&quot;round&quot;){var d=n.digits||0,m=Math.pow(10,d),v=ev(n.value,sc);return Math.sign(v)*Math.round(Math.abs(v)*m)/m;}
+ if(op===&quot;floor&quot;){var d=n.digits||0,m=Math.pow(10,d);return Math.floor(ev(n.value,sc)*m+1e-9)/m;}
+ if(op===&quot;ceil&quot;){var d=n.digits||0,m=Math.pow(10,d);return Math.ceil(ev(n.value,sc)*m-1e-9)/m;}
  if(op===&quot;abs&quot;)return Math.abs(ev(n.value,sc));
  if(op===&quot;neg&quot;)return -ev(n.value,sc);
  if(op===&quot;lt&quot;)return ev(n.left,sc)&lt;ev(n.right,sc);
@@ -2804,13 +2828,13 @@ root.querySelectorAll(&quot;select,input&quot;).forEach(function(el){
 run();
 })();
 &lt;/script&gt;&lt;/div&gt;
-&lt;figure&gt;&lt;img src=&quot;https://images.pexels.com/photos/3760606/pexels-photo-3760606.jpeg?auto=compress&amp;amp;cs=tinysrgb&amp;amp;h=650&amp;amp;w=940&amp;amp;auto=compress&amp;amp;cs=tinysrgb&amp;amp;w=1200&quot; alt=&quot;Asian businessman in suit checking time while on phone outdoors.&quot; loading=&quot;lazy&quot; style=&quot;width:100%;height:auto;&quot;&gt;&lt;/figure&gt;
+&lt;figure&gt;&lt;img src=&quot;https://images.pexels.com/photos/3760606/pexels-photo-3760606.jpeg?auto=compress&amp;amp;amp;amp;amp;amp;cs=tinysrgb&amp;amp;amp;amp;amp;amp;h=650&amp;amp;amp;amp;amp;amp;w=940&amp;amp;amp;amp;amp;amp;auto=compress&amp;amp;amp;amp;amp;amp;cs=tinysrgb&amp;amp;amp;amp;amp;amp;w=1200&quot; alt=&quot;part time worker checking contract hours&quot; loading=&quot;lazy&quot; style=&quot;width:100%;height:auto;&quot;&gt;&lt;/figure&gt;
 
 &lt;p&gt;&lt;/p&gt;
 
 &lt;h2&gt;같은 시급, 다른 주 소정근로시간 비교&lt;/h2&gt;
 
-&lt;p&gt;아래 표는 slot_table의 비교 시나리오를 그대로 옮긴 것입니다. 모든 값은 시급 10,320원, 5일제 기준입니다. 주 15시간 30,960원, 주 20시간 41,280원, 주 40시간 82,560원으로 주 소정근로시간에 비례합니다.&lt;/p&gt;
+&lt;p&gt;아래 표는 아래 비교 시나리오를 그대로 옮긴 것입니다. 모든 값은 시급 10,320원, 5일제 기준입니다. 주 15시간 30,960원, 주 20시간 41,280원, 주 40시간 82,560원으로 주 소정근로시간에 비례합니다.&lt;/p&gt;
 
 &lt;table&gt;
   &lt;caption&gt;주 15·20·30·40시간 주휴수당&lt;/caption&gt;
@@ -2843,8 +2867,6 @@ run();
 &lt;h2&gt;계산기에 넣는 세 가지 입력값&lt;/h2&gt;
 
 &lt;p&gt;2026 주휴수당 계산기는 시급, 1주 소정근로시간, 통상근로자의 1주 소정근로일수 세 가지를 입력받습니다. 기본값은 시급 10,320원, 1주 소정근로시간 40시간, 통상근로자의 1주 소정근로일수 5일입니다. 여기서 시급을 10,000원으로 바꾸면 주 36시간 6일제 시나리오처럼 60,000원이 나오는 식으로 금액이 달라집니다.&lt;/p&gt;
-&lt;figure&gt;&lt;img src=&quot;https://images.pexels.com/photos/36051523/pexels-photo-36051523.jpeg?auto=compress&amp;amp;cs=tinysrgb&amp;amp;h=650&amp;amp;w=940&amp;amp;auto=compress&amp;amp;cs=tinysrgb&amp;amp;w=1200&quot; alt=&quot;Smiling woman using a vintage payphone on a street in Jakarta, Indonesia.&quot; loading=&quot;lazy&quot; style=&quot;width:100%;height:auto;&quot;&gt;&lt;/figure&gt;
-
 
 &lt;p&gt;계산 결과는 주휴수당(1주), 주휴시간, 월 주휴수당(4.345주), 월 주휴시간, 15시간 이상 여부(1=대상)로 나옵니다. 월 환산은 4.345주를 곱합니다. 주 40시간 5일제라면 주휴시간 8시간, 주휴수당 82,560원, 월 주휴수당은 82,560원 × 4.345주로 계산됩니다. 주 20시간 5일제라면 주휴시간 4시간, 주휴수당 41,280원이 기준입니다.&lt;/p&gt;
 
@@ -2855,9 +2877,16 @@ run();
 &lt;h2&gt;개근 조건과 4주 평균, 헷갈리는 지점&lt;/h2&gt;
 
 &lt;p&gt;주휴수당은 “그 주 소정근로일 개근”이 조건입니다. 지각이나 조퇴가 있었다고 무조건 0원이 되는 것은 아니지만, 결근이 한 번이라도 있으면 그 주는 0원으로 계산하는 것이 계산기의 기준입니다. 병가, 연차, 공휴일 등 회사 규정에 따라 처리 방식이 달라질 수 있으므로 계약서와 취업규칙을 함께 봐야 합니다.&lt;/p&gt;
+&lt;div class=&quot;ocd19-chart ocd19-threshold&quot; data-vp-dataset=&quot;a21a7ce2e2af&quot; data-vp-intent=&quot;threshold&quot; style=&quot;text-align:left;background:#f8fafc;border:1px solid #e2e8f0;border-radius:12px;padding:18px 20px;margin:26px 0;&quot;&gt;
+&lt;p style=&quot;margin:0 0 4px;font-size:15px;font-weight:700;color:#0f172a;line-height:1.35;&quot;&gt;계산기가 답을 거부하는 경우&lt;/p&gt;
+&lt;p style=&quot;margin:0 0 16px;font-size:12.5px;line-height:1.5;color:#64748b;&quot;&gt;한 주는 168시간이 최대입니다.&lt;/p&gt;
+&lt;div style=&quot;display:flex;flex-wrap:wrap;gap:8px;&quot;&gt;&lt;div style=&quot;flex:1 1 110px;min-width:0;background:#ffffff;border:1px solid #dbe3f0;border-top:4px solid #10b981;border-radius:8px;padding:10px 12px;&quot;&gt;&lt;div style=&quot;font-size:11px;font-weight:700;color:#64748b;line-height:1.35;margin:0 0 3px;&quot;&gt;정상 입력&lt;/div&gt;&lt;div style=&quot;font-size:12px;color:#334155;line-height:1.4;margin:0 0 5px;&quot;&gt;&lt;/div&gt;&lt;div style=&quot;font-size:15px;font-weight:700;color:#0f172a;line-height:1.3;&quot;&gt;주휴수당(1주)&lt;/div&gt;&lt;/div&gt;&lt;div style=&quot;flex:1 1 110px;min-width:0;background:#ffffff;border:1px solid #dbe3f0;border-top:4px solid #dc2626;border-radius:8px;padding:10px 12px;&quot;&gt;&lt;div style=&quot;font-size:11px;font-weight:700;color:#64748b;line-height:1.35;margin:0 0 3px;&quot;&gt;게이트 밖 입력&lt;/div&gt;&lt;div style=&quot;font-size:12px;color:#334155;line-height:1.4;margin:0 0 5px;&quot;&gt;&lt;/div&gt;&lt;div style=&quot;font-size:15px;font-weight:700;color:#0f172a;line-height:1.3;&quot;&gt;주 소정근로시간을 다시 입력하세요 (1~52시간).&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;
+&lt;p style=&quot;margin:12px 0 0;font-size:12.5px;line-height:1.5;color:#b91c1c;font-weight:700;&quot;&gt;&amp;#9888; 한 주는 168시간이 최대입니다.&lt;/p&gt;
+&lt;/div&gt;
+
 
 &lt;p&gt;4주 평균 1주 소정근로 15시간 이상인지도 중요합니다. 한 주만 15시간을 넘고 나머지 주가 14시간이면 4주 평균이 15시간에 못 미칠 수 있습니다. 반대로 계약서에 주 15시간으로 정해져 있으면 실제 근무가 14시간인 주가 있더라도 소정근로시간 기준으로 대상 여부를 판단합니다. 이때 “소정근로일 개근”을 채웠는지가 별도로 붙습니다.&lt;/p&gt;
-&lt;figure&gt;&lt;img src=&quot;https://lh3.googleusercontent.com/d/19glSApSweb638_LQo4VDniew0-BjlSvw&quot; alt=&quot;차트: 2026 주휴수당 (시급 10,320원) — 주 40시간 82,560원, 30시간 61,920원, 20시간 41,280원, 15시간 30,960원. 14시간 이하는 0원.&quot; loading=&quot;lazy&quot; referrerpolicy=&quot;no-referrer&quot; style=&quot;width:100%;height:auto;&quot;&gt;&lt;figcaption&gt;주 40시간 82,560원, 30시간 61,920원, 20시간 41,280원, 15시간 30,960원. 14시간 이하는 0원.&lt;br&gt;자료: 근로기준법 제55조·제18조③, 시행령 별표 2, 고용노동부 상담 사례&lt;/figcaption&gt;&lt;/figure&gt;
+&lt;p&gt;자료: &lt;a href=&quot;https://www.law.go.kr&quot; rel=&quot;nofollow noopener noreferrer&quot;&gt;근로기준법 제55조&lt;/a&gt;·제18조③, 시행령 별표 2, &lt;a href=&quot;https://www.moel.go.kr&quot; rel=&quot;nofollow noopener noreferrer&quot;&gt;고용노동부 상담 사례&lt;/a&gt;&lt;/p&gt;
 
 &lt;p&gt;4인 이하 사업장도 근로기준법 제55조가 적용됩니다. “우리 회사는 5인 미만이라 주휴수당이 없다”는 말은 2026년에도 그대로 맞지 않습니다. 다만 근로기준법 제55조와 제18조③, 시행령 별표 2의 적용 관계를 사업장 상황에 맞춰 확인해야 하므로, 분쟁이 있으면 고용노동부 상담 사례를 참고해야 합니다.&lt;/p&gt;
 
@@ -2868,8 +2897,6 @@ run();
 
 &lt;h3&gt;2. 5일제와 6일제 중 무엇을 선택해야 하나요?&lt;/h3&gt;
 &lt;p&gt;같은 사업장의 통상근로자가 주 5일제로 운영되면 5일, 주 6일제로 운영되면 6일을 선택합니다. 5일제 공식은 주 소정근로 ÷ 40 × 8 × 시급이고, 6일제는 주 소정근로 ÷ 6(8시간 상한)입니다. 주 36시간 6일제, 시급 10,000원이면 60,000원입니다.&lt;/p&gt;
-&lt;figure&gt;&lt;img src=&quot;https://images.pexels.com/photos/5265153/pexels-photo-5265153.jpeg?auto=compress&amp;amp;cs=tinysrgb&amp;amp;h=650&amp;amp;w=940&amp;amp;auto=compress&amp;amp;cs=tinysrgb&amp;amp;w=1200&quot; alt=&quot;Side view of gorgeous young ethnic female tourist in bikini relaxing on comfy rattan sun lounger and browsing smartphone during summer holidays in modern hotel&quot; loading=&quot;lazy&quot; style=&quot;width:100%;height:auto;&quot;&gt;&lt;/figure&gt;
-
 
 &lt;h3&gt;3. 주 40시간 주휴수당은 얼마인가요?&lt;/h3&gt;
 &lt;p&gt;2026년 시급 10,320원, 5일제 기준으로 82,560원입니다. 주 20시간은 41,280원, 주 15시간은 30,960원입니다.&lt;/p&gt;
@@ -2877,15 +2904,16 @@ run();
 &lt;h3&gt;4. 월급에 주휴수당이 포함되어 있으면 따로 계산하지 않아도 되나요?&lt;/h3&gt;
 &lt;p&gt;월급에 포함되어 있더라도 주 소정근로시간과 통상근로자의 1주 소정근로일수로 주휴수당이 얼마인지 확인해야 합니다. 계산기의 월 주휴수당(4.345주) 결과와 급여명세서를 비교해 보세요.&lt;/p&gt;
 
-&lt;h2&gt;함께 보면 좋은 글&lt;/h2&gt;&lt;p&gt;아래 글도 함께 확인해 보세요.&lt;/p&gt;&lt;ul style=&quot;margin:1em 0;padding:14px 16px;background:#f8fafc;border:1px solid #dbe4f0;border-radius:12px;&quot;&gt;&lt;li&gt;&lt;a href=&quot;https://cashpond.kr/entry/privacy-access-request-guide&quot;&gt;개인정보 열람 청구 시 법제처 법령정보총괄과 연락처 확인&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://cashpond.kr/entry/korea-virtual-asset-tax-guide&quot;&gt;가상자산 분리과세 실무 정리: 소득금액 계산·취득가액·신고 절차&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;
+
 
 
 
 &lt;h2&gt;지금 바로 확인할 것&lt;/h2&gt;
 
 &lt;p&gt;내 계약서의 1주 소정근로시간을 확인한 뒤, 통상근로자의 1주 소정근로일수가 5일인지 6일인지 선택해 계산기에 넣어 보세요. 시급 10,320원, 주 40시간, 5일제라면 82,560원이 나오고, 주 20시간은 41,280원, 주 15시간은 30,960원이 나옵니다. 주 14시간을 넣으면 0원으로 표시됩니다. 계산 결과의 주휴시간과 월 주휴수당(4.345주)까지 확인하고, 다음 급여일의 급여명세서와 비교해 보세요.&lt;/p&gt;
-&lt;figure&gt;&lt;img src=&quot;https://images.pexels.com/photos/7845152/pexels-photo-7845152.jpeg?auto=compress&amp;amp;cs=tinysrgb&amp;amp;h=650&amp;amp;w=940&amp;amp;auto=compress&amp;amp;cs=tinysrgb&amp;amp;w=1200&quot; alt=&quot;Woman in business attire analyzing documents at her office desk with reports and graphs.&quot; loading=&quot;lazy&quot; style=&quot;width:100%;height:auto;&quot;&gt;&lt;/figure&gt;
-&lt;figure&gt;&lt;img src=&quot;https://images.pexels.com/photos/5537794/pexels-photo-5537794.jpeg?auto=compress&amp;amp;cs=tinysrgb&amp;amp;h=650&amp;amp;w=940&amp;amp;auto=compress&amp;amp;cs=tinysrgb&amp;amp;w=1200&quot; alt=&quot;An expert brewer inspecting wooden barrels for craft beer fermentation in a brewery cellar.&quot; loading=&quot;lazy&quot; style=&quot;width:100%;height:auto;&quot;&gt;&lt;/figure&gt;</description>
+&lt;figure&gt;&lt;img src=&quot;https://images.pexels.com/photos/36051523/pexels-photo-36051523.jpeg?auto=compress&amp;amp;amp;amp;amp;amp;cs=tinysrgb&amp;amp;amp;amp;amp;amp;h=650&amp;amp;amp;amp;amp;amp;w=940&amp;amp;amp;amp;amp;amp;auto=compress&amp;amp;amp;amp;amp;amp;cs=tinysrgb&amp;amp;amp;amp;amp;amp;w=1200&quot; alt=&quot;small business owner reviewing payroll&quot; loading=&quot;lazy&quot; style=&quot;width:100%;height:auto;&quot;&gt;&lt;/figure&gt;
+&lt;figure&gt;&lt;img src=&quot;https://images.pexels.com/photos/5265153/pexels-photo-5265153.jpeg?auto=compress&amp;amp;amp;amp;amp;amp;cs=tinysrgb&amp;amp;amp;amp;amp;amp;h=650&amp;amp;amp;amp;amp;amp;w=940&amp;amp;amp;amp;amp;amp;auto=compress&amp;amp;amp;amp;amp;amp;cs=tinysrgb&amp;amp;amp;amp;amp;amp;w=1200&quot; alt=&quot;worker checking weekly timesheet&quot; loading=&quot;lazy&quot; style=&quot;width:100%;height:auto;&quot;&gt;&lt;/figure&gt;
+&lt;h2&gt;함께 보면 좋은 글&lt;/h2&gt;&lt;p&gt;아래 글도 함께 확인해 보세요.&lt;/p&gt;&lt;ul style=&quot;margin:1em 0;padding:14px 16px;background:#f8fafc;border:1px solid #dbe4f0;border-radius:12px;&quot;&gt;&lt;li&gt;&lt;a href=&quot;https://cashpond.kr/entry/2026-minimum-wage-monthly-pay-calculator&quot;&gt;2026 최저임금 월급 계산: 시급 10,320원, 209시간, 연장수당까지 실수령 기준&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://cashpond.kr/entry/2026-severance-pay-calculator&quot;&gt;퇴직금 계산 2026: 평균임금 3개월, 1년에 30일분, 365일 비례식&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;</description>
     <category>생활금융·지원금</category>
     <pubDate>Sun, 13 Dec 2026 21:58:18 +0900</pubDate>
   </item>
