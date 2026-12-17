@@ -5,9 +5,280 @@
   <link>https://cashpond.kr/</link>
   <description>한국과 미국의 거시경제·세금·금융 실무 가이드 — 연말정산·청약·대출·배당을 숫자와 출처로 정리합니다</description>
   <language>ko</language>
-  <pubDate>Thu, 17 Dec 2026 05:58:23 +0900</pubDate>
-  <lastBuildDate>Thu, 17 Dec 2026 05:58:23 +0900</lastBuildDate>
+  <pubDate>Thu, 17 Dec 2026 09:59:27 +0900</pubDate>
+  <lastBuildDate>Thu, 17 Dec 2026 09:59:27 +0900</lastBuildDate>
   <managingEditor>Money복사기</managingEditor>
+  <item>
+    <title>캐셔 1,100만 개 감소 전망 — 계산대 뒤 월급이 끊기기 전에 필요한 비상금 개월 수</title>
+    <link>https://cashpond.kr/entry/cashier-decline-runway-calculator</link>
+    <guid isPermaLink="true">https://cashpond.kr/entry/cashier-decline-runway-calculator</guid>
+    <description>&lt;h2&gt;캐셔 1,100만 개 감소 전망 — 계산대 뒤 월급이 끊기기 전에 필요한 비상금 개월 수&lt;/h2&gt;
+&lt;p class=&quot;v2-core-answer&quot;&gt;&lt;strong&gt;캐셔 직종은 -16%·1,100만 개 감소가 전망되며, 기본 6개월 전환 시나리오의 필요 비상금은 720만 원입니다.&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;이 720만 원은 현재 월 소득 250만 원, 월 고정지출 200만 원, 재교육 기간 6개월, 재교육 중 월 소득 80만 원을 넣었을 때 나오는 계산입니다. 즉 “당장의 소득이 끊기지 않더라도, 재교육 기간 동안 고정지출을 버틸 현금”을 먼저 숫자로 확인하자는 뜻입니다. 캐셔 감소 전망은 고용주가 응답한 절대 규모 기준이며, 개인의 전환 기간과 속도는 다를 수 있습니다. 그래서 이 글은 전망을 겁주는 데 쓰지 않고, 내 통장의 버티는 개월 수를 계산하는 데 씁니다.&lt;/p&gt;
+
+&lt;div class=&quot;tldr&quot;&gt;
+  &lt;h2&gt;TL;DR&lt;/h2&gt;
+  &lt;ul&gt;
+    &lt;li&gt;캐셔는 절대 규모 1,100만 개 감소, 변화율 -16%로 제시됐습니다.&lt;/li&gt;
+    &lt;li&gt;쇠퇴 상위 15개 직종의 총감소는 3,100만 개입니다.&lt;/li&gt;
+    &lt;li&gt;기본 계산(6개월)의 필요 비상금은 720만 원, 12개월은 1,440만 원입니다.&lt;/li&gt;
+    &lt;li&gt;재교육 중 소득이 없으면 같은 조건에서 1,200만 원이 필요합니다.&lt;/li&gt;
+    &lt;li&gt;핵심은 “월 부족액 × 재교육 개월”을 먼저 확인하는 것입니다.&lt;/li&gt;
+  &lt;/ul&gt;
+&lt;/div&gt;
+
+&lt;p&gt;캐셔 감소 1,100만 개라는 숫자는 한 사람의 월급이 바로 사라진다는 뜻이 아닙니다. 이 숫자는 직종 단위의 절대 감소 전망이고, 변화율은 -16%입니다. 같은 보고서에서 자재기록 감소 500만 개, 행정 보조 감소 500만 개도 함께 제시됩니다. 쇠퇴 15개 직종을 모두 합치면 3,100만 개 감소입니다. 이 흐름을 읽을 때 중요한 것은 “내 직무가 사라지는가”보다 “내가 다음 소득을 만들 때까지 몇 개월을 버틸 수 있는가”입니다.&lt;/p&gt;
+&lt;div class=&quot;calc-cta&quot; style=&quot;background:#1e3a8a;border-radius:14px;padding:20px;margin:24px 0;color:#fff;font-family:system-ui,sans-serif;&quot;&gt;&lt;span style=&quot;color:#fbbf24;font-weight:700;&quot;&gt;&amp;#9889; 무료 계산기&lt;/span&gt;&lt;div style=&quot;font-size:20px;font-weight:800;margin:6px 0;&quot;&gt;&lt;a href=&quot;#calc-B90030&quot; style=&quot;color:#fff;&quot;&gt;전환 비상금 계산&lt;/a&gt;&lt;/div&gt;&lt;div&gt;내 숫자를 넣으면 결과가 바로 바뀝니다.&lt;/div&gt;&lt;div id=&quot;calc-B90030&quot;&gt;&lt;label style=&quot;display:block;margin-top:8px;font-weight:700;&quot;&gt;현재 월 소득&lt;/label&gt;&lt;input type=&quot;number&quot; data-calc-key=&quot;income&quot; value=&quot;2500000&quot; min=&quot;0&quot; max=&quot;100000000&quot; style=&quot;width:100%;padding:8px;box-sizing:border-box;&quot;&gt;&lt;label style=&quot;display:block;margin-top:8px;font-weight:700;&quot;&gt;월 고정지출&lt;/label&gt;&lt;input type=&quot;number&quot; data-calc-key=&quot;expenses&quot; value=&quot;2000000&quot; min=&quot;0&quot; max=&quot;100000000&quot; style=&quot;width:100%;padding:8px;box-sizing:border-box;&quot;&gt;&lt;label style=&quot;display:block;margin-top:8px;font-weight:700;&quot;&gt;재교육 기간(개월)&lt;/label&gt;&lt;input type=&quot;number&quot; data-calc-key=&quot;months&quot; value=&quot;6&quot; min=&quot;0&quot; max=&quot;36&quot; style=&quot;width:100%;padding:8px;box-sizing:border-box;&quot;&gt;&lt;label style=&quot;display:block;margin-top:8px;font-weight:700;&quot;&gt;재교육 중 월 소득&lt;/label&gt;&lt;input type=&quot;number&quot; data-calc-key=&quot;part_income&quot; value=&quot;800000&quot; min=&quot;0&quot; max=&quot;100000000&quot; style=&quot;width:100%;padding:8px;box-sizing:border-box;&quot;&gt;&lt;div data-calc-out style=&quot;margin-top:14px;background:rgba(255,255,255,.08);border-radius:10px;padding:14px;&quot;&gt;&lt;/div&gt;&lt;/div&gt;&lt;script&gt;
+(function(){
+var spec={&quot;schema&quot;: &quot;calc_spec/v1&quot;, &quot;title&quot;: &quot;전환 비상금 계산&quot;, &quot;description&quot;: &quot;월 부족액에 재교육 개월을 곱해 필요 비상금을 계산한다.&quot;, &quot;inputs&quot;: [{&quot;key&quot;: &quot;income&quot;, &quot;label&quot;: &quot;현재 월 소득&quot;, &quot;type&quot;: &quot;number&quot;, &quot;default&quot;: 2500000, &quot;min&quot;: 0, &quot;max&quot;: 100000000}, {&quot;key&quot;: &quot;expenses&quot;, &quot;label&quot;: &quot;월 고정지출&quot;, &quot;type&quot;: &quot;number&quot;, &quot;default&quot;: 2000000, &quot;min&quot;: 0, &quot;max&quot;: 100000000}, {&quot;key&quot;: &quot;months&quot;, &quot;label&quot;: &quot;재교육 기간(개월)&quot;, &quot;type&quot;: &quot;number&quot;, &quot;default&quot;: 6, &quot;min&quot;: 0, &quot;max&quot;: 36}, {&quot;key&quot;: &quot;part_income&quot;, &quot;label&quot;: &quot;재교육 중 월 소득&quot;, &quot;type&quot;: &quot;number&quot;, &quot;default&quot;: 800000, &quot;min&quot;: 0, &quot;max&quot;: 100000000}], &quot;tables&quot;: {}, &quot;steps&quot;: {&quot;shortfall&quot;: {&quot;op&quot;: &quot;if&quot;, &quot;cond&quot;: {&quot;op&quot;: &quot;gt&quot;, &quot;left&quot;: {&quot;op&quot;: &quot;var&quot;, &quot;name&quot;: &quot;expenses&quot;}, &quot;right&quot;: {&quot;op&quot;: &quot;var&quot;, &quot;name&quot;: &quot;part_income&quot;}}, &quot;then&quot;: {&quot;op&quot;: &quot;sub&quot;, &quot;left&quot;: {&quot;op&quot;: &quot;var&quot;, &quot;name&quot;: &quot;expenses&quot;}, &quot;right&quot;: {&quot;op&quot;: &quot;var&quot;, &quot;name&quot;: &quot;part_income&quot;}}, &quot;else&quot;: {&quot;op&quot;: &quot;const&quot;, &quot;value&quot;: 0}}, &quot;runway_needed&quot;: {&quot;op&quot;: &quot;mul&quot;, &quot;left&quot;: {&quot;op&quot;: &quot;var&quot;, &quot;name&quot;: &quot;shortfall&quot;}, &quot;right&quot;: {&quot;op&quot;: &quot;var&quot;, &quot;name&quot;: &quot;months&quot;}}, &quot;runway_months_now&quot;: {&quot;op&quot;: &quot;div&quot;, &quot;left&quot;: {&quot;op&quot;: &quot;var&quot;, &quot;name&quot;: &quot;runway_needed&quot;}, &quot;right&quot;: {&quot;op&quot;: &quot;var&quot;, &quot;name&quot;: &quot;expenses&quot;}}, &quot;income_drop&quot;: {&quot;op&quot;: &quot;sub&quot;, &quot;left&quot;: {&quot;op&quot;: &quot;var&quot;, &quot;name&quot;: &quot;income&quot;}, &quot;right&quot;: {&quot;op&quot;: &quot;var&quot;, &quot;name&quot;: &quot;part_income&quot;}}}, &quot;outputs&quot;: {&quot;headline&quot;: {&quot;label&quot;: &quot;필요 비상금&quot;, &quot;value&quot;: {&quot;op&quot;: &quot;var&quot;, &quot;name&quot;: &quot;runway_needed&quot;}, &quot;format&quot;: &quot;krw&quot;}, &quot;rows&quot;: [{&quot;label&quot;: &quot;월 부족액&quot;, &quot;value&quot;: {&quot;op&quot;: &quot;var&quot;, &quot;name&quot;: &quot;shortfall&quot;}, &quot;format&quot;: &quot;krw&quot;}, {&quot;label&quot;: &quot;소득 감소폭&quot;, &quot;value&quot;: {&quot;op&quot;: &quot;var&quot;, &quot;name&quot;: &quot;income_drop&quot;}, &quot;format&quot;: &quot;krw&quot;}], &quot;comparison&quot;: {&quot;type&quot;: &quot;scenarios&quot;, &quot;label&quot;: &quot;전환 비상금 계산&quot;, &quot;format&quot;: &quot;krw&quot;, &quot;scenarios&quot;: [{&quot;label&quot;: &quot;6개월&quot;, &quot;inputs&quot;: {}}, {&quot;label&quot;: &quot;12개월&quot;, &quot;inputs&quot;: {&quot;months&quot;: 12}}, {&quot;label&quot;: &quot;재교육 중 소득 없음&quot;, &quot;inputs&quot;: {&quot;part_income&quot;: 0}}]}, &quot;caution&quot;: {&quot;text&quot;: &quot;직종 감소 수치는 고용주 전망이다. 개인 전환 기간은 다를 수 있다.&quot;}, &quot;next_action&quot;: {&quot;title&quot;: &quot;확인할 것&quot;, &quot;items&quot;: [&quot;고정지출을 줄일 항목을 먼저 표시한다&quot;, &quot;실업급여·훈련 지원 자격을 확인한다&quot;]}}, &quot;test_vectors&quot;: [{&quot;name&quot;: &quot;기본&quot;, &quot;inputs&quot;: {}, &quot;expect&quot;: {&quot;headline&quot;: 7200000}}, {&quot;name&quot;: &quot;12개월&quot;, &quot;inputs&quot;: {&quot;months&quot;: 12}, &quot;expect&quot;: {&quot;headline&quot;: 14400000}}], &quot;id&quot;: &quot;B90030&quot;, &quot;eligibility_gates&quot;: [{&quot;id&quot;: &quot;gate_expenses&quot;, &quot;when&quot;: {&quot;op&quot;: &quot;le&quot;, &quot;left&quot;: {&quot;op&quot;: &quot;var&quot;, &quot;name&quot;: &quot;expenses&quot;}, &quot;right&quot;: {&quot;op&quot;: &quot;const&quot;, &quot;value&quot;: 0}}, &quot;reason&quot;: &quot;고정지출이 0이면 비상금 계산이 의미 없다.&quot;, &quot;alternative&quot;: &quot;월 고정지출을 입력하세요.&quot;}]},root=document.getElementById(&quot;calc-B90030&quot;);
+if(!root)return;
+function ev(n,sc){var op=n.op;
+ if(op===&quot;const&quot;)return n.value;
+ if(op===&quot;var&quot;)return sc[n.name];
+ if(op===&quot;add&quot;)return ev(n.left,sc)+ev(n.right,sc);
+ if(op===&quot;sub&quot;)return ev(n.left,sc)-ev(n.right,sc);
+ if(op===&quot;mul&quot;)return ev(n.left,sc)*ev(n.right,sc);
+ if(op===&quot;div&quot;){var d=ev(n.right,sc);if(!d)throw new Error(&quot;div0&quot;);return ev(n.left,sc)/d;}
+ if(op===&quot;pow&quot;)return Math.pow(ev(n.left,sc),ev(n.right,sc));
+ if(op===&quot;min&quot;)return Math.min.apply(null,n.values.map(function(v){return ev(v,sc);}));
+ if(op===&quot;max&quot;)return Math.max.apply(null,n.values.map(function(v){return ev(v,sc);}));
+ if(op===&quot;and&quot;)return n.values.every(function(v){return !!ev(v,sc);});
+ if(op===&quot;or&quot;)return n.values.some(function(v){return !!ev(v,sc);});
+ if(op===&quot;not&quot;)return !ev(n.value,sc);
+ if(op===&quot;round&quot;){var d=n.digits||0,m=Math.pow(10,d),v=ev(n.value,sc);return Math.sign(v)*Math.round(Math.abs(v)*m)/m;}
+ if(op===&quot;floor&quot;){var d=n.digits||0,m=Math.pow(10,d);return Math.floor(ev(n.value,sc)*m+1e-9)/m;}
+ if(op===&quot;ceil&quot;){var d=n.digits||0,m=Math.pow(10,d);return Math.ceil(ev(n.value,sc)*m-1e-9)/m;}
+ if(op===&quot;abs&quot;)return Math.abs(ev(n.value,sc));
+ if(op===&quot;neg&quot;)return -ev(n.value,sc);
+ if(op===&quot;lt&quot;)return ev(n.left,sc)&lt;ev(n.right,sc);
+ if(op===&quot;le&quot;)return ev(n.left,sc)&lt;=ev(n.right,sc);
+ if(op===&quot;gt&quot;)return ev(n.left,sc)&gt;ev(n.right,sc);
+ if(op===&quot;ge&quot;)return ev(n.left,sc)&gt;=ev(n.right,sc);
+ if(op===&quot;eq&quot;)return ev(n.left,sc)===ev(n.right,sc);
+ if(op===&quot;ne&quot;)return ev(n.left,sc)!==ev(n.right,sc);
+ if(op===&quot;if&quot;)return ev(n.cond,sc)?ev(n.then,sc):ev(n.else,sc);
+ if(op===&quot;lookup&quot;){var t=spec.tables[n.table],k=ev(n.key,sc);
+   if(typeof k===&quot;number&quot;)k=String(Math.round(k));
+   if(!(k in t.rows)){if(&quot;default&quot; in t)return t.default;throw new Error(&quot;lookup &quot;+k);}
+   return t.rows[k];}
+ if(op===&quot;lookup2&quot;){var g=spec.tables[n.table],rk=ev(n.row,sc),ck=ev(n.col,sc);
+   if(typeof rk===&quot;number&quot;)rk=Math.round(rk);if(typeof ck===&quot;number&quot;)ck=Math.round(ck);
+   var ri=g.rows.indexOf(rk),ci=g.cols.indexOf(ck);
+   if(ri&lt;0||ci&lt;0){if(&quot;default&quot; in g)return g.default;throw new Error(&quot;lookup2&quot;);}
+   return g.values[ri][ci];}
+ if(op===&quot;bracket&quot;){var bt=spec.tables[n.table],v=ev(n.value,sc),lo=0;
+   for(var i=0;i&lt;bt.rows.length;i++){var r=bt.rows[i];
+     if(r.up_to===null||r.up_to===undefined||v&lt;=r.up_to)return r.fixed+(v-lo)*r.rate;
+     lo=r.up_to;}
+   throw new Error(&quot;bracket&quot;);}
+ if(op===&quot;clamp&quot;){var cv=ev(n.value,sc);
+   if(n.min!==null&amp;&amp;n.min!==undefined)cv=Math.max(cv,ev(n.min,sc));
+   if(n.max!==null&amp;&amp;n.max!==undefined)cv=Math.min(cv,ev(n.max,sc));
+   return cv;}
+ throw new Error(&quot;op &quot;+op);}
+function fmt(v,f){if(typeof v===&quot;boolean&quot;)return v?&quot;예&quot;:&quot;아니오&quot;;
+ if(typeof v!==&quot;number&quot;)return String(v);
+ if(f===&quot;krw&quot;)return Math.floor(v).toLocaleString(&quot;ko-KR&quot;)+&quot;원&quot;;
+ if(f===&quot;usd&quot;)return &quot;$&quot;+v.toLocaleString(&quot;en-US&quot;,{minimumFractionDigits:2,maximumFractionDigits:2});
+ if(f===&quot;hours&quot;)return (Math.round(v*10)/10).toLocaleString(&quot;ko-KR&quot;)+&quot;시간&quot;;
+ if(f===&quot;pct&quot;)return (Math.round(v*10)/10)+&quot;%&quot;;
+ if(f===&quot;raw&quot;)return v.toLocaleString(&quot;ko-KR&quot;);
+ return v.toLocaleString(&quot;ko-KR&quot;);}
+function text(t,sc){return String(t).replace(/\{([a-z][a-z0-9_]*)(?:\|(raw|pct|krw|usd))?\}/g,
+ function(m,name,mod){var v=sc[name];if(mod===&quot;krw&quot;)return fmt(v,&quot;krw&quot;);
+  if(mod===&quot;usd&quot;)return fmt(v,&quot;usd&quot;);if(mod===&quot;pct&quot;)return fmt(v,&quot;pct&quot;);
+  if(mod===&quot;raw&quot;)return String(v);
+  return typeof v===&quot;number&quot;?v.toLocaleString(&quot;ko-KR&quot;):String(v);});}
+function run(){var sc={};
+ spec.inputs.forEach(function(inp){var el=root.querySelector(&quot;[data-calc-key=&#x27;&quot;+inp.key+&quot;&#x27;]&quot;);
+  var raw=el?el.value:inp.default;
+  if(inp.type===&quot;number&quot;){var n=parseFloat(String(raw).replace(/,/g,&quot;&quot;));
+   if(isNaN(n))n=inp.default;
+   if(inp.min!==undefined)n=Math.max(inp.min,n);
+   if(inp.max!==undefined)n=Math.min(inp.max,n);sc[inp.key]=n;}
+  else if(inp.type===&quot;toggle&quot;){sc[inp.key]=(raw===&quot;true&quot;||raw===&quot;1&quot;||raw===&quot;on&quot;);}
+  else{sc[inp.key]=raw;}});
+ var out=root.querySelector(&quot;[data-calc-out]&quot;);
+ try{
+  var gates=spec.eligibility_gates||[];
+  for(var i=0;i&lt;gates.length;i++){if(ev(gates[i].when,sc)){
+   out.innerHTML=&quot;&lt;strong&gt;&quot;+gates[i].reason+&quot;&lt;/strong&gt;&quot;+
+    (gates[i].alternative?&quot;&lt;br&gt;&quot;+gates[i].alternative:&quot;&quot;);return;}}
+  var full={};Object.keys(sc).forEach(function(k){full[k]=sc[k];});
+  var steps=spec.steps||{};
+  Object.keys(steps).forEach(function(k){full[k]=ev(steps[k],full);});
+  var o=spec.outputs,h=&quot;&lt;div style=&#x27;font-size:15px;&#x27;&gt;&quot;+o.headline.label+&quot;&lt;/div&gt;&quot;+
+   &quot;&lt;div style=&#x27;font-size:30px;font-weight:800;&#x27;&gt;&quot;+fmt(ev(o.headline.value,full),o.headline.format)+&quot;&lt;/div&gt;&quot;;
+  (o.rows||[]).forEach(function(r){h+=&quot;&lt;div style=&#x27;display:flex;justify-content:space-between;gap:12px;border-top:1px solid #334155;padding:6px 0;&#x27;&gt;&lt;span&gt;&quot;+r.label+&quot;&lt;/span&gt;&lt;strong&gt;&quot;+fmt(ev(r.value,full),r.format)+&quot;&lt;/strong&gt;&lt;/div&gt;&quot;;});
+  if(o.caution&amp;&amp;(!o.caution.when||ev(o.caution.when,full)))
+   h+=&quot;&lt;p style=&#x27;color:#fde68a;&#x27;&gt;&quot;+text(o.caution.text,full)+&quot;&lt;/p&gt;&quot;;
+  if(o.next_action){h+=&quot;&lt;p&gt;&lt;strong&gt;&quot;+(o.next_action.title||&quot;다음 단계&quot;)+&quot;&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;&quot;+
+   o.next_action.items.map(function(it){return &quot;&lt;li&gt;&quot;+text(it,full)+&quot;&lt;/li&gt;&quot;;}).join(&quot;&quot;)+&quot;&lt;/ul&gt;&quot;;}
+  out.innerHTML=h;
+ }catch(e){out.innerHTML=&quot;&lt;strong&gt;입력값을 다시 확인해 주세요.&lt;/strong&gt;&quot;;}}
+root.querySelectorAll(&quot;select,input&quot;).forEach(function(el){
+ el.addEventListener(&quot;change&quot;,run);el.addEventListener(&quot;input&quot;,run);});
+run();
+})();
+&lt;/script&gt;&lt;/div&gt;
+&lt;figure&gt;&lt;img src=&quot;https://images.pexels.com/photos/9050571/pexels-photo-9050571.jpeg?auto=compress&amp;amp;amp;cs=tinysrgb&amp;amp;amp;h=650&amp;amp;amp;w=940&amp;amp;amp;auto=compress&amp;amp;amp;cs=tinysrgb&amp;amp;amp;w=1200&quot; alt=&quot;cashier at checkout counter&quot; loading=&quot;lazy&quot; style=&quot;width:100%;height:auto;&quot;&gt;&lt;/figure&gt;
+
+&lt;p&gt;예를 들어 월 소득 250만 원, 월 고정지출 200만 원, 재교육 중 월 소득 80만 원이면 월 부족액은 고정지출에서 재교육 중 소득을 뺀 금액입니다. 계산기는 이 부족액에 재교육 기간을 곱해 필요 비상금을 냅니다. 기본값 6개월에서는 720만 원, 12개월에서는 1,440만 원, 재교육 중 소득이 0원이면 1,200만 원입니다. 여기서 “소득 감소폭”도 함께 확인해야 합니다. 현재 월 소득에서 재교육 중 소득을 뺀 금액이 클수록 생활 수준을 조정할 여지가 커지기 때문입니다.&lt;/p&gt;
+
+
+
+&lt;h2&gt;1,100만 개 감소 전망을 내 통장 숫자로 바꾸는 방법&lt;/h2&gt;
+
+&lt;p&gt;전망 숫자를 개인에게 바로 대입하면 공포만 커집니다. 대신 세 줄로 바꿉니다. 첫째, 내 월 고정지출을 적습니다. 둘째, 재교육 중에 들어올 현실적인 월 소득을 적습니다. 셋째, 재교육 기간을 개월로 정합니다. 이 세 가지가 계산기의 입력값입니다. 캐셔 감소 1,100만 개, 변화율 -16%, 쇠퇴 15개 총합 3,100만 개 같은 숫자는 “왜 지금 계산해야 하는가”를 설명하는 배경이고, 실제 준비금은 내 고정지출과 내 전환 기간에서 나옵니다.&lt;/p&gt;
+
+&lt;p&gt;계산기는 네 가지 입력값을 받습니다. 현재 월 소득, 월 고정지출, 재교육 기간(개월), 재교육 중 월 소득입니다. 기본값은 각각 250만 원, 200만 원, 6개월, 80만 원입니다. 재교육 기간은 0개월부터 36개월까지 넣을 수 있습니다. 여기서 자주 하는 실수는 “재교육 중에도 지금과 같은 소득이 들어온다”고 가정하는 것입니다. 재교육 중 소득을 0원으로 낮추면 같은 고정지출에서 필요 비상금이 1,200만 원으로 올라갑니다. 이 차이를 미리 보는 것이 계산기의 목적입니다.&lt;/p&gt;
+&lt;div class=&quot;ocd19-chart ocd19-scenario&quot; data-vp-dataset=&quot;229a902d6c16&quot; data-vp-intent=&quot;scenario&quot; style=&quot;text-align:left;background:#f8fafc;border:1px solid #e2e8f0;border-radius:12px;padding:18px 20px;margin:26px 0;&quot;&gt;
+&lt;p style=&quot;margin:0 0 4px;font-size:15px;font-weight:700;color:#0f172a;line-height:1.35;&quot;&gt;절대 감소 상위 직종 (만 개)&lt;/p&gt;
+&lt;p style=&quot;margin:0 0 16px;font-size:12.5px;line-height:1.5;color:#64748b;&quot;&gt;행을 눌러 최저 사례와 비교한 수치를 확인하세요.&lt;/p&gt;
+&lt;details style=&quot;background:#ffffff;border:1px solid #dbe3f0;border-radius:10px;padding:10px 14px;margin:0 0 8px;&quot;&gt;
+&lt;summary style=&quot;cursor:pointer;font-size:13px;font-weight:700;color:#0f172a;line-height:1.45;list-style-position:outside;&quot;&gt;캐셔&lt;/summary&gt;
+&lt;div style=&quot;margin:10px 0 0;border-top:1px solid #eef2f7;padding-top:8px;&quot;&gt;
+&lt;div style=&quot;display:flex;justify-content:space-between;gap:12px;font-size:12.5px;line-height:1.5;color:#334155;padding:3px 0;&quot;&gt;&lt;span&gt;값&lt;/span&gt; &lt;span style=&quot;font-weight:700;color:#0f172a;white-space:nowrap;&quot;&gt;1,100 만 개&lt;/span&gt;&lt;/div&gt;
+&lt;div style=&quot;display:flex;justify-content:space-between;gap:12px;font-size:12.5px;line-height:1.5;color:#334155;padding:3px 0;&quot;&gt;&lt;span&gt;최저 대비&lt;/span&gt; &lt;span style=&quot;font-weight:700;color:#0f172a;white-space:nowrap;&quot;&gt;220%&lt;/span&gt;&lt;/div&gt;
+&lt;/div&gt;
+&lt;p style=&quot;margin:8px 0 0;font-size:12px;line-height:1.5;color:#64748b;&quot;&gt;같은 입력에서 이 가정만 바꾼 경우입니다.&lt;/p&gt;
+&lt;/details&gt;
+&lt;details style=&quot;background:#ffffff;border:1px solid #dbe3f0;border-radius:10px;padding:10px 14px;margin:0 0 8px;&quot;&gt;
+&lt;summary style=&quot;cursor:pointer;font-size:13px;font-weight:700;color:#0f172a;line-height:1.45;list-style-position:outside;&quot;&gt;자재기록&lt;/summary&gt;
+&lt;div style=&quot;margin:10px 0 0;border-top:1px solid #eef2f7;padding-top:8px;&quot;&gt;
+&lt;div style=&quot;display:flex;justify-content:space-between;gap:12px;font-size:12.5px;line-height:1.5;color:#334155;padding:3px 0;&quot;&gt;&lt;span&gt;값&lt;/span&gt; &lt;span style=&quot;font-weight:700;color:#0f172a;white-space:nowrap;&quot;&gt;500 만 개&lt;/span&gt;&lt;/div&gt;
+&lt;/div&gt;
+&lt;p style=&quot;margin:8px 0 0;font-size:12px;line-height:1.5;color:#64748b;&quot;&gt;같은 입력에서 이 가정만 바꾼 경우입니다.&lt;/p&gt;
+&lt;/details&gt;
+&lt;details style=&quot;background:#ffffff;border:1px solid #dbe3f0;border-radius:10px;padding:10px 14px;margin:0 0 8px;&quot;&gt;
+&lt;summary style=&quot;cursor:pointer;font-size:13px;font-weight:700;color:#0f172a;line-height:1.45;list-style-position:outside;&quot;&gt;행정 보조&lt;/summary&gt;
+&lt;div style=&quot;margin:10px 0 0;border-top:1px solid #eef2f7;padding-top:8px;&quot;&gt;
+&lt;div style=&quot;display:flex;justify-content:space-between;gap:12px;font-size:12.5px;line-height:1.5;color:#334155;padding:3px 0;&quot;&gt;&lt;span&gt;값&lt;/span&gt; &lt;span style=&quot;font-weight:700;color:#0f172a;white-space:nowrap;&quot;&gt;500 만 개&lt;/span&gt;&lt;/div&gt;
+&lt;div style=&quot;display:flex;justify-content:space-between;gap:12px;font-size:12.5px;line-height:1.5;color:#334155;padding:3px 0;&quot;&gt;&lt;span&gt;최저 대비&lt;/span&gt; &lt;span style=&quot;font-weight:700;color:#0f172a;white-space:nowrap;&quot;&gt;100%&lt;/span&gt;&lt;/div&gt;
+&lt;/div&gt;
+&lt;p style=&quot;margin:8px 0 0;font-size:12px;line-height:1.5;color:#64748b;&quot;&gt;같은 입력에서 이 가정만 바꾼 경우입니다.&lt;/p&gt;
+&lt;/details&gt;
+&lt;p style=&quot;margin:12px 0 0;font-size:11.5px;line-height:1.5;color:#64748b;&quot;&gt;자료: &lt;a href=&quot;https://www.weforum.org&quot; rel=&quot;nofollow noopener noreferrer&quot;&gt;WEF Future of Jobs Report 2027 p.25&lt;/a&gt;&lt;/p&gt;
+&lt;/div&gt;
+
+
+
+
+
+&lt;h2&gt;비교표: 같은 조건, 다른 시나리오&lt;/h2&gt;
+
+&lt;p&gt;아래 표는 같은 입력값에서 재교육 기간과 재교육 중 소득만 바꾼 비교입니다. 숫자는 계산기 기본값 기준의 헤드라인 결과입니다. 표를 볼 때는 “내 경우에는어느 칸에 가까운가”를 먼저 표시하세요. 6개월 720만 원, 12개월 1,440만 원, 재교육 중 소득 없음 1,200만 원입니다.&lt;/p&gt;
+
+&lt;table&gt;
+  &lt;caption&gt;전환 비상금 계산&lt;/caption&gt;
+  &lt;thead&gt;
+    &lt;tr&gt;
+      &lt;th&gt;Scenario&lt;/th&gt;
+      &lt;th&gt;Headline&lt;/th&gt;
+    &lt;/tr&gt;
+  &lt;/thead&gt;
+  &lt;tbody&gt;
+    &lt;tr&gt;
+      &lt;td&gt;6개월&lt;/td&gt;
+      &lt;td&gt;7,200,000원&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;12개월&lt;/td&gt;
+      &lt;td&gt;14,400,000원&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;재교육 중 소득 없음&lt;/td&gt;
+      &lt;td&gt;12,000,000원&lt;/td&gt;
+    &lt;/tr&gt;
+  &lt;/tbody&gt;
+&lt;/table&gt;
+
+
+
+&lt;p&gt;표에서 눈에 띄는 것은 재교육 기간이 두 배가 되면 필요 비상금도 두 배가 된다는 점입니다. 6개월 720만 원에서 12개월 1,440만 원으로 늘어납니다. 또 재교육 중 소득을 0원으로 두면 6개월 기준 1,200만 원이 됩니다. 이는 “소득이 완전히 끊기는 경우”를 가정한 스트레스 테스트입니다. 반대로 재교육 중 소득 80만 원을 유지하면 720만 원으로 내려갑니다. 같은 직종 전망이라도 개인의 준비금은 이렇게 달라집니다.&lt;/p&gt;
+&lt;figure&gt;&lt;img src=&quot;https://lh3.googleusercontent.com/d/1W35AZG5SkX2iUfJhh95C5D9oyOYIIimN&quot; alt=&quot;차트: 절대 감소 상위 직종 (만 개) — 절대 감소 상위 직종 (만 개)&quot; loading=&quot;lazy&quot; referrerpolicy=&quot;no-referrer&quot; style=&quot;width:100%;height:auto;&quot;&gt;&lt;figcaption&gt;절대 감소 상위 직종 (만 개)&lt;br&gt;자료: WEF Future of Jobs Report 2027 p.25&lt;/figcaption&gt;&lt;/figure&gt;
+
+&lt;h2&gt;캐셔 감소 1,100만 개, 자재기록 500만 개, 행정 보조 500만 개를 함께 보는 이유&lt;/h2&gt;
+
+&lt;p&gt;캐셔 감소 1,100만 개는 절대 규모가 큽니다. 자재기록 감소 500만 개, 행정 보조 감소 500만 개도 같은 페이지에 제시됩니다. 세 직종은 업무 방식이 다르지만, 공통점은 “반복적이고 정형화된 절차”가 많다는 점입니다. 그래서 전환을 준비할 때는 직종 이름을 바꾸는 것보다 업무를 구성하는 단위를 바꾸는 편이 빠를 수 있습니다. 계산대 운영, 기록 관리, 행정 보조의 공통 요소를 정리하고, 그중 내가 이미 갖고 있는 역량을 옮길 곳을 찾는 방식입니다.&lt;/p&gt;
+
+&lt;p&gt;여기서 숫자를 과장하지 않아야 합니다. 캐셔 변화율 -16%는 감소 전망이지, 모든 캐셔가 정확히 같은 비율로 줄어든다는 보장이 아닙니다. 쇠퇴 15개 총합 3,100만 개 역시 직종 단위의 합계입니다. 개인의 고용 상태, 지역, 근무 형태, 숙련도에 따라 전환 속도는 달라집니다. 그래서 이 글의 계산은 “전망을 확정 사실로 믿는 계산”이 아니라 “전망이 현실화될 경우를 대비하는 현금 흐름 계산”입니다.&lt;/p&gt;
+
+
+
+&lt;h2&gt;계산기 입력값을 내 숫자로 바꾸는 순서&lt;/h2&gt;
+&lt;figure&gt;&lt;img src=&quot;https://images.pexels.com/photos/6683580/pexels-photo-6683580.jpeg?auto=compress&amp;amp;amp;cs=tinysrgb&amp;amp;amp;h=650&amp;amp;amp;w=940&amp;amp;amp;auto=compress&amp;amp;amp;cs=tinysrgb&amp;amp;amp;w=1200&quot; alt=&quot;training classroom with adult learners&quot; loading=&quot;lazy&quot; style=&quot;width:100%;height:auto;&quot;&gt;&lt;/figure&gt;
+
+&lt;p&gt;첫 번째 입력값은 현재 월 소득입니다. 기본값은 250만 원입니다. 여기에는 세전인지 세후인지 표시가 없으므로, 내 통장에 들어오는 기준으로 일관되게 넣는 것이 좋습니다. 두 번째는 월 고정지출입니다. 기본값은 200만 원입니다. 고정지출에는 월세, 관리비, 통신비, 보험료, 교통비, 식비처럼 매달 반복되는 항목을 넣습니다. 세 번째는 재교육 기간입니다. 기본값은 6개월이고, 최대 36개월까지 넣을 수 있습니다. 네 번째는 재교육 중 월 소득입니다. 기본값은 80만 원입니다.&lt;/p&gt;
+
+&lt;p&gt;이 네 값을 넣으면 계산기는 월 부족액, 소득 감소폭, 필요 비상금을 보여줍니다. 월 부족액은 고정지출이 재교육 중 소득보다 클 때만 계산됩니다. 만약 재교육 중 소득이 고정지출보다 크면 부족액은 0원이 됩니다. 소득 감소폭은 현재 월 소득에서 재교육 중 소득을 뺀 값입니다. 이 두 줄을 보면 “내가 버틸 현금이 얼마인지”와 “생활 수준을 얼마나 조정해야 하는지”를 동시에 볼 수 있습니다.&lt;/p&gt;
+
+
+
+&lt;h2&gt;비상금 개월 수를 먼저 정하고, 그다음 지출을 줄인다&lt;/h2&gt;
+
+&lt;p&gt;비상금을 계산할 때 흔히 “몇 개월 치 생활비”를 먼저 정합니다. 하지만 전환기에는 개월 수보다 “월 부족액”이 더 중요합니다. 월 부족액이 0원이면 재교육 기간이 길어도 필요 비상금은 0원이 됩니다. 반대로 월 부족액이 크면 6개월만 있어도 720만 원, 12개월이면 1,440만 원까지 올라갑니다. 그래서 순서는 이렇습니다. 먼저 재교육 중 소득을 현실적으로 적습니다. 그다음 고정지출을 줄일 항목을 표시합니다. 마지막으로 재교육 기간을 정합니다.&lt;/p&gt;
+&lt;div class=&quot;ocd19-chart ocd19-flow&quot; data-vp-dataset=&quot;3788a721c45c&quot; data-vp-intent=&quot;process&quot; style=&quot;text-align:left;background:#f8fafc;border:1px solid #e2e8f0;border-radius:12px;padding:18px 20px;margin:26px 0;&quot;&gt;
+&lt;p style=&quot;margin:0 0 4px;font-size:15px;font-weight:700;color:#0f172a;line-height:1.35;&quot;&gt;순서가 중요한 절차&lt;/p&gt;
+&lt;p style=&quot;margin:0 0 16px;font-size:12.5px;line-height:1.5;color:#64748b;&quot;&gt;이 글의 절차 섹션을 순서대로&lt;/p&gt;
+&lt;div style=&quot;display:flex;flex-wrap:wrap;align-items:stretch;gap:8px;&quot;&gt;
+&lt;div style=&quot;flex:1 1 150px;min-width:0;background:#ffffff;border:1px solid #dbe3f0;border-radius:10px;padding:12px 12px 14px;&quot;&gt;
+&lt;div style=&quot;font-size:10.5px;font-weight:700;letter-spacing:0.05em;text-transform:uppercase;color:#1d4ed8;margin:0 0 4px;&quot;&gt;단계 1&lt;/div&gt;
+&lt;div style=&quot;font-size:13px;font-weight:700;color:#0f172a;line-height:1.3;margin:0 0 4px;&quot;&gt;1,100만 개 감소 전망을 내 통장 숫자로 바꾸는 방법&lt;/div&gt;
+&lt;div style=&quot;font-size:11.5px;color:#334155;line-height:1.45;&quot;&gt;&lt;/div&gt;
+&lt;/div&gt;
+&lt;div style=&quot;flex:0 0 auto;align-self:center;font-size:15px;line-height:1;color:#cbd5e1;&quot;&gt;&amp;rarr;&lt;/div&gt;
+&lt;div style=&quot;flex:1 1 150px;min-width:0;background:#ffffff;border:1px solid #dbe3f0;border-radius:10px;padding:12px 12px 14px;&quot;&gt;
+&lt;div style=&quot;font-size:10.5px;font-weight:700;letter-spacing:0.05em;text-transform:uppercase;color:#1d4ed8;margin:0 0 4px;&quot;&gt;단계 2&lt;/div&gt;
+&lt;div style=&quot;font-size:13px;font-weight:700;color:#0f172a;line-height:1.3;margin:0 0 4px;&quot;&gt;계산기 입력값을 내 숫자로 바꾸는 순서&lt;/div&gt;
+&lt;div style=&quot;font-size:11.5px;color:#334155;line-height:1.45;&quot;&gt;&lt;/div&gt;
+&lt;/div&gt;
+&lt;div style=&quot;flex:0 0 auto;align-self:center;font-size:15px;line-height:1;color:#cbd5e1;&quot;&gt;&amp;rarr;&lt;/div&gt;
+&lt;div style=&quot;flex:1 1 150px;min-width:0;background:#ffffff;border:1px solid #dbe3f0;border-radius:10px;padding:12px 12px 14px;&quot;&gt;
+&lt;div style=&quot;font-size:10.5px;font-weight:700;letter-spacing:0.05em;text-transform:uppercase;color:#1d4ed8;margin:0 0 4px;&quot;&gt;단계 3&lt;/div&gt;
+&lt;div style=&quot;font-size:13px;font-weight:700;color:#0f172a;line-height:1.3;margin:0 0 4px;&quot;&gt;지금 바로 할 일&lt;/div&gt;
+&lt;div style=&quot;font-size:11.5px;color:#334155;line-height:1.45;&quot;&gt;&lt;/div&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+
+
+&lt;p&gt;고정지출을 줄일 때는 “줄일 수 있는 항목”과 “줄이면 안 되는 항목”을 나눕니다. 계산기의 주의 문구도 직종 감소 수치는 고용주 전망이며 개인 전환 기간은 다를 수 있다고 말합니다. 따라서 지출을 줄이는 목표는 숫자를 예쁘게 만드는 것이 아니라, 전환 기간 동안 실제로 버틸 수 있는 현금을 확보하는 것입니다. 실업급여나 훈련 지원 자격은 개인별로 다르므로, 계산과 별도로 확인해야 합니다.&lt;/p&gt;
+
+
+
+
+&lt;h2&gt;FAQ&lt;/h2&gt;
+
+&lt;h3&gt;Q1. 캐셔 1,100만 개 감소는 제가 바로 일자리를 잃는다는 뜻인가요?&lt;/h3&gt;
+&lt;p&gt;아닙니다. 캐셔 감소 1,100만 개는 직종 단위의 절대 감소 전망이고, 변화율은 -16%입니다. 개인의 고용 상태와 전환 시점은 다를 수 있습니다. 이 숫자는 준비의 필요성을 판단하는 배경으로 쓰고, 실제 준비금은 계산기로 확인하세요.&lt;/p&gt;
+
+&lt;h3&gt;Q2. 재교육 기간은 몇 개월로 넣어야 하나요?&lt;/h3&gt;
+&lt;p&gt;계산기 기본값은 6개월이고, 0개월부터 36개월까지 넣을 수 있습니다. 정답은 없습니다. 내가 배우려는 과정의 실제 기간과 그 기간 동안의 소득 가능성을 기준으로 넣으세요. 6개월과 12개월을 비교하면 필요 비상금이 720만 원에서 1,440만 원으로 어떻게 달라지는지 볼 수 있습니다.&lt;/p&gt;
+
+&lt;h3&gt;Q3. 재교육 중 소득이 0원이면 얼마가 필요한가요?&lt;/h3&gt;
+&lt;p&gt;기본 조건에서 재교육 중 소득을 0원으로 두면 필요 비상금은 1,200만 원입니다. 이는 6개월 시나리오의 스트레스 테스트입니다. 소득이 완전히 끊기는 경우를 가정해 현금 흐름을 점검하세요.&lt;/p&gt;
+
+&lt;h3&gt;Q4. 월 고정지출에는 무엇을 넣나요?&lt;/h3&gt;
+&lt;p&gt;매달 반복되는 항목을 넣습니다. 월세, 관리비, 통신비, 보험료, 교통비, 식비처럼 줄이기 어렵거나 반드시 나가는 돈입니다. 일회성 지출은 넣지 않습니다. 계산기 기본값은 200만 원입니다.&lt;/p&gt;
+
+&lt;h3&gt;Q5. 실업급여나 훈련 지원은 계산기에 넣나요?&lt;/h3&gt;
+&lt;figure&gt;&lt;img src=&quot;https://images.pexels.com/photos/8204396/pexels-photo-8204396.jpeg?auto=compress&amp;amp;amp;cs=tinysrgb&amp;amp;amp;h=650&amp;amp;amp;w=940&amp;amp;amp;auto=compress&amp;amp;amp;cs=tinysrgb&amp;amp;amp;w=1200&quot; alt=&quot;employment support center consultation&quot; loading=&quot;lazy&quot; style=&quot;width:100%;height:auto;&quot;&gt;&lt;/figure&gt;
+&lt;p&gt;계산기는 실업급여와 훈련 지원을 별도로 계산하지 않습니다. 재교육 중 월 소득에 포함할지 여부는 개인이 판단해야 합니다. 자격과 금액은 고용센터 등 공식 창구에서 확인하세요. 계산기의 다음 행동 항목에도 실업급여·훈련 지원 자격 확인이 포함되어 있습니다.&lt;/p&gt;
+
+&lt;h2&gt;지금 바로 할 일&lt;/h2&gt;
+
+&lt;p&gt;계산기를 열고 네 칸을 채우세요. 현재 월 소득 250만 원, 월 고정지출 200만 원, 재교육 기간 6개월, 재교육 중 월 소득 80만 원으로 시작해도 됩니다. 결과에서 720만 원이 나오면, 같은 조건에서 재교육 기간을 12개월로 바꿔 1,440만 원이 되는지 확인하세요. 그다음 재교육 중 소득을 0원으로 바꿔 1,200만 원을 확인하세요. 이 세 숫자를 나란히 놓고, 내 통장의 현재 잔액과 비교하는 것이 첫 단계입니다.&lt;/p&gt;
+
+&lt;p&gt;다음으로 고정지출을 줄일 항목을 먼저 표시하세요. 그리고 실업급여·훈련 지원 자격을 확인하세요. 캐셔 감소 1,100만 개, 변화율 -16%, 쇠퇴 15개 총합 3,100만 개라는 전망은 내 통장을 대신 채워주지 않습니다. 대신 계산기는 내가 버틸 개월 수를 숫자로 보여줍니다. 오늘의 다음 행동은 하나입니다. 전환 비상금 계산기에 내 숫자를 넣고, 6개월·12개월·소득 없음 시나리오를 한 화면에서 비교하세요.&lt;/p&gt;
+
+
+
+
+&lt;h2&gt;함께 보면 좋은 글&lt;/h2&gt;&lt;p&gt;아래 글도 함께 확인해 보세요.&lt;/p&gt;&lt;ul style=&quot;margin:1em 0;padding:14px 16px;background:#f8fafc;border:1px solid #dbe4f0;border-radius:12px;&quot;&gt;&lt;li&gt;&lt;a href=&quot;https://cashpond.kr/entry/2026-severance-pay-calculator&quot;&gt;퇴직금 계산 2026: 평균임금 3개월, 1년에 30일분, 365일 비례식&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;</description>
+    <category>생활금융·지원금</category>
+    <pubDate>Thu, 17 Dec 2026 09:59:27 +0900</pubDate>
+  </item>
   <item>
     <title>AI 강의 7시간과 실무 270시간은 다른 상품이다 — 싼 강의에 쓴 돈이 버려지는 지점</title>
     <link>https://cashpond.kr/entry/ai-course-study-hours-calculator</link>
@@ -4952,25 +5223,7 @@ run();
     <category>생활금융·지원금</category>
     <pubDate>Tue, 01 Dec 2026 08:51:40 +0900</pubDate>
   </item>
-  <item>
-    <title>세대별 실손의료보험 가입 시기 및 특징 비교</title>
-    <link>https://cashpond.kr/entry/korea-indemnity-medical-insurance-by-generation</link>
-    <guid isPermaLink="true">https://cashpond.kr/entry/korea-indemnity-medical-insurance-by-generation</guid>
-    <description>&lt;h1&gt;세대별 실손의료보험 가입 시기 및 특징 비교&lt;/h1&gt;
-&lt;p data-ke-size=&quot;size16&quot;&gt;결론부터 말하면, 1세대 손해보험사 상품의 자기부담금 0%는 그대로 유지할 가치가 크고, 그 외 세대는 4세대 주계약 20%·특약 30%와 비교한 뒤 전환을 판단하는 것이 좋다. &lt;a href=&quot;https://pub.insure.or.kr/compareDis/mdclInsrn/contChange/prod.do&quot; rel=&quot;nofollow noopener noreferrer&quot;&gt;생명보험협회 공시실&lt;/a&gt;에 따르면 실손의료보험은 가입 시기에 따라 1세대부터 4세대까지 7개 유형으로 나뉜다. 1세대는 2009년 10월 이전, 2세대 선택형Ⅰ은 2009년 10월부터 2015년 8월까지, 4세대는 2021년 7월부터 2026년 5월 5일까지 판매되었으며, 재가입 주기는 1세대와 2세대 선택형Ⅰ이 없고 4세대는 5년이다.&lt;/p&gt;
-&lt;h2 data-ke-size=&quot;size26&quot;&gt;핵심 요약&lt;/h2&gt;
-&lt;blockquote data-ke-style=&quot;style1&quot;&gt;
-&lt;p data-ke-size=&quot;size16&quot;&gt;또한, 전환 시점의 건강 상태에 따라 새로운 심사가 필요할 수 있다는 점을 명심해야 합니다. 기존 보험을 유지할 때는 갱신 시점에 건강 상태를 다시 묻지 않지만, 세대를 변경하여 새로운 계약을 체결하는 방식의 전환이라면 현재의 질병 이력이 가입 제한 요소가 되거나 특정 부위에 대해 보장 제외 설정(부담보)이 적용될 수 있습니다. 따라서 현재 앓고 있는 질환이 있거나 지속적인 투약이 필요한 경우에는 전환 전 반드시 보험사 상담원을 통해 보장 유지 여부를 확인해야 합니다.&lt;/p&gt;
-&lt;/blockquote&gt;
-&lt;ul data-ke-list-type=&quot;disc&quot; style=&quot;list-style-type: disc;&quot;&gt;
-&lt;li&gt;1세대 실손의료보험: &lt;a href=&quot;https://pub.insure.or.kr/compareDis/mdclInsrn/contChange/prod.do&quot; rel=&quot;nofollow noopener noreferrer&quot;&gt;2009년 10월&lt;/a&gt; 이전 판매, 생명보험사 20%·손해보험사 0%(상품에 따라 상이할 수 있음), 갱신주기 1~5년, 재가입 주기 없음&lt;/li&gt;
-&lt;li&gt;2세대 실손의료보험: 선택형Ⅰ 2009년 10월~2015년 8월·10%·갱신 1·3년·재가입 없음, 표준형 2013년 1월~2017년 3월·20%·재가입 15년, 선택형Ⅱ 2015년 9월~2017년 3월·급여 10%·비급여 20%·재가입 15년&lt;/li&gt;
-&lt;li&gt;3세대 실손의료보험: 표준형·선택형Ⅱ 2017년 4월~2021년 6월 판매, 표준형 20%·특약 30%, 선택형Ⅱ 급여 10%·비급여 20%·특약 30%, 재가입 주기 15년&lt;/li&gt;
-&lt;li&gt;4세대 실손의료보험: 2021년 7월~2026년 5월 5일(원문 표기 26.5.5) 판매, 주계약(급여) 20%·특약(비급여) 30%, 갱신주기 1년, 재가입 주기 5년&lt;/li&gt;
-&lt;li&gt;재가입 주기: 1세대·2세대 선택형Ⅰ 없음</description>
-    <category>생활금융·지원금</category>
-    <pubDate>Tue, 01 Dec 2026 01:15:47 +0900</pubDate>
-  </item>
+
 
 
 
