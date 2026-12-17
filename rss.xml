@@ -628,7 +628,7 @@ root.querySelectorAll(&quot;select,input&quot;).forEach(function(el){
 run();
 })();
 &lt;/script&gt;&lt;/div&gt;
-&lt;figure&gt;&lt;img src=&quot;https://images.pexels.com/photos/31260151/pexels-photo-31260151.png?auto=compress&amp;amp;amp;amp;amp;cs=tinysrgb&amp;amp;amp;amp;amp;h=650&amp;amp;amp;amp;amp;w=940&amp;amp;amp;amp;amp;auto=compress&amp;amp;amp;amp;amp;cs=tinysrgb&amp;amp;amp;amp;amp;w=1200&quot; alt=&quot;훈련 교육 강의실 직장인&quot; loading=&quot;lazy&quot; style=&quot;width:100%;height:auto;&quot;&gt;&lt;/figure&gt;
+&lt;figure&gt;&lt;img src=&quot;https://images.pexels.com/photos/31260151/pexels-photo-31260151.png?auto=compress&amp;amp;amp;amp;amp;amp;cs=tinysrgb&amp;amp;amp;amp;amp;amp;h=650&amp;amp;amp;amp;amp;amp;w=940&amp;amp;amp;amp;amp;amp;auto=compress&amp;amp;amp;amp;amp;amp;cs=tinysrgb&amp;amp;amp;amp;amp;amp;w=1200&quot; alt=&quot;훈련 교육 강의실 직장인&quot; loading=&quot;lazy&quot; style=&quot;width:100%;height:auto;&quot;&gt;&lt;/figure&gt;
 
 
 
@@ -696,7 +696,7 @@ run();
 &lt;/table&gt;
 
 &lt;p&gt;읽는 방법은 세 가지다. 첫째, 저축액을 30만 원에서 50만 원으로 올리면 10개월이 6개월이 된다. 4개월을 벌었다. 둘째, 저축액은 그대로 두고 회사 지원 50%만 확보하면 10개월이 5개월이 된다. 역시 5개월을 벌었다. 셋째, 두 방법을 동시에 쓰면 표에 없는 조합이지만 자비 부담이 150만 원으로 줄고 저축액이 50만 원이 되므로 기간은 더 짧아진다. 여기서 실무적으로 중요한 것은 &lt;strong&gt;회사 지원 50% 한 줄이 저축액 20만 원 인상과 비슷한 효과를 낸다&lt;/strong&gt;는 점이다. 매달 20만 원을 더 벌어내는 일은 어렵지만, 지원 규정을 확인하고 신청서를 넣는 일은 훨씬 쉽다. 순서를 바꿔야 하는 이유가 여기에 있다.&lt;/p&gt;
-&lt;figure&gt;&lt;img src=&quot;https://images.pexels.com/photos/5538321/pexels-photo-5538321.jpeg?auto=compress&amp;amp;amp;amp;amp;cs=tinysrgb&amp;amp;amp;amp;amp;h=650&amp;amp;amp;amp;amp;w=940&amp;amp;amp;amp;amp;auto=compress&amp;amp;amp;amp;amp;cs=tinysrgb&amp;amp;amp;amp;amp;w=1200&quot; alt=&quot;온라인 훈련 강의 수강&quot; loading=&quot;lazy&quot; style=&quot;width:100%;height:auto;&quot;&gt;&lt;/figure&gt;
+&lt;figure&gt;&lt;img src=&quot;https://images.pexels.com/photos/5538321/pexels-photo-5538321.jpeg?auto=compress&amp;amp;amp;amp;amp;amp;cs=tinysrgb&amp;amp;amp;amp;amp;amp;h=650&amp;amp;amp;amp;amp;amp;w=940&amp;amp;amp;amp;amp;amp;auto=compress&amp;amp;amp;amp;amp;amp;cs=tinysrgb&amp;amp;amp;amp;amp;amp;w=1200&quot; alt=&quot;온라인 훈련 강의 수강&quot; loading=&quot;lazy&quot; style=&quot;width:100%;height:auto;&quot;&gt;&lt;/figure&gt;
 
 
 
@@ -751,7 +751,7 @@ run();
 아니다. 계산기 입력 예시일 뿐이고 보고서 수치가 아니다. 보고서에서 온 숫자는 16%, 14%, 100명 중 64명, 38%, 업스킬링 24명, 재배치 17명이다. 저축액과 소득은 본인 값으로 바꿔 넣어야 한다.&lt;/p&gt;
 
 &lt;p&gt;&lt;strong&gt;Q4. 공백 개월은 몇으로 잡아야 하나요?&lt;/strong&gt;&lt;br&gt;
-&lt;figure&gt;&lt;img src=&quot;https://images.pexels.com/photos/10031556/pexels-photo-10031556.jpeg?auto=compress&amp;amp;amp;amp;amp;cs=tinysrgb&amp;amp;amp;amp;amp;h=650&amp;amp;amp;amp;amp;w=940&amp;amp;amp;amp;amp;auto=compress&amp;amp;amp;amp;amp;cs=tinysrgb&amp;amp;amp;amp;amp;w=1200&quot; alt=&quot;교육비 저축 통장 가계부&quot; loading=&quot;lazy&quot; style=&quot;width:100%;height:auto;&quot;&gt;&lt;/figure&gt;
+&lt;figure&gt;&lt;img src=&quot;https://images.pexels.com/photos/10031556/pexels-photo-10031556.jpeg?auto=compress&amp;amp;amp;amp;amp;amp;cs=tinysrgb&amp;amp;amp;amp;amp;amp;h=650&amp;amp;amp;amp;amp;amp;w=940&amp;amp;amp;amp;amp;amp;auto=compress&amp;amp;amp;amp;amp;amp;cs=tinysrgb&amp;amp;amp;amp;amp;amp;w=1200&quot; alt=&quot;교육비 저축 통장 가계부&quot; loading=&quot;lazy&quot; style=&quot;width:100%;height:auto;&quot;&gt;&lt;/figure&gt;
 재교육 기간과 구직 기간을 합쳐서 잡는다. 기본값 3개월은 출발점일 뿐이고, 최대 24개월까지 넣어볼 수 있다. 6개월과 12개월을 각각 넣어 총 부담이 얼마나 뛰는지 먼저 확인하는 편이 좋다.&lt;/p&gt;
 
 &lt;p&gt;&lt;strong&gt;Q5. 회사 지원 50%를 받으면 기간이 얼마나 줄어드나요?&lt;/strong&gt;&lt;br&gt;
