@@ -5,9 +5,273 @@
   <link>https://cashpond.kr/</link>
   <description>한국과 미국의 거시경제·세금·금융 실무 가이드 — 연말정산·청약·대출·배당을 숫자와 출처로 정리합니다</description>
   <language>ko</language>
-  <pubDate>Fri, 18 Dec 2026 09:59:28 +0900</pubDate>
-  <lastBuildDate>Fri, 18 Dec 2026 09:59:28 +0900</lastBuildDate>
+  <pubDate>Fri, 18 Dec 2026 21:58:31 +0900</pubDate>
+  <lastBuildDate>Fri, 18 Dec 2026 21:58:31 +0900</lastBuildDate>
   <managingEditor>Money복사기</managingEditor>
+  <item>
+    <title>2026 4대보험료 계산: 국민연금 9.5%, 건강보험 7.19%, 월급에서 빠지는 금액</title>
+    <link>https://cashpond.kr/entry/2026-four-major-insurance-deduction-calculator</link>
+    <guid isPermaLink="true">https://cashpond.kr/entry/2026-four-major-insurance-deduction-calculator</guid>
+    <description>&lt;h2&gt;2026 4대보험료 계산: 국민연금 9.5%, 건강보험 7.19%, 월급에서 빠지는 금액&lt;/h2&gt;
+&lt;p class=&quot;v2-core-answer&quot;&gt;&lt;strong&gt;핵심 요약:&lt;/strong&gt; &lt;strong&gt;월급 300만원(비과세 식대 20만원)이면 2026년 4대보험료로 272,086원이 빠지고, 과세 대상 보수 280만원 기준 근로자 부담률은 9.717%다.&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;이 숫자는 국민연금 4.75%, 건강보험 3.595%, 고용보험 0.9%, 그리고 건강보험료의 13.14%로 매겨지는 장기요양보험료를 모두 더한 결과다. 여기서 272,086원은 &lt;em&gt;소득세와 지방소득세를 빼고&lt;/em&gt; 계산한 금액이다. 즉 급여명세서에서 실제로 눈에 보이는 공제 총액은 이보다 더 크다. 중요한 건 요율 자체보다 &quot;어떤 금액에 어떤 요율을 곱하는가&quot;다. 국민연금은 기준소득월액(41만원~659만원)에, 건강보험과 고용보험은 보수월액에, 장기요양은 보수가 아니라 건강보험료에 곱한다. 세 기준이 서로 다르기 때문에 같은 월급이라도 사람마다 공제액이 달라진다.&lt;/p&gt;
+
+&lt;h2&gt;2026년 4대보험 근로자 부담률, 한 줄로 정리하면 9.717%&lt;/h2&gt;
+
+&lt;p&gt;근로자 몫만 모으면 이렇다. 국민연금 4.75%, 건강보험 3.595%, 고용보험 0.9%가 각각 보수에 곱해지고, 장기요양은 건강보험료의 13.14%다. 건강보험료의 13.14%는 보수에 대한 요율로 환산하면 약 0.47% 수준이므로, 네 항목을 합친 실질 부담률이 9.717%가 된다. 산재보험은 사업주 전액 부담이라 근로자 공제액에는 0원이 들어간다. 그래서 &quot;4대보험&quot;이라고 부르지만 월급에서 빠지는 건 사실상 3개 반이다.&lt;/p&gt;
+
+&lt;p&gt;계산 순서는 다음과 같다. 첫째, 세전 급여에서 비과세 소득을 뺀 과세 대상 보수를 구한다. 둘째, 국민연금은 이 과세 대상 보수를 기준소득월액 41만원~659만원 사이로 잘라서 4.75%를 곱한다. 셋째, 건강보험은 과세 대상 보수에 3.595%를 곱한다. 넷째, 장기요양은 방금 나온 건강보험료에 13.14%를 곱한다. 다섯째, 고용보험은 과세 대상 보수에 0.9%를 곱한다. 마지막으로 네 금액을 더하고, 10원 미만은 표시 단계에서 절사한다.&lt;/p&gt;
+&lt;div class=&quot;calc-cta&quot; style=&quot;background:#1e3a8a;border-radius:14px;padding:20px;margin:24px 0;color:#fff;font-family:system-ui,sans-serif;&quot;&gt;&lt;span style=&quot;color:#fbbf24;font-weight:700;&quot;&gt;&amp;#9889; 무료 계산기&lt;/span&gt;&lt;div style=&quot;font-size:20px;font-weight:800;margin:6px 0;&quot;&gt;&lt;a href=&quot;#calc-B90021&quot; style=&quot;color:#fff;&quot;&gt;2026 4대보험 근로자 부담분 계산&lt;/a&gt;&lt;/div&gt;&lt;div&gt;내 숫자를 넣으면 결과가 바로 바뀝니다.&lt;/div&gt;&lt;div id=&quot;calc-B90021&quot;&gt;&lt;label style=&quot;display:block;margin-top:8px;font-weight:700;&quot;&gt;월 보수(세전 급여)&lt;/label&gt;&lt;input type=&quot;number&quot; data-calc-key=&quot;pay&quot; value=&quot;3000000&quot; min=&quot;0&quot; max=&quot;100000000&quot; style=&quot;width:100%;padding:8px;box-sizing:border-box;&quot;&gt;&lt;label style=&quot;display:block;margin-top:8px;font-weight:700;&quot;&gt;비과세 소득(식대 등)&lt;/label&gt;&lt;input type=&quot;number&quot; data-calc-key=&quot;non_taxable&quot; value=&quot;200000&quot; min=&quot;0&quot; max=&quot;2000000&quot; style=&quot;width:100%;padding:8px;box-sizing:border-box;&quot;&gt;&lt;div data-calc-out style=&quot;margin-top:14px;background:rgba(255,255,255,.08);border-radius:10px;padding:14px;&quot;&gt;&lt;/div&gt;&lt;/div&gt;&lt;script&gt;
+(function(){
+var spec={&quot;schema&quot;: &quot;calc_spec/v1&quot;, &quot;title&quot;: &quot;2026 4대보험 근로자 부담분 계산&quot;, &quot;description&quot;: &quot;월 보수에서 비과세 소득을 빼고, 국민연금은 기준소득월액(41만~659만원)에 4.75%, 건강보험은 보수월액에 3.595%, 장기요양은 건강보험료의 13.14%, 고용보험은 보수월액의 0.9%로 계산해 합계와 세전 실수령액을 낸다. 10원 미만은 표시 단계에서 절사한다(국민연금법 제117조·국민건강보험법 제107조).&quot;, &quot;inputs&quot;: [{&quot;key&quot;: &quot;pay&quot;, &quot;label&quot;: &quot;월 보수(세전 급여)&quot;, &quot;type&quot;: &quot;number&quot;, &quot;default&quot;: 3000000, &quot;min&quot;: 0, &quot;max&quot;: 100000000}, {&quot;key&quot;: &quot;non_taxable&quot;, &quot;label&quot;: &quot;비과세 소득(식대 등)&quot;, &quot;type&quot;: &quot;number&quot;, &quot;default&quot;: 200000, &quot;min&quot;: 0, &quot;max&quot;: 2000000}], &quot;tables&quot;: {}, &quot;steps&quot;: {&quot;taxable&quot;: {&quot;op&quot;: &quot;if&quot;, &quot;cond&quot;: {&quot;op&quot;: &quot;le&quot;, &quot;left&quot;: {&quot;op&quot;: &quot;const&quot;, &quot;value&quot;: 0}, &quot;right&quot;: {&quot;op&quot;: &quot;sub&quot;, &quot;left&quot;: {&quot;op&quot;: &quot;var&quot;, &quot;name&quot;: &quot;pay&quot;}, &quot;right&quot;: {&quot;op&quot;: &quot;var&quot;, &quot;name&quot;: &quot;non_taxable&quot;}}}, &quot;then&quot;: {&quot;op&quot;: &quot;sub&quot;, &quot;left&quot;: {&quot;op&quot;: &quot;var&quot;, &quot;name&quot;: &quot;pay&quot;}, &quot;right&quot;: {&quot;op&quot;: &quot;var&quot;, &quot;name&quot;: &quot;non_taxable&quot;}}, &quot;else&quot;: {&quot;op&quot;: &quot;const&quot;, &quot;value&quot;: 0}}, &quot;pens_base&quot;: {&quot;op&quot;: &quot;if&quot;, &quot;cond&quot;: {&quot;op&quot;: &quot;le&quot;, &quot;left&quot;: {&quot;op&quot;: &quot;if&quot;, &quot;cond&quot;: {&quot;op&quot;: &quot;le&quot;, &quot;left&quot;: {&quot;op&quot;: &quot;const&quot;, &quot;value&quot;: 410000}, &quot;right&quot;: {&quot;op&quot;: &quot;var&quot;, &quot;name&quot;: &quot;taxable&quot;}}, &quot;then&quot;: {&quot;op&quot;: &quot;var&quot;, &quot;name&quot;: &quot;taxable&quot;}, &quot;else&quot;: {&quot;op&quot;: &quot;const&quot;, &quot;value&quot;: 410000}}, &quot;right&quot;: {&quot;op&quot;: &quot;const&quot;, &quot;value&quot;: 6590000}}, &quot;then&quot;: {&quot;op&quot;: &quot;if&quot;, &quot;cond&quot;: {&quot;op&quot;: &quot;le&quot;, &quot;left&quot;: {&quot;op&quot;: &quot;const&quot;, &quot;value&quot;: 410000}, &quot;right&quot;: {&quot;op&quot;: &quot;var&quot;, &quot;name&quot;: &quot;taxable&quot;}}, &quot;then&quot;: {&quot;op&quot;: &quot;var&quot;, &quot;name&quot;: &quot;taxable&quot;}, &quot;else&quot;: {&quot;op&quot;: &quot;const&quot;, &quot;value&quot;: 410000}}, &quot;else&quot;: {&quot;op&quot;: &quot;const&quot;, &quot;value&quot;: 6590000}}, &quot;pension&quot;: {&quot;op&quot;: &quot;mul&quot;, &quot;left&quot;: {&quot;op&quot;: &quot;var&quot;, &quot;name&quot;: &quot;pens_base&quot;}, &quot;right&quot;: {&quot;op&quot;: &quot;const&quot;, &quot;value&quot;: 0.0475}}, &quot;health&quot;: {&quot;op&quot;: &quot;mul&quot;, &quot;left&quot;: {&quot;op&quot;: &quot;var&quot;, &quot;name&quot;: &quot;taxable&quot;}, &quot;right&quot;: {&quot;op&quot;: &quot;const&quot;, &quot;value&quot;: 0.03595}}, &quot;ltc&quot;: {&quot;op&quot;: &quot;mul&quot;, &quot;left&quot;: {&quot;op&quot;: &quot;var&quot;, &quot;name&quot;: &quot;health&quot;}, &quot;right&quot;: {&quot;op&quot;: &quot;const&quot;, &quot;value&quot;: 0.1314}}, &quot;employment&quot;: {&quot;op&quot;: &quot;mul&quot;, &quot;left&quot;: {&quot;op&quot;: &quot;var&quot;, &quot;name&quot;: &quot;taxable&quot;}, &quot;right&quot;: {&quot;op&quot;: &quot;const&quot;, &quot;value&quot;: 0.009}}, &quot;total&quot;: {&quot;op&quot;: &quot;sub&quot;, &quot;left&quot;: {&quot;op&quot;: &quot;sub&quot;, &quot;left&quot;: {&quot;op&quot;: &quot;var&quot;, &quot;name&quot;: &quot;pension&quot;}, &quot;right&quot;: {&quot;op&quot;: &quot;mul&quot;, &quot;left&quot;: {&quot;op&quot;: &quot;var&quot;, &quot;name&quot;: &quot;health&quot;}, &quot;right&quot;: {&quot;op&quot;: &quot;const&quot;, &quot;value&quot;: -1}}}, &quot;right&quot;: {&quot;op&quot;: &quot;mul&quot;, &quot;left&quot;: {&quot;op&quot;: &quot;sub&quot;, &quot;left&quot;: {&quot;op&quot;: &quot;var&quot;, &quot;name&quot;: &quot;ltc&quot;}, &quot;right&quot;: {&quot;op&quot;: &quot;mul&quot;, &quot;left&quot;: {&quot;op&quot;: &quot;var&quot;, &quot;name&quot;: &quot;employment&quot;}, &quot;right&quot;: {&quot;op&quot;: &quot;const&quot;, &quot;value&quot;: -1}}}, &quot;right&quot;: {&quot;op&quot;: &quot;const&quot;, &quot;value&quot;: -1}}}, &quot;net&quot;: {&quot;op&quot;: &quot;sub&quot;, &quot;left&quot;: {&quot;op&quot;: &quot;var&quot;, &quot;name&quot;: &quot;pay&quot;}, &quot;right&quot;: {&quot;op&quot;: &quot;var&quot;, &quot;name&quot;: &quot;total&quot;}}, &quot;ltc_effective&quot;: {&quot;op&quot;: &quot;mul&quot;, &quot;left&quot;: {&quot;op&quot;: &quot;var&quot;, &quot;name&quot;: &quot;taxable&quot;}, &quot;right&quot;: {&quot;op&quot;: &quot;const&quot;, &quot;value&quot;: 0.0047242}}}, &quot;outputs&quot;: {&quot;headline&quot;: {&quot;label&quot;: &quot;월 4대보험 근로자 부담 합계&quot;, &quot;value&quot;: {&quot;op&quot;: &quot;var&quot;, &quot;name&quot;: &quot;total&quot;}, &quot;format&quot;: &quot;krw&quot;}, &quot;rows&quot;: [{&quot;label&quot;: &quot;국민연금&quot;, &quot;value&quot;: {&quot;op&quot;: &quot;var&quot;, &quot;name&quot;: &quot;pension&quot;}, &quot;format&quot;: &quot;krw&quot;}, {&quot;label&quot;: &quot;건강보험&quot;, &quot;value&quot;: {&quot;op&quot;: &quot;var&quot;, &quot;name&quot;: &quot;health&quot;}, &quot;format&quot;: &quot;krw&quot;}, {&quot;label&quot;: &quot;장기요양보험&quot;, &quot;value&quot;: {&quot;op&quot;: &quot;var&quot;, &quot;name&quot;: &quot;ltc&quot;}, &quot;format&quot;: &quot;krw&quot;}, {&quot;label&quot;: &quot;고용보험&quot;, &quot;value&quot;: {&quot;op&quot;: &quot;var&quot;, &quot;name&quot;: &quot;employment&quot;}, &quot;format&quot;: &quot;krw&quot;}, {&quot;label&quot;: &quot;세전 기준 실수령(소득세 제외)&quot;, &quot;value&quot;: {&quot;op&quot;: &quot;var&quot;, &quot;name&quot;: &quot;net&quot;}, &quot;format&quot;: &quot;krw&quot;}, {&quot;label&quot;: &quot;과세 대상 보수&quot;, &quot;value&quot;: {&quot;op&quot;: &quot;var&quot;, &quot;name&quot;: &quot;taxable&quot;}, &quot;format&quot;: &quot;krw&quot;}], &quot;comparison&quot;: {&quot;type&quot;: &quot;scenarios&quot;, &quot;label&quot;: &quot;월 보수 250만·300만·500만·700만원&quot;, &quot;format&quot;: &quot;krw&quot;, &quot;scenarios&quot;: [{&quot;label&quot;: &quot;월 250만원&quot;, &quot;inputs&quot;: {&quot;pay&quot;: 2500000, &quot;non_taxable&quot;: 200000}}, {&quot;label&quot;: &quot;월 300만원&quot;, &quot;inputs&quot;: {&quot;pay&quot;: 3000000, &quot;non_taxable&quot;: 200000}}, {&quot;label&quot;: &quot;월 500만원&quot;, &quot;inputs&quot;: {&quot;pay&quot;: 5000000, &quot;non_taxable&quot;: 200000}}, {&quot;label&quot;: &quot;월 700만원&quot;, &quot;inputs&quot;: {&quot;pay&quot;: 7000000, &quot;non_taxable&quot;: 200000}}]}, &quot;caution&quot;: {&quot;text&quot;: &quot;소득세와 지방소득세는 포함하지 않았다. 실제 급여명세서 금액은 전년도 소득으로 정해진 기준소득월액, 4월 보수 정산, 사업장 규모에 따른 고용보험 사업주 부담 차이로 달라질 수 있다. 건강보험료는 10원 미만을 절사하고 국민연금은 국고금관리법을 준용한다.&quot;}, &quot;next_action&quot;: {&quot;title&quot;: &quot;확인할 것&quot;, &quot;items&quot;: [&quot;국민연금은 659만원 상한에서 멈추지만 건강보험·고용보험은 계속 늘어난다&quot;, &quot;장기요양은 보수가 아니라 건강보험료에 곱한다&quot;, &quot;비과세 식대는 3개 보험 모두에서 빠진다&quot;]}}, &quot;test_vectors&quot;: [{&quot;name&quot;: &quot;월 300만원, 비과세 20만원&quot;, &quot;inputs&quot;: {&quot;pay&quot;: 3000000, &quot;non_taxable&quot;: 200000}, &quot;expect&quot;: {&quot;headline&quot;: 272086.724}}, {&quot;name&quot;: &quot;월 500만원, 비과세 20만원&quot;, &quot;inputs&quot;: {&quot;pay&quot;: 5000000, &quot;non_taxable&quot;: 200000}, &quot;expect&quot;: {&quot;headline&quot;: 466434.38399999996}}, {&quot;name&quot;: &quot;월 700만원 (국민연금 상한 적용)&quot;, &quot;inputs&quot;: {&quot;pay&quot;: 7000000, &quot;non_taxable&quot;: 200000}, &quot;expect&quot;: {&quot;headline&quot;: 650807.044}}, {&quot;name&quot;: &quot;월 250만원, 비과세 0원&quot;, &quot;inputs&quot;: {&quot;pay&quot;: 2500000, &quot;non_taxable&quot;: 0}, &quot;expect&quot;: {&quot;headline&quot;: 242934.575}}], &quot;id&quot;: &quot;B90021&quot;, &quot;eligibility_gates&quot;: [{&quot;alternative&quot;: &quot;월 보수와 비과세 소득을 다시 확인하세요.&quot;, &quot;id&quot;: &quot;nontax_over_pay&quot;, &quot;reason&quot;: &quot;비과세 소득이 월 보수보다 클 수는 없습니다.&quot;, &quot;when&quot;: {&quot;left&quot;: {&quot;name&quot;: &quot;non_taxable&quot;, &quot;op&quot;: &quot;var&quot;}, &quot;op&quot;: &quot;gt&quot;, &quot;right&quot;: {&quot;op&quot;: &quot;var&quot;, &quot;name&quot;: &quot;pay&quot;}}}]},root=document.getElementById(&quot;calc-B90021&quot;);
+if(!root)return;
+function ev(n,sc){var op=n.op;
+ if(op===&quot;const&quot;)return n.value;
+ if(op===&quot;var&quot;)return sc[n.name];
+ if(op===&quot;add&quot;)return ev(n.left,sc)+ev(n.right,sc);
+ if(op===&quot;sub&quot;)return ev(n.left,sc)-ev(n.right,sc);
+ if(op===&quot;mul&quot;)return ev(n.left,sc)*ev(n.right,sc);
+ if(op===&quot;div&quot;){var d=ev(n.right,sc);if(!d)throw new Error(&quot;div0&quot;);return ev(n.left,sc)/d;}
+ if(op===&quot;pow&quot;)return Math.pow(ev(n.left,sc),ev(n.right,sc));
+ if(op===&quot;min&quot;)return Math.min.apply(null,n.values.map(function(v){return ev(v,sc);}));
+ if(op===&quot;max&quot;)return Math.max.apply(null,n.values.map(function(v){return ev(v,sc);}));
+ if(op===&quot;and&quot;)return n.values.every(function(v){return !!ev(v,sc);});
+ if(op===&quot;or&quot;)return n.values.some(function(v){return !!ev(v,sc);});
+ if(op===&quot;not&quot;)return !ev(n.value,sc);
+ if(op===&quot;round&quot;){var d=n.digits||0,m=Math.pow(10,d),v=ev(n.value,sc);return Math.sign(v)*Math.round(Math.abs(v)*m)/m;}
+ if(op===&quot;floor&quot;){var d=n.digits||0,m=Math.pow(10,d);return Math.floor(ev(n.value,sc)*m+1e-9)/m;}
+ if(op===&quot;ceil&quot;){var d=n.digits||0,m=Math.pow(10,d);return Math.ceil(ev(n.value,sc)*m-1e-9)/m;}
+ if(op===&quot;abs&quot;)return Math.abs(ev(n.value,sc));
+ if(op===&quot;neg&quot;)return -ev(n.value,sc);
+ if(op===&quot;lt&quot;)return ev(n.left,sc)&lt;ev(n.right,sc);
+ if(op===&quot;le&quot;)return ev(n.left,sc)&lt;=ev(n.right,sc);
+ if(op===&quot;gt&quot;)return ev(n.left,sc)&gt;ev(n.right,sc);
+ if(op===&quot;ge&quot;)return ev(n.left,sc)&gt;=ev(n.right,sc);
+ if(op===&quot;eq&quot;)return ev(n.left,sc)===ev(n.right,sc);
+ if(op===&quot;ne&quot;)return ev(n.left,sc)!==ev(n.right,sc);
+ if(op===&quot;if&quot;)return ev(n.cond,sc)?ev(n.then,sc):ev(n.else,sc);
+ if(op===&quot;lookup&quot;){var t=spec.tables[n.table],k=ev(n.key,sc);
+   if(typeof k===&quot;number&quot;)k=String(Math.round(k));
+   if(!(k in t.rows)){if(&quot;default&quot; in t)return t.default;throw new Error(&quot;lookup &quot;+k);}
+   return t.rows[k];}
+ if(op===&quot;lookup2&quot;){var g=spec.tables[n.table],rk=ev(n.row,sc),ck=ev(n.col,sc);
+   if(typeof rk===&quot;number&quot;)rk=Math.round(rk);if(typeof ck===&quot;number&quot;)ck=Math.round(ck);
+   var ri=g.rows.indexOf(rk),ci=g.cols.indexOf(ck);
+   if(ri&lt;0||ci&lt;0){if(&quot;default&quot; in g)return g.default;throw new Error(&quot;lookup2&quot;);}
+   return g.values[ri][ci];}
+ if(op===&quot;bracket&quot;){var bt=spec.tables[n.table],v=ev(n.value,sc),lo=0;
+   for(var i=0;i&lt;bt.rows.length;i++){var r=bt.rows[i];
+     if(r.up_to===null||r.up_to===undefined||v&lt;=r.up_to)return r.fixed+(v-lo)*r.rate;
+     lo=r.up_to;}
+   throw new Error(&quot;bracket&quot;);}
+ if(op===&quot;clamp&quot;){var cv=ev(n.value,sc);
+   if(n.min!==null&amp;&amp;n.min!==undefined)cv=Math.max(cv,ev(n.min,sc));
+   if(n.max!==null&amp;&amp;n.max!==undefined)cv=Math.min(cv,ev(n.max,sc));
+   return cv;}
+ throw new Error(&quot;op &quot;+op);}
+function fmt(v,f){if(typeof v===&quot;boolean&quot;)return v?&quot;예&quot;:&quot;아니오&quot;;
+ if(typeof v!==&quot;number&quot;)return String(v);
+ if(f===&quot;krw&quot;)return Math.floor(v).toLocaleString(&quot;ko-KR&quot;)+&quot;원&quot;;
+ if(f===&quot;usd&quot;)return &quot;$&quot;+v.toLocaleString(&quot;en-US&quot;,{minimumFractionDigits:2,maximumFractionDigits:2});
+ if(f===&quot;hours&quot;)return (Math.round(v*10)/10).toLocaleString(&quot;ko-KR&quot;)+&quot;시간&quot;;
+ if(f===&quot;pct&quot;)return (Math.round(v*10)/10)+&quot;%&quot;;
+ if(f===&quot;raw&quot;)return v.toLocaleString(&quot;ko-KR&quot;);
+ return v.toLocaleString(&quot;ko-KR&quot;);}
+function text(t,sc){return String(t).replace(/\{([a-z][a-z0-9_]*)(?:\|(raw|pct|krw|usd))?\}/g,
+ function(m,name,mod){var v=sc[name];if(mod===&quot;krw&quot;)return fmt(v,&quot;krw&quot;);
+  if(mod===&quot;usd&quot;)return fmt(v,&quot;usd&quot;);if(mod===&quot;pct&quot;)return fmt(v,&quot;pct&quot;);
+  if(mod===&quot;raw&quot;)return String(v);
+  return typeof v===&quot;number&quot;?v.toLocaleString(&quot;ko-KR&quot;):String(v);});}
+function run(){var sc={};
+ spec.inputs.forEach(function(inp){var el=root.querySelector(&quot;[data-calc-key=&#x27;&quot;+inp.key+&quot;&#x27;]&quot;);
+  var raw=el?el.value:inp.default;
+  if(inp.type===&quot;number&quot;){var n=parseFloat(String(raw).replace(/,/g,&quot;&quot;));
+   if(isNaN(n))n=inp.default;
+   if(inp.min!==undefined)n=Math.max(inp.min,n);
+   if(inp.max!==undefined)n=Math.min(inp.max,n);sc[inp.key]=n;}
+  else if(inp.type===&quot;toggle&quot;){sc[inp.key]=(raw===&quot;true&quot;||raw===&quot;1&quot;||raw===&quot;on&quot;);}
+  else{sc[inp.key]=raw;}});
+ var out=root.querySelector(&quot;[data-calc-out]&quot;);
+ try{
+  var gates=spec.eligibility_gates||[];
+  for(var i=0;i&lt;gates.length;i++){if(ev(gates[i].when,sc)){
+   out.innerHTML=&quot;&lt;strong&gt;&quot;+gates[i].reason+&quot;&lt;/strong&gt;&quot;+
+    (gates[i].alternative?&quot;&lt;br&gt;&quot;+gates[i].alternative:&quot;&quot;);return;}}
+  var full={};Object.keys(sc).forEach(function(k){full[k]=sc[k];});
+  var steps=spec.steps||{};
+  Object.keys(steps).forEach(function(k){full[k]=ev(steps[k],full);});
+  var o=spec.outputs,h=&quot;&lt;div style=&#x27;font-size:15px;&#x27;&gt;&quot;+o.headline.label+&quot;&lt;/div&gt;&quot;+
+   &quot;&lt;div style=&#x27;font-size:30px;font-weight:800;&#x27;&gt;&quot;+fmt(ev(o.headline.value,full),o.headline.format)+&quot;&lt;/div&gt;&quot;;
+  (o.rows||[]).forEach(function(r){h+=&quot;&lt;div style=&#x27;display:flex;justify-content:space-between;gap:12px;border-top:1px solid #334155;padding:6px 0;&#x27;&gt;&lt;span&gt;&quot;+r.label+&quot;&lt;/span&gt;&lt;strong&gt;&quot;+fmt(ev(r.value,full),r.format)+&quot;&lt;/strong&gt;&lt;/div&gt;&quot;;});
+  if(o.caution&amp;&amp;(!o.caution.when||ev(o.caution.when,full)))
+   h+=&quot;&lt;p style=&#x27;color:#fde68a;&#x27;&gt;&quot;+text(o.caution.text,full)+&quot;&lt;/p&gt;&quot;;
+  if(o.next_action){h+=&quot;&lt;p&gt;&lt;strong&gt;&quot;+(o.next_action.title||&quot;다음 단계&quot;)+&quot;&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;&quot;+
+   o.next_action.items.map(function(it){return &quot;&lt;li&gt;&quot;+text(it,full)+&quot;&lt;/li&gt;&quot;;}).join(&quot;&quot;)+&quot;&lt;/ul&gt;&quot;;}
+  out.innerHTML=h;
+ }catch(e){out.innerHTML=&quot;&lt;strong&gt;입력값을 다시 확인해 주세요.&lt;/strong&gt;&quot;;}}
+root.querySelectorAll(&quot;select,input&quot;).forEach(function(el){
+ el.addEventListener(&quot;change&quot;,run);el.addEventListener(&quot;input&quot;,run);});
+run();
+})();
+&lt;/script&gt;&lt;/div&gt;
+&lt;figure&gt;&lt;img src=&quot;https://images.pexels.com/photos/24205642/pexels-photo-24205642.jpeg?auto=compress&amp;amp;cs=tinysrgb&amp;amp;h=650&amp;amp;w=940&amp;amp;auto=compress&amp;amp;cs=tinysrgb&amp;amp;w=1200&quot; alt=&quot;Asian woman smiling confidently in a pink blouse, posing outdoors. Fashion portrait.&quot; loading=&quot;lazy&quot; style=&quot;width:100%;height:auto;&quot;&gt;&lt;/figure&gt;
+
+
+
+&lt;h2&gt;월급 300만원 기준 항목별 분해&lt;/h2&gt;
+
+&lt;p&gt;앞서 말한 272,086원이 어디서 나오는지 뜯어보면 이렇다. 과세 대상 보수는 300만원에서 비과세 20만원을 뺀 280만원이다. 국민연금은 280만원이 기준소득월액 하한 41만원과 상한 659만원 사이에 있으므로 그대로 280만원에 4.75%를 곱해 133,000원. 건강보험은 280만원의 3.595%로 100,660원. 장기요양은 그 건강보험료 100,660원의 13.14%라 13,226원. 고용보험은 280만원의 0.9%로 25,200원. 네 개를 더하면 272,086원이다.&lt;/p&gt;
+
+&lt;p&gt;여기서 가장 많은 사람이 착각하는 지점이 장기요양이다. &quot;0.9448%&quot; 같은 요율을 월급에 직접 곱하는 방식으로 이해하면 금액이 어긋난다. 장기요양은 건강보험료라는 이미 계산된 결과물 위에 한 번 더 얹히는 구조다. 그래서 건강보험료가 커지면 장기요양도 자동으로 따라 커진다. 반대로 건강보험료가 줄면 장기요양도 같이 줄어든다. 두 항목은 항상 세트로 움직인다.&lt;/p&gt;
+
+&lt;h2&gt;월 보수별 비교표: 250만·300만·500만·700만원&lt;/h2&gt;
+
+&lt;p&gt;같은 조건(비과세 20만원)에서 월 보수만 바꿔 계산하면 아래와 같다. 표의 금액은 모두 근로자 부담분 합계이며, 소득세는 제외한 값이다.&lt;/p&gt;
+
+&lt;table&gt;
+&lt;caption&gt;월 보수 250만·300만·500만·700만원 (비과세 20만원, 근로자 부담분)&lt;/caption&gt;
+&lt;thead&gt;
+&lt;tr&gt;&lt;th&gt;시나리오&lt;/th&gt;&lt;th&gt;4대보험 근로자 부담 합계&lt;/th&gt;&lt;/tr&gt;
+&lt;/thead&gt;
+&lt;tbody&gt;
+&lt;tr&gt;&lt;td&gt;월 250만원&lt;/td&gt;&lt;td&gt;223,499원&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td&gt;월 300만원&lt;/td&gt;&lt;td&gt;272,086원&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td&gt;월 500만원&lt;/td&gt;&lt;td&gt;466,434원&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td&gt;월 700만원&lt;/td&gt;&lt;td&gt;650,807원&lt;/td&gt;&lt;/tr&gt;
+&lt;/tbody&gt;
+&lt;/table&gt;
+&lt;div class=&quot;ocd19-chart ocd19-dumbbell&quot; data-vp-dataset=&quot;f15586895c40&quot; data-vp-intent=&quot;compare&quot; style=&quot;text-align:left;background:#f8fafc;border:1px solid #e2e8f0;border-radius:12px;padding:18px 20px;margin:26px 0;&quot;&gt;
+&lt;p style=&quot;margin:0 0 4px;font-size:15px;font-weight:700;color:#0f172a;line-height:1.35;&quot;&gt;2026 4대보험 근로자 부담액 (월 보수별)&lt;/p&gt;
+&lt;p style=&quot;margin:0 0 16px;font-size:12.5px;line-height:1.5;color:#64748b;&quot;&gt;최저 사례(빈 점)와의 거리&lt;/p&gt;
+&lt;p style=&quot;margin:0 0 12px;font-size:11.5px;color:#64748b;&quot;&gt;&amp;#9675; 최저: 250만원 223,500원&lt;/p&gt;
+&lt;div style=&quot;margin:0 0 13px;&quot;&gt;
+&lt;div style=&quot;display:flex;justify-content:space-between;align-items:baseline;gap:10px;font-size:13px;color:#334155;line-height:1.35;margin:0 0 5px;&quot;&gt;&lt;span style=&quot;flex:1 1 auto;&quot;&gt;250만원&lt;/span&gt; &lt;span style=&quot;flex:0 0 auto;font-weight:700;color:#0f172a;white-space:nowrap;&quot;&gt;223,500원&lt;/span&gt;&lt;/div&gt;
+&lt;div style=&quot;position:relative;height:14px;&quot;&gt;
+&lt;div style=&quot;position:absolute;left:0;right:0;top:6px;height:2px;background:#e8eefc;border-radius:2px;&quot;&gt;&lt;/div&gt;
+&lt;div style=&quot;position:absolute;left:34.3%;width:0.5%;top:6px;height:2px;background:#1d4ed8;border-radius:2px;&quot;&gt;&lt;/div&gt;
+&lt;div style=&quot;position:absolute;left:calc(34.3% - 5px);top:2px;width:8px;height:8px;border-radius:50%;background:#ffffff;border:2px solid #64748b;&quot;&gt;&lt;/div&gt;
+&lt;div style=&quot;position:absolute;left:calc(34.3% - 6px);top:1px;width:12px;height:12px;border-radius:50%;background:#1d4ed8;&quot;&gt;&lt;/div&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;div style=&quot;margin:0 0 13px;&quot;&gt;
+&lt;div style=&quot;display:flex;justify-content:space-between;align-items:baseline;gap:10px;font-size:13px;color:#334155;line-height:1.35;margin:0 0 5px;&quot;&gt;&lt;span style=&quot;flex:1 1 auto;&quot;&gt;300만원&lt;/span&gt; &lt;span style=&quot;flex:0 0 auto;font-weight:700;color:#0f172a;white-space:nowrap;&quot;&gt;272,087원&lt;/span&gt;&lt;/div&gt;
+&lt;div style=&quot;position:relative;height:14px;&quot;&gt;
+&lt;div style=&quot;position:absolute;left:0;right:0;top:6px;height:2px;background:#e8eefc;border-radius:2px;&quot;&gt;&lt;/div&gt;
+&lt;div style=&quot;position:absolute;left:34.3%;width:7.5%;top:6px;height:2px;background:#0ea5e9;border-radius:2px;&quot;&gt;&lt;/div&gt;
+&lt;div style=&quot;position:absolute;left:calc(34.3% - 5px);top:2px;width:8px;height:8px;border-radius:50%;background:#ffffff;border:2px solid #64748b;&quot;&gt;&lt;/div&gt;
+&lt;div style=&quot;position:absolute;left:calc(41.8% - 6px);top:1px;width:12px;height:12px;border-radius:50%;background:#0ea5e9;&quot;&gt;&lt;/div&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;div style=&quot;margin:0 0 13px;&quot;&gt;
+&lt;div style=&quot;display:flex;justify-content:space-between;align-items:baseline;gap:10px;font-size:13px;color:#334155;line-height:1.35;margin:0 0 5px;&quot;&gt;&lt;span style=&quot;flex:1 1 auto;&quot;&gt;500만원&lt;/span&gt; &lt;span style=&quot;flex:0 0 auto;font-weight:700;color:#0f172a;white-space:nowrap;&quot;&gt;466,434원&lt;/span&gt;&lt;/div&gt;
+&lt;div style=&quot;position:relative;height:14px;&quot;&gt;
+&lt;div style=&quot;position:absolute;left:0;right:0;top:6px;height:2px;background:#e8eefc;border-radius:2px;&quot;&gt;&lt;/div&gt;
+&lt;div style=&quot;position:absolute;left:34.3%;width:37.3%;top:6px;height:2px;background:#10b981;border-radius:2px;&quot;&gt;&lt;/div&gt;
+&lt;div style=&quot;position:absolute;left:calc(34.3% - 5px);top:2px;width:8px;height:8px;border-radius:50%;background:#ffffff;border:2px solid #64748b;&quot;&gt;&lt;/div&gt;
+&lt;div style=&quot;position:absolute;left:calc(71.7% - 6px);top:1px;width:12px;height:12px;border-radius:50%;background:#10b981;&quot;&gt;&lt;/div&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;div style=&quot;margin:0 0 13px;&quot;&gt;
+&lt;div style=&quot;display:flex;justify-content:space-between;align-items:baseline;gap:10px;font-size:13px;color:#334155;line-height:1.35;margin:0 0 5px;&quot;&gt;&lt;span style=&quot;flex:1 1 auto;&quot;&gt;700만원&lt;/span&gt; &lt;span style=&quot;flex:0 0 auto;font-weight:700;color:#0f172a;white-space:nowrap;&quot;&gt;650,807원&lt;/span&gt;&lt;/div&gt;
+&lt;div style=&quot;position:relative;height:14px;&quot;&gt;
+&lt;div style=&quot;position:absolute;left:0;right:0;top:6px;height:2px;background:#e8eefc;border-radius:2px;&quot;&gt;&lt;/div&gt;
+&lt;div style=&quot;position:absolute;left:34.3%;width:65.7%;top:6px;height:2px;background:#f59e0b;border-radius:2px;&quot;&gt;&lt;/div&gt;
+&lt;div style=&quot;position:absolute;left:calc(34.3% - 5px);top:2px;width:8px;height:8px;border-radius:50%;background:#ffffff;border:2px solid #64748b;&quot;&gt;&lt;/div&gt;
+&lt;div style=&quot;position:absolute;left:calc(100.0% - 6px);top:1px;width:12px;height:12px;border-radius:50%;background:#f59e0b;&quot;&gt;&lt;/div&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;p style=&quot;margin:12px 0 0;font-size:11.5px;line-height:1.5;color:#64748b;&quot;&gt;자료: &lt;a href=&quot;https://www.nhis.or.kr&quot; rel=&quot;nofollow noopener noreferrer&quot;&gt;국민건강보험공단 2026년 보험료율 안내&lt;/a&gt;, &lt;a href=&quot;https://www.4insure.or.kr&quot; rel=&quot;nofollow noopener noreferrer&quot;&gt;4대사회보험 정보연계센터&lt;/a&gt;&lt;/p&gt;
+&lt;/div&gt;
+
+
+
+&lt;p&gt;표를 세로로 읽으면 부담이 거의 선형으로 늘어나는 것처럼 보이지만, 700만원 줄에서 계산이 한 번 꺾인다. 국민연금이 기준소득월액 상한 659만원에서 멈추기 때문이다. 월 700만원, 비과세 20만원이면 과세 대상 보수는 680만원인데, 국민연금은 659만원에만 4.75%가 붙는다. 반면 건강보험과 고용보험은 680만원 전액에 요율이 붙는다. 상한이 걸리는 항목과 걸리지 않는 항목이 갈리는 것, 이게 고소득 구간에서 공제액 증가폭이 달라지는 이유다. 700만원 케이스의 650,807원은 그렇게 만들어진 숫자다.&lt;/p&gt;
+
+
+
+&lt;h2&gt;비과세 식대가 빠지는 범위&lt;/h2&gt;
+
+&lt;p&gt;비과세 소득 20만원은 국민연금·건강보험·고용보험 세 곳 모두에서 공통으로 빠진다. 즉 비과세가 늘어나면 세 보험의 계산 기준액이 동시에 줄고, 장기요양은 건강보험료를 따라 줄어든다. 네 항목이 한꺼번에 내려가는 구조다. 시나리오를 비교할 때 &quot;월 250만원, 비과세 0원&quot;으로 계산하면 부담 합계는 242,934원이 나오는데, 같은 250만원이라도 비과세 20만원을 넣으면 223,499원으로 내려간다. 월급 총액이 같아도 비과세 설계에 따라 공제액이 달라진다는 뜻이다.&lt;/p&gt;
+&lt;div class=&quot;ocd19-chart ocd19-flow&quot; data-vp-dataset=&quot;368c490d6780&quot; data-vp-intent=&quot;process&quot; data-vp-steps=&quot;3&quot; style=&quot;text-align:left;background:#f8fafc;border:1px solid #e2e8f0;border-radius:12px;padding:18px 20px;margin:26px 0;&quot;&gt;
+&lt;p style=&quot;margin:0 0 4px;font-size:15px;font-weight:700;color:#0f172a;line-height:1.35;&quot;&gt;계산기가 내 숫자로 하는 일&lt;/p&gt;
+&lt;p style=&quot;margin:0 0 16px;font-size:12.5px;line-height:1.5;color:#64748b;&quot;&gt;입력, 계산, 핵심 결과 순서&lt;/p&gt;
+&lt;div style=&quot;display:flex;flex-wrap:wrap;align-items:stretch;gap:8px;&quot;&gt;
+&lt;div style=&quot;flex:1 1 150px;min-width:0;background:#ffffff;border:1px solid #dbe3f0;border-radius:10px;padding:12px 12px 14px;&quot;&gt;
+&lt;div style=&quot;font-size:10.5px;font-weight:700;letter-spacing:0.05em;text-transform:uppercase;color:#1d4ed8;margin:0 0 4px;&quot;&gt;단계 1&lt;/div&gt;
+&lt;div style=&quot;font-size:13px;font-weight:700;color:#0f172a;line-height:1.3;margin:0 0 4px;&quot;&gt;입력값 넣기&lt;/div&gt;
+&lt;div style=&quot;font-size:11.5px;color:#334155;line-height:1.45;&quot;&gt;월 보수(세전 급여) · 비과세 소득(식대 등)&lt;/div&gt;
+&lt;/div&gt;
+&lt;div style=&quot;flex:0 0 auto;align-self:center;font-size:15px;line-height:1;color:#cbd5e1;&quot;&gt;&amp;rarr;&lt;/div&gt;
+&lt;div style=&quot;flex:1 1 150px;min-width:0;background:#ffffff;border:1px solid #dbe3f0;border-radius:10px;padding:12px 12px 14px;&quot;&gt;
+&lt;div style=&quot;font-size:10.5px;font-weight:700;letter-spacing:0.05em;text-transform:uppercase;color:#1d4ed8;margin:0 0 4px;&quot;&gt;단계 2&lt;/div&gt;
+&lt;div style=&quot;font-size:13px;font-weight:700;color:#0f172a;line-height:1.3;margin:0 0 4px;&quot;&gt;계산 실행&lt;/div&gt;
+&lt;div style=&quot;font-size:11.5px;color:#334155;line-height:1.45;&quot;&gt;2026 4대보험 근로자 부담분 계산&lt;/div&gt;
+&lt;/div&gt;
+&lt;div style=&quot;flex:0 0 auto;align-self:center;font-size:15px;line-height:1;color:#cbd5e1;&quot;&gt;&amp;rarr;&lt;/div&gt;
+&lt;div style=&quot;flex:1 1 150px;min-width:0;background:#ffffff;border:1px solid #dbe3f0;border-radius:10px;padding:12px 12px 14px;&quot;&gt;
+&lt;div style=&quot;font-size:10.5px;font-weight:700;letter-spacing:0.05em;text-transform:uppercase;color:#1d4ed8;margin:0 0 4px;&quot;&gt;단계 3&lt;/div&gt;
+&lt;div style=&quot;font-size:13px;font-weight:700;color:#0f172a;line-height:1.3;margin:0 0 4px;&quot;&gt;결과 확인&lt;/div&gt;
+&lt;div style=&quot;font-size:11.5px;color:#334155;line-height:1.45;&quot;&gt;월 4대보험 근로자 부담 합계&lt;/div&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+
+
+&lt;p&gt;실무에서 자주 나오는 질문이 &quot;식대를 비과세로 받으면 4대보험료도 줄어드나&quot;인데, 답은 그렇다. 다만 비과세 한도와 인정 요건은 사업장의 급여 체계에 따라 다르게 적용되므로, 급여명세서에서 비과세 항목이 어디에 표기돼 있는지 먼저 확인하는 게 빠르다. 명세서상 과세 대상 보수 칸의 숫자가 곧 위 계산의 출발점이다.&lt;/p&gt;
+
+
+
+&lt;h2&gt;국민연금 상한 659만원이 만드는 구간 차이&lt;/h2&gt;
+
+
+&lt;p&gt;기준소득월액은 41만원에서 659만원까지다. 하한 41만원은 아르바이트·단시간 근로처럼 보수가 적은 경우에 의미가 생긴다. 과세 대상 보수가 41만원보다 작아도 국민연금은 41만원을 기준으로 계산되므로, 실제 월급보다 많은 기준으로 보험료가 붙을 수 있다. 반대로 659만원을 넘는 부분은 국민연금 계산에서 잘려나간다. 월 700만원 시나리오에서 국민연금만 상한에 걸리고 건강보험·고용보험은 계속 늘어나는 이유가 여기 있다.&lt;/p&gt;
+
+&lt;p&gt;이 상한 구조는 월급이 오를수록 근로자 부담률이 완만하게 낮아지는 착시를 만든다. 실제로 부담률 9.717%는 상한이 걸리지 않는 구간의 값이고, 상한을 넘어서면 국민연금 항목의 비중이 상대적으로 작아진다. 그래서 &quot;부담률이 몇 %인가&quot;라는 질문에 답할 때는 반드시 &quot;어느 구간의 월급인가&quot;를 붙여야 한다.&lt;/p&gt;
+
+&lt;h2&gt;계산기로 30초 만에 확인하는 방법&lt;/h2&gt;
+
+
+
+&lt;p&gt;계산기가 내놓는 &quot;세전 기준 실수령&quot;은 이름 그대로 소득세와 지방소득세를 빼지 않은 값이다. 급여명세서의 실수령액과 비교할 때는 그만큼 차이가 나는 게 정상이다. 이 계산기의 목적은 통장에 찍히는 금액을 맞히는 게 아니라, 4대보험 항목이 각각 얼마인지 분리해서 보여주는 데 있다. 항목별로 나눠 보면 어느 보험료가 얼마나 늘었는지, 비과세를 조정하면 어떤 항목이 같이 움직이는지가 눈에 들어온다.&lt;/p&gt;
+&lt;figure&gt;&lt;img src=&quot;https://images.pexels.com/photos/25025802/pexels-photo-25025802.jpeg?auto=compress&amp;amp;cs=tinysrgb&amp;amp;h=650&amp;amp;w=940&amp;amp;auto=compress&amp;amp;cs=tinysrgb&amp;amp;w=1200&quot; alt=&quot;Close-up of hands using a smartphone calculator amidst computer screens in an office.&quot; loading=&quot;lazy&quot; style=&quot;width:100%;height:auto;&quot;&gt;&lt;/figure&gt;
+
+
+
+&lt;h2&gt;자주 나오는 질문&lt;/h2&gt;
+
+&lt;h3&gt;Q1. 9.717%는 어디에 곱하는 건가요?&lt;/h3&gt;
+&lt;p&gt;상한이 걸리지 않는 구간에서는 과세 대상 보수에 사실상 9.717%를 곱한 값과 같다. 정확히는 국민연금 4.75% + 건강보험 3.595% + 고용보험 0.9% + 장기요양(건강보험료의 13.14%)을 각각 계산해서 더한 값이다. 월 300만원·비과세 20만원이면 과세 대상 보수 280만원의 9.717% 수준인 272,086원이 나온다.&lt;/p&gt;
+
+&lt;h3&gt;Q2. 왜 700만원만 되면 증가폭이 달라지나요?&lt;/h3&gt;
+&lt;p&gt;국민연금 기준소득월액 상한이 659만원이기 때문이다. 월 700만원·비과세 20만원이면 과세 대상 보수는 680만원이지만 국민연금은 659만원까지만 계산된다. 건강보험과 고용보험은 상한 없이 680만원 전액에 붙는다. 이 비대칭이 700만원 구간의 부담 합계 650,807원을 만든다.&lt;/p&gt;
+
+&lt;h3&gt;Q3. 산재보험료도 월급에서 빠지나요?&lt;/h3&gt;
+&lt;p&gt;아니다. 산재보험은 사업주 전액 부담이다. 근로자 공제액 계산에서 산재보험은 0원으로 잡는다. 그래서 급여명세서 공제 항목에 산재보험이 보이지 않는 것이 정상이다.&lt;/p&gt;
+
+&lt;h3&gt;Q4. 장기요양보험료는 왜 따로 표시되나요?&lt;/h3&gt;
+&lt;p&gt;건강보험료와 법적 근거가 다르고, 계산 기준도 다르기 때문이다. 장기요양은 보수가 아니라 건강보험료의 13.14%로 계산된다. 건강보험료가 100,660원이면 장기요양은 13,226원이 된다. 두 항목은 항상 같은 방향으로 움직인다.&lt;/p&gt;
+
+&lt;h3&gt;Q5. 비과세 식대 20만원을 넣으면 얼마나 줄어드나요?&lt;/h3&gt;
+&lt;p&gt;월 250만원 기준으로 비과세 0원일 때 242,934원, 비과세 20만원일 때 223,499원이다. 비과세는 국민연금·건강보험·고용보험 계산 기준에서 모두 빠지고, 장기요양은 건강보험료를 따라 함께 줄어든다.&lt;/p&gt;
+&lt;figure&gt;&lt;img src=&quot;https://images.pexels.com/photos/5412338/pexels-photo-5412338.jpeg?auto=compress&amp;amp;cs=tinysrgb&amp;amp;h=650&amp;amp;w=940&amp;amp;auto=compress&amp;amp;cs=tinysrgb&amp;amp;w=1200&quot; alt=&quot;A vibrant pink calculator and pen set on a striking yellow background, perfect for educational themes.&quot; loading=&quot;lazy&quot; style=&quot;width:100%;height:auto;&quot;&gt;&lt;/figure&gt;
+
+&lt;h3&gt;Q6. 계산기 금액과 실제 급여명세서가 다른 이유는?&lt;/h3&gt;
+&lt;p&gt;소득세와 지방소득세가 빠져 있기 때문이고, 국민연금은 전년도 소득으로 정해진 기준소득월액이 적용되며, 4월 보수 정산과 사업장 규모에 따른 고용보험 사업주 부담 차이도 반영된다. 건강보험료는 10원 미만을 절사한다.&lt;/p&gt;
+
+
+
+&lt;h2&gt;확인할 것 세 가지&lt;/h2&gt;
+
+&lt;p&gt;첫째, 국민연금은 659만원 상한에서 멈추지만 건강보험·고용보험은 계속 늘어난다. 둘째, 장기요양은 보수가 아니라 건강보험료에 곱한다. 셋째, 비과세 식대는 세 보험 모두에서 빠진다. 이 세 가지를 기억하면 어떤 월급을 넣어도 결과가 왜 그렇게 나오는지 스스로 검산할 수 있다.&lt;/p&gt;
+
+
+
+&lt;/article&gt;
+
+&lt;h2&gt;함께 보면 좋은 글&lt;/h2&gt;&lt;p&gt;아래 글도 함께 확인해 보세요.&lt;/p&gt;&lt;ul style=&quot;margin:1em 0;padding:14px 16px;background:#f8fafc;border:1px solid #dbe4f0;border-radius:12px;&quot;&gt;&lt;li&gt;&lt;a href=&quot;https://cashpond.kr/entry/korean-health-insurance-law-transition-provisions&quot;&gt;국민건강보험법 경과조치 안내&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;</description>
+    <category>생활금융·지원금</category>
+    <pubDate>Fri, 18 Dec 2026 21:58:31 +0900</pubDate>
+  </item>
   <item>
     <title>주택 취득세 2026: 6억원 1%·9억원 3%, 6~9억 계산식 세율</title>
     <link>https://cashpond.kr/entry/2026-housing-acquisition-tax-rate-calculator</link>
@@ -6216,28 +6480,7 @@ run();
     <category>생활금융·지원금</category>
     <pubDate>Wed, 02 Dec 2026 05:14:50 +0900</pubDate>
   </item>
-  <item>
-    <title>소방관 혜택 이벤트 안내</title>
-    <link>https://cashpond.kr/entry/firefighter-benefit-event-guide</link>
-    <guid isPermaLink="true">https://cashpond.kr/entry/firefighter-benefit-event-guide</guid>
-    <description>&lt;h2 data-ke-size=&quot;size26&quot;&gt;소방관 혜택 이벤트 안내&lt;/h2&gt;
-&lt;blockquote data-ke-style=&quot;style1&quot; style=&quot;margin: 1.5em 0; padding: 16px 18px; background: #f3f6fb; border-left: 4px solid #2563eb; border-radius: 0 12px 12px 0;&quot;&gt;
-&lt;p data-ke-size=&quot;size16&quot; style=&quot;margin: 0;&quot;&gt;참가 확정 시 보증금 10만원(현금)을 납부하며, 교육 종료 후 현장에서 전액 환불됩니다. 다만 교육 당일 불참(노쇼)하거나 강의를 불성실하게 수강하는 경우(3개 강좌 중 2개 이상 강좌에 정당한 사유 없이 불참)에는 환불되지 않습니다. 천재지변이나 비상명령, 가족 수술 등 부득이한 사유는 대한소방공제회 회원전용 리조트 회원권 이용제한 면제 규정을 준용해 증빙문서 확인 후 면제됩니다.&lt;/p&gt;
-&lt;/blockquote&gt;
-&lt;p data-ke-size=&quot;size16&quot;&gt;대한소방공제회 회원만을 위한 감사 이벤트가 &lt;a href=&quot;https://focu.kma.or.kr/&quot; rel=&quot;nofollow noopener noreferrer&quot;&gt;2026년 9월&lt;/a&gt;부터 &lt;a href=&quot;https://focu.kma.or.kr/&quot; rel=&quot;nofollow noopener noreferrer&quot;&gt;2027년 1월&lt;/a&gt;까지 이어집니다. 주최는 대한소방공제회, 운영은 (사)한국능률협회입니다. 이벤트는 모두 네 가지로, 이 글에서는 스포츠 데이트·컬쳐 데이트·특별한 데이트 세 가지를 다룹니다. 응모 자격은 대한소방공제회 회원이며, 응모일이 속한 달의 직전 달에 공제회비를 납부해 현재까지 퇴직급여에 가입 중인 회원만 응모할 수 있습니다. 문의는 02-3274-9715로 하면 됩니다.&lt;/p&gt;
-&lt;h2 data-ke-size=&quot;size26&quot;&gt;핵심 요약&lt;/h2&gt;
-&lt;ul data-ke-list-type=&quot;disc&quot; style=&quot;list-style-type: disc;&quot;&gt;
-&lt;li&gt;기간: 2026년 9월~2027년 1월, 4가지 이벤트&lt;/li&gt;
-&lt;li&gt;스포츠 데이트: 9월 야구·10월 축구·11월 농구·12월 배구, 관람권 2매·세금 없음&lt;/li&gt;
-&lt;li&gt;컬쳐 데이트: 10월 테마파크권 2~3매, 12월 31일까지 사용&lt;/li&gt;
-&lt;li&gt;세금: 경품가액 5만원 이하는 없음, 초과 시 22% 당첨자 부담&lt;/li&gt;
-&lt;li&gt;특별한 데이트: 12월 12~13일 1박 2일 세미나, 롯데리조트 부여, 보증금 10만원&lt;/li&gt;
-&lt;li&gt;응모: 온라인 폼으로만 접수, 월 1인 1회, 무작위 추첨&lt;/li&gt;
-&lt;/ul&gt;
-&lt;figure&gt;&lt;img alt=&quot;프로야구 경기장 관중석에서 응원하는 관중들&quot; src=&quot;https://images.pexels.com/photos/28649678/pexels-photo-28649678/free-photo-of-pertandingan-bisbol-yang-ramai-di-stadion-modern.jpeg?auto=compress</description>
-    <category>생활금융·지원금</category>
-    <pubDate>Wed, 02 Dec 2026 01:57:02 +0900</pubDate>
-  </item>
+
 
 
 
