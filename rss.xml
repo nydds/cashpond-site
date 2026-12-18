@@ -2618,7 +2618,7 @@ run();
 &lt;div style=&quot;position:absolute;left:calc(100.0% - 6px);top:1px;width:12px;height:12px;border-radius:50%;background:#f59e0b;&quot;&gt;&lt;/div&gt;
 &lt;/div&gt;
 &lt;/div&gt;
-&lt;p style=&quot;margin:12px 0 0;font-size:11.5px;line-height:1.5;color:#64748b;&quot;&gt;본문 표의 수치를 그대로 옮긴 것&lt;/p&gt;
+
 &lt;/div&gt;
 
 &lt;div class=&quot;ocd19-chart ocd19-horizontal_bar&quot; data-vp-dataset=&quot;574361f50ae4&quot; data-vp-intent=&quot;compare&quot; style=&quot;text-align:left;background:#f8fafc;border:1px solid #e2e8f0;border-radius:12px;padding:18px 20px;margin:26px 0;&quot;&gt;
