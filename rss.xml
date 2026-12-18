@@ -941,7 +941,7 @@ run();
 &lt;div style=&quot;display:flex;justify-content:space-between;align-items:baseline;gap:10px;font-size:13px;color:#334155;line-height:1.35;margin:0 0 4px;&quot;&gt;&lt;span style=&quot;flex:1 1 auto;&quot;&gt;재교육 중 소득 없음&lt;/span&gt; &lt;span style=&quot;flex:0 0 auto;font-weight:700;color:#0f172a;white-space:nowrap;&quot;&gt;12,000,000원&lt;/span&gt;&lt;/div&gt;
 &lt;div style=&quot;background:#e8eefc;border-radius:4px;height:14px;overflow:hidden;&quot;&gt;&lt;div style=&quot;width:83.3%;height:14px;background:#10b981;border-radius:4px;&quot;&gt;&lt;/div&gt;&lt;/div&gt;
 &lt;/div&gt;
-&lt;p style=&quot;margin:12px 0 0;font-size:11.5px;line-height:1.5;color:#64748b;&quot;&gt;본문 표의 수치를 그대로 옮긴 것&lt;/p&gt;
+
 &lt;/div&gt;
 
 
