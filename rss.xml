@@ -5,9 +5,273 @@
   <link>https://cashpond.kr/</link>
   <description>한국과 미국의 거시경제·세금·금융 실무 가이드 — 연말정산·청약·대출·배당을 숫자와 출처로 정리합니다</description>
   <language>ko</language>
-  <pubDate>Sat, 19 Dec 2026 21:58:17 +0900</pubDate>
-  <lastBuildDate>Sat, 19 Dec 2026 21:58:17 +0900</lastBuildDate>
+  <pubDate>Sun, 20 Dec 2026 01:59:31 +0900</pubDate>
+  <lastBuildDate>Sun, 20 Dec 2026 01:59:31 +0900</lastBuildDate>
   <managingEditor>Money복사기</managingEditor>
+  <item>
+    <title>일반과세자 부가가치세 2026: 매출세액−매입세액, 예정고지 50%와 7월 확정신고</title>
+    <link>https://cashpond.kr/entry/2026-vat-general-taxpayer-calculator-quarterly-notice</link>
+    <guid isPermaLink="true">https://cashpond.kr/entry/2026-vat-general-taxpayer-calculator-quarterly-notice</guid>
+    <description>&lt;h2&gt;일반과세자 부가가치세 2026: 매출세액−매입세액, 예정고지 50%와 7월 확정신고&lt;/h2&gt;
+&lt;p class=&quot;v2-core-answer&quot;&gt;&lt;strong&gt;핵심 요약:&lt;/strong&gt; &lt;strong&gt;한 줄 요약 — 일반과세자는 공급가액의 10%를 매출세액으로 잡고 매입세액을 뺀 뒤, 4월·10월 예정고지서로 낸 금액(직전 납부세액의 50%)을 기납부세액으로 차감합니다.&lt;/strong&gt;&lt;/p&gt;
+&lt;/div&gt;
+
+&lt;p&gt;매출 공급가액 1억 원·매입 공급가액 4,000만 원이면 일반과세자 부가가치세는 600만 원으로, 매출세액 1,000만 원의 60%입니다. 세율은 10%, 계산식은 매출세액 − 매입세액입니다.&lt;/p&gt;
+
+&lt;p&gt;여기서 600만 원은 &quot;신고서에 적는 최종 숫자&quot;가 아니라 출발점입니다. 직전 과세기간 납부세액이 500만 원인 개인 일반사업자라면 4월·10월에 예정고지서 250만 원을 이미 냈을 수 있고, 그 금액은 확정신고에서 기납부세액으로 차감됩니다. 그래서 확정신고 때 손에 쥐는 고지서 금액과 머릿속으로 계산한 600만 원이 서로 달라 보이는 일이 생깁니다. 이 차이를 이해하려면 (1) 매출세액·매입세액 구조, (2) 예정고지 50%의 성격, (3) 신고기한 세 가지를 분리해서 봐야 합니다.&lt;/p&gt;
+
+
+
+&lt;h2&gt;일반과세자 부가가치세 계산: 공급가액의 10%에서 매입세액을 뺀다&lt;/h2&gt;
+
+&lt;p&gt;부가가치세는 사업자가 거래 상대방에게 징수한 매출세액에서, 사업자가 거래 상대방에게 지급한 매입세액을 뺀 차액을 납부하는 구조입니다. 공식은 &lt;strong&gt;부가가치세 = 매출세액 − 매입세액&lt;/strong&gt;이며, 일반과세자 세율은 10%입니다. 간이과세자(세율 1.5%~4%)와 헷갈리기 쉬운데, 일반과세자는 매출 전체에 10%를 적용하고 매입세액을 전액 공제받는 반면 간이과세자는 업종별 부가가치율을 곱하는 다른 방식입니다.&lt;/p&gt;
+
+&lt;p&gt;중요한 건 &quot;매출 1억 원&quot;이라는 말의 기준입니다. 부가가치세 신고는 부가세를 제외한 &lt;strong&gt;공급가액&lt;/strong&gt; 기준으로 합니다. 손님이 실제로 낸 돈(부가세 포함 금액)이 1억 1,000만 원이라면 공급가액은 1억 원, 매출세액은 1,000만 원입니다. 계산기를 쓸 때 부가세 포함 금액을 그대로 넣으면 세액이 10% 과대 계상되므로, 반드시 부가세 제외 금액을 입력해야 합니다.&lt;/p&gt;
+&lt;div class=&quot;calc-cta&quot; style=&quot;background:#1e3a8a;border-radius:14px;padding:20px;margin:24px 0;color:#fff;font-family:system-ui,sans-serif;&quot;&gt;&lt;span style=&quot;color:#fbbf24;font-weight:700;&quot;&gt;&amp;#9889; 무료 계산기&lt;/span&gt;&lt;div style=&quot;font-size:20px;font-weight:800;margin:6px 0;&quot;&gt;&lt;a href=&quot;#calc-B90073&quot; style=&quot;color:#fff;&quot;&gt;일반과세자 부가가치세 계산기 (2026, 예정고지 포함)&lt;/a&gt;&lt;/div&gt;&lt;div&gt;내 숫자를 넣으면 결과가 바로 바뀝니다.&lt;/div&gt;&lt;div id=&quot;calc-B90073&quot;&gt;&lt;label style=&quot;display:block;margin-top:8px;font-weight:700;&quot;&gt;매출 공급가액 (부가세 제외)&lt;/label&gt;&lt;input type=&quot;number&quot; data-calc-key=&quot;sales_supply&quot; value=&quot;100000000&quot; min=&quot;0&quot; max=&quot;100000000000&quot; style=&quot;width:100%;padding:8px;box-sizing:border-box;&quot;&gt;&lt;label style=&quot;display:block;margin-top:8px;font-weight:700;&quot;&gt;매입세액 공제 대상 매입 공급가액&lt;/label&gt;&lt;input type=&quot;number&quot; data-calc-key=&quot;purchase_supply&quot; value=&quot;40000000&quot; min=&quot;0&quot; max=&quot;100000000000&quot; style=&quot;width:100%;padding:8px;box-sizing:border-box;&quot;&gt;&lt;label style=&quot;display:block;margin-top:8px;font-weight:700;&quot;&gt;기납부세액 (예정고지 납부액 등)&lt;/label&gt;&lt;input type=&quot;number&quot; data-calc-key=&quot;prepaid_tax&quot; value=&quot;0&quot; min=&quot;0&quot; max=&quot;100000000000&quot; style=&quot;width:100%;padding:8px;box-sizing:border-box;&quot;&gt;&lt;label style=&quot;display:block;margin-top:8px;font-weight:700;&quot;&gt;직전 과세기간 납부세액 (예정고지 50% 기준)&lt;/label&gt;&lt;input type=&quot;number&quot; data-calc-key=&quot;prior_tax_due&quot; value=&quot;0&quot; min=&quot;0&quot; max=&quot;100000000000&quot; style=&quot;width:100%;padding:8px;box-sizing:border-box;&quot;&gt;&lt;label style=&quot;display:block;margin-top:8px;font-weight:700;&quot;&gt;사업자 유형&lt;/label&gt;&lt;select data-calc-key=&quot;taxpayer_type&quot; style=&quot;width:100%;padding:8px;&quot;&gt;&lt;option value=&quot;individual&quot; selected&gt;개인 일반사업자&lt;/option&gt;&lt;option value=&quot;small_corp&quot;&gt;소규모 법인 (직전 과세기간 공급가액 1억 5천만 원 미만)&lt;/option&gt;&lt;option value=&quot;other_corp&quot;&gt;기타 법인&lt;/option&gt;&lt;/select&gt;&lt;label style=&quot;display:block;margin-top:8px;font-weight:700;&quot;&gt;연 예상 매출액 (일반과세자 기준 확인)&lt;/label&gt;&lt;input type=&quot;number&quot; data-calc-key=&quot;annual_sales&quot; value=&quot;120000000&quot; min=&quot;0&quot; max=&quot;100000000000&quot; style=&quot;width:100%;padding:8px;box-sizing:border-box;&quot;&gt;&lt;div data-calc-out style=&quot;margin-top:14px;background:rgba(255,255,255,.08);border-radius:10px;padding:14px;&quot;&gt;&lt;/div&gt;&lt;/div&gt;&lt;script&gt;
+(function(){
+var spec={&quot;schema&quot;: &quot;calc_spec/v1&quot;, &quot;title&quot;: &quot;일반과세자 부가가치세 계산기 (2026, 예정고지 포함)&quot;, &quot;description&quot;: &quot;매출 공급가액과 매입 공급가액, 기납부세액, 직전 납부세액을 넣으면 매출세액·매입세액·차감 납부세액(또는 환급)과 예정고지 50%를 계산한다.&quot;, &quot;logic&quot;: &quot;output_vat = 공급가액 × 10%. input_vat = 매입 공급가액 × 10%. net_vat = output_vat − input_vat. balance = net_vat − 기납부세액. tax_due = max(balance, 0), refund = max(−balance, 0). estimated_notice = 직전 과세기간 납부세액 × 50% for 개인 일반사업자 or 소규모 법인, otherwise 0. gross_sales = 매출 공급가액 + 매출세액.&quot;, &quot;inputs&quot;: [{&quot;key&quot;: &quot;sales_supply&quot;, &quot;label&quot;: &quot;매출 공급가액 (부가세 제외)&quot;, &quot;type&quot;: &quot;number&quot;, &quot;default&quot;: 100000000, &quot;min&quot;: 0, &quot;max&quot;: 100000000000, &quot;unit&quot;: &quot;원&quot;}, {&quot;key&quot;: &quot;purchase_supply&quot;, &quot;label&quot;: &quot;매입세액 공제 대상 매입 공급가액&quot;, &quot;type&quot;: &quot;number&quot;, &quot;default&quot;: 40000000, &quot;min&quot;: 0, &quot;max&quot;: 100000000000, &quot;unit&quot;: &quot;원&quot;}, {&quot;key&quot;: &quot;prepaid_tax&quot;, &quot;label&quot;: &quot;기납부세액 (예정고지 납부액 등)&quot;, &quot;type&quot;: &quot;number&quot;, &quot;default&quot;: 0, &quot;min&quot;: 0, &quot;max&quot;: 100000000000, &quot;unit&quot;: &quot;원&quot;}, {&quot;key&quot;: &quot;prior_tax_due&quot;, &quot;label&quot;: &quot;직전 과세기간 납부세액 (예정고지 50% 기준)&quot;, &quot;type&quot;: &quot;number&quot;, &quot;default&quot;: 0, &quot;min&quot;: 0, &quot;max&quot;: 100000000000, &quot;unit&quot;: &quot;원&quot;}, {&quot;key&quot;: &quot;taxpayer_type&quot;, &quot;label&quot;: &quot;사업자 유형&quot;, &quot;type&quot;: &quot;select&quot;, &quot;default&quot;: &quot;individual&quot;, &quot;options&quot;: [{&quot;label&quot;: &quot;개인 일반사업자&quot;, &quot;value&quot;: &quot;individual&quot;}, {&quot;label&quot;: &quot;소규모 법인 (직전 과세기간 공급가액 1억 5천만 원 미만)&quot;, &quot;value&quot;: &quot;small_corp&quot;}, {&quot;label&quot;: &quot;기타 법인&quot;, &quot;value&quot;: &quot;other_corp&quot;}]}, {&quot;key&quot;: &quot;annual_sales&quot;, &quot;label&quot;: &quot;연 예상 매출액 (일반과세자 기준 확인)&quot;, &quot;type&quot;: &quot;number&quot;, &quot;default&quot;: 120000000, &quot;min&quot;: 0, &quot;max&quot;: 100000000000, &quot;unit&quot;: &quot;원&quot;}], &quot;tables&quot;: {}, &quot;steps&quot;: {&quot;output_vat&quot;: {&quot;op&quot;: &quot;mul&quot;, &quot;left&quot;: {&quot;op&quot;: &quot;var&quot;, &quot;name&quot;: &quot;sales_supply&quot;}, &quot;right&quot;: {&quot;op&quot;: &quot;const&quot;, &quot;value&quot;: 0.1}}, &quot;input_vat&quot;: {&quot;op&quot;: &quot;mul&quot;, &quot;left&quot;: {&quot;op&quot;: &quot;var&quot;, &quot;name&quot;: &quot;purchase_supply&quot;}, &quot;right&quot;: {&quot;op&quot;: &quot;const&quot;, &quot;value&quot;: 0.1}}, &quot;net_vat&quot;: {&quot;op&quot;: &quot;sub&quot;, &quot;left&quot;: {&quot;op&quot;: &quot;var&quot;, &quot;name&quot;: &quot;output_vat&quot;}, &quot;right&quot;: {&quot;op&quot;: &quot;var&quot;, &quot;name&quot;: &quot;input_vat&quot;}}, &quot;balance&quot;: {&quot;op&quot;: &quot;sub&quot;, &quot;left&quot;: {&quot;op&quot;: &quot;var&quot;, &quot;name&quot;: &quot;net_vat&quot;}, &quot;right&quot;: {&quot;op&quot;: &quot;var&quot;, &quot;name&quot;: &quot;prepaid_tax&quot;}}, &quot;tax_due&quot;: {&quot;op&quot;: &quot;max&quot;, &quot;values&quot;: [{&quot;op&quot;: &quot;var&quot;, &quot;name&quot;: &quot;balance&quot;}, {&quot;op&quot;: &quot;const&quot;, &quot;value&quot;: 0}]}, &quot;refund&quot;: {&quot;op&quot;: &quot;max&quot;, &quot;values&quot;: [{&quot;op&quot;: &quot;mul&quot;, &quot;left&quot;: {&quot;op&quot;: &quot;var&quot;, &quot;name&quot;: &quot;balance&quot;}, &quot;right&quot;: {&quot;op&quot;: &quot;const&quot;, &quot;value&quot;: -1}}, {&quot;op&quot;: &quot;const&quot;, &quot;value&quot;: 0}]}, &quot;estimated_notice&quot;: {&quot;op&quot;: &quot;if&quot;, &quot;cond&quot;: {&quot;op&quot;: &quot;or&quot;, &quot;values&quot;: [{&quot;op&quot;: &quot;eq&quot;, &quot;left&quot;: {&quot;op&quot;: &quot;var&quot;, &quot;name&quot;: &quot;taxpayer_type&quot;}, &quot;right&quot;: {&quot;op&quot;: &quot;const&quot;, &quot;value&quot;: &quot;individual&quot;}}, {&quot;op&quot;: &quot;eq&quot;, &quot;left&quot;: {&quot;op&quot;: &quot;var&quot;, &quot;name&quot;: &quot;taxpayer_type&quot;}, &quot;right&quot;: {&quot;op&quot;: &quot;const&quot;, &quot;value&quot;: &quot;small_corp&quot;}}]}, &quot;then&quot;: {&quot;op&quot;: &quot;mul&quot;, &quot;left&quot;: {&quot;op&quot;: &quot;var&quot;, &quot;name&quot;: &quot;prior_tax_due&quot;}, &quot;right&quot;: {&quot;op&quot;: &quot;const&quot;, &quot;value&quot;: 0.5}}, &quot;else&quot;: {&quot;op&quot;: &quot;const&quot;, &quot;value&quot;: 0}}, &quot;gross_sales&quot;: {&quot;op&quot;: &quot;add&quot;, &quot;left&quot;: {&quot;op&quot;: &quot;var&quot;, &quot;name&quot;: &quot;sales_supply&quot;}, &quot;right&quot;: {&quot;op&quot;: &quot;var&quot;, &quot;name&quot;: &quot;output_vat&quot;}}}, &quot;outputs&quot;: {&quot;headline&quot;: {&quot;label&quot;: &quot;이번 확정신고 납부세액&quot;, &quot;value&quot;: {&quot;op&quot;: &quot;var&quot;, &quot;name&quot;: &quot;tax_due&quot;}, &quot;format&quot;: &quot;krw&quot;}, &quot;rows&quot;: [{&quot;label&quot;: &quot;매출세액 (공급가액 × 10%)&quot;, &quot;value&quot;: {&quot;op&quot;: &quot;var&quot;, &quot;name&quot;: &quot;output_vat&quot;}, &quot;format&quot;: &quot;krw&quot;}, {&quot;label&quot;: &quot;매입세액 (공제 대상 매입 공급가액 × 10%)&quot;, &quot;value&quot;: {&quot;op&quot;: &quot;var&quot;, &quot;name&quot;: &quot;input_vat&quot;}, &quot;format&quot;: &quot;krw&quot;}, {&quot;label&quot;: &quot;매출세액 − 매입세액&quot;, &quot;value&quot;: {&quot;op&quot;: &quot;var&quot;, &quot;name&quot;: &quot;net_vat&quot;}, &quot;format&quot;: &quot;krw&quot;}, {&quot;label&quot;: &quot;기납부세액 (예정고지 납부액 등)&quot;, &quot;value&quot;: {&quot;op&quot;: &quot;var&quot;, &quot;name&quot;: &quot;prepaid_tax&quot;}, &quot;format&quot;: &quot;krw&quot;}, {&quot;label&quot;: &quot;납부세액 (0원 미만이면 0)&quot;, &quot;value&quot;: {&quot;op&quot;: &quot;var&quot;, &quot;name&quot;: &quot;tax_due&quot;}, &quot;format&quot;: &quot;krw&quot;}, {&quot;label&quot;: &quot;환급 예정액 (차감 후 음수인 경우)&quot;, &quot;value&quot;: {&quot;op&quot;: &quot;var&quot;, &quot;name&quot;: &quot;refund&quot;}, &quot;format&quot;: &quot;krw&quot;}, {&quot;label&quot;: &quot;예정고지액 (직전 과세기간 납부세액의 50%)&quot;, &quot;value&quot;: {&quot;op&quot;: &quot;var&quot;, &quot;name&quot;: &quot;estimated_notice&quot;}, &quot;format&quot;: &quot;krw&quot;}, {&quot;label&quot;: &quot;매출 합계 (부가세 포함)&quot;, &quot;value&quot;: {&quot;op&quot;: &quot;var&quot;, &quot;name&quot;: &quot;gross_sales&quot;}, &quot;format&quot;: &quot;krw&quot;}], &quot;caution&quot;: {&quot;text&quot;: &quot;공급가액 기준 계산이다. 세금계산서·카드매출전표 등 적격 증빙이 없는 매입세액, 비영업용 소형승용차·접대비 등 공제되지 않는 매입세액은 매입 공급가액에서 빼고 입력해야 한다. 간이과세자(연 매출 1억 400만 원 미만 등)와 면세사업자는 이 계산식이 맞지 않는다.&quot;}, &quot;comparison&quot;: {&quot;type&quot;: &quot;scenarios&quot;, &quot;label&quot;: &quot;매출·매입·기납부 구성에 따른 확정신고 납부세액 (2026)&quot;, &quot;scenarios&quot;: [{&quot;label&quot;: &quot;매출 1억·매입 4,000만·기납부 0 (개인)&quot;, &quot;inputs&quot;: {&quot;sales_supply&quot;: 100000000, &quot;purchase_supply&quot;: 40000000, &quot;prepaid_tax&quot;: 0, &quot;prior_tax_due&quot;: 0, &quot;taxpayer_type&quot;: &quot;individual&quot;, &quot;annual_sales&quot;: 120000000}}, {&quot;label&quot;: &quot;매출 1억 1,000만·매입 3,000만·기납부 100만 (개인)&quot;, &quot;inputs&quot;: {&quot;sales_supply&quot;: 110000000, &quot;purchase_supply&quot;: 30000000, &quot;prepaid_tax&quot;: 1000000, &quot;prior_tax_due&quot;: 5000000, &quot;taxpayer_type&quot;: &quot;individual&quot;, &quot;annual_sales&quot;: 150000000}}, {&quot;label&quot;: &quot;매출 2억·매입 8,000만·기납부 0 (개인)&quot;, &quot;inputs&quot;: {&quot;sales_supply&quot;: 200000000, &quot;purchase_supply&quot;: 80000000, &quot;prepaid_tax&quot;: 0, &quot;prior_tax_due&quot;: 0, &quot;taxpayer_type&quot;: &quot;individual&quot;, &quot;annual_sales&quot;: 240000000}}, {&quot;label&quot;: &quot;매출 2,000만·매입 5,000만 (환급)&quot;, &quot;inputs&quot;: {&quot;sales_supply&quot;: 20000000, &quot;purchase_supply&quot;: 50000000, &quot;prepaid_tax&quot;: 0, &quot;prior_tax_due&quot;: 0, &quot;taxpayer_type&quot;: &quot;individual&quot;, &quot;annual_sales&quot;: 50000000}}], &quot;format&quot;: &quot;raw&quot;}, &quot;next_action&quot;: {&quot;title&quot;: &quot;확인할 것&quot;, &quot;items&quot;: [&quot;간이과세자 여부와 세율(1.5%~4%)을 세무서·홈택스에서 확인하세요.&quot;, &quot;법인사업자는 예정신고 후 확정신고한다.&quot;, &quot;환급을 받으려면 조기환급 또는 확정신고 환급 절차를 확인하세요.&quot;, &quot;공식 출처에서 최신 기준 확인: 국세청 — 부가가치세 개요 (매출세액−매입세액, 10% 세율, 일반과세자 기준 10,400만 원)&quot;]}}, &quot;test_vectors&quot;: [{&quot;name&quot;: &quot;zero&quot;, &quot;inputs&quot;: {&quot;sales_supply&quot;: 0, &quot;purchase_supply&quot;: 0, &quot;prepaid_tax&quot;: 0, &quot;prior_tax_due&quot;: 0, &quot;taxpayer_type&quot;: &quot;individual&quot;, &quot;annual_sales&quot;: 0}, &quot;expect&quot;: {&quot;eligible&quot;: false, &quot;gate&quot;: &quot;annual_sales_under_104m&quot;}}, {&quot;name&quot;: &quot;basic_1eok_4cheonman&quot;, &quot;inputs&quot;: {&quot;sales_supply&quot;: 100000000, &quot;purchase_supply&quot;: 40000000, &quot;prepaid_tax&quot;: 0, &quot;prior_tax_due&quot;: 0, &quot;taxpayer_type&quot;: &quot;individual&quot;, &quot;annual_sales&quot;: 120000000}, &quot;expect&quot;: {&quot;headline&quot;: 6000000.0, &quot;output_vat&quot;: 10000000, &quot;input_vat&quot;: 4000000, &quot;net_vat&quot;: 6000000}}, {&quot;name&quot;: &quot;prepaid_and_notice&quot;, &quot;inputs&quot;: {&quot;sales_supply&quot;: 110000000, &quot;purchase_supply&quot;: 30000000, &quot;prepaid_tax&quot;: 2000000, &quot;prior_tax_due&quot;: 5000000, &quot;taxpayer_type&quot;: &quot;individual&quot;, &quot;annual_sales&quot;: 150000000}, &quot;expect&quot;: {&quot;headline&quot;: 6000000.0, &quot;net_vat&quot;: 8000000, &quot;estimated_notice&quot;: 2500000}}, {&quot;name&quot;: &quot;refund_case&quot;, &quot;inputs&quot;: {&quot;sales_supply&quot;: 20000000, &quot;purchase_supply&quot;: 50000000, &quot;prepaid_tax&quot;: 0, &quot;prior_tax_due&quot;: 0, &quot;taxpayer_type&quot;: &quot;individual&quot;, &quot;annual_sales&quot;: 50000000}, &quot;expect&quot;: {&quot;eligible&quot;: false, &quot;gate&quot;: &quot;annual_sales_under_104m&quot;}}, {&quot;name&quot;: &quot;other_corp_no_notice&quot;, &quot;inputs&quot;: {&quot;sales_supply&quot;: 100000000, &quot;purchase_supply&quot;: 40000000, &quot;prepaid_tax&quot;: 0, &quot;prior_tax_due&quot;: 5000000, &quot;taxpayer_type&quot;: &quot;other_corp&quot;, &quot;annual_sales&quot;: 500000000}, &quot;expect&quot;: {&quot;eligible&quot;: false, &quot;gate&quot;: &quot;other_corp_no_notice&quot;}}], &quot;id&quot;: &quot;B90073&quot;, &quot;eligibility_gates&quot;: [{&quot;id&quot;: &quot;annual_sales_under_104m&quot;, &quot;when&quot;: {&quot;op&quot;: &quot;lt&quot;, &quot;left&quot;: {&quot;op&quot;: &quot;var&quot;, &quot;name&quot;: &quot;annual_sales&quot;}, &quot;right&quot;: {&quot;op&quot;: &quot;const&quot;, &quot;value&quot;: 104000000}}, &quot;reason&quot;: &quot;연 매출액 1억 400만 원 미만이면 간이과세자 대상일 수 있어 10% 일반과세 계산이 맞지 않을 수 있다.&quot;, &quot;alternative&quot;: &quot;간이과세자 여부와 세율(1.5%~4%)을 세무서·홈택스에서 확인하세요.&quot;}, {&quot;id&quot;: &quot;other_corp_no_notice&quot;, &quot;when&quot;: {&quot;op&quot;: &quot;eq&quot;, &quot;left&quot;: {&quot;op&quot;: &quot;var&quot;, &quot;name&quot;: &quot;taxpayer_type&quot;}, &quot;right&quot;: {&quot;op&quot;: &quot;const&quot;, &quot;value&quot;: &quot;other_corp&quot;}}, &quot;reason&quot;: &quot;개인 일반사업자·소규모 법인이 아닌 일반 법인은 예정고지(50%) 대상이 아니라 예정신고(4월·10월) 대상이다.&quot;, &quot;alternative&quot;: &quot;법인사업자는 예정신고 후 확정신고한다.&quot;}, {&quot;id&quot;: &quot;purchase_over_sales&quot;, &quot;when&quot;: {&quot;op&quot;: &quot;gt&quot;, &quot;left&quot;: {&quot;op&quot;: &quot;var&quot;, &quot;name&quot;: &quot;purchase_supply&quot;}, &quot;right&quot;: {&quot;op&quot;: &quot;var&quot;, &quot;name&quot;: &quot;sales_supply&quot;}}, &quot;reason&quot;: &quot;매입세액이 매출세액보다 크면 납부세액은 0원이고 차액은 환급 예정액으로 표시된다.&quot;, &quot;alternative&quot;: &quot;환급을 받으려면 조기환급 또는 확정신고 환급 절차를 확인하세요.&quot;}]},root=document.getElementById(&quot;calc-B90073&quot;);
+if(!root)return;
+function ev(n,sc){var op=n.op;
+ if(op===&quot;const&quot;)return n.value;
+ if(op===&quot;var&quot;)return sc[n.name];
+ if(op===&quot;add&quot;)return ev(n.left,sc)+ev(n.right,sc);
+ if(op===&quot;sub&quot;)return ev(n.left,sc)-ev(n.right,sc);
+ if(op===&quot;mul&quot;)return ev(n.left,sc)*ev(n.right,sc);
+ if(op===&quot;div&quot;){var d=ev(n.right,sc);if(!d)throw new Error(&quot;div0&quot;);return ev(n.left,sc)/d;}
+ if(op===&quot;pow&quot;)return Math.pow(ev(n.left,sc),ev(n.right,sc));
+ if(op===&quot;min&quot;)return Math.min.apply(null,n.values.map(function(v){return ev(v,sc);}));
+ if(op===&quot;max&quot;)return Math.max.apply(null,n.values.map(function(v){return ev(v,sc);}));
+ if(op===&quot;and&quot;)return n.values.every(function(v){return !!ev(v,sc);});
+ if(op===&quot;or&quot;)return n.values.some(function(v){return !!ev(v,sc);});
+ if(op===&quot;not&quot;)return !ev(n.value,sc);
+ if(op===&quot;round&quot;){var d=n.digits||0,m=Math.pow(10,d),v=ev(n.value,sc);return Math.sign(v)*Math.round(Math.abs(v)*m)/m;}
+ if(op===&quot;floor&quot;){var d=n.digits||0,m=Math.pow(10,d);return Math.floor(ev(n.value,sc)*m+1e-9)/m;}
+ if(op===&quot;ceil&quot;){var d=n.digits||0,m=Math.pow(10,d);return Math.ceil(ev(n.value,sc)*m-1e-9)/m;}
+ if(op===&quot;abs&quot;)return Math.abs(ev(n.value,sc));
+ if(op===&quot;neg&quot;)return -ev(n.value,sc);
+ if(op===&quot;lt&quot;)return ev(n.left,sc)&lt;ev(n.right,sc);
+ if(op===&quot;le&quot;)return ev(n.left,sc)&lt;=ev(n.right,sc);
+ if(op===&quot;gt&quot;)return ev(n.left,sc)&gt;ev(n.right,sc);
+ if(op===&quot;ge&quot;)return ev(n.left,sc)&gt;=ev(n.right,sc);
+ if(op===&quot;eq&quot;)return ev(n.left,sc)===ev(n.right,sc);
+ if(op===&quot;ne&quot;)return ev(n.left,sc)!==ev(n.right,sc);
+ if(op===&quot;if&quot;)return ev(n.cond,sc)?ev(n.then,sc):ev(n.else,sc);
+ if(op===&quot;lookup&quot;){var t=spec.tables[n.table],k=ev(n.key,sc);
+   if(typeof k===&quot;number&quot;)k=String(Math.round(k));
+   if(!(k in t.rows)){if(&quot;default&quot; in t)return t.default;throw new Error(&quot;lookup &quot;+k);}
+   return t.rows[k];}
+ if(op===&quot;lookup2&quot;){var g=spec.tables[n.table],rk=ev(n.row,sc),ck=ev(n.col,sc);
+   if(typeof rk===&quot;number&quot;)rk=Math.round(rk);if(typeof ck===&quot;number&quot;)ck=Math.round(ck);
+   var ri=g.rows.indexOf(rk),ci=g.cols.indexOf(ck);
+   if(ri&lt;0||ci&lt;0){if(&quot;default&quot; in g)return g.default;throw new Error(&quot;lookup2&quot;);}
+   return g.values[ri][ci];}
+ if(op===&quot;bracket&quot;){var bt=spec.tables[n.table],v=ev(n.value,sc),lo=0;
+   for(var i=0;i&lt;bt.rows.length;i++){var r=bt.rows[i];
+     if(r.up_to===null||r.up_to===undefined||v&lt;=r.up_to)return r.fixed+(v-lo)*r.rate;
+     lo=r.up_to;}
+   throw new Error(&quot;bracket&quot;);}
+ if(op===&quot;clamp&quot;){var cv=ev(n.value,sc);
+   if(n.min!==null&amp;&amp;n.min!==undefined)cv=Math.max(cv,ev(n.min,sc));
+   if(n.max!==null&amp;&amp;n.max!==undefined)cv=Math.min(cv,ev(n.max,sc));
+   return cv;}
+ throw new Error(&quot;op &quot;+op);}
+function fmt(v,f){if(typeof v===&quot;boolean&quot;)return v?&quot;예&quot;:&quot;아니오&quot;;
+ if(typeof v!==&quot;number&quot;)return String(v);
+ if(f===&quot;krw&quot;)return Math.floor(v).toLocaleString(&quot;ko-KR&quot;)+&quot;원&quot;;
+ if(f===&quot;usd&quot;)return &quot;$&quot;+v.toLocaleString(&quot;en-US&quot;,{minimumFractionDigits:2,maximumFractionDigits:2});
+ if(f===&quot;hours&quot;)return (Math.round(v*10)/10).toLocaleString(&quot;ko-KR&quot;)+&quot;시간&quot;;
+ if(f===&quot;pct&quot;)return (Math.round(v*10)/10)+&quot;%&quot;;
+ if(f===&quot;raw&quot;)return v.toLocaleString(&quot;ko-KR&quot;);
+ return v.toLocaleString(&quot;ko-KR&quot;);}
+function text(t,sc){return String(t).replace(/\{([a-z][a-z0-9_]*)(?:\|(raw|pct|krw|usd))?\}/g,
+ function(m,name,mod){var v=sc[name];if(mod===&quot;krw&quot;)return fmt(v,&quot;krw&quot;);
+  if(mod===&quot;usd&quot;)return fmt(v,&quot;usd&quot;);if(mod===&quot;pct&quot;)return fmt(v,&quot;pct&quot;);
+  if(mod===&quot;raw&quot;)return String(v);
+  return typeof v===&quot;number&quot;?v.toLocaleString(&quot;ko-KR&quot;):String(v);});}
+function run(){var sc={};
+ spec.inputs.forEach(function(inp){var el=root.querySelector(&quot;[data-calc-key=&#x27;&quot;+inp.key+&quot;&#x27;]&quot;);
+  var raw=el?el.value:inp.default;
+  if(inp.type===&quot;number&quot;){var n=parseFloat(String(raw).replace(/,/g,&quot;&quot;));
+   if(isNaN(n))n=inp.default;
+   if(inp.min!==undefined)n=Math.max(inp.min,n);
+   if(inp.max!==undefined)n=Math.min(inp.max,n);sc[inp.key]=n;}
+  else if(inp.type===&quot;toggle&quot;){sc[inp.key]=(raw===&quot;true&quot;||raw===&quot;1&quot;||raw===&quot;on&quot;);}
+  else{sc[inp.key]=raw;}});
+ var out=root.querySelector(&quot;[data-calc-out]&quot;);
+ try{
+  var gates=spec.eligibility_gates||[];
+  for(var i=0;i&lt;gates.length;i++){if(ev(gates[i].when,sc)){
+   out.innerHTML=&quot;&lt;strong&gt;&quot;+gates[i].reason+&quot;&lt;/strong&gt;&quot;+
+    (gates[i].alternative?&quot;&lt;br&gt;&quot;+gates[i].alternative:&quot;&quot;);return;}}
+  var full={};Object.keys(sc).forEach(function(k){full[k]=sc[k];});
+  var steps=spec.steps||{};
+  Object.keys(steps).forEach(function(k){full[k]=ev(steps[k],full);});
+  var o=spec.outputs,h=&quot;&lt;div style=&#x27;font-size:15px;&#x27;&gt;&quot;+o.headline.label+&quot;&lt;/div&gt;&quot;+
+   &quot;&lt;div style=&#x27;font-size:30px;font-weight:800;&#x27;&gt;&quot;+fmt(ev(o.headline.value,full),o.headline.format)+&quot;&lt;/div&gt;&quot;;
+  (o.rows||[]).forEach(function(r){h+=&quot;&lt;div style=&#x27;display:flex;justify-content:space-between;gap:12px;border-top:1px solid #334155;padding:6px 0;&#x27;&gt;&lt;span&gt;&quot;+r.label+&quot;&lt;/span&gt;&lt;strong&gt;&quot;+fmt(ev(r.value,full),r.format)+&quot;&lt;/strong&gt;&lt;/div&gt;&quot;;});
+  if(o.caution&amp;&amp;(!o.caution.when||ev(o.caution.when,full)))
+   h+=&quot;&lt;p style=&#x27;color:#fde68a;&#x27;&gt;&quot;+text(o.caution.text,full)+&quot;&lt;/p&gt;&quot;;
+  if(o.next_action){h+=&quot;&lt;p&gt;&lt;strong&gt;&quot;+(o.next_action.title||&quot;다음 단계&quot;)+&quot;&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;&quot;+
+   o.next_action.items.map(function(it){return &quot;&lt;li&gt;&quot;+text(it,full)+&quot;&lt;/li&gt;&quot;;}).join(&quot;&quot;)+&quot;&lt;/ul&gt;&quot;;}
+  out.innerHTML=h;
+ }catch(e){out.innerHTML=&quot;&lt;strong&gt;입력값을 다시 확인해 주세요.&lt;/strong&gt;&quot;;}}
+root.querySelectorAll(&quot;select,input&quot;).forEach(function(el){
+ el.addEventListener(&quot;change&quot;,run);el.addEventListener(&quot;input&quot;,run);});
+run();
+})();
+&lt;/script&gt;&lt;/div&gt;
+&lt;figure&gt;&lt;img src=&quot;https://images.pexels.com/photos/8297803/pexels-photo-8297803.jpeg?auto=compress&amp;amp;cs=tinysrgb&amp;amp;h=650&amp;amp;w=940&amp;amp;auto=compress&amp;amp;cs=tinysrgb&amp;amp;w=1200&quot; alt=&quot;An Asian woman comfortably working on a laptop while lying on a sofa, surrounded by documents.&quot; loading=&quot;lazy&quot; style=&quot;width:100%;height:auto;&quot;&gt;&lt;/figure&gt;
+
+&lt;p&gt;매입 쪽도 마찬가지입니다. 매입 공급가액 4,000만 원이면 매입세액은 400만 원이고, 1,000만 원 − 400만 원 = 600만 원이 됩니다. 이 600만 원이 확정신고서의 &quot;매출세액 − 매입세액&quot; 칸에 들어가는 숫자입니다. 다만 여기에 바로 납부세액이 되는 것은 아니고, 기납부세액을 뺀 뒤 0원 미만이면 환급으로 넘어갑니다.&lt;/p&gt;
+
+&lt;p&gt;매입세액 공제 대상인지도 따로 봐야 합니다. 세금계산서·카드매출전표 등 적격 증빙이 없는 매입, 비영업용 소형승용차·접대비 등 공제되지 않는 매입은 매입 공급가액에서 빼고 입력해야 합니다. 계산기가 400만 원을 매입세액으로 잡으려면 그 4,000만 원이 애초에 공제 가능한 매입이어야 한다는 뜻입니다.&lt;/p&gt;
+
+&lt;h2&gt;예정고지 50%: 이미 낸 세금을 확정신고에서 차감한다&lt;/h2&gt;
+
+&lt;p&gt;개인 일반사업자와 소규모 법인(직전 과세기간 공급가액 합계액이 1억 5천만 원 미만)은 직전 과세기간 납부세액의 50%를 4월·10월 예정고지서로 납부합니다. 그리고 이 금액은 확정신고 시 기납부세액으로 차감됩니다. 즉 예정고지는 &quot;추가로 내는 세금&quot;이 아니라 &quot;나중에 낼 세금을 미리 나눠 내는 것&quot;입니다.&lt;/p&gt;
+
+&lt;p&gt;직전 과세기간 납부세액이 500만 원이면 예정고지액은 250만 원입니다. 이 250만 원이 4월에 한 번, 10월에 한 번 고지되는 구조이고, 확정신고에서는 이미 낸 금액 전체가 기납부세액으로 들어갑니다. 그래서 &quot;예정고지 250만 원을 냈는데 600만 원 계산이 나왔다&quot;면 확정신고에서 추가로 납부할 금액은 차감 후 잔액이 됩니다.&lt;/p&gt;
+
+
+&lt;p&gt;여기서 자주 나오는 오해가 두 가지 있습니다. 첫째, 예정고지서에 적힌 금액이 실제 부가가치세 총액이라고 생각하는 경우입니다. 예정고지 50%는 어디까지나 &lt;strong&gt;직전 과세기간 납부세액&lt;/strong&gt;을 기준으로 산정되므로, 올해 매출이 늘면 확정신고 때 더 낼 수 있고 줄면 환급이나 차감으로 나타납니다. 둘째, 예정고지를 무시해도 된다고 생각하는 경우입니다. 예정고지서는 납부 고지이므로 기한 안에 내지 않으면 가산세 문제가 생길 수 있고, 나중에 확정신고에서 차감할 기납부세액도 그만큼 줄어듭니다.&lt;/p&gt;
+
+
+
+&lt;p&gt;반대로 모든 사업자가 예정고지 대상은 아닙니다. 소규모 법인 기준을 넘는 법인(직전 과세기간 공급가액 합계액 1억 5천만 원 이상)은 예정고지 방식이 아니라 예정신고 후 확정신고 구조로 갑니다. 계산기에서 사업자 유형을 &quot;개인 일반사업자&quot; 또는 &quot;소규모 법인&quot;으로 골랐을 때만 예정고지 50%가 계산되고, &quot;기타 법인&quot;을 고르면 0원으로 처리되는 이유가 여기 있습니다. 실제 신고 의무는 세무서·홈택스에서 본인 사업자 상태로 확인하는 것이 가장 정확합니다.&lt;/p&gt;
+&lt;div class=&quot;ocd19-chart ocd19-split_compare&quot; data-vp-dataset=&quot;f6792373b52f&quot; data-vp-intent=&quot;compare&quot; style=&quot;text-align:left;background:#f8fafc;border:1px solid #e2e8f0;border-radius:12px;padding:18px 20px;margin:26px 0;&quot;&gt;
+&lt;p style=&quot;margin:0 0 4px;font-size:15px;font-weight:700;color:#0f172a;line-height:1.35;&quot;&gt;매출·매입 구성별 2026 일반과세자 납부세액 — 최저 vs 최고&lt;/p&gt;
+&lt;div style=&quot;display:flex;flex-wrap:wrap;gap:12px;&quot;&gt;
+&lt;div style=&quot;flex:1 1 240px;min-width:0;background:#ffffff;border:1px solid #dbe3f0;border-radius:10px;overflow:hidden;&quot;&gt;
+&lt;div style=&quot;background:#10b981;color:#ffffff;padding:10px 14px;font-size:13.5px;font-weight:700;line-height:1.3;&quot;&gt;매출 1억 / 매입 4천만&lt;/div&gt;
+&lt;div style=&quot;padding:12px 14px;&quot;&gt;
+&lt;div style=&quot;font-size:12.5px;line-height:1.5;color:#334155;padding:6px 0;border-top:1px solid #eef2f7;&quot;&gt;&lt;span style=&quot;font-weight:700;color:#0f172a;&quot;&gt;값&lt;/span&gt; 6,000,000원&lt;/div&gt;
+&lt;/div&gt;&lt;/div&gt;
+&lt;div style=&quot;flex:1 1 240px;min-width:0;background:#ffffff;border:1px solid #dbe3f0;border-radius:10px;overflow:hidden;&quot;&gt;
+&lt;div style=&quot;background:#1d4ed8;color:#ffffff;padding:10px 14px;font-size:13.5px;font-weight:700;line-height:1.3;&quot;&gt;매출 2억 / 매입 8천만&lt;/div&gt;
+&lt;div style=&quot;padding:12px 14px;&quot;&gt;
+&lt;div style=&quot;font-size:12.5px;line-height:1.5;color:#334155;padding:6px 0;border-top:1px solid #eef2f7;&quot;&gt;&lt;span style=&quot;font-weight:700;color:#0f172a;&quot;&gt;값&lt;/span&gt; 12,000,000원&lt;/div&gt;
+&lt;div style=&quot;font-size:12.5px;line-height:1.5;color:#334155;padding:6px 0;border-top:1px solid #eef2f7;&quot;&gt;&lt;span style=&quot;font-weight:700;color:#0f172a;&quot;&gt;최저 대비&lt;/span&gt; 200%&lt;/div&gt;
+&lt;/div&gt;&lt;/div&gt;
+&lt;/div&gt;
+&lt;p style=&quot;margin:12px 0 0;font-size:11.5px;line-height:1.5;color:#64748b;&quot;&gt;자료: &lt;a href=&quot;https://www.nts.go.kr&quot; rel=&quot;nofollow noopener noreferrer&quot;&gt;국세청 부가가치세 개요(세율&lt;/a&gt;·과세기간) 및 부가가치세 신고납부기한&lt;/p&gt;
+&lt;/div&gt;
+
+
+&lt;h2&gt;2026년 신고기한: 7월 1일~25일, 그리고 2027년 1월 1일~25일&lt;/h2&gt;
+
+&lt;p&gt;일반과세자의 확정신고 기한은 과세기간이 끝난 뒤 한 달 안쪽입니다. 제1기 확정신고는 7월 1일~7월 25일이고, 과세대상기간은 1월 1일~6월 30일입니다. 제2기 확정신고는 다음 해 1월 1일~1월 25일이고, 과세대상기간은 7월 1일~12월 31일입니다.&lt;/p&gt;
+
+&lt;p&gt;2026년 기준으로 보면 제1기 확정신고는 2026년 7월 1일~7월 25일에, 제2기 확정신고는 2027년 1월 1일~1월 25일에 각각 열립니다. 1월 1일은 공휴일이지만 기한이 &quot;1월 1일부터 25일까지&quot;이므로, 실제 제출은 기간 중 영업일에 하면 됩니다. 다만 25일이 주말이나 공휴일과 겹치면 다음 영업일까지로 늘어나는 것이 일반적이므로, 7월과 1월 중순에는 미리 신고서를 만들어 두는 편이 안전합니다.&lt;/p&gt;
+
+&lt;p&gt;신고 기한을 넘기면 무신고·과소신고 가산세가 붙고, 납부 기한을 넘기면 납부지연 가산세가 별도로 붙습니다. 계산기로 산출한 금액은 어디까지나 &quot;신고서에 적을 세액&quot;이므로, 기한 안에 신고와 납부를 모두 끝내야 그 숫자대로 끝납니다.&lt;/p&gt;
+
+
+
+
+&lt;h2&gt;시나리오별 비교: 같은 계산식, 다른 결과&lt;/h2&gt;
+
+&lt;p&gt;숫자를 바꿔 넣으면 결과가 어떻게 달라지는지 보면 감이 잡힙니다. 아래 표는 모두 공급가액 기준이며, 납부세액 = (매출 공급가액 × 10% − 매입 공급가액 × 10%) − 기납부세액, 0원 미만이면 0으로 계산한 결과입니다.&lt;/p&gt;
+
+&lt;table&gt;
+&lt;caption&gt;매출·매입·기납부 구성에 따른 확정신고 납부세액 (2026)&lt;/caption&gt;
+&lt;thead&gt;
+&lt;tr&gt;&lt;th&gt;시나리오&lt;/th&gt;&lt;th&gt;확정신고 납부세액&lt;/th&gt;&lt;/tr&gt;
+&lt;/thead&gt;
+&lt;tbody&gt;
+&lt;tr&gt;&lt;td&gt;매출 1억·매입 4,000만·기납부 0 (개인)&lt;/td&gt;&lt;td&gt;600만 원&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td&gt;매출 1억 1,000만·매입 3,000만·기납부 100만 (개인)&lt;/td&gt;&lt;td&gt;700만 원&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td&gt;매출 2억·매입 8,000만·기납부 0 (개인)&lt;/td&gt;&lt;td&gt;1,200만 원&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td&gt;매출 2,000만·매입 5,000만 (환급)&lt;/td&gt;&lt;td&gt;0원 (환급 300만 원)&lt;/td&gt;&lt;/tr&gt;
+&lt;/tbody&gt;
+&lt;/table&gt;
+
+&lt;p&gt;첫 번째 줄은 매출세액 1,000만 원에서 매입세액 400만 원을 뺀 600만 원입니다. 두 번째 줄은 매출세액 1,100만 원, 매입세액 300만 원으로 차액이 800만 원이고, 여기서 기납부세액 100만 원을 빼서 700만 원이 됩니다. 세 번째 줄은 매출세액 2,000만 원, 매입세액 800만 원으로 1,200만 원입니다. 네 번째 줄은 매출세액 200만 원보다 매입세액 500만 원이 커서 차액이 마이너스가 되고, 납부세액은 0원, 환급 예정액은 300만 원으로 표시됩니다.&lt;/p&gt;
+&lt;figure&gt;&lt;img src=&quot;https://images.pexels.com/photos/7845470/pexels-photo-7845470.jpeg?auto=compress&amp;amp;cs=tinysrgb&amp;amp;h=650&amp;amp;w=940&amp;amp;auto=compress&amp;amp;cs=tinysrgb&amp;amp;w=1200&quot; alt=&quot;Businesswoman at desk writing with a pen, smiling confidently in a modern office setting.&quot; loading=&quot;lazy&quot; style=&quot;width:100%;height:auto;&quot;&gt;&lt;/figure&gt;
+
+&lt;p&gt;이 표에서 읽을 수 있는 포인트는 세 가지입니다. 첫째, 매출이 늘어도 매입이 같이 늘면 납부세액 증가폭은 줄어듭니다. 둘째, 기납부세액은 계산 결과에서 단순 차감되므로 예정고지를 냈다면 그만큼 확정신고 부담이 줄어듭니다. 셋째, 차액이 음수면 납부세액이 0원으로 잘리고 환급 예정액이 별도로 표시됩니다. 환급을 받으려면 조기환급 또는 확정신고 환급 절차를 확인해야 합니다.&lt;/p&gt;
+
+
+
+&lt;h2&gt;일반과세자 기준: 연 매출 1억 400만 원 이상&lt;/h2&gt;
+
+&lt;p&gt;일반과세자로 등록되는 기준은 연간 매출액 1억 400만 원(10,400만 원) 이상이 예상되는 경우입니다. 이 기준 아래라면 간이과세자(세율 1.5%~4%)에 해당할 수 있고, 간이과세자는 계산 방식이 달라 위 계산식이 맞지 않습니다. 간이과세자 여부와 세율은 세무서·홈택스에서 확인해야 합니다.&lt;/p&gt;
+
+&lt;p&gt;주의할 점은 &quot;예상&quot;이라는 표현입니다. 개업 첫해에는 장래 매출이 확정되지 않았으므로 예상 매출로 판단하지만, 다음 해부터는 직전 연도 매출을 기준으로 과세 유형이 정해집니다. 그래서 해마다 매출이 커지면 일반과세자로 전환되는 시점이 생기고, 반대로 줄면 유형이 바뀔 수 있습니다. 일반과세자로 전환되면 매입세액을 전액 공제받을 수 있는 대신, 매출세액 10%를 정직하게 신고해야 하므로 세금계산서 발급·수취 관리가 훨씬 중요해집니다.&lt;/p&gt;
+
+&lt;p&gt;계산기의 &quot;연 예상 매출액&quot; 입력칸은 이 기준을 스스로 점검하라고 넣은 항목입니다. 예를 들어 연 예상 매출액을 1억 원으로 넣었다면 1억 400만 원 기준 아래이므로, 일반과세자 계산 결과가 그대로 적용되지 않을 수 있다는 신호로 받아들이면 됩니다.&lt;/p&gt;
+
+&lt;h2&gt;계산기에 넣기 전에 정리할 세 가지&lt;/h2&gt;
+
+&lt;p&gt;계산기 입력값은 매출 공급가액, 매입세액 공제 대상 매입 공급가액, 기납부세액, 직전 과세기간 납부세액, 사업자 유형, 연 예상 매출액입니다. 이 중 헷갈리기 쉬운 항목만 짚어보겠습니다.&lt;/p&gt;
+&lt;div class=&quot;ocd19-chart ocd19-flow&quot; data-vp-dataset=&quot;be07b91c6587&quot; data-vp-intent=&quot;process&quot; data-vp-steps=&quot;3&quot; style=&quot;text-align:left;background:#f8fafc;border:1px solid #e2e8f0;border-radius:12px;padding:18px 20px;margin:26px 0;&quot;&gt;
+&lt;p style=&quot;margin:0 0 4px;font-size:15px;font-weight:700;color:#0f172a;line-height:1.35;&quot;&gt;계산기가 내 숫자로 하는 일&lt;/p&gt;
+&lt;p style=&quot;margin:0 0 16px;font-size:12.5px;line-height:1.5;color:#64748b;&quot;&gt;입력, 계산, 핵심 결과 순서&lt;/p&gt;
+&lt;div style=&quot;display:flex;flex-wrap:wrap;align-items:stretch;gap:8px;&quot;&gt;
+&lt;div style=&quot;flex:1 1 150px;min-width:0;background:#ffffff;border:1px solid #dbe3f0;border-radius:10px;padding:12px 12px 14px;&quot;&gt;
+&lt;div style=&quot;font-size:10.5px;font-weight:700;letter-spacing:0.05em;text-transform:uppercase;color:#1d4ed8;margin:0 0 4px;&quot;&gt;단계 1&lt;/div&gt;
+&lt;div style=&quot;font-size:13px;font-weight:700;color:#0f172a;line-height:1.3;margin:0 0 4px;&quot;&gt;입력값 넣기&lt;/div&gt;
+&lt;div style=&quot;font-size:11.5px;color:#334155;line-height:1.45;&quot;&gt;매출 공급가액 (부가세 제외) · 매입세액 공제 대상 매입 공급가액 · 기납부세액 (예정고지 납부액 등) · 직전 과세기간 납부세액 (예정고지 50% 기준)&lt;/div&gt;
+&lt;/div&gt;
+&lt;div style=&quot;flex:0 0 auto;align-self:center;font-size:15px;line-height:1;color:#cbd5e1;&quot;&gt;&amp;rarr;&lt;/div&gt;
+&lt;div style=&quot;flex:1 1 150px;min-width:0;background:#ffffff;border:1px solid #dbe3f0;border-radius:10px;padding:12px 12px 14px;&quot;&gt;
+&lt;div style=&quot;font-size:10.5px;font-weight:700;letter-spacing:0.05em;text-transform:uppercase;color:#1d4ed8;margin:0 0 4px;&quot;&gt;단계 2&lt;/div&gt;
+&lt;div style=&quot;font-size:13px;font-weight:700;color:#0f172a;line-height:1.3;margin:0 0 4px;&quot;&gt;계산 실행&lt;/div&gt;
+&lt;div style=&quot;font-size:11.5px;color:#334155;line-height:1.45;&quot;&gt;일반과세자 부가가치세 계산기 (2026, 예정고지 포함)&lt;/div&gt;
+&lt;/div&gt;
+&lt;div style=&quot;flex:0 0 auto;align-self:center;font-size:15px;line-height:1;color:#cbd5e1;&quot;&gt;&amp;rarr;&lt;/div&gt;
+&lt;div style=&quot;flex:1 1 150px;min-width:0;background:#ffffff;border:1px solid #dbe3f0;border-radius:10px;padding:12px 12px 14px;&quot;&gt;
+&lt;div style=&quot;font-size:10.5px;font-weight:700;letter-spacing:0.05em;text-transform:uppercase;color:#1d4ed8;margin:0 0 4px;&quot;&gt;단계 3&lt;/div&gt;
+&lt;div style=&quot;font-size:13px;font-weight:700;color:#0f172a;line-height:1.3;margin:0 0 4px;&quot;&gt;결과 확인&lt;/div&gt;
+&lt;div style=&quot;font-size:11.5px;color:#334155;line-height:1.45;&quot;&gt;이번 확정신고 납부세액&lt;/div&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+
+
+&lt;p&gt;기납부세액은 &quot;이미 낸 부가가치세&quot;입니다. 4월·10월 예정고지서로 낸 금액, 이전 과세기간에 냈지만 아직 차감되지 않은 금액 등이 여기에 들어갑니다. 반면 직전 과세기간 납부세액은 예정고지 50%를 산정하는 기준값이므로, 이번 신고에서 차감할 금액과는 다릅니다. 두 칸에 같은 숫자를 넣으면 계산 결과가 실제와 달라집니다.&lt;/p&gt;
+
+
+&lt;p&gt;매입 공급가액은 공제 대상만 입력합니다. 세금계산서·카드매출전표 등 적격 증빙이 없는 매입세액, 비영업용 소형승용차·접대비 등 공제되지 않는 매입세액은 이 칸에서 빼야 합니다. 만약 매입 4,000만 원 중 절반이 공제 대상이 아니라면 계산기에 넣을 금액은 4,000만 원이 아닙니다.&lt;/p&gt;
+
+&lt;p&gt;사업자 유형은 개인 일반사업자, 소규모 법인(직전 과세기간 공급가액 1억 5천만 원 미만), 기타 법인 중에서 고릅니다. 앞의 두 유형만 예정고지 50%가 계산되고, 기타 법인은 예정고지 없이 예정신고 후 확정신고를 합니다.&lt;/p&gt;
+
+
+
+&lt;h2&gt;자주 나오는 질문&lt;/h2&gt;
+
+&lt;h3&gt;Q1. 매출 1억 원인데 부가가치세가 1,000만 원보다 적게 나올 수 있나요?&lt;/h3&gt;
+&lt;p&gt;네. 1억 원이 부가세 포함 금액이면 공급가액은 그보다 작아지고, 매입세액 공제를 받으면 납부세액이 더 줄어듭니다. 공급가액 1억 원·매입 공급가액 4,000만 원이면 납부세액은 600만 원입니다.&lt;/p&gt;
+
+&lt;h3&gt;Q2. 예정고지서를 받았는데 확정신고 때 또 내나요?&lt;/h3&gt;
+&lt;p&gt;예정고지액은 기납부세액으로 차감됩니다. 직전 과세기간 납부세액 500만 원이면 예정고지 250만 원이 차감되고, 확정신고에서 산출된 금액에서 그만큼 빠집니다.&lt;/p&gt;
+
+&lt;h3&gt;Q3. 4월·10월 예정고지를 안 내면 어떻게 되나요?&lt;/h3&gt;
+&lt;p&gt;예정고지서는 납부 고지이므로 기한 내 납부가 원칙이고, 밀리면 가산세 문제가 생길 수 있습니다. 또한 확정신고에서 차감할 기납부세액도 줄어들어 결과적으로 납부 부담이 커집니다.&lt;/p&gt;
+
+&lt;h3&gt;Q4. 개인사업자인데 법인 기준이 적용되나요?&lt;/h3&gt;
+&lt;p&gt;아닙니다. 예정고지 대상은 개인 일반사업자와 소규모 법인(직전 과세기간 공급가액 합계액 1억 5천만 원 미만)이고, 그 외 법인은 예정신고 후 확정신고 구조입니다.&lt;/p&gt;
+&lt;figure&gt;&lt;img src=&quot;https://images.pexels.com/photos/8296992/pexels-photo-8296992.jpeg?auto=compress&amp;amp;cs=tinysrgb&amp;amp;h=650&amp;amp;w=940&amp;amp;auto=compress&amp;amp;cs=tinysrgb&amp;amp;w=1200&quot; alt=&quot;A person writing notes at a desk with a calculator, laptop, and red mug.&quot; loading=&quot;lazy&quot; style=&quot;width:100%;height:auto;&quot;&gt;&lt;/figure&gt;
+
+&lt;h3&gt;Q5. 환급이 나오면 어떻게 되나요?&lt;/h3&gt;
+&lt;p&gt;매출세액 − 매입세액이 음수면 납부세액은 0원이 되고 환급 예정액이 별도로 표시됩니다. 매출 2,000만 원·매입 5,000만 원이면 환급 예정액은 300만 원입니다. 실제 지급은 조기환급 또는 확정신고 환급 절차를 따라 진행됩니다.&lt;/p&gt;
+
+&lt;h3&gt;Q6. 간이과세자와 세율이 어떻게 다른가요?&lt;/h3&gt;
+&lt;p&gt;일반과세자 세율은 10%이고, 간이과세자 세율은 1.5%~4%입니다. 일반과세자는 매출 공급가액의 10%에서 매입세액을 빼는 방식, 간이과세자는 업종별 부가가치율을 곱하는 방식으로 계산이 다릅니다. 간이과세자 여부는 세무서·홈택스에서 확인해야 합니다.&lt;/p&gt;
+
+&lt;h2&gt;참고할 내부 글&lt;/h2&gt;
+
+
+
+&lt;p&gt;마지막으로 공식 기준은 국세청 부가가치세 개요(매출세액−매입세액, 10% 세율, 일반과세자 기준 10,400만 원)에서 확인하세요. 제도는 바뀔 수 있으므로 신고 직전에 한 번 더 대조하는 것이 안전합니다.&lt;/p&gt;
+
+
+
+&lt;div class=&quot;next-action&quot;&gt;
+
+&lt;h2&gt;함께 보면 좋은 글&lt;/h2&gt;&lt;p&gt;아래 글도 함께 확인해 보세요.&lt;/p&gt;&lt;ul style=&quot;margin:1em 0;padding:14px 16px;background:#f8fafc;border:1px solid #dbe4f0;border-radius:12px;&quot;&gt;&lt;li&gt;&lt;a href=&quot;https://cashpond.kr/entry/2026-simplified-vat-calculator&quot;&gt;간이과세 부가세 2026: 연 매출 1억 400만원 기준, 업종 부가율 15~40%&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;</description>
+    <category>생활금융·지원금</category>
+    <pubDate>Sun, 20 Dec 2026 01:59:31 +0900</pubDate>
+  </item>
   <item>
     <title>증여세 계산 2026: 자녀 5천만원·배우자 6억원 공제, 10년 합산과 세율 10~50%</title>
     <link>https://cashpond.kr/entry/2026-gift-tax-deduction-calculator</link>
@@ -6964,28 +7228,7 @@ run();
     <category>생활금융·지원금</category>
     <pubDate>Thu, 03 Dec 2026 09:37:02 +0900</pubDate>
   </item>
-  <item>
-    <title>내시경 검사 후 주의사항 및 대처 방법</title>
-    <link>https://cashpond.kr/entry/post-endoscopy-precautions-and-contact-numbers</link>
-    <guid isPermaLink="true">https://cashpond.kr/entry/post-endoscopy-precautions-and-contact-numbers</guid>
-    <description>&lt;h2 data-ke-size=&quot;size26&quot;&gt;내시경 검사 후 주의사항 및 대처 방법&lt;/h2&gt;
-&lt;blockquote data-ke-style=&quot;style1&quot; style=&quot;margin: 1.5em 0; padding: 16px 18px; background: #f3f6fb; border-left: 4px solid #2563eb; border-radius: 0 12px 12px 0;&quot;&gt;
-&lt;p data-ke-size=&quot;size16&quot; style=&quot;margin: 0;&quot;&gt;내시경 검사 후 평소와 다른 증상이 나타나거나 긴급한 조치가 필요한 경우, 운영 시간 외에도 도움을 받을 수 있는 비상 연락망을 확인하세요. 업무 시간 이후인 17:00부터 08:00까지는 응급 연락처인 02-1800-1114번을 통해 안내를 받으실 수 있어요. 병원 안내에 따르면 구토·토혈, 심한 복통, 호흡곤란, 비정상적 발열, 지속적 혈변, 심한 인후통이 나타나면 연락하거나 가까운 응급실로 내원해야 합니다.&lt;/p&gt;
-&lt;/blockquote&gt;
-&lt;p data-ke-size=&quot;size16&quot;&gt;내시경 검사 후 &lt;a href=&quot;https://ch.cauhs.or.kr/health/conts/101007000000000.do&quot; rel=&quot;nofollow noopener noreferrer&quot;&gt;2일&lt;/a&gt; 동안은 술, 커피, 담배를 피하고, 조직검사를 했다면 검사 시점부터 &lt;a href=&quot;https://ch.cauhs.or.kr/health/conts/101007000000000.do&quot; rel=&quot;nofollow noopener noreferrer&quot;&gt;2시간&lt;/a&gt; 금식해야 합니다. 낮 08:00~17:00에는 건강증진센터 02-6299-3000으로, 밤 17:00~08:00에는 응급의료센터 02-1800-1114로 연락하세요. 검사 후 첫 식사는 부드럽고 소화가 쉬운 음식부터 시작하고, 수면 내시경 당일에는 자가운전을 하지 마세요. 심한 복통이나 토혈, 지속적 혈변, 호흡곤란이 있으면 즉시 연락해야 합니다.&lt;/p&gt;
-&lt;h3 data-ke-size=&quot;size23&quot;&gt;핵심 요약&lt;/h3&gt;
-&lt;ul data-ke-list-type=&quot;disc&quot; style=&quot;list-style-type: disc;&quot;&gt;
-&lt;li&gt;금지 품목: 술, 커피, 담배는 검사 후 2일간 피하세요 — 자극적인 음식은 회복을 더디게 합니다&lt;/li&gt;
-&lt;li&gt;조직검사 후 금식 시간: 검사 시점부터 2시간 — 출혈 예방을 위해 금식 시간을 지켜주세요&lt;/li&gt;
-&lt;li&gt;검사 후 첫 식사: 부드럽고 소화가 쉬운 음식부터 시작하세요&lt;/li&gt;
-&lt;li&gt;수면 내시경 당일 자가운전 금지 — 안전주의를 요하는 활동도 피하세요&lt;/li&gt;
-&lt;li&gt;시간대별 연락처: 낮 08:00~17:00 건강증진센터 02-6299-3000 / 밤 17:00~08:00 응급의료센터 02-1800-1114&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h2 data-ke-size=&quot;size26&quot;&gt;검사 후 술과 커피는 언제부터 가능한가요?&lt;/h2&gt;
-&lt;figure&gt;&lt;img alt=&quot;내시경 검사 후 주의사항 및 대처 방</description>
-    <category>생활금융·지원금</category>
-    <pubDate>Wed, 02 Dec 2026 11:15:30 +0900</pubDate>
-  </item>
+
 
 
 
