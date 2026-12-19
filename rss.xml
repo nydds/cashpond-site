@@ -5,9 +5,318 @@
   <link>https://cashpond.kr/</link>
   <description>한국과 미국의 거시경제·세금·금융 실무 가이드 — 연말정산·청약·대출·배당을 숫자와 출처로 정리합니다</description>
   <language>ko</language>
-  <pubDate>Sun, 20 Dec 2026 01:59:31 +0900</pubDate>
-  <lastBuildDate>Sun, 20 Dec 2026 01:59:31 +0900</lastBuildDate>
+  <pubDate>Sun, 20 Dec 2026 05:57:51 +0900</pubDate>
+  <lastBuildDate>Sun, 20 Dec 2026 05:57:51 +0900</lastBuildDate>
   <managingEditor>Money복사기</managingEditor>
+  <item>
+    <title>근로장려금 2026: 단독 165만·홑벌이 285만·맞벌이 330만, 받는지 1분 체크</title>
+    <link>https://cashpond.kr/entry/2026-earned-income-tax-credit-165-285-330-calculator</link>
+    <guid isPermaLink="true">https://cashpond.kr/entry/2026-earned-income-tax-credit-165-285-330-calculator</guid>
+    <description>&lt;h2&gt;근로장려금 2026: 단독 165만·홑벌이 285만·맞벌이 330만, 받는지 1분 체크&lt;/h2&gt;
+&lt;p class=&quot;v2-core-answer&quot;&gt;&lt;strong&gt;2026년 귀속 근로장려금 최대금액은 단독 165만 원, 홑벌이 285만 원, 맞벌이 330만 원이며, 맞벌이 최대금액은 단독의 200%이고 홑벌이는 단독의 173% 수준이다.&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;다만 이 금액은 &#x27;최대&#x27;라는 꼬리표가 붙은 숫자입니다. 가구유형별 총소득 기준금액(단독 2,200만 원 미만, 홑벌이 3,200만 원 미만, 맞벌이 4,400만 원 미만)을 통과해야 하고, 가구원 합산 재산 합계액이 2.4억 원 미만이어야 합니다. 여기에 재산이 1.7억 원 이상 2.4억 원 미만 구간이면 산정액의 50%만 지급된다는 감액 규칙이 한 겹 더 붙습니다. 그래서 실제 통장에 찍히는 금액은 165만·285만·330만 원보다 작을 수 있습니다.&lt;/p&gt;
+
+&lt;div class=&quot;tldr&quot;&gt;
+&lt;h3&gt;한눈에 보기&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;2026년 귀속 최대금액: 단독 165만 원 · 홑벌이 285만 원 · 맞벌이 330만 원&lt;/li&gt;
+&lt;li&gt;소득요건: 단독 총소득 2,200만 원 미만 · 홑벌이 3,200만 원 미만 · 맞벌이 4,400만 원 미만&lt;/li&gt;
+&lt;li&gt;재산요건: 가구원 합산 재산 합계액 2.4억 원 미만&lt;/li&gt;
+&lt;li&gt;재산 1.7억~2.4억 구간은 산정액의 50% 지급, 2.4억 원 이상은 0원&lt;/li&gt;
+&lt;li&gt;반기 신청 상한은 연간산정액의 35% → 단독 577,500원 · 홑벌이 997,500원 · 맞벌이 1,155,000원&lt;/li&gt;
+&lt;li&gt;2027년 귀속 인상안(180만·310만·360만 원)은 2026년 귀속분에 적용되지 않음&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/div&gt;
+
+&lt;h2&gt;가구유형은 어떻게 갈리나 — 단독·홑벌이·맞벌이의 경계&lt;/h2&gt;
+&lt;div class=&quot;calc-cta&quot; style=&quot;background:#1e3a8a;border-radius:14px;padding:20px;margin:24px 0;color:#fff;font-family:system-ui,sans-serif;&quot;&gt;&lt;span style=&quot;color:#fbbf24;font-weight:700;&quot;&gt;&amp;#9889; 무료 계산기&lt;/span&gt;&lt;div style=&quot;font-size:20px;font-weight:800;margin:6px 0;&quot;&gt;&lt;a href=&quot;#calc-B90076&quot; style=&quot;color:#fff;&quot;&gt;2026년 귀속 근로장려금 자격·최대지급액 계산기&lt;/a&gt;&lt;/div&gt;&lt;div&gt;내 숫자를 넣으면 결과가 바로 바뀝니다.&lt;/div&gt;&lt;div id=&quot;calc-B90076&quot;&gt;&lt;label style=&quot;display:block;margin-top:8px;font-weight:700;&quot;&gt;가구유형&lt;/label&gt;&lt;select data-calc-key=&quot;household_type&quot; style=&quot;width:100%;padding:8px;&quot;&gt;&lt;option value=&quot;단독&quot; selected&gt;단독가구 (165만 한도, 2,200만 미만)&lt;/option&gt;&lt;option value=&quot;홑벌이&quot;&gt;홑벌이가구 (285만 한도, 3,200만 미만)&lt;/option&gt;&lt;option value=&quot;맞벌이&quot;&gt;맞벌이가구 (330만 한도, 4,400만 미만)&lt;/option&gt;&lt;/select&gt;&lt;label style=&quot;display:block;margin-top:8px;font-weight:700;&quot;&gt;연간 총소득 (총급여액 등)&lt;/label&gt;&lt;input type=&quot;number&quot; data-calc-key=&quot;total_salary&quot; value=&quot;15000000&quot; min=&quot;0&quot; max=&quot;1000000000&quot; style=&quot;width:100%;padding:8px;box-sizing:border-box;&quot;&gt;&lt;label style=&quot;display:block;margin-top:8px;font-weight:700;&quot;&gt;가구원 합산 재산 합계액&lt;/label&gt;&lt;input type=&quot;number&quot; data-calc-key=&quot;property_value&quot; value=&quot;100000000&quot; min=&quot;0&quot; max=&quot;10000000000&quot; style=&quot;width:100%;padding:8px;box-sizing:border-box;&quot;&gt;&lt;label style=&quot;display:block;margin-top:8px;font-weight:700;&quot;&gt;신청 방식&lt;/label&gt;&lt;select data-calc-key=&quot;application_type&quot; style=&quot;width:100%;padding:8px;&quot;&gt;&lt;option value=&quot;정기&quot; selected&gt;정기신청 (연간산정액)&lt;/option&gt;&lt;option value=&quot;반기&quot;&gt;반기신청 (연간산정액의 35%)&lt;/option&gt;&lt;/select&gt;&lt;div data-calc-out style=&quot;margin-top:14px;background:rgba(255,255,255,.08);border-radius:10px;padding:14px;&quot;&gt;&lt;/div&gt;&lt;/div&gt;&lt;script&gt;
+(function(){
+var spec={&quot;schema&quot;: &quot;calc_spec/v1&quot;, &quot;title&quot;: &quot;2026년 귀속 근로장려금 자격·최대지급액 계산기&quot;, &quot;description&quot;: &quot;가구유형, 연간 총소득, 가구원 합산 재산, 신청 방식(정기/반기)을 넣으면 소득·재산 요건 충족 여부, 재산 1.7억~2.4억 원 구간의 50% 감액, 가구유형별 최대 지급액과 반기 상한(연간의 35%)을 계산한다.&quot;, &quot;logic&quot;: &quot;income_limit = 단독 2,200만 / 홑벌이 3,200만 / 맞벌이 4,400만 원. max_amount = 단독 165만 / 홑벌이 285만 / 맞벌이 330만 원. eligible = 총소득 &gt; 0 and 총소득 &lt; income_limit and 재산 &lt; 2.4억. property_ratio = 1 (재산 1.7억 미만), 0.5 (1.7억 이상 2.4억 미만), 0 (2.4억 이상). annual_credit = eligible 이면 max_amount × property_ratio. half_credit = annual_credit × 35%. filing_credit = 반기면 half_credit, 정기면 annual_credit.&quot;, &quot;inputs&quot;: [{&quot;key&quot;: &quot;household_type&quot;, &quot;label&quot;: &quot;가구유형&quot;, &quot;type&quot;: &quot;select&quot;, &quot;default&quot;: &quot;단독&quot;, &quot;options&quot;: [{&quot;label&quot;: &quot;단독가구 (165만 한도, 2,200만 미만)&quot;, &quot;value&quot;: &quot;단독&quot;}, {&quot;label&quot;: &quot;홑벌이가구 (285만 한도, 3,200만 미만)&quot;, &quot;value&quot;: &quot;홑벌이&quot;}, {&quot;label&quot;: &quot;맞벌이가구 (330만 한도, 4,400만 미만)&quot;, &quot;value&quot;: &quot;맞벌이&quot;}]}, {&quot;key&quot;: &quot;total_salary&quot;, &quot;label&quot;: &quot;연간 총소득 (총급여액 등)&quot;, &quot;type&quot;: &quot;number&quot;, &quot;default&quot;: 15000000, &quot;min&quot;: 0, &quot;max&quot;: 1000000000, &quot;unit&quot;: &quot;원&quot;}, {&quot;key&quot;: &quot;property_value&quot;, &quot;label&quot;: &quot;가구원 합산 재산 합계액&quot;, &quot;type&quot;: &quot;number&quot;, &quot;default&quot;: 100000000, &quot;min&quot;: 0, &quot;max&quot;: 10000000000, &quot;unit&quot;: &quot;원&quot;}, {&quot;key&quot;: &quot;application_type&quot;, &quot;label&quot;: &quot;신청 방식&quot;, &quot;type&quot;: &quot;select&quot;, &quot;default&quot;: &quot;정기&quot;, &quot;options&quot;: [{&quot;label&quot;: &quot;정기신청 (연간산정액)&quot;, &quot;value&quot;: &quot;정기&quot;}, {&quot;label&quot;: &quot;반기신청 (연간산정액의 35%)&quot;, &quot;value&quot;: &quot;반기&quot;}]}], &quot;tables&quot;: {}, &quot;steps&quot;: {&quot;income_limit&quot;: {&quot;op&quot;: &quot;if&quot;, &quot;cond&quot;: {&quot;op&quot;: &quot;eq&quot;, &quot;left&quot;: {&quot;op&quot;: &quot;var&quot;, &quot;name&quot;: &quot;household_type&quot;}, &quot;right&quot;: {&quot;op&quot;: &quot;const&quot;, &quot;value&quot;: &quot;단독&quot;}}, &quot;then&quot;: {&quot;op&quot;: &quot;const&quot;, &quot;value&quot;: 22000000}, &quot;else&quot;: {&quot;op&quot;: &quot;if&quot;, &quot;cond&quot;: {&quot;op&quot;: &quot;eq&quot;, &quot;left&quot;: {&quot;op&quot;: &quot;var&quot;, &quot;name&quot;: &quot;household_type&quot;}, &quot;right&quot;: {&quot;op&quot;: &quot;const&quot;, &quot;value&quot;: &quot;홑벌이&quot;}}, &quot;then&quot;: {&quot;op&quot;: &quot;const&quot;, &quot;value&quot;: 32000000}, &quot;else&quot;: {&quot;op&quot;: &quot;const&quot;, &quot;value&quot;: 44000000}}}, &quot;max_amount&quot;: {&quot;op&quot;: &quot;if&quot;, &quot;cond&quot;: {&quot;op&quot;: &quot;eq&quot;, &quot;left&quot;: {&quot;op&quot;: &quot;var&quot;, &quot;name&quot;: &quot;household_type&quot;}, &quot;right&quot;: {&quot;op&quot;: &quot;const&quot;, &quot;value&quot;: &quot;단독&quot;}}, &quot;then&quot;: {&quot;op&quot;: &quot;const&quot;, &quot;value&quot;: 1650000}, &quot;else&quot;: {&quot;op&quot;: &quot;if&quot;, &quot;cond&quot;: {&quot;op&quot;: &quot;eq&quot;, &quot;left&quot;: {&quot;op&quot;: &quot;var&quot;, &quot;name&quot;: &quot;household_type&quot;}, &quot;right&quot;: {&quot;op&quot;: &quot;const&quot;, &quot;value&quot;: &quot;홑벌이&quot;}}, &quot;then&quot;: {&quot;op&quot;: &quot;const&quot;, &quot;value&quot;: 2850000}, &quot;else&quot;: {&quot;op&quot;: &quot;const&quot;, &quot;value&quot;: 3300000}}}, &quot;has_income&quot;: {&quot;op&quot;: &quot;if&quot;, &quot;cond&quot;: {&quot;op&quot;: &quot;gt&quot;, &quot;left&quot;: {&quot;op&quot;: &quot;var&quot;, &quot;name&quot;: &quot;total_salary&quot;}, &quot;right&quot;: {&quot;op&quot;: &quot;const&quot;, &quot;value&quot;: 0}}, &quot;then&quot;: {&quot;op&quot;: &quot;const&quot;, &quot;value&quot;: 1}, &quot;else&quot;: {&quot;op&quot;: &quot;const&quot;, &quot;value&quot;: 0}}, &quot;income_ok&quot;: {&quot;op&quot;: &quot;if&quot;, &quot;cond&quot;: {&quot;op&quot;: &quot;lt&quot;, &quot;left&quot;: {&quot;op&quot;: &quot;var&quot;, &quot;name&quot;: &quot;total_salary&quot;}, &quot;right&quot;: {&quot;op&quot;: &quot;var&quot;, &quot;name&quot;: &quot;income_limit&quot;}}, &quot;then&quot;: {&quot;op&quot;: &quot;const&quot;, &quot;value&quot;: 1}, &quot;else&quot;: {&quot;op&quot;: &quot;const&quot;, &quot;value&quot;: 0}}, &quot;property_ok&quot;: {&quot;op&quot;: &quot;if&quot;, &quot;cond&quot;: {&quot;op&quot;: &quot;lt&quot;, &quot;left&quot;: {&quot;op&quot;: &quot;var&quot;, &quot;name&quot;: &quot;property_value&quot;}, &quot;right&quot;: {&quot;op&quot;: &quot;const&quot;, &quot;value&quot;: 240000000}}, &quot;then&quot;: {&quot;op&quot;: &quot;const&quot;, &quot;value&quot;: 1}, &quot;else&quot;: {&quot;op&quot;: &quot;const&quot;, &quot;value&quot;: 0}}, &quot;property_ratio&quot;: {&quot;op&quot;: &quot;if&quot;, &quot;cond&quot;: {&quot;op&quot;: &quot;ge&quot;, &quot;left&quot;: {&quot;op&quot;: &quot;var&quot;, &quot;name&quot;: &quot;property_value&quot;}, &quot;right&quot;: {&quot;op&quot;: &quot;const&quot;, &quot;value&quot;: 240000000}}, &quot;then&quot;: {&quot;op&quot;: &quot;const&quot;, &quot;value&quot;: 0}, &quot;else&quot;: {&quot;op&quot;: &quot;if&quot;, &quot;cond&quot;: {&quot;op&quot;: &quot;ge&quot;, &quot;left&quot;: {&quot;op&quot;: &quot;var&quot;, &quot;name&quot;: &quot;property_value&quot;}, &quot;right&quot;: {&quot;op&quot;: &quot;const&quot;, &quot;value&quot;: 170000000}}, &quot;then&quot;: {&quot;op&quot;: &quot;const&quot;, &quot;value&quot;: 0.5}, &quot;else&quot;: {&quot;op&quot;: &quot;const&quot;, &quot;value&quot;: 1}}}, &quot;eligible&quot;: {&quot;op&quot;: &quot;if&quot;, &quot;cond&quot;: {&quot;op&quot;: &quot;and&quot;, &quot;values&quot;: [{&quot;op&quot;: &quot;eq&quot;, &quot;left&quot;: {&quot;op&quot;: &quot;var&quot;, &quot;name&quot;: &quot;has_income&quot;}, &quot;right&quot;: {&quot;op&quot;: &quot;const&quot;, &quot;value&quot;: 1}}, {&quot;op&quot;: &quot;eq&quot;, &quot;left&quot;: {&quot;op&quot;: &quot;var&quot;, &quot;name&quot;: &quot;income_ok&quot;}, &quot;right&quot;: {&quot;op&quot;: &quot;const&quot;, &quot;value&quot;: 1}}, {&quot;op&quot;: &quot;eq&quot;, &quot;left&quot;: {&quot;op&quot;: &quot;var&quot;, &quot;name&quot;: &quot;property_ok&quot;}, &quot;right&quot;: {&quot;op&quot;: &quot;const&quot;, &quot;value&quot;: 1}}]}, &quot;then&quot;: {&quot;op&quot;: &quot;const&quot;, &quot;value&quot;: 1}, &quot;else&quot;: {&quot;op&quot;: &quot;const&quot;, &quot;value&quot;: 0}}, &quot;annual_credit&quot;: {&quot;op&quot;: &quot;if&quot;, &quot;cond&quot;: {&quot;op&quot;: &quot;eq&quot;, &quot;left&quot;: {&quot;op&quot;: &quot;var&quot;, &quot;name&quot;: &quot;eligible&quot;}, &quot;right&quot;: {&quot;op&quot;: &quot;const&quot;, &quot;value&quot;: 1}}, &quot;then&quot;: {&quot;op&quot;: &quot;mul&quot;, &quot;left&quot;: {&quot;op&quot;: &quot;var&quot;, &quot;name&quot;: &quot;max_amount&quot;}, &quot;right&quot;: {&quot;op&quot;: &quot;var&quot;, &quot;name&quot;: &quot;property_ratio&quot;}}, &quot;else&quot;: {&quot;op&quot;: &quot;const&quot;, &quot;value&quot;: 0}}, &quot;half_credit&quot;: {&quot;op&quot;: &quot;mul&quot;, &quot;left&quot;: {&quot;op&quot;: &quot;var&quot;, &quot;name&quot;: &quot;annual_credit&quot;}, &quot;right&quot;: {&quot;op&quot;: &quot;const&quot;, &quot;value&quot;: 0.35}}, &quot;filing_credit&quot;: {&quot;op&quot;: &quot;if&quot;, &quot;cond&quot;: {&quot;op&quot;: &quot;eq&quot;, &quot;left&quot;: {&quot;op&quot;: &quot;var&quot;, &quot;name&quot;: &quot;application_type&quot;}, &quot;right&quot;: {&quot;op&quot;: &quot;const&quot;, &quot;value&quot;: &quot;반기&quot;}}, &quot;then&quot;: {&quot;op&quot;: &quot;var&quot;, &quot;name&quot;: &quot;half_credit&quot;}, &quot;else&quot;: {&quot;op&quot;: &quot;var&quot;, &quot;name&quot;: &quot;annual_credit&quot;}}}, &quot;outputs&quot;: {&quot;headline&quot;: {&quot;label&quot;: &quot;예상 근로장려금 (최대금액 기준, 재산 구간 반영)&quot;, &quot;value&quot;: {&quot;op&quot;: &quot;var&quot;, &quot;name&quot;: &quot;filing_credit&quot;}, &quot;format&quot;: &quot;krw&quot;}, &quot;rows&quot;: [{&quot;label&quot;: &quot;가구유형별 총소득 기준금액&quot;, &quot;value&quot;: {&quot;op&quot;: &quot;var&quot;, &quot;name&quot;: &quot;income_limit&quot;}, &quot;format&quot;: &quot;krw&quot;}, {&quot;label&quot;: &quot;가구유형별 최대 지급액&quot;, &quot;value&quot;: {&quot;op&quot;: &quot;var&quot;, &quot;name&quot;: &quot;max_amount&quot;}, &quot;format&quot;: &quot;krw&quot;}, {&quot;label&quot;: &quot;재산 구간 반영 비율 (1.7억~2.4억 미만 50%)&quot;, &quot;value&quot;: {&quot;op&quot;: &quot;var&quot;, &quot;name&quot;: &quot;property_ratio&quot;}, &quot;format&quot;: &quot;number&quot;}, {&quot;label&quot;: &quot;요건 충족 (1=대상, 0=미대상)&quot;, &quot;value&quot;: {&quot;op&quot;: &quot;var&quot;, &quot;name&quot;: &quot;eligible&quot;}, &quot;format&quot;: &quot;number&quot;}, {&quot;label&quot;: &quot;연간 최대 지급액&quot;, &quot;value&quot;: {&quot;op&quot;: &quot;var&quot;, &quot;name&quot;: &quot;annual_credit&quot;}, &quot;format&quot;: &quot;krw&quot;}, {&quot;label&quot;: &quot;반기 지급 상한 (연간의 35%)&quot;, &quot;value&quot;: {&quot;op&quot;: &quot;var&quot;, &quot;name&quot;: &quot;half_credit&quot;}, &quot;format&quot;: &quot;krw&quot;}], &quot;caution&quot;: {&quot;text&quot;: &quot;최대금액 기준 자격 체크다. 실제 지급액은 총급여액 구간별 점증·감소 산정식에 따라 최대금액보다 작을 수 있으므로 국세청 홈택스 ‘근로·자녀장려금 예상금액 확인’으로 확인해야 한다. 2026년 세법개정안의 최대금액 인상(180만·310만·360만 원)은 2027년 귀속분부터 적용 예정이며 2026년 귀속분에는 적용되지 않는다.&quot;}, &quot;comparison&quot;: {&quot;type&quot;: &quot;scenarios&quot;, &quot;label&quot;: &quot;가구유형·재산구간·신청방식에 따른 2026년 귀속 근로장려금&quot;, &quot;scenarios&quot;: [{&quot;label&quot;: &quot;단독·총급여 1,500만 원·재산 1억 원 (정기)&quot;, &quot;inputs&quot;: {&quot;household_type&quot;: &quot;단독&quot;, &quot;total_salary&quot;: 15000000, &quot;property_value&quot;: 100000000, &quot;application_type&quot;: &quot;정기&quot;}}, {&quot;label&quot;: &quot;홑벌이·총급여 2,500만 원·재산 2억 원 (정기, 50% 감액)&quot;, &quot;inputs&quot;: {&quot;household_type&quot;: &quot;홑벌이&quot;, &quot;total_salary&quot;: 25000000, &quot;property_value&quot;: 200000000, &quot;application_type&quot;: &quot;정기&quot;}}, {&quot;label&quot;: &quot;맞벌이·총급여 4,000만 원·재산 1억 원 (정기)&quot;, &quot;inputs&quot;: {&quot;household_type&quot;: &quot;맞벌이&quot;, &quot;total_salary&quot;: 40000000, &quot;property_value&quot;: 100000000, &quot;application_type&quot;: &quot;정기&quot;}}, {&quot;label&quot;: &quot;맞벌이·총급여 4,000만 원·재산 1억 원 (반기 상한)&quot;, &quot;inputs&quot;: {&quot;household_type&quot;: &quot;맞벌이&quot;, &quot;total_salary&quot;: 40000000, &quot;property_value&quot;: 100000000, &quot;application_type&quot;: &quot;반기&quot;}}], &quot;format&quot;: &quot;raw&quot;}, &quot;next_action&quot;: {&quot;title&quot;: &quot;확인할 것&quot;, &quot;items&quot;: [&quot;총소득을 확인하거나 자녀장려금 등 다른 제도를 확인하세요.&quot;, &quot;재산 평가는 부채를 차감하지 않는다는 점을 확인하세요.&quot;, &quot;지급액은 위 산정 결과의 절반으로 계산된다.&quot;, &quot;근로소득이 있는 가구만 신청할 수 있다.&quot;]}}, &quot;test_vectors&quot;: [{&quot;name&quot;: &quot;zero_salary&quot;, &quot;inputs&quot;: {&quot;household_type&quot;: &quot;단독&quot;, &quot;total_salary&quot;: 0, &quot;property_value&quot;: 100000000, &quot;application_type&quot;: &quot;정기&quot;}, &quot;expect&quot;: {&quot;eligible&quot;: false, &quot;gate&quot;: &quot;no_income&quot;}}, {&quot;name&quot;: &quot;single_basic&quot;, &quot;inputs&quot;: {&quot;household_type&quot;: &quot;단독&quot;, &quot;total_salary&quot;: 15000000, &quot;property_value&quot;: 100000000, &quot;application_type&quot;: &quot;정기&quot;}, &quot;expect&quot;: {&quot;headline&quot;: 1650000, &quot;eligible&quot;: 1, &quot;property_ratio&quot;: 1}}, {&quot;name&quot;: &quot;income_boundary_22m&quot;, &quot;inputs&quot;: {&quot;household_type&quot;: &quot;단독&quot;, &quot;total_salary&quot;: 22000000, &quot;property_value&quot;: 100000000, &quot;application_type&quot;: &quot;정기&quot;}, &quot;expect&quot;: {&quot;eligible&quot;: false, &quot;gate&quot;: &quot;income_over_limit&quot;}}, {&quot;name&quot;: &quot;single_earner_half_property&quot;, &quot;inputs&quot;: {&quot;household_type&quot;: &quot;홑벌이&quot;, &quot;total_salary&quot;: 25000000, &quot;property_value&quot;: 200000000, &quot;application_type&quot;: &quot;정기&quot;}, &quot;expect&quot;: {&quot;eligible&quot;: false, &quot;gate&quot;: &quot;property_half_range&quot;}}, {&quot;name&quot;: &quot;property_boundary_240m&quot;, &quot;inputs&quot;: {&quot;household_type&quot;: &quot;맞벌이&quot;, &quot;total_salary&quot;: 40000000, &quot;property_value&quot;: 240000000, &quot;application_type&quot;: &quot;정기&quot;}, &quot;expect&quot;: {&quot;eligible&quot;: false, &quot;gate&quot;: &quot;property_over_240m&quot;}}, {&quot;name&quot;: &quot;dual_income_full&quot;, &quot;inputs&quot;: {&quot;household_type&quot;: &quot;맞벌이&quot;, &quot;total_salary&quot;: 40000000, &quot;property_value&quot;: 100000000, &quot;application_type&quot;: &quot;정기&quot;}, &quot;expect&quot;: {&quot;headline&quot;: 3300000, &quot;eligible&quot;: 1}}, {&quot;name&quot;: &quot;dual_income_half_round&quot;, &quot;inputs&quot;: {&quot;household_type&quot;: &quot;맞벌이&quot;, &quot;total_salary&quot;: 40000000, &quot;property_value&quot;: 100000000, &quot;application_type&quot;: &quot;반기&quot;}, &quot;expect&quot;: {&quot;headline&quot;: 1155000.0, &quot;half_credit&quot;: 1155000}}, {&quot;name&quot;: &quot;property_170m_boundary&quot;, &quot;inputs&quot;: {&quot;household_type&quot;: &quot;단독&quot;, &quot;total_salary&quot;: 15000000, &quot;property_value&quot;: 170000000, &quot;application_type&quot;: &quot;정기&quot;}, &quot;expect&quot;: {&quot;eligible&quot;: false, &quot;gate&quot;: &quot;property_half_range&quot;}}], &quot;id&quot;: &quot;B90076&quot;, &quot;eligibility_gates&quot;: [{&quot;id&quot;: &quot;income_over_limit&quot;, &quot;when&quot;: {&quot;op&quot;: &quot;or&quot;, &quot;values&quot;: [{&quot;op&quot;: &quot;and&quot;, &quot;values&quot;: [{&quot;op&quot;: &quot;eq&quot;, &quot;left&quot;: {&quot;op&quot;: &quot;var&quot;, &quot;name&quot;: &quot;household_type&quot;}, &quot;right&quot;: {&quot;op&quot;: &quot;const&quot;, &quot;value&quot;: &quot;단독&quot;}}, {&quot;op&quot;: &quot;ge&quot;, &quot;left&quot;: {&quot;op&quot;: &quot;var&quot;, &quot;name&quot;: &quot;total_salary&quot;}, &quot;right&quot;: {&quot;op&quot;: &quot;const&quot;, &quot;value&quot;: 22000000}}]}, {&quot;op&quot;: &quot;and&quot;, &quot;values&quot;: [{&quot;op&quot;: &quot;eq&quot;, &quot;left&quot;: {&quot;op&quot;: &quot;var&quot;, &quot;name&quot;: &quot;household_type&quot;}, &quot;right&quot;: {&quot;op&quot;: &quot;const&quot;, &quot;value&quot;: &quot;홑벌이&quot;}}, {&quot;op&quot;: &quot;ge&quot;, &quot;left&quot;: {&quot;op&quot;: &quot;var&quot;, &quot;name&quot;: &quot;total_salary&quot;}, &quot;right&quot;: {&quot;op&quot;: &quot;const&quot;, &quot;value&quot;: 32000000}}]}, {&quot;op&quot;: &quot;and&quot;, &quot;values&quot;: [{&quot;op&quot;: &quot;eq&quot;, &quot;left&quot;: {&quot;op&quot;: &quot;var&quot;, &quot;name&quot;: &quot;household_type&quot;}, &quot;right&quot;: {&quot;op&quot;: &quot;const&quot;, &quot;value&quot;: &quot;맞벌이&quot;}}, {&quot;op&quot;: &quot;ge&quot;, &quot;left&quot;: {&quot;op&quot;: &quot;var&quot;, &quot;name&quot;: &quot;total_salary&quot;}, &quot;right&quot;: {&quot;op&quot;: &quot;const&quot;, &quot;value&quot;: 44000000}}]}]}, &quot;reason&quot;: &quot;총소득이 가구유형별 기준금액(단독 2,200만·홑벌이 3,200만·맞벌이 4,400만 원) 이상이면 근로장려금 대상이 아니다.&quot;, &quot;alternative&quot;: &quot;총소득을 확인하거나 자녀장려금 등 다른 제도를 확인하세요.&quot;}, {&quot;id&quot;: &quot;property_over_240m&quot;, &quot;when&quot;: {&quot;op&quot;: &quot;ge&quot;, &quot;left&quot;: {&quot;op&quot;: &quot;var&quot;, &quot;name&quot;: &quot;property_value&quot;}, &quot;right&quot;: {&quot;op&quot;: &quot;const&quot;, &quot;value&quot;: 240000000}}, &quot;reason&quot;: &quot;재산 합계액이 2.4억 원 이상이면 대상이 아니다.&quot;, &quot;alternative&quot;: &quot;재산 평가는 부채를 차감하지 않는다는 점을 확인하세요.&quot;}, {&quot;id&quot;: &quot;property_half_range&quot;, &quot;when&quot;: {&quot;op&quot;: &quot;and&quot;, &quot;values&quot;: [{&quot;op&quot;: &quot;ge&quot;, &quot;left&quot;: {&quot;op&quot;: &quot;var&quot;, &quot;name&quot;: &quot;property_value&quot;}, &quot;right&quot;: {&quot;op&quot;: &quot;const&quot;, &quot;value&quot;: 170000000}}, {&quot;op&quot;: &quot;lt&quot;, &quot;left&quot;: {&quot;op&quot;: &quot;var&quot;, &quot;name&quot;: &quot;property_value&quot;}, &quot;right&quot;: {&quot;op&quot;: &quot;const&quot;, &quot;value&quot;: 240000000}}]}, &quot;reason&quot;: &quot;재산 합계액이 1.7억 원 이상 2.4억 원 미만이면 산정액의 50%만 지급된다.&quot;, &quot;alternative&quot;: &quot;지급액은 위 산정 결과의 절반으로 계산된다.&quot;}, {&quot;id&quot;: &quot;no_income&quot;, &quot;when&quot;: {&quot;op&quot;: &quot;le&quot;, &quot;left&quot;: {&quot;op&quot;: &quot;var&quot;, &quot;name&quot;: &quot;total_salary&quot;}, &quot;right&quot;: {&quot;op&quot;: &quot;const&quot;, &quot;value&quot;: 0}}, &quot;reason&quot;: &quot;근로소득이 없으면 근로장려금 대상이 아니다.&quot;, &quot;alternative&quot;: &quot;근로소득이 있는 가구만 신청할 수 있다.&quot;}]},root=document.getElementById(&quot;calc-B90076&quot;);
+if(!root)return;
+function ev(n,sc){var op=n.op;
+ if(op===&quot;const&quot;)return n.value;
+ if(op===&quot;var&quot;)return sc[n.name];
+ if(op===&quot;add&quot;)return ev(n.left,sc)+ev(n.right,sc);
+ if(op===&quot;sub&quot;)return ev(n.left,sc)-ev(n.right,sc);
+ if(op===&quot;mul&quot;)return ev(n.left,sc)*ev(n.right,sc);
+ if(op===&quot;div&quot;){var d=ev(n.right,sc);if(!d)throw new Error(&quot;div0&quot;);return ev(n.left,sc)/d;}
+ if(op===&quot;pow&quot;)return Math.pow(ev(n.left,sc),ev(n.right,sc));
+ if(op===&quot;min&quot;)return Math.min.apply(null,n.values.map(function(v){return ev(v,sc);}));
+ if(op===&quot;max&quot;)return Math.max.apply(null,n.values.map(function(v){return ev(v,sc);}));
+ if(op===&quot;and&quot;)return n.values.every(function(v){return !!ev(v,sc);});
+ if(op===&quot;or&quot;)return n.values.some(function(v){return !!ev(v,sc);});
+ if(op===&quot;not&quot;)return !ev(n.value,sc);
+ if(op===&quot;round&quot;){var d=n.digits||0,m=Math.pow(10,d),v=ev(n.value,sc);return Math.sign(v)*Math.round(Math.abs(v)*m)/m;}
+ if(op===&quot;floor&quot;){var d=n.digits||0,m=Math.pow(10,d);return Math.floor(ev(n.value,sc)*m+1e-9)/m;}
+ if(op===&quot;ceil&quot;){var d=n.digits||0,m=Math.pow(10,d);return Math.ceil(ev(n.value,sc)*m-1e-9)/m;}
+ if(op===&quot;abs&quot;)return Math.abs(ev(n.value,sc));
+ if(op===&quot;neg&quot;)return -ev(n.value,sc);
+ if(op===&quot;lt&quot;)return ev(n.left,sc)&lt;ev(n.right,sc);
+ if(op===&quot;le&quot;)return ev(n.left,sc)&lt;=ev(n.right,sc);
+ if(op===&quot;gt&quot;)return ev(n.left,sc)&gt;ev(n.right,sc);
+ if(op===&quot;ge&quot;)return ev(n.left,sc)&gt;=ev(n.right,sc);
+ if(op===&quot;eq&quot;)return ev(n.left,sc)===ev(n.right,sc);
+ if(op===&quot;ne&quot;)return ev(n.left,sc)!==ev(n.right,sc);
+ if(op===&quot;if&quot;)return ev(n.cond,sc)?ev(n.then,sc):ev(n.else,sc);
+ if(op===&quot;lookup&quot;){var t=spec.tables[n.table],k=ev(n.key,sc);
+   if(typeof k===&quot;number&quot;)k=String(Math.round(k));
+   if(!(k in t.rows)){if(&quot;default&quot; in t)return t.default;throw new Error(&quot;lookup &quot;+k);}
+   return t.rows[k];}
+ if(op===&quot;lookup2&quot;){var g=spec.tables[n.table],rk=ev(n.row,sc),ck=ev(n.col,sc);
+   if(typeof rk===&quot;number&quot;)rk=Math.round(rk);if(typeof ck===&quot;number&quot;)ck=Math.round(ck);
+   var ri=g.rows.indexOf(rk),ci=g.cols.indexOf(ck);
+   if(ri&lt;0||ci&lt;0){if(&quot;default&quot; in g)return g.default;throw new Error(&quot;lookup2&quot;);}
+   return g.values[ri][ci];}
+ if(op===&quot;bracket&quot;){var bt=spec.tables[n.table],v=ev(n.value,sc),lo=0;
+   for(var i=0;i&lt;bt.rows.length;i++){var r=bt.rows[i];
+     if(r.up_to===null||r.up_to===undefined||v&lt;=r.up_to)return r.fixed+(v-lo)*r.rate;
+     lo=r.up_to;}
+   throw new Error(&quot;bracket&quot;);}
+ if(op===&quot;clamp&quot;){var cv=ev(n.value,sc);
+   if(n.min!==null&amp;&amp;n.min!==undefined)cv=Math.max(cv,ev(n.min,sc));
+   if(n.max!==null&amp;&amp;n.max!==undefined)cv=Math.min(cv,ev(n.max,sc));
+   return cv;}
+ throw new Error(&quot;op &quot;+op);}
+function fmt(v,f){if(typeof v===&quot;boolean&quot;)return v?&quot;예&quot;:&quot;아니오&quot;;
+ if(typeof v!==&quot;number&quot;)return String(v);
+ if(f===&quot;krw&quot;)return Math.floor(v).toLocaleString(&quot;ko-KR&quot;)+&quot;원&quot;;
+ if(f===&quot;usd&quot;)return &quot;$&quot;+v.toLocaleString(&quot;en-US&quot;,{minimumFractionDigits:2,maximumFractionDigits:2});
+ if(f===&quot;hours&quot;)return (Math.round(v*10)/10).toLocaleString(&quot;ko-KR&quot;)+&quot;시간&quot;;
+ if(f===&quot;pct&quot;)return (Math.round(v*10)/10)+&quot;%&quot;;
+ if(f===&quot;raw&quot;)return v.toLocaleString(&quot;ko-KR&quot;);
+ return v.toLocaleString(&quot;ko-KR&quot;);}
+function text(t,sc){return String(t).replace(/\{([a-z][a-z0-9_]*)(?:\|(raw|pct|krw|usd))?\}/g,
+ function(m,name,mod){var v=sc[name];if(mod===&quot;krw&quot;)return fmt(v,&quot;krw&quot;);
+  if(mod===&quot;usd&quot;)return fmt(v,&quot;usd&quot;);if(mod===&quot;pct&quot;)return fmt(v,&quot;pct&quot;);
+  if(mod===&quot;raw&quot;)return String(v);
+  return typeof v===&quot;number&quot;?v.toLocaleString(&quot;ko-KR&quot;):String(v);});}
+function run(){var sc={};
+ spec.inputs.forEach(function(inp){var el=root.querySelector(&quot;[data-calc-key=&#x27;&quot;+inp.key+&quot;&#x27;]&quot;);
+  var raw=el?el.value:inp.default;
+  if(inp.type===&quot;number&quot;){var n=parseFloat(String(raw).replace(/,/g,&quot;&quot;));
+   if(isNaN(n))n=inp.default;
+   if(inp.min!==undefined)n=Math.max(inp.min,n);
+   if(inp.max!==undefined)n=Math.min(inp.max,n);sc[inp.key]=n;}
+  else if(inp.type===&quot;toggle&quot;){sc[inp.key]=(raw===&quot;true&quot;||raw===&quot;1&quot;||raw===&quot;on&quot;);}
+  else{sc[inp.key]=raw;}});
+ var out=root.querySelector(&quot;[data-calc-out]&quot;);
+ try{
+  var gates=spec.eligibility_gates||[];
+  for(var i=0;i&lt;gates.length;i++){if(ev(gates[i].when,sc)){
+   out.innerHTML=&quot;&lt;strong&gt;&quot;+gates[i].reason+&quot;&lt;/strong&gt;&quot;+
+    (gates[i].alternative?&quot;&lt;br&gt;&quot;+gates[i].alternative:&quot;&quot;);return;}}
+  var full={};Object.keys(sc).forEach(function(k){full[k]=sc[k];});
+  var steps=spec.steps||{};
+  Object.keys(steps).forEach(function(k){full[k]=ev(steps[k],full);});
+  var o=spec.outputs,h=&quot;&lt;div style=&#x27;font-size:15px;&#x27;&gt;&quot;+o.headline.label+&quot;&lt;/div&gt;&quot;+
+   &quot;&lt;div style=&#x27;font-size:30px;font-weight:800;&#x27;&gt;&quot;+fmt(ev(o.headline.value,full),o.headline.format)+&quot;&lt;/div&gt;&quot;;
+  (o.rows||[]).forEach(function(r){h+=&quot;&lt;div style=&#x27;display:flex;justify-content:space-between;gap:12px;border-top:1px solid #334155;padding:6px 0;&#x27;&gt;&lt;span&gt;&quot;+r.label+&quot;&lt;/span&gt;&lt;strong&gt;&quot;+fmt(ev(r.value,full),r.format)+&quot;&lt;/strong&gt;&lt;/div&gt;&quot;;});
+  if(o.caution&amp;&amp;(!o.caution.when||ev(o.caution.when,full)))
+   h+=&quot;&lt;p style=&#x27;color:#fde68a;&#x27;&gt;&quot;+text(o.caution.text,full)+&quot;&lt;/p&gt;&quot;;
+  if(o.next_action){h+=&quot;&lt;p&gt;&lt;strong&gt;&quot;+(o.next_action.title||&quot;다음 단계&quot;)+&quot;&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;&quot;+
+   o.next_action.items.map(function(it){return &quot;&lt;li&gt;&quot;+text(it,full)+&quot;&lt;/li&gt;&quot;;}).join(&quot;&quot;)+&quot;&lt;/ul&gt;&quot;;}
+  out.innerHTML=h;
+ }catch(e){out.innerHTML=&quot;&lt;strong&gt;입력값을 다시 확인해 주세요.&lt;/strong&gt;&quot;;}}
+root.querySelectorAll(&quot;select,input&quot;).forEach(function(el){
+ el.addEventListener(&quot;change&quot;,run);el.addEventListener(&quot;input&quot;,run);});
+run();
+})();
+&lt;/script&gt;&lt;/div&gt;
+&lt;figure&gt;&lt;img src=&quot;https://images.pexels.com/photos/6964084/pexels-photo-6964084.jpeg?auto=compress&amp;amp;cs=tinysrgb&amp;amp;h=650&amp;amp;w=940&amp;amp;auto=compress&amp;amp;cs=tinysrgb&amp;amp;w=1200&quot; alt=&quot;Young woman in a cozy room reading documents, seated on a couch with natural light.&quot; loading=&quot;lazy&quot; style=&quot;width:100%;height:auto;&quot;&gt;&lt;/figure&gt;
+&lt;p&gt;근로장려금은 소득이 낮은 모든 가구에 똑같이 주는 돈이 아니라, 가구유형별로 기준이 다른 제도입니다. 신청 전에 본인이 단독가구인지 홑벌이가구인지 맞벌이가구인지 먼저 정해야, 그 다음 계산이 전부 따라옵니다. 유형을 잘못 고르면 최대 165만 원과 330만 원 사이에서 결과가 완전히 달라집니다.&lt;/p&gt;
+
+&lt;h3&gt;단독가구&lt;/h3&gt;
+&lt;p&gt;배우자가 없고, 부양하는 자녀도 없고, 부양하는 직계존속(부모·조부모 등)도 없는 가구가 단독가구입니다. 2026년 귀속 기준 최대금액은 165만 원이고, 총소득 기준금액은 2,200만 원 미만입니다. 이 기준금액은 &#x27;이 금액을 넘으면 아예 대상이 아니다&#x27;라는 절대선입니다. 총소득이 2,200만 원과 같아지거나 넘으면 최대금액을 받는 조건이 사라집니다.&lt;/p&gt;
+
+&lt;h3&gt;홑벌이가구&lt;/h3&gt;
+&lt;p&gt;배우자가 있지만 배우자의 연간 총소득이 낮은 경우, 혹은 배우자가 없어도 부양하는 자녀·직계존속이 있는 경우가 홑벌이가구로 분류됩니다. 이 유형의 최대금액은 285만 원, 소득 기준금액은 총소득 3,200만 원 미만입니다. 단독가구보다 최대금액이 커지는 만큼 소득 기준금액도 1,000만 원 더 넓습니다.&lt;/p&gt;
+
+&lt;h3&gt;맞벌이가구&lt;/h3&gt;
+&lt;p&gt;배우자 둘 다 일을 해서 소득을 합쳐야 하는 가구입니다. 최대금액은 330만 원, 소득 기준금액은 총소득 4,400만 원 미만입니다. 두 사람의 총소득을 합산한 값이 기준금액과 비교되므로, 각자 2,200만 원씩 번다고 안심했다가 합계가 4,400만 원에 닿으면 대상에서 빠질 수 있습니다.&lt;/p&gt;
+
+
+
+
+
+&lt;h2&gt;소득요건 — 총소득 기준금액 표를 그대로 외우지 말아야 하는 이유&lt;/h2&gt;
+&lt;p&gt;표에 적힌 2,200만·3,200만·4,400만 원은 총급여액이 아니라 총소득 기준입니다. 근로소득 외에 사업소득, 기타소득 등이 합산되는 구조이므로, 월급명세서만 보고 판단하면 경계선에서 오류가 납니다. 아래 표는 2026년 귀속 기준 가구유형별 수치를 정리한 것입니다.&lt;/p&gt;
+
+
+&lt;table&gt;
+&lt;caption&gt;가구유형별 2026년 귀속 근로장려금 기준 요약&lt;/caption&gt;
+&lt;thead&gt;
+&lt;tr&gt;&lt;th&gt;가구유형&lt;/th&gt;&lt;th&gt;총소득 기준금액&lt;/th&gt;&lt;th&gt;최대금액&lt;/th&gt;&lt;th&gt;반기 상한(연간의 35%)&lt;/th&gt;&lt;/tr&gt;
+&lt;/thead&gt;
+&lt;tbody&gt;
+&lt;tr&gt;&lt;td&gt;단독&lt;/td&gt;&lt;td&gt;총소득 2,200만 원 미만&lt;/td&gt;&lt;td&gt;165만 원&lt;/td&gt;&lt;td&gt;577,500원&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td&gt;홑벌이&lt;/td&gt;&lt;td&gt;총소득 3,200만 원 미만&lt;/td&gt;&lt;td&gt;285만 원&lt;/td&gt;&lt;td&gt;997,500원&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td&gt;맞벌이&lt;/td&gt;&lt;td&gt;총소득 4,400만 원 미만&lt;/td&gt;&lt;td&gt;330만 원&lt;/td&gt;&lt;td&gt;1,155,000원&lt;/td&gt;&lt;/tr&gt;
+&lt;/tbody&gt;
+&lt;/table&gt;
+&lt;div class=&quot;ocd19-chart ocd19-horizontal_bar&quot; data-vp-dataset=&quot;a868f6be1dab&quot; data-vp-intent=&quot;compare&quot; style=&quot;text-align:left;background:#f8fafc;border:1px solid #e2e8f0;border-radius:12px;padding:18px 20px;margin:26px 0;&quot;&gt;
+&lt;p style=&quot;margin:0 0 4px;font-size:15px;font-weight:700;color:#0f172a;line-height:1.35;&quot;&gt;가구유형별 2026년 귀속 근로장려금 최대금액&lt;/p&gt;
+&lt;div style=&quot;margin:0 0 11px;&quot;&gt;
+&lt;div style=&quot;display:flex;justify-content:space-between;align-items:baseline;gap:10px;font-size:13px;color:#334155;line-height:1.35;margin:0 0 4px;&quot;&gt;&lt;span style=&quot;flex:1 1 auto;&quot;&gt;단독&lt;/span&gt; &lt;span style=&quot;flex:0 0 auto;font-weight:700;color:#0f172a;white-space:nowrap;&quot;&gt;1,650,000원&lt;/span&gt;&lt;/div&gt;
+&lt;div style=&quot;background:#e8eefc;border-radius:4px;height:14px;overflow:hidden;&quot;&gt;&lt;div style=&quot;width:50.0%;height:14px;background:#1d4ed8;border-radius:4px;&quot;&gt;&lt;/div&gt;&lt;/div&gt;
+&lt;/div&gt;
+&lt;div style=&quot;margin:0 0 11px;&quot;&gt;
+&lt;div style=&quot;display:flex;justify-content:space-between;align-items:baseline;gap:10px;font-size:13px;color:#334155;line-height:1.35;margin:0 0 4px;&quot;&gt;&lt;span style=&quot;flex:1 1 auto;&quot;&gt;홑벌이&lt;/span&gt; &lt;span style=&quot;flex:0 0 auto;font-weight:700;color:#0f172a;white-space:nowrap;&quot;&gt;2,850,000원&lt;/span&gt;&lt;/div&gt;
+&lt;div style=&quot;background:#e8eefc;border-radius:4px;height:14px;overflow:hidden;&quot;&gt;&lt;div style=&quot;width:86.4%;height:14px;background:#0ea5e9;border-radius:4px;&quot;&gt;&lt;/div&gt;&lt;/div&gt;
+&lt;/div&gt;
+&lt;div style=&quot;margin:0 0 11px;&quot;&gt;
+&lt;div style=&quot;display:flex;justify-content:space-between;align-items:baseline;gap:10px;font-size:13px;color:#334155;line-height:1.35;margin:0 0 4px;&quot;&gt;&lt;span style=&quot;flex:1 1 auto;&quot;&gt;맞벌이&lt;/span&gt; &lt;span style=&quot;flex:0 0 auto;font-weight:700;color:#0f172a;white-space:nowrap;&quot;&gt;3,300,000원&lt;/span&gt;&lt;/div&gt;
+&lt;div style=&quot;background:#e8eefc;border-radius:4px;height:14px;overflow:hidden;&quot;&gt;&lt;div style=&quot;width:100.0%;height:14px;background:#10b981;border-radius:4px;&quot;&gt;&lt;/div&gt;&lt;/div&gt;
+&lt;/div&gt;
+&lt;p style=&quot;margin:12px 0 0;font-size:11.5px;line-height:1.5;color:#64748b;&quot;&gt;자료: &lt;a href=&quot;https://www.nts.go.kr&quot; rel=&quot;nofollow noopener noreferrer&quot;&gt;국세청 2026년 근로&lt;/a&gt;·자녀장려금 제도안내 리플릿 및 근로장려금 안내&lt;/p&gt;
+&lt;/div&gt;
+
+
+&lt;p&gt;강조할 점은 &#x27;&lt;strong&gt;미만&lt;/strong&gt;&#x27;이라는 표기입니다. 2,200만 원 미만이 조건이라면 2,200만 원 정확히 채운 해는 조건을 만족하지 않습니다. 소득이 기준금액에 딱 걸쳐 있는 사람일수록 1원 차이로 결론이 뒤집히니, 홈택스 조회로 정확한 총소득을 확인하는 편이 안전합니다.&lt;/p&gt;
+
+&lt;h3&gt;총급여액이 아니라 총소득이다&lt;/h3&gt;
+&lt;p&gt;직장을 여러 곳 옮겼거나, 프리랜서 수입·이자·배당이 섞였다면 곳곳에서 받은 소득이 합쳐집니다. 회사에서 받은 연말정산 결과와 국세청이 파악한 총소득이 다를 수 있다는 뜻이지요. 이 차이 때문에 &quot;나는 기준금액 아래인데 왜 안 나오지&quot;라는 문의가 반복됩니다.&lt;/p&gt;
+
+
+
+&lt;h2&gt;재산요건 — 1.7억 원이라는 중간 문턱이 지급액을 반으로 자릅니다&lt;/h2&gt;
+&lt;figure&gt;&lt;img src=&quot;https://images.pexels.com/photos/40513772/pexels-photo-40513772.jpeg?auto=compress&amp;amp;cs=tinysrgb&amp;amp;h=650&amp;amp;w=940&amp;amp;auto=compress&amp;amp;cs=tinysrgb&amp;amp;w=1200&quot; alt=&quot;A young woman reading a magazine at a wooden table in a cozy cafe setting.&quot; loading=&quot;lazy&quot; style=&quot;width:100%;height:auto;&quot;&gt;&lt;/figure&gt;
+&lt;p&gt;많은 사람들이 소득요건까지 확인하고 끝내는데, 실제로는 재산요건에서 결과가 크게 흔들립니다. 기본 원칙은 가구원 합산 재산 합계액이 2.4억 원 미만이어야 한다는 것입니다. 여기서 한 단계가 더 있습니다.&lt;/p&gt;
+
+&lt;ul&gt;
+&lt;li&gt;재산 1.7억 원 미만: 산정액의 100% 지급&lt;/li&gt;
+&lt;li&gt;재산 1.7억 원 이상 2.4억 원 미만: 산정액의 50% 지급&lt;/li&gt;
+&lt;li&gt;재산 2.4억 원 이상: 지급액 0원&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;p&gt;즉 재산이 1.7억 원을 넘는 순간부터 최대금액 구간이 아니라 계산된 금액에서 절반이 잘려 나갑니다. 단독가구 최대 165만 원이 825,000원이 되고, 홑벌이 285만 원은 1,425,000원이 되는 식입니다. 맞벌이 330만 원이었다면 1,650,000원으로 줄어듭니다.&lt;/p&gt;
+
+
+
+&lt;h3&gt;재산 평가에서 빠지는 것, 함정인 것&lt;/h3&gt;
+&lt;p&gt;재산 합산액은 부채를 빼지 않고 자산을 그대로 더하는 구조로 알려져 있습니다. 즉 대출을 끼고 산 집이 있어도 자산 총액이 그대로 합산 대상이 됩니다. 집, 토지, 건물, 임차보증금, 예금, 유가증권 같은 항목이 여기에 들어갑니다. 부채를 빼주지 않는다는 점을 모르고 &quot;내 순자산은 1억 원도 안 된다&quot;고 판단하다가 감액 구간에 들어가는 경우가 적지 않습니다.&lt;/p&gt;
+&lt;p&gt;또 하나, 재산은 가구원 합산입니다. 본인 명의만 보면 200만 원짜리 예금밖에 없는데, 배우자나 같은 주소에 사는 가족 명의 자산이 더해지면서 1.7억 원을 넘는 일이 생깁니다. 홑벌이이거나 배우자 소득이 적어도 재산 합산은 합쳐진다는 사실을 기억해야 합니다.&lt;/p&gt;
+
+&lt;h2&gt;반기 신청의 상한 35% — 연간과 반기를 섞어 계산하면 틀립니다&lt;/h2&gt;
+
+&lt;p&gt;근로장려금은 신청 방식에 따라 지급 시점과 금액이 달라집니다. 정기신청은 연간산정액을 기반으로 하지만, 반기신청은 &lt;strong&gt;연간산정액의 35%&lt;/strong&gt;를 상한으로 지급합니다. 이 상한이 가구유형별로 이렇게 나옵니다.&lt;/p&gt;
+
+&lt;ul&gt;
+&lt;li&gt;단독: 577,500원&lt;/li&gt;
+&lt;li&gt;홑벌이: 997,500원&lt;/li&gt;
+&lt;li&gt;맞벌이: 1,155,000원&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;p&gt;최대금액에 35%를 곱한 숫자가 위와 같습니다. 반기신청을 하면 이 금액이 먼저 들어오고, 나머지는 이후 정산 절차를 거쳐 정리되는 구조를 이해하면 편합니다. 문제는 &quot;반기로 받으면 두 번 받아서 200%가 된다&quot;는 오해입니다. 35%는 상한이고, 반기신청은 연간 금액을 미리 나눠 받는 성격에 가깝습니다.&lt;/p&gt;
+
+
+
+&lt;h3&gt;정기신청과 반기신청, 무엇으로 보면 편할까&lt;/h3&gt;
+&lt;p&gt;소득 발생이 연중 고르게 이뤄지는 직장인이라면 반기신청으로 자금 흐름을 만들어 두는 편이 낫습니다. 다만 반기신청으로 받은 금액이 연간 최대금액에 비해 작아 보이는 시각적 착시 때문에, &quot;작년보다 적게 나왔다&quot;고 오해하는 경우가 있습니다. 상한이 35%라는 점을 알고 비교하면 불필요한 문의를 줄일 수 있습니다.&lt;/p&gt;
+
+&lt;h2&gt;같은 입력, 다른 결과 — 시나리오 비교 표&lt;/h2&gt;
+&lt;p&gt;아래 표는 가구유형·총급여·재산·신청방식을 바꿔가며 계산한 시나리오입니다. 같은 구조의 입력을 넣으면 결과가 어떻게 달라지는데&lt;/p&gt;
+
+
+&lt;table&gt;
+&lt;caption&gt;가구유형·재산구간·신청방식에 따른 2026년 귀속 근로장려금&lt;/caption&gt;
+&lt;thead&gt;
+&lt;tr&gt;&lt;th&gt;시나리오&lt;/th&gt;&lt;th&gt;예상 근로장려금&lt;/th&gt;&lt;/tr&gt;
+&lt;/thead&gt;
+&lt;tbody&gt;
+&lt;tr&gt;&lt;td&gt;단독 · 총급여 1,500만 원 · 재산 1억 원 (정기)&lt;/td&gt;&lt;td&gt;1,650,000원&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td&gt;홑벌이 · 총급여 2,500만 원 · 재산 2억 원 (정기, 50% 감액)&lt;/td&gt;&lt;td&gt;1,425,000원&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td&gt;맞벌이 · 총급여 4,000만 원 · 재산 1억 원 (정기)&lt;/td&gt;&lt;td&gt;3,300,000원&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td&gt;맞벌이 · 총급여 4,000만 원 · 재산 1억 원 (반기 상한)&lt;/td&gt;&lt;td&gt;1,155,000원&lt;/td&gt;&lt;/tr&gt;
+&lt;/tbody&gt;
+&lt;/table&gt;
+&lt;div class=&quot;ocd19-chart ocd19-threshold&quot; data-vp-dataset=&quot;094852e67e0e&quot; data-vp-intent=&quot;threshold&quot; style=&quot;text-align:left;background:#f8fafc;border:1px solid #e2e8f0;border-radius:12px;padding:18px 20px;margin:26px 0;&quot;&gt;
+&lt;p style=&quot;margin:0 0 4px;font-size:15px;font-weight:700;color:#0f172a;line-height:1.35;&quot;&gt;가구유형·재산구간·신청방식에 따른 2026년 귀속 근로장려금 — 예상 근로장려금&lt;/p&gt;
+&lt;p style=&quot;margin:0 0 16px;font-size:12.5px;line-height:1.5;color:#64748b;&quot;&gt;구간 안에서 적용되는 값 — 맞벌이 · 총급여 4,000만 원 · 재산 1억 원 (반기 상한) 1,155,000원 … 맞벌이 · 총급여 4,000만 원 · 재산 1억 원 (정기) 3,300,000원&lt;/p&gt;
+&lt;div style=&quot;display:flex;flex-wrap:wrap;gap:8px;&quot;&gt;&lt;div style=&quot;flex:1 1 110px;min-width:0;background:#ffffff;border:1px solid #dbe3f0;border-top:4px solid #1d4ed8;border-radius:8px;padding:10px 12px;&quot;&gt;&lt;div style=&quot;font-size:11px;font-weight:700;color:#64748b;line-height:1.35;margin:0 0 3px;&quot;&gt;단독 · 총급여 1,500만 원 · 재산 1억 원 (정기)&lt;/div&gt;&lt;div style=&quot;font-size:12px;color:#334155;line-height:1.4;margin:0 0 5px;&quot;&gt;&lt;/div&gt;&lt;div style=&quot;font-size:15px;font-weight:700;color:#0f172a;line-height:1.3;&quot;&gt;1,650,000원&lt;/div&gt;&lt;/div&gt;&lt;div style=&quot;flex:1 1 110px;min-width:0;background:#ffffff;border:1px solid #dbe3f0;border-top:4px solid #0ea5e9;border-radius:8px;padding:10px 12px;&quot;&gt;&lt;div style=&quot;font-size:11px;font-weight:700;color:#64748b;line-height:1.35;margin:0 0 3px;&quot;&gt;홑벌이 · 총급여 2,500만 원 · 재산 2억 원 (정기, 50% 감액)&lt;/div&gt;&lt;div style=&quot;font-size:12px;color:#334155;line-height:1.4;margin:0 0 5px;&quot;&gt;&lt;/div&gt;&lt;div style=&quot;font-size:15px;font-weight:700;color:#0f172a;line-height:1.3;&quot;&gt;1,425,000원&lt;/div&gt;&lt;/div&gt;&lt;div style=&quot;flex:1 1 110px;min-width:0;background:#ffffff;border:1px solid #dbe3f0;border-top:4px solid #10b981;border-radius:8px;padding:10px 12px;&quot;&gt;&lt;div style=&quot;font-size:11px;font-weight:700;color:#64748b;line-height:1.35;margin:0 0 3px;&quot;&gt;맞벌이 · 총급여 4,000만 원 · 재산 1억 원 (정기)&lt;/div&gt;&lt;div style=&quot;font-size:12px;color:#334155;line-height:1.4;margin:0 0 5px;&quot;&gt;&lt;/div&gt;&lt;div style=&quot;font-size:15px;font-weight:700;color:#0f172a;line-height:1.3;&quot;&gt;3,300,000원&lt;/div&gt;&lt;/div&gt;&lt;div style=&quot;flex:1 1 110px;min-width:0;background:#ffffff;border:1px solid #dbe3f0;border-top:4px solid #f59e0b;border-radius:8px;padding:10px 12px;&quot;&gt;&lt;div style=&quot;font-size:11px;font-weight:700;color:#64748b;line-height:1.35;margin:0 0 3px;&quot;&gt;맞벌이 · 총급여 4,000만 원 · 재산 1억 원 (반기 상한)&lt;/div&gt;&lt;div style=&quot;font-size:12px;color:#334155;line-height:1.4;margin:0 0 5px;&quot;&gt;&lt;/div&gt;&lt;div style=&quot;font-size:15px;font-weight:700;color:#0f172a;line-height:1.3;&quot;&gt;1,155,000원&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;
+&lt;p style=&quot;margin:12px 0 0;font-size:12.5px;line-height:1.5;color:#b91c1c;font-weight:700;&quot;&gt;&amp;#9888; 가구유형·재산구간·신청방식에 따른 2026년 귀속 근로장려금 — 예상 근로장려금 — 구간 경계를 넘으면 적용되는 값이 바뀝니다.&lt;/p&gt;
+&lt;/div&gt;
+
+
+&lt;p&gt;표를 세로로 읽어보면 패턴이 분명해집니다. 첫째 행과 둘째 행은 최대금액이 다르고 재산 구간이 다릅니다. 둘째 행은 285만 원의 절반인 1,425,000원으로 떨어졌습니다. 셋째 행과 넷째 행은 입력이 완전히 같고 신청방식만 정기에서 반기로 바뀌었는데, 결과는 3,300,000원에서 1,155,000원으로 줄었습니다.&lt;/p&gt;
+
+
+
+&lt;h2&gt;1분 자격 체크 — 순서대로 확인하는 방법&lt;/h2&gt;
+&lt;ol&gt;
+&lt;li&gt;&lt;strong&gt;가구유형 확정&lt;/strong&gt;: 단독인지 홑벌이인지 맞벌이인지 정합니다. 배우자 유무, 부양 자녀·직계존속 유무가 기준입니다.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;총소득 확인&lt;/strong&gt;: 단독 2,200만 원, 홑벌이 3,200만 원, 맞벌이 4,400만 원 미만인지 봅니다.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;재산 합산&lt;/strong&gt;: 가구원의 자산을 모두 더해 2.4억 원 미만인지 확인합니다.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;감액 구간 판정&lt;/strong&gt;: 합산액이 1.7억 원 이상이면 산정액의 50%만 지급됩니다.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;신청 방식 결정&lt;/strong&gt;: 정기로 갈지, 반기(연간의 35%)로 갈지 고릅니다.&lt;/li&gt;
+&lt;/ol&gt;
+
+&lt;p&gt;이 다섯 단계를 순서대로 밟으면 대략적인 결론이 나옵니다. 다만 2,200만 원·3,200만 원·4,400만 원 경계선과 1.7억 원·2.4억 원 경계선에 딱 붙어 있다면, 숫자가 조금만 달라져도 결과가 달라지므로 정밀 확인이 필요합니다.&lt;/p&gt;
+
+&lt;h3&gt;2027년 인상안과 2026년 귀속분을 혼동하지 않기&lt;/h3&gt;
+&lt;p&gt;2026년 세법개정안에는 최대금액을 180만·310만·360만 원으로 올리는 인상안이 담겨 있지만, 이는 2027년 귀속분부터 적용 예정입니다. 지금 신청하는 2026년 귀속 근로장려금 계산에는 165만 원·285만 원·330만 원이 그대로 사용됩니다. 기사 제목만 보고 인상된 금액을 기대했다면 계산이 어긋나니 주의해야 합니다.&lt;/p&gt;
+&lt;div class=&quot;ocd19-chart ocd19-flow&quot; data-vp-dataset=&quot;5e4c30973af2&quot; data-vp-intent=&quot;process&quot; data-vp-steps=&quot;3&quot; style=&quot;text-align:left;background:#f8fafc;border:1px solid #e2e8f0;border-radius:12px;padding:18px 20px;margin:26px 0;&quot;&gt;
+&lt;p style=&quot;margin:0 0 4px;font-size:15px;font-weight:700;color:#0f172a;line-height:1.35;&quot;&gt;계산기가 내 숫자로 하는 일&lt;/p&gt;
+&lt;p style=&quot;margin:0 0 16px;font-size:12.5px;line-height:1.5;color:#64748b;&quot;&gt;입력, 계산, 핵심 결과 순서&lt;/p&gt;
+&lt;div style=&quot;display:flex;flex-wrap:wrap;align-items:stretch;gap:8px;&quot;&gt;
+&lt;div style=&quot;flex:1 1 150px;min-width:0;background:#ffffff;border:1px solid #dbe3f0;border-radius:10px;padding:12px 12px 14px;&quot;&gt;
+&lt;div style=&quot;font-size:10.5px;font-weight:700;letter-spacing:0.05em;text-transform:uppercase;color:#1d4ed8;margin:0 0 4px;&quot;&gt;단계 1&lt;/div&gt;
+&lt;div style=&quot;font-size:13px;font-weight:700;color:#0f172a;line-height:1.3;margin:0 0 4px;&quot;&gt;입력값 넣기&lt;/div&gt;
+&lt;div style=&quot;font-size:11.5px;color:#334155;line-height:1.45;&quot;&gt;가구유형 · 연간 총소득 (총급여액 등) · 가구원 합산 재산 합계액 · 신청 방식&lt;/div&gt;
+&lt;/div&gt;
+&lt;div style=&quot;flex:0 0 auto;align-self:center;font-size:15px;line-height:1;color:#cbd5e1;&quot;&gt;&amp;rarr;&lt;/div&gt;
+&lt;div style=&quot;flex:1 1 150px;min-width:0;background:#ffffff;border:1px solid #dbe3f0;border-radius:10px;padding:12px 12px 14px;&quot;&gt;
+&lt;div style=&quot;font-size:10.5px;font-weight:700;letter-spacing:0.05em;text-transform:uppercase;color:#1d4ed8;margin:0 0 4px;&quot;&gt;단계 2&lt;/div&gt;
+&lt;div style=&quot;font-size:13px;font-weight:700;color:#0f172a;line-height:1.3;margin:0 0 4px;&quot;&gt;계산 실행&lt;/div&gt;
+&lt;div style=&quot;font-size:11.5px;color:#334155;line-height:1.45;&quot;&gt;2026년 귀속 근로장려금 자격·최대지급액 계산기&lt;/div&gt;
+&lt;/div&gt;
+&lt;div style=&quot;flex:0 0 auto;align-self:center;font-size:15px;line-height:1;color:#cbd5e1;&quot;&gt;&amp;rarr;&lt;/div&gt;
+&lt;div style=&quot;flex:1 1 150px;min-width:0;background:#ffffff;border:1px solid #dbe3f0;border-radius:10px;padding:12px 12px 14px;&quot;&gt;
+&lt;div style=&quot;font-size:10.5px;font-weight:700;letter-spacing:0.05em;text-transform:uppercase;color:#1d4ed8;margin:0 0 4px;&quot;&gt;단계 3&lt;/div&gt;
+&lt;div style=&quot;font-size:13px;font-weight:700;color:#0f172a;line-height:1.3;margin:0 0 4px;&quot;&gt;결과 확인&lt;/div&gt;
+&lt;div style=&quot;font-size:11.5px;color:#334155;line-height:1.45;&quot;&gt;예상 근로장려금 (최대금액 기준, 재산 구간 반영)&lt;/div&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+
+
+
+
+&lt;h2&gt;자주 묻는 질문&lt;/h2&gt;
+
+&lt;h3&gt;Q1. 총소득이 2,200만 원이면 단독가구는 받을 수 없나요?&lt;/h3&gt;
+&lt;p&gt;조건이 &#x27;2,200만 원 미만&#x27;이므로, 정확히 2,200만 원과 같거나 넘으면 소득요건에서 제외됩니다. 기준금액은 미만 표기라는 점을 기억하세요.&lt;/p&gt;
+
+&lt;h3&gt;Q2. 재산이 2억 원인데 최대금액을 받을 수 있나요?&lt;/h3&gt;
+&lt;p&gt;1.7억 원 이상 2.4억 원 미만 구간에 해당하므로 산정액의 50%만 지급됩니다. 단독 기준 최대금액 165만 원의 절반인 825,000원, 홑벌이 기준 285만 원의 절반인 1,425,000원이 상한 역할을 합니다.&lt;/p&gt;
+
+&lt;h3&gt;Q3. 반기신청을 하면 연간 최대금액을 두 번 받나요?&lt;/h3&gt;
+&lt;p&gt;아닙니다. 반기 신청 상한은 연간산정액의 35%로 정해져 있습니다. 단독 577,500원, 홑벌이 997,500원, 맞벌이 1,155,000원이 그 상한입니다.&lt;/p&gt;
+
+&lt;h3&gt;Q4. 재산이 2.4억 원이면요?&lt;/h3&gt;
+&lt;p&gt;재산요건이 &#x27;2.4억 원 미만&#x27;이므로 2.4억 원과 같거나 넘으면 지급액이 0원이 됩니다. 경계선 판단이 필요하다면 가구원 합산과 부채 차감 여부를 다시 확인하세요.&lt;/p&gt;
+
+
+&lt;h3&gt;Q5. 2027년에 오른 금액을 지금 받을 수 있나요?&lt;/h3&gt;
+&lt;p&gt;아니요. 180만·310만·360만 원 인상안은 2027년 귀속분부터 적용 예정이므로, 2026년 귀속분에는 165만·285만·330만 원이 적용됩니다.&lt;/p&gt;
+
+
+
+&lt;h2&gt;마지막으로 확인할 세 가지&lt;/h2&gt;
+&lt;p&gt;첫째, 최대금액은 말 그대로 상한입니다. 실제 지급액은 총급여액 구간별 점증·감소 산정식에 따라 최대금액보다 작아질 수 있습니다. 둘째, 재산 1.7억 원 이상 구간은 산정액의 50% 감액이 들어가므로, 최대금액만 보고 계획을 세우면 어긋납니다. 셋째, 2026년 귀속분에는 2027년 인상안이 반영되지 않습니다.&lt;/p&gt;
+
+
+
+&lt;h2&gt;바로 계산해 보기&lt;/h2&gt;
+&lt;p&gt;위 표에서 본 네 가지 시나리오는 특정 입력 조합에 대한 결과일 뿐입니다. 총급여가 2,500만 원보다 조금 높거나, 재산이 1.7억 원과 2.4억 원 사이 어딘가에 걸쳐 있다면 결과는 표에 나온 값과 달라집니다. 지금 본인 숫자를 하나씩 넣어보면 지급액이 반으로 줄지, 0원이 될지, 반기 상한이 얼마인지가 즉시 나옵니다.&lt;/p&gt;
+&lt;p&gt;준비물은 세 가지뿐입니다. 가구유형(단독·홑벌이·맞벌이), 연간 총소득, 그리고 가구원 합산 재산 합계액입니다. 여기에 정기신청인지 반기신청인지만 고르면 됩니다. 이 세 가지를 손에 쥐고 아래에서 계산기를 돌려보세요. 먼저 총소득 기준금액(단독 2,200만 원·홑벌이 3,200만 원·맞벌이 4,400만 원 미만)을 통과하는지, 재산 1.7억~2.4억 구간의 50% 감액에 걸리는지가 결과 화면에 함께 표시됩니다.&lt;/p&gt;
+
+
+
+
+&lt;h2&gt;함께 보면 좋은 글&lt;/h2&gt;&lt;p&gt;아래 글도 함께 확인해 보세요.&lt;/p&gt;&lt;ul style=&quot;margin:1em 0;padding:14px 16px;background:#f8fafc;border:1px solid #dbe4f0;border-radius:12px;&quot;&gt;&lt;li&gt;&lt;a href=&quot;https://cashpond.kr/entry/2026-income-tax-bracket-calculator-kr&quot;&gt;종합소득세 2026: 과세표준 8구간, 산출세액과 지방소득세까지 한 번에&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://cashpond.kr/entry/2026-gift-tax-deduction-calculator&quot;&gt;증여세 계산 2026: 자녀 5천만원·배우자 6억원 공제, 10년 합산과 세율 10~50%&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;</description>
+    <category>생활금융·지원금</category>
+    <pubDate>Sun, 20 Dec 2026 05:57:51 +0900</pubDate>
+  </item>
   <item>
     <title>일반과세자 부가가치세 2026: 매출세액−매입세액, 예정고지 50%와 7월 확정신고</title>
     <link>https://cashpond.kr/entry/2026-vat-general-taxpayer-calculator-quarterly-notice</link>
@@ -7203,31 +7512,7 @@ run();
     <category>생활금융·지원금</category>
     <pubDate>Fri, 04 Dec 2026 10:15:52 +0900</pubDate>
   </item>
-  <item>
-    <title>2026년 기초연금 수급 자격과 월 수령액 한눈에 보기</title>
-    <link>https://cashpond.kr/entry/2026-basic-pension-eligibility-and-amounts</link>
-    <guid isPermaLink="true">https://cashpond.kr/entry/2026-basic-pension-eligibility-and-amounts</guid>
-    <description>&lt;h1&gt;2026년 기초연금 수급 자격과 월 수령액 한눈에 보기&lt;/h1&gt;
-&lt;p data-ke-size=&quot;size16&quot;&gt;2026년 기초연금의 기준 월 수령액은 &lt;a href=&quot;https://basicpension.mohw.go.kr/&quot; rel=&quot;nofollow noopener noreferrer&quot;&gt;349,700원&lt;/a&gt;입니다. 단, 단독 가구의 선정 기준액이 &lt;a href=&quot;https://basicpension.mohw.go.kr/&quot; rel=&quot;nofollow noopener noreferrer&quot;&gt;247만 원&lt;/a&gt;을 초과하지 않아야 수급 자격이 주어집니다.&lt;/p&gt;
-&lt;h2 data-ke-size=&quot;size26&quot;&gt;핵심 요약&lt;/h2&gt;
-&lt;blockquote data-ke-style=&quot;style1&quot;&gt;
-&lt;p data-ke-size=&quot;size16&quot;&gt;2026년 기초연금 기준 월 수령액은 349,700원입니다. 2025년 342,510원보다 7,190원 올랐습니다. 단독 가구 선정기준액은 월 247만 원, 부부 가구는 월 395.2만 원이며, 근로소득 기본공제는 월 116만 원입니다. 소득인정액이 선정기준액 이하일 때 수급 자격이 주어집니다.&lt;/p&gt;
-&lt;/blockquote&gt;
-&lt;ul data-ke-list-type=&quot;disc&quot; style=&quot;list-style-type: disc;&quot;&gt;
-&lt;li&gt;2026년 기준 기초연금 월 수령액: 349,700원&lt;/li&gt;
-&lt;li&gt;단독 가구 소득 선정 기준액: 월 247만 원&lt;/li&gt;
-&lt;li&gt;수급 자격 판단의 핵심은 소득인정액이 선정 기준액 이하인지 여부입니다.&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h2 data-ke-size=&quot;size26&quot;&gt;2026년 기초연금 월 수령액은 얼마인가요?&lt;/h2&gt;
-&lt;p data-ke-size=&quot;size16&quot;&gt;기초연금은 노후 소득 보장을 위해 지급되는 공적 연금입니다. 2026년 기준, 기초연금의 기준 월 수령액은 349,700원으로 확정되었습니다. 이 금액은 수급 자격을 갖춘 모든 대상자에게 동일하게 적용되는 기준 금액입니다. 개인별 실제 수령액은 소득 수준에 따라 차등 지급될 수 있으나, 이 349,700원이 최대 수령액의 기준이 됩니다. 따라서 자신의 예상 수령액을 계산할 때 이 수치를 출발점으로 삼아야 합니다.&lt;/p&gt;
-&lt;figure&gt;&lt;img alt=&quot;계곡 징검다리를 걷는 한국 어르신&quot; src=&quot;https://images.pexels.com/photos/17350519/pexels-photo-17350519.jpeg?auto=compress&amp;amp;cs=tinysrgb&amp;amp;h=650&amp;amp;w=940&amp;amp;auto=compress&amp;amp;cs=tinysrgb&amp;amp;w=1200&quot;/&gt;
-&lt;figcaption&gt;계곡 징검다리를 걷는 한국 어르신 — Photo by 대정 김 / Pexels&lt;/figcaption&gt;
-&lt;/figure&gt;
-&lt;h2 data-ke-size=&quot;size26&quot;&gt;단독 가구 소득 선정 기준액은 어떻게 되나요?&lt;/h2&gt;
-&lt;p data-ke-size=&quot;size16&quot;&gt;기초연금을 받기 위해서는 소득 기준을 충</description>
-    <category>생활금융·지원금</category>
-    <pubDate>Thu, 03 Dec 2026 09:37:02 +0900</pubDate>
-  </item>
+
 
 
 
