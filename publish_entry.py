@@ -626,8 +626,39 @@ def main():
         })
     prev = parsed[0]
     related = [p for p in parsed if p['category'] == category][:4]
-    if len(related) < 1:
-        fail(f'no same-category posts for related section: {category}')
+    related_source = 'rss'
+    if len(related) < 4:
+        # RSS is capped at 30 items: a category that fell out of the
+        # window has older posts only on its listing page. Supplement
+        # from those cards so the category can publish again
+        # (2026-12-18 B90063 deadlock fix).
+        cat_index = ROOT / 'category' / category / 'index.html'
+        if cat_index.is_file():
+            seen = {r['path'] for r in related}
+            for card in CARD_RE.findall(cat_index.read_text(encoding='utf-8')):
+                m = re.search(
+                    r'<h2 class="card-title"><a href="([^"]+)">(.*?)</a></h2>',
+                    card, re.S)
+                if not m:
+                    continue
+                path = unquote(html.unescape(m.group(1)))
+                if path in seen or path == f'/entry/{slug}':
+                    continue
+                seen.add(path)
+                related.append({'title': html.unescape(m.group(2)),
+                                'path': path, 'category': category})
+                if len(related) >= 4:
+                    break
+            if related:
+                related_source = 'rss+category-page'
+    if related:
+        related_heading = '같은 카테고리 글'
+    else:
+        # True first post in this category: link the latest posts
+        # instead of failing the publish.
+        related = parsed[:4]
+        related_source = 'latest-fallback'
+        related_heading = '함께 읽으면 좋은 글'
 
     esc_title = html.escape(title, quote=True)
     json_ld = {
@@ -687,7 +718,7 @@ def main():
   <div class="entry-content">{fragment}</div>
   <div class="ad-slot" data-ad-label="post-bottom"><!-- AdSense manual slot: <ins class="adsbygoogle" style="display:block" data-ad-client="{ADS_CLIENT}" data-ad-slot="SLOT_ID" data-ad-format="auto" data-full-width-responsive="true"></ins><script>(adsbygoogle=window.adsbygoogle||[]).push({{}});</script> --></div>
   <nav class="post-nav"><a class="prev" href="{prev['path']}"><span>이전 글</span><strong>{html.escape(prev['title'])}</strong></a></nav>
-  <section class="related"><h2>같은 카테고리 글</h2><ul>{related_html}</ul></section>
+  <section class="related"><h2>{related_heading}</h2><ul>{related_html}</ul></section>
 </article>
 </main>
 {footer}
@@ -720,6 +751,24 @@ def main():
     refresh_pagination(home_pages, home_url)
     cat_dir = ROOT / 'category' / category
     cat_pages = page_chain(cat_dir / 'index.html', cat_dir / 'page')
+    if not cat_pages:
+        # First-ever post in this category: bootstrap its listing
+        # page from an existing category page (2026-12-18 fix).
+        templates = sorted((ROOT / 'category').glob('*/index.html'))
+        if not templates:
+            fail('no category page template to bootstrap from')
+        tmpl = templates[0]
+        old_cat = tmpl.parent.name
+        text = tmpl.read_text(encoding='utf-8')
+        text = text.replace(quote(old_cat), quote(category))
+        text = text.replace(old_cat, category)
+        text = UL_RE.sub(lambda m: m.group(1) + m.group(4) + m.group(5),
+                         text, count=1)
+        text = re.sub(r'(<p class="list-sub">)글 \d+편(</p>)',
+                      r'\g<1>글 1편\g<2>', text, count=1)
+        cat_dir.mkdir(parents=True, exist_ok=True)
+        (cat_dir / 'index.html').write_text(text, encoding='utf-8')
+        cat_pages = page_chain(cat_dir / 'index.html', cat_dir / 'page')
     cat_total = cascade_insert(cat_pages, card, grow=True)
     cat_pages = page_chain(cat_dir / 'index.html', cat_dir / 'page')
     refresh_pagination(cat_pages, lambda n: category_url(category, n))
@@ -791,6 +840,7 @@ def main():
         'rfc2822': rfc,
         'prev': prev['title'],
         'related': [x['title'] for x in related],
+        'related_source': related_source,
         'home_cards': home_total,
         'category_cards': cat_total,
         'rss_items': len(ITEM_RE.findall(rss_new)),
