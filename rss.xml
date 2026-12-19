@@ -5,9 +5,316 @@
   <link>https://cashpond.kr/</link>
   <description>한국과 미국의 거시경제·세금·금융 실무 가이드 — 연말정산·청약·대출·배당을 숫자와 출처로 정리합니다</description>
   <language>ko</language>
-  <pubDate>Sat, 19 Dec 2026 01:59:31 +0900</pubDate>
-  <lastBuildDate>Sat, 19 Dec 2026 01:59:31 +0900</lastBuildDate>
+  <pubDate>Sat, 19 Dec 2026 21:58:17 +0900</pubDate>
+  <lastBuildDate>Sat, 19 Dec 2026 21:58:17 +0900</lastBuildDate>
   <managingEditor>Money복사기</managingEditor>
+  <item>
+    <title>증여세 계산 2026: 자녀 5천만원·배우자 6억원 공제, 10년 합산과 세율 10~50%</title>
+    <link>https://cashpond.kr/entry/2026-gift-tax-deduction-calculator</link>
+    <guid isPermaLink="true">https://cashpond.kr/entry/2026-gift-tax-deduction-calculator</guid>
+    <description>&lt;h2&gt;증여세 계산 2026: 자녀 5천만원·배우자 6억원 공제, 10년 합산과 세율 10~50%&lt;/h2&gt;
+&lt;p class=&quot;v2-core-answer&quot;&gt;&lt;strong&gt;성인 자녀가 부모에게 1억원을 증여받으면 과세표준 5,000만원에 세율 10%를 적용한 산출세액 500만원에서 신고세액공제 3%를 뺀 485만원을 냅니다.&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;같은 1억원이라도 배우자에게 받으면 증여재산공제 6억원 한도 안에 들어 세금이 0원이고, 미성년 자녀는 776만원, 기타친족은 873만원을 냅니다. 차이는 세율이 아니라 관계별 공제 한도에서 갈립니다. 그리고 이 공제는 한 번 쓰고 끝나는 1회성 한도가 아니라 10년 누계 한도입니다. 2026년 12월처럼 연말 자금 이동이 몰리는 시기에는 &quot;이번에 얼마를 받았는지&quot;보다 &quot;최근 10년 동안 같은 관계에서 얼마를 이미 받았는지&quot;가 세금을 결정합니다.&lt;/p&gt;
+
+&lt;div class=&quot;tldr&quot;&gt;
+&lt;h2&gt;한눈에 정리&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;배우자 증여재산공제는 10년 누계 6억원입니다. 1억원을 받아도 과세표준이 0원이라 세금이 0원입니다.&lt;/li&gt;
+&lt;li&gt;직계존속이 성인 자녀에게 증여하면 10년 누계 5,000만원까지 공제됩니다. 1억원을 받으면 과세표준 5,000만원, 산출세액 500만원, 신고세액공제 3% 반영 후 485만원입니다.&lt;/li&gt;
+&lt;li&gt;미성년 자녀는 10년 누계 2,000만원, 기타친족은 10년 누계 1,000만원이 공제 한도입니다. 1억원 기준 세금은 각각 776만원, 873만원입니다.&lt;/li&gt;
+&lt;li&gt;혼인·출산 사유가 있으면 직계존속 증여에 1억원이 추가로 공제됩니다. 이 경우 성인 자녀는 1억 5,000만원까지 세금 0원입니다.&lt;/li&gt;
+&lt;li&gt;세율은 과세표준 1억원 이하 10%, 5억원 이하 20%, 10억원 이하 30%, 30억원 이하 40%, 30억원 초과 50%의 누진 구조입니다.&lt;/li&gt;
+&lt;li&gt;증여일이 속하는 달의 말일부터 3개월 이내에 신고하면 산출세액의 3%를 신고세액공제로 뺍니다.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/div&gt;
+
+&lt;h2&gt;공제 한도는 &quot;한 번&quot;이 아니라 &quot;10년 합계&quot;입니다&lt;/h2&gt;
+
+&lt;p&gt;증여세 계산에서 가장 많이 나오는 실수는 공제 한도를 매년 새로 주어지는 한도처럼 생각하는 것입니다. 아닙니다. 상속세 및 증여세법 제53조·제53조의2·제56조의 구조는 같은 관계 그룹에서 10년 동안 받은 증여재산가액을 모두 합산하고, 그 합계에서 정해진 공제 한도를 한 번만 빼는 방식입니다.&lt;/p&gt;
+&lt;figure&gt;&lt;img src=&quot;https://images.pexels.com/photos/8519258/pexels-photo-8519258.jpeg?auto=compress&amp;amp;amp;cs=tinysrgb&amp;amp;amp;h=650&amp;amp;amp;w=940&amp;amp;amp;auto=compress&amp;amp;amp;cs=tinysrgb&amp;amp;amp;w=1200&quot; alt=&quot;부부 금융 서류&quot; loading=&quot;lazy&quot; style=&quot;width:100%;height:auto;&quot;&gt;&lt;/figure&gt;
+
+&lt;p&gt;예를 들어 성인 자녀가 3년 전에 아버지에게 3,000만원을 받았고, 올해 어머니에게 1억원을 받았다면 올해 과세 대상은 1억원이 아니라 두 금액을 합친 금액에서 5,000만원을 뺀 부분입니다. 부모와 조부모는 같은 직계존속 그룹으로 묶이기 때문에 할아버지에게 받은 돈도 같은 한도를 갉아먹습니다. 이 점을 놓치면 &quot;작년에 3,000만원 받았는데 그때는 세금이 없었으니 이번에도 괜찮겠지&quot;라고 판단했다가 예상보다 큰 고지서를 받게 됩니다.&lt;/p&gt;
+
+&lt;p&gt;반대로 배우자는 6억원이라는 별도 한도를 씁니다. 부부 사이 1억원 증여는 한도 안쪽이라 세금이 0원이고, 6억원을 넘는 부분부터 과세표준이 생깁니다. 자녀 증여와 배우자 증여는 서로 다른 관계 그룹이므로 한도를 합쳐서 계산하지 않습니다.&lt;/p&gt;
+
+
+
+&lt;h2&gt;1억원을 받았을 때 관계별 세금 비교&lt;/h2&gt;
+
+&lt;p&gt;같은 1억원을 받아도 관계에 따라 결과가 완전히 달라집니다. 아래 표는 증여재산가액 1억원, 혼인·출산 공제 미적용 조건에서 관계만 바꾼 시나리오입니다.&lt;/p&gt;
+
+&lt;table&gt;
+&lt;caption&gt;1억원을 받았을 때 관계별 최종 세액&lt;/caption&gt;
+&lt;thead&gt;
+&lt;tr&gt;&lt;th&gt;시나리오&lt;/th&gt;&lt;th&gt;최종 세액&lt;/th&gt;&lt;/tr&gt;
+&lt;/thead&gt;
+&lt;tbody&gt;
+&lt;tr&gt;&lt;td&gt;배우자 1억원&lt;/td&gt;&lt;td&gt;0원&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td&gt;성인 자녀 1억원&lt;/td&gt;&lt;td&gt;485만원&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td&gt;미성년 자녀 1억원&lt;/td&gt;&lt;td&gt;776만원&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td&gt;성인 자녀 10억원&lt;/td&gt;&lt;td&gt;2억 1,825만원&lt;/td&gt;&lt;/tr&gt;
+&lt;/tbody&gt;
+&lt;/table&gt;
+&lt;div class=&quot;ocd19-chart ocd19-dumbbell&quot; data-vp-dataset=&quot;4fcfb4d556a7&quot; data-vp-intent=&quot;compare&quot; style=&quot;text-align:left;background:#f8fafc;border:1px solid #e2e8f0;border-radius:12px;padding:18px 20px;margin:26px 0;&quot;&gt;
+&lt;p style=&quot;margin:0 0 4px;font-size:15px;font-weight:700;color:#0f172a;line-height:1.35;&quot;&gt;1억원을 받았을 때 관계별 증여세 (신고세액공제 반영)&lt;/p&gt;
+&lt;p style=&quot;margin:0 0 16px;font-size:12.5px;line-height:1.5;color:#64748b;&quot;&gt;최저 사례(빈 점)와의 거리&lt;/p&gt;
+&lt;p style=&quot;margin:0 0 12px;font-size:11.5px;color:#64748b;&quot;&gt;&amp;#9675; 최저: 배우자 0원&lt;/p&gt;
+&lt;div style=&quot;margin:0 0 13px;&quot;&gt;
+&lt;div style=&quot;display:flex;justify-content:space-between;align-items:baseline;gap:10px;font-size:13px;color:#334155;line-height:1.35;margin:0 0 5px;&quot;&gt;&lt;span style=&quot;flex:1 1 auto;&quot;&gt;배우자&lt;/span&gt; &lt;span style=&quot;flex:0 0 auto;font-weight:700;color:#0f172a;white-space:nowrap;&quot;&gt;0원&lt;/span&gt;&lt;/div&gt;
+&lt;div style=&quot;position:relative;height:14px;&quot;&gt;
+&lt;div style=&quot;position:absolute;left:0;right:0;top:6px;height:2px;background:#e8eefc;border-radius:2px;&quot;&gt;&lt;/div&gt;
+&lt;div style=&quot;position:absolute;left:0.0%;width:0.5%;top:6px;height:2px;background:#1d4ed8;border-radius:2px;&quot;&gt;&lt;/div&gt;
+&lt;div style=&quot;position:absolute;left:calc(0.0% - 5px);top:2px;width:8px;height:8px;border-radius:50%;background:#ffffff;border:2px solid #64748b;&quot;&gt;&lt;/div&gt;
+&lt;div style=&quot;position:absolute;left:calc(0.0% - 6px);top:1px;width:12px;height:12px;border-radius:50%;background:#1d4ed8;&quot;&gt;&lt;/div&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;div style=&quot;margin:0 0 13px;&quot;&gt;
+&lt;div style=&quot;display:flex;justify-content:space-between;align-items:baseline;gap:10px;font-size:13px;color:#334155;line-height:1.35;margin:0 0 5px;&quot;&gt;&lt;span style=&quot;flex:1 1 auto;&quot;&gt;성인 자녀&lt;/span&gt; &lt;span style=&quot;flex:0 0 auto;font-weight:700;color:#0f172a;white-space:nowrap;&quot;&gt;4,850,000원&lt;/span&gt;&lt;/div&gt;
+&lt;div style=&quot;position:relative;height:14px;&quot;&gt;
+&lt;div style=&quot;position:absolute;left:0;right:0;top:6px;height:2px;background:#e8eefc;border-radius:2px;&quot;&gt;&lt;/div&gt;
+&lt;div style=&quot;position:absolute;left:0.0%;width:55.6%;top:6px;height:2px;background:#0ea5e9;border-radius:2px;&quot;&gt;&lt;/div&gt;
+&lt;div style=&quot;position:absolute;left:calc(0.0% - 5px);top:2px;width:8px;height:8px;border-radius:50%;background:#ffffff;border:2px solid #64748b;&quot;&gt;&lt;/div&gt;
+&lt;div style=&quot;position:absolute;left:calc(55.6% - 6px);top:1px;width:12px;height:12px;border-radius:50%;background:#0ea5e9;&quot;&gt;&lt;/div&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;div style=&quot;margin:0 0 13px;&quot;&gt;
+&lt;div style=&quot;display:flex;justify-content:space-between;align-items:baseline;gap:10px;font-size:13px;color:#334155;line-height:1.35;margin:0 0 5px;&quot;&gt;&lt;span style=&quot;flex:1 1 auto;&quot;&gt;미성년 자녀&lt;/span&gt; &lt;span style=&quot;flex:0 0 auto;font-weight:700;color:#0f172a;white-space:nowrap;&quot;&gt;7,760,000원&lt;/span&gt;&lt;/div&gt;
+&lt;div style=&quot;position:relative;height:14px;&quot;&gt;
+&lt;div style=&quot;position:absolute;left:0;right:0;top:6px;height:2px;background:#e8eefc;border-radius:2px;&quot;&gt;&lt;/div&gt;
+&lt;div style=&quot;position:absolute;left:0.0%;width:88.9%;top:6px;height:2px;background:#10b981;border-radius:2px;&quot;&gt;&lt;/div&gt;
+&lt;div style=&quot;position:absolute;left:calc(0.0% - 5px);top:2px;width:8px;height:8px;border-radius:50%;background:#ffffff;border:2px solid #64748b;&quot;&gt;&lt;/div&gt;
+&lt;div style=&quot;position:absolute;left:calc(88.9% - 6px);top:1px;width:12px;height:12px;border-radius:50%;background:#10b981;&quot;&gt;&lt;/div&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;div style=&quot;margin:0 0 13px;&quot;&gt;
+&lt;div style=&quot;display:flex;justify-content:space-between;align-items:baseline;gap:10px;font-size:13px;color:#334155;line-height:1.35;margin:0 0 5px;&quot;&gt;&lt;span style=&quot;flex:1 1 auto;&quot;&gt;기타친족&lt;/span&gt; &lt;span style=&quot;flex:0 0 auto;font-weight:700;color:#0f172a;white-space:nowrap;&quot;&gt;8,730,000원&lt;/span&gt;&lt;/div&gt;
+&lt;div style=&quot;position:relative;height:14px;&quot;&gt;
+&lt;div style=&quot;position:absolute;left:0;right:0;top:6px;height:2px;background:#e8eefc;border-radius:2px;&quot;&gt;&lt;/div&gt;
+&lt;div style=&quot;position:absolute;left:0.0%;width:100.0%;top:6px;height:2px;background:#f59e0b;border-radius:2px;&quot;&gt;&lt;/div&gt;
+&lt;div style=&quot;position:absolute;left:calc(0.0% - 5px);top:2px;width:8px;height:8px;border-radius:50%;background:#ffffff;border:2px solid #64748b;&quot;&gt;&lt;/div&gt;
+&lt;div style=&quot;position:absolute;left:calc(100.0% - 6px);top:1px;width:12px;height:12px;border-radius:50%;background:#f59e0b;&quot;&gt;&lt;/div&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;p style=&quot;margin:12px 0 0;font-size:11.5px;line-height:1.5;color:#64748b;&quot;&gt;자료: 상속세 및 증여세법 제53조·제56조, &lt;a href=&quot;https://www.nts.go.kr&quot; rel=&quot;nofollow noopener noreferrer&quot;&gt;국세청 증여세 안내&lt;/a&gt;&lt;/p&gt;
+&lt;/div&gt;
+
+
+&lt;p&gt;표를 세로로 읽으면 두 가지가 보입니다. 첫째, 배우자 1억원은 공제 6억원 안쪽이라 과세표준이 0원이고 세금도 0원입니다. 둘째, 성인 자녀와 미성년 자녀의 차이는 공제 한도 5,000만원과 2,000만원의 차이(3,000만원)가 과세표준에 그대로 반영되어 291만원의 세금 차이로 나타납니다. 기타친족은 공제가 1,000만원뿐이어서 1억원 중 9,000만원이 과세표준이 되고, 10% 세율로 900만원을 계산한 뒤 신고세액공제 3%를 빼 873만원이 됩니다.&lt;/p&gt;
+&lt;div class=&quot;calc-cta&quot; style=&quot;background:#1e3a8a;border-radius:14px;padding:20px;margin:24px 0;color:#fff;font-family:system-ui,sans-serif;&quot;&gt;&lt;span style=&quot;color:#fbbf24;font-weight:700;&quot;&gt;&amp;#9889; 무료 계산기&lt;/span&gt;&lt;div style=&quot;font-size:20px;font-weight:800;margin:6px 0;&quot;&gt;&lt;a href=&quot;#calc-B90063&quot; style=&quot;color:#fff;&quot;&gt;증여세 계산 (2026, 관계별 공제·10년 합산)&lt;/a&gt;&lt;/div&gt;&lt;div&gt;내 숫자를 넣으면 결과가 바로 바뀝니다.&lt;/div&gt;&lt;div id=&quot;calc-B90063&quot;&gt;&lt;label style=&quot;display:block;margin-top:8px;font-weight:700;&quot;&gt;증여재산가액 (10년 합산분 포함)&lt;/label&gt;&lt;input type=&quot;number&quot; data-calc-key=&quot;amount&quot; value=&quot;100000000&quot; min=&quot;0&quot; max=&quot;10000000000&quot; style=&quot;width:100%;padding:8px;box-sizing:border-box;&quot;&gt;&lt;label style=&quot;display:block;margin-top:8px;font-weight:700;&quot;&gt;증여한 사람과의 관계&lt;/label&gt;&lt;select data-calc-key=&quot;relation&quot; style=&quot;width:100%;padding:8px;&quot;&gt;&lt;option value=&quot;배우자&quot;&gt;배우자&lt;/option&gt;&lt;option value=&quot;성인자녀&quot; selected&gt;부모·조부모 → 성인 자녀&lt;/option&gt;&lt;option value=&quot;미성년자녀&quot;&gt;부모·조부모 → 미성년 자녀&lt;/option&gt;&lt;option value=&quot;기타친족&quot;&gt;기타친족 (형제·며느리·사위 등)&lt;/option&gt;&lt;/select&gt;&lt;label style=&quot;display:block;margin-top:8px;font-weight:700;&quot;&gt;혼인·출산 공제 해당 (성인 자녀만)&lt;/label&gt;&lt;select data-calc-key=&quot;marriage_birth&quot; style=&quot;width:100%;padding:8px;&quot;&gt;&lt;option value=&quot;해당없음&quot; selected&gt;해당 없음&lt;/option&gt;&lt;option value=&quot;해당&quot;&gt;혼인·출산 1억원 추가 공제 해당&lt;/option&gt;&lt;/select&gt;&lt;div data-calc-out style=&quot;margin-top:14px;background:rgba(255,255,255,.08);border-radius:10px;padding:14px;&quot;&gt;&lt;/div&gt;&lt;/div&gt;&lt;script&gt;
+(function(){
+var spec={&quot;schema&quot;: &quot;calc_spec/v1&quot;, &quot;title&quot;: &quot;증여세 계산 (2026, 관계별 공제·10년 합산)&quot;, &quot;description&quot;: &quot;증여재산가액과 관계, 혼인·출산 공제 해당 여부로 증여재산공제, 과세표준, 산출세액, 신고세액공제 3%를 반영한 최종 세액을 낸다. 공제는 10년 누계 한도이며 이미 사용한 공제가 있으면 그만큼 한도가 줄어든 것으로 보고 입력 가액을 조정해야 한다.&quot;, &quot;logic&quot;: &quot;공제: 배우자 6억원 / 성인 자녀 5,000만원 / 미성년 자녀 2,000만원 / 기타친족 1,000만원. 혼인·출산 해당 시 성인 자녀에 1억원 추가. 과세표준=max(가액-공제,0). 세율 1억 이하 10%, 5억 이하 20%-1,000만원, 10억 이하 30%-6,000만원, 30억 이하 40%-1억6,000만원, 초과 50%-4억6,000만원. 최종=산출세액×97%(신고세액공제 3%, 원 미만 버림).&quot;, &quot;inputs&quot;: [{&quot;key&quot;: &quot;amount&quot;, &quot;label&quot;: &quot;증여재산가액 (10년 합산분 포함)&quot;, &quot;type&quot;: &quot;number&quot;, &quot;default&quot;: 100000000, &quot;min&quot;: 0, &quot;max&quot;: 10000000000, &quot;unit&quot;: &quot;원&quot;}, {&quot;key&quot;: &quot;relation&quot;, &quot;label&quot;: &quot;증여한 사람과의 관계&quot;, &quot;type&quot;: &quot;select&quot;, &quot;default&quot;: &quot;성인자녀&quot;, &quot;options&quot;: [{&quot;label&quot;: &quot;배우자&quot;, &quot;value&quot;: &quot;배우자&quot;}, {&quot;label&quot;: &quot;부모·조부모 → 성인 자녀&quot;, &quot;value&quot;: &quot;성인자녀&quot;}, {&quot;label&quot;: &quot;부모·조부모 → 미성년 자녀&quot;, &quot;value&quot;: &quot;미성년자녀&quot;}, {&quot;label&quot;: &quot;기타친족 (형제·며느리·사위 등)&quot;, &quot;value&quot;: &quot;기타친족&quot;}]}, {&quot;key&quot;: &quot;marriage_birth&quot;, &quot;label&quot;: &quot;혼인·출산 공제 해당 (성인 자녀만)&quot;, &quot;type&quot;: &quot;select&quot;, &quot;default&quot;: &quot;해당없음&quot;, &quot;options&quot;: [{&quot;label&quot;: &quot;해당 없음&quot;, &quot;value&quot;: &quot;해당없음&quot;}, {&quot;label&quot;: &quot;혼인·출산 1억원 추가 공제 해당&quot;, &quot;value&quot;: &quot;해당&quot;}]}], &quot;tables&quot;: {}, &quot;steps&quot;: {&quot;base_deduction&quot;: {&quot;op&quot;: &quot;if&quot;, &quot;cond&quot;: {&quot;op&quot;: &quot;eq&quot;, &quot;left&quot;: {&quot;op&quot;: &quot;var&quot;, &quot;name&quot;: &quot;relation&quot;}, &quot;right&quot;: {&quot;op&quot;: &quot;const&quot;, &quot;value&quot;: &quot;배우자&quot;}}, &quot;then&quot;: {&quot;op&quot;: &quot;const&quot;, &quot;value&quot;: 600000000}, &quot;else&quot;: {&quot;op&quot;: &quot;if&quot;, &quot;cond&quot;: {&quot;op&quot;: &quot;eq&quot;, &quot;left&quot;: {&quot;op&quot;: &quot;var&quot;, &quot;name&quot;: &quot;relation&quot;}, &quot;right&quot;: {&quot;op&quot;: &quot;const&quot;, &quot;value&quot;: &quot;성인자녀&quot;}}, &quot;then&quot;: {&quot;op&quot;: &quot;const&quot;, &quot;value&quot;: 50000000}, &quot;else&quot;: {&quot;op&quot;: &quot;if&quot;, &quot;cond&quot;: {&quot;op&quot;: &quot;eq&quot;, &quot;left&quot;: {&quot;op&quot;: &quot;var&quot;, &quot;name&quot;: &quot;relation&quot;}, &quot;right&quot;: {&quot;op&quot;: &quot;const&quot;, &quot;value&quot;: &quot;미성년자녀&quot;}}, &quot;then&quot;: {&quot;op&quot;: &quot;const&quot;, &quot;value&quot;: 20000000}, &quot;else&quot;: {&quot;op&quot;: &quot;const&quot;, &quot;value&quot;: 10000000}}}}, &quot;marriage_add&quot;: {&quot;op&quot;: &quot;if&quot;, &quot;cond&quot;: {&quot;op&quot;: &quot;and&quot;, &quot;values&quot;: [{&quot;op&quot;: &quot;eq&quot;, &quot;left&quot;: {&quot;op&quot;: &quot;var&quot;, &quot;name&quot;: &quot;relation&quot;}, &quot;right&quot;: {&quot;op&quot;: &quot;const&quot;, &quot;value&quot;: &quot;성인자녀&quot;}}, {&quot;op&quot;: &quot;eq&quot;, &quot;left&quot;: {&quot;op&quot;: &quot;var&quot;, &quot;name&quot;: &quot;marriage_birth&quot;}, &quot;right&quot;: {&quot;op&quot;: &quot;const&quot;, &quot;value&quot;: &quot;해당&quot;}}]}, &quot;then&quot;: {&quot;op&quot;: &quot;const&quot;, &quot;value&quot;: 100000000}, &quot;else&quot;: {&quot;op&quot;: &quot;const&quot;, &quot;value&quot;: 0}}, &quot;deduction&quot;: {&quot;op&quot;: &quot;add&quot;, &quot;left&quot;: {&quot;op&quot;: &quot;var&quot;, &quot;name&quot;: &quot;base_deduction&quot;}, &quot;right&quot;: {&quot;op&quot;: &quot;var&quot;, &quot;name&quot;: &quot;marriage_add&quot;}}, &quot;taxable&quot;: {&quot;op&quot;: &quot;max&quot;, &quot;values&quot;: [{&quot;op&quot;: &quot;sub&quot;, &quot;left&quot;: {&quot;op&quot;: &quot;var&quot;, &quot;name&quot;: &quot;amount&quot;}, &quot;right&quot;: {&quot;op&quot;: &quot;var&quot;, &quot;name&quot;: &quot;deduction&quot;}}, {&quot;op&quot;: &quot;const&quot;, &quot;value&quot;: 0}]}, &quot;gross_tax&quot;: {&quot;op&quot;: &quot;max&quot;, &quot;values&quot;: [{&quot;op&quot;: &quot;if&quot;, &quot;cond&quot;: {&quot;op&quot;: &quot;le&quot;, &quot;left&quot;: {&quot;op&quot;: &quot;var&quot;, &quot;name&quot;: &quot;taxable&quot;}, &quot;right&quot;: {&quot;op&quot;: &quot;const&quot;, &quot;value&quot;: 100000000}}, &quot;then&quot;: {&quot;op&quot;: &quot;mul&quot;, &quot;left&quot;: {&quot;op&quot;: &quot;var&quot;, &quot;name&quot;: &quot;taxable&quot;}, &quot;right&quot;: {&quot;op&quot;: &quot;const&quot;, &quot;value&quot;: 0.1}}, &quot;else&quot;: {&quot;op&quot;: &quot;if&quot;, &quot;cond&quot;: {&quot;op&quot;: &quot;le&quot;, &quot;left&quot;: {&quot;op&quot;: &quot;var&quot;, &quot;name&quot;: &quot;taxable&quot;}, &quot;right&quot;: {&quot;op&quot;: &quot;const&quot;, &quot;value&quot;: 500000000}}, &quot;then&quot;: {&quot;op&quot;: &quot;sub&quot;, &quot;left&quot;: {&quot;op&quot;: &quot;mul&quot;, &quot;left&quot;: {&quot;op&quot;: &quot;var&quot;, &quot;name&quot;: &quot;taxable&quot;}, &quot;right&quot;: {&quot;op&quot;: &quot;const&quot;, &quot;value&quot;: 0.2}}, &quot;right&quot;: {&quot;op&quot;: &quot;const&quot;, &quot;value&quot;: 10000000}}, &quot;else&quot;: {&quot;op&quot;: &quot;if&quot;, &quot;cond&quot;: {&quot;op&quot;: &quot;le&quot;, &quot;left&quot;: {&quot;op&quot;: &quot;var&quot;, &quot;name&quot;: &quot;taxable&quot;}, &quot;right&quot;: {&quot;op&quot;: &quot;const&quot;, &quot;value&quot;: 1000000000}}, &quot;then&quot;: {&quot;op&quot;: &quot;sub&quot;, &quot;left&quot;: {&quot;op&quot;: &quot;mul&quot;, &quot;left&quot;: {&quot;op&quot;: &quot;var&quot;, &quot;name&quot;: &quot;taxable&quot;}, &quot;right&quot;: {&quot;op&quot;: &quot;const&quot;, &quot;value&quot;: 0.3}}, &quot;right&quot;: {&quot;op&quot;: &quot;const&quot;, &quot;value&quot;: 60000000}}, &quot;else&quot;: {&quot;op&quot;: &quot;if&quot;, &quot;cond&quot;: {&quot;op&quot;: &quot;le&quot;, &quot;left&quot;: {&quot;op&quot;: &quot;var&quot;, &quot;name&quot;: &quot;taxable&quot;}, &quot;right&quot;: {&quot;op&quot;: &quot;const&quot;, &quot;value&quot;: 3000000000}}, &quot;then&quot;: {&quot;op&quot;: &quot;sub&quot;, &quot;left&quot;: {&quot;op&quot;: &quot;mul&quot;, &quot;left&quot;: {&quot;op&quot;: &quot;var&quot;, &quot;name&quot;: &quot;taxable&quot;}, &quot;right&quot;: {&quot;op&quot;: &quot;const&quot;, &quot;value&quot;: 0.4}}, &quot;right&quot;: {&quot;op&quot;: &quot;const&quot;, &quot;value&quot;: 160000000}}, &quot;else&quot;: {&quot;op&quot;: &quot;sub&quot;, &quot;left&quot;: {&quot;op&quot;: &quot;mul&quot;, &quot;left&quot;: {&quot;op&quot;: &quot;var&quot;, &quot;name&quot;: &quot;taxable&quot;}, &quot;right&quot;: {&quot;op&quot;: &quot;const&quot;, &quot;value&quot;: 0.5}}, &quot;right&quot;: {&quot;op&quot;: &quot;const&quot;, &quot;value&quot;: 460000000}}}}}}, {&quot;op&quot;: &quot;const&quot;, &quot;value&quot;: 0}]}, &quot;filing_credit&quot;: {&quot;op&quot;: &quot;floor&quot;, &quot;value&quot;: {&quot;op&quot;: &quot;mul&quot;, &quot;left&quot;: {&quot;op&quot;: &quot;var&quot;, &quot;name&quot;: &quot;gross_tax&quot;}, &quot;right&quot;: {&quot;op&quot;: &quot;const&quot;, &quot;value&quot;: 0.03}}, &quot;digits&quot;: 0}, &quot;total_tax&quot;: {&quot;op&quot;: &quot;sub&quot;, &quot;left&quot;: {&quot;op&quot;: &quot;var&quot;, &quot;name&quot;: &quot;gross_tax&quot;}, &quot;right&quot;: {&quot;op&quot;: &quot;var&quot;, &quot;name&quot;: &quot;filing_credit&quot;}}}, &quot;outputs&quot;: {&quot;headline&quot;: {&quot;label&quot;: &quot;최종 증여세 (신고세액공제 반영)&quot;, &quot;value&quot;: {&quot;op&quot;: &quot;var&quot;, &quot;name&quot;: &quot;total_tax&quot;}, &quot;format&quot;: &quot;krw&quot;}, &quot;rows&quot;: [{&quot;label&quot;: &quot;증여재산공제&quot;, &quot;value&quot;: {&quot;op&quot;: &quot;var&quot;, &quot;name&quot;: &quot;deduction&quot;}, &quot;format&quot;: &quot;krw&quot;}, {&quot;label&quot;: &quot;과세표준&quot;, &quot;value&quot;: {&quot;op&quot;: &quot;var&quot;, &quot;name&quot;: &quot;taxable&quot;}, &quot;format&quot;: &quot;krw&quot;}, {&quot;label&quot;: &quot;산출세액&quot;, &quot;value&quot;: {&quot;op&quot;: &quot;var&quot;, &quot;name&quot;: &quot;gross_tax&quot;}, &quot;format&quot;: &quot;krw&quot;}, {&quot;label&quot;: &quot;신고세액공제 3%&quot;, &quot;value&quot;: {&quot;op&quot;: &quot;var&quot;, &quot;name&quot;: &quot;filing_credit&quot;}, &quot;format&quot;: &quot;krw&quot;}, {&quot;label&quot;: &quot;최종 세액&quot;, &quot;value&quot;: {&quot;op&quot;: &quot;var&quot;, &quot;name&quot;: &quot;total_tax&quot;}, &quot;format&quot;: &quot;krw&quot;}], &quot;caution&quot;: {&quot;text&quot;: &quot;10년 이내 같은 관계 그룹에서 받은 증여는 합산되고 공제 한도도 10년 누계다. 세대생략 할증(손자녀 30%), 부담부증여, 재산 평가, 기납부세액공제는 포함하지 않았다.&quot;}, &quot;comparison&quot;: {&quot;type&quot;: &quot;scenarios&quot;, &quot;label&quot;: &quot;1억원을 받았을 때 관계별 최종 세액&quot;, &quot;format&quot;: &quot;krw&quot;, &quot;scenarios&quot;: [{&quot;label&quot;: &quot;배우자 1억원&quot;, &quot;inputs&quot;: {&quot;amount&quot;: 100000000, &quot;relation&quot;: &quot;배우자&quot;, &quot;marriage_birth&quot;: &quot;해당없음&quot;}}, {&quot;label&quot;: &quot;성인 자녀 1억원&quot;, &quot;inputs&quot;: {&quot;amount&quot;: 100000000, &quot;relation&quot;: &quot;성인자녀&quot;, &quot;marriage_birth&quot;: &quot;해당없음&quot;}}, {&quot;label&quot;: &quot;미성년 자녀 1억원&quot;, &quot;inputs&quot;: {&quot;amount&quot;: 100000000, &quot;relation&quot;: &quot;미성년자녀&quot;, &quot;marriage_birth&quot;: &quot;해당없음&quot;}}, {&quot;label&quot;: &quot;성인 자녀 10억원&quot;, &quot;inputs&quot;: {&quot;amount&quot;: 1000000000, &quot;relation&quot;: &quot;성인자녀&quot;, &quot;marriage_birth&quot;: &quot;해당없음&quot;}}]}, &quot;next_action&quot;: {&quot;title&quot;: &quot;확인할 것&quot;, &quot;items&quot;: [&quot;최근 10년 안에 같은 관계 그룹에서 받은 증여가 있는지(합산·남은 공제 한도)&quot;, &quot;혼인신고일 전후 2년 또는 출생·입양일부터 2년 이내인지(1억원 추가 공제)&quot;, &quot;증여일이 속하는 달의 말일부터 3개월 신고기한을 넘기지 않았는지&quot;]}}, &quot;test_vectors&quot;: [{&quot;name&quot;: &quot;zero_spouse&quot;, &quot;inputs&quot;: {&quot;amount&quot;: 100000000, &quot;relation&quot;: &quot;배우자&quot;, &quot;marriage_birth&quot;: &quot;해당없음&quot;}, &quot;expect&quot;: {&quot;headline&quot;: 0.0, &quot;taxable&quot;: 0}}, {&quot;name&quot;: &quot;boundary_adult_child_1eok&quot;, &quot;inputs&quot;: {&quot;amount&quot;: 100000000, &quot;relation&quot;: &quot;성인자녀&quot;, &quot;marriage_birth&quot;: &quot;해당없음&quot;}, &quot;expect&quot;: {&quot;headline&quot;: 4850000.0, &quot;taxable&quot;: 50000000, &quot;gross_tax&quot;: 5000000}}, {&quot;name&quot;: &quot;high_adult_child_10eok&quot;, &quot;inputs&quot;: {&quot;amount&quot;: 1000000000, &quot;relation&quot;: &quot;성인자녀&quot;, &quot;marriage_birth&quot;: &quot;해당없음&quot;}, &quot;expect&quot;: {&quot;taxable&quot;: 950000000, &quot;gross_tax&quot;: 225000000, &quot;headline&quot;: 218250000.0}}, {&quot;name&quot;: &quot;marriage_add&quot;, &quot;inputs&quot;: {&quot;amount&quot;: 150000000, &quot;relation&quot;: &quot;성인자녀&quot;, &quot;marriage_birth&quot;: &quot;해당&quot;}, &quot;expect&quot;: {&quot;headline&quot;: 0.0, &quot;deduction&quot;: 150000000}}], &quot;id&quot;: &quot;B90063&quot;, &quot;eligibility_gates&quot;: [{&quot;id&quot;: &quot;gate_amount&quot;, &quot;when&quot;: {&quot;op&quot;: &quot;le&quot;, &quot;left&quot;: {&quot;op&quot;: &quot;var&quot;, &quot;name&quot;: &quot;amount&quot;}, &quot;right&quot;: {&quot;op&quot;: &quot;const&quot;, &quot;value&quot;: 0}}, &quot;reason&quot;: &quot;증여재산가액이 0 이하이면 계산 결과가 의미 없습니다.&quot;, &quot;alternative&quot;: &quot;증여재산가액에 실제 금액(10년 합산분 포함)을 입력하세요.&quot;}, {&quot;id&quot;: &quot;gate_marriage_scope&quot;, &quot;when&quot;: {&quot;op&quot;: &quot;and&quot;, &quot;values&quot;: [{&quot;op&quot;: &quot;eq&quot;, &quot;left&quot;: {&quot;op&quot;: &quot;var&quot;, &quot;name&quot;: &quot;marriage_birth&quot;}, &quot;right&quot;: {&quot;op&quot;: &quot;const&quot;, &quot;value&quot;: &quot;해당&quot;}}, {&quot;op&quot;: &quot;ne&quot;, &quot;left&quot;: {&quot;op&quot;: &quot;var&quot;, &quot;name&quot;: &quot;relation&quot;}, &quot;right&quot;: {&quot;op&quot;: &quot;const&quot;, &quot;value&quot;: &quot;성인자녀&quot;}}]}, &quot;reason&quot;: &quot;혼인·출산 1억원 추가 공제는 직계존속으로부터 받는 성인 자녀 증여에만 적용됩니다.&quot;, &quot;alternative&quot;: &quot;혼인·출산 공제는 성인 자녀 관계에서만 선택하세요. 배우자·미성년 자녀·기타친족은 기본 공제만 적용됩니다.&quot;}]},root=document.getElementById(&quot;calc-B90063&quot;);
+if(!root)return;
+function ev(n,sc){var op=n.op;
+ if(op===&quot;const&quot;)return n.value;
+ if(op===&quot;var&quot;)return sc[n.name];
+ if(op===&quot;add&quot;)return ev(n.left,sc)+ev(n.right,sc);
+ if(op===&quot;sub&quot;)return ev(n.left,sc)-ev(n.right,sc);
+ if(op===&quot;mul&quot;)return ev(n.left,sc)*ev(n.right,sc);
+ if(op===&quot;div&quot;){var d=ev(n.right,sc);if(!d)throw new Error(&quot;div0&quot;);return ev(n.left,sc)/d;}
+ if(op===&quot;pow&quot;)return Math.pow(ev(n.left,sc),ev(n.right,sc));
+ if(op===&quot;min&quot;)return Math.min.apply(null,n.values.map(function(v){return ev(v,sc);}));
+ if(op===&quot;max&quot;)return Math.max.apply(null,n.values.map(function(v){return ev(v,sc);}));
+ if(op===&quot;and&quot;)return n.values.every(function(v){return !!ev(v,sc);});
+ if(op===&quot;or&quot;)return n.values.some(function(v){return !!ev(v,sc);});
+ if(op===&quot;not&quot;)return !ev(n.value,sc);
+ if(op===&quot;round&quot;){var d=n.digits||0,m=Math.pow(10,d),v=ev(n.value,sc);return Math.sign(v)*Math.round(Math.abs(v)*m)/m;}
+ if(op===&quot;floor&quot;){var d=n.digits||0,m=Math.pow(10,d);return Math.floor(ev(n.value,sc)*m+1e-9)/m;}
+ if(op===&quot;ceil&quot;){var d=n.digits||0,m=Math.pow(10,d);return Math.ceil(ev(n.value,sc)*m-1e-9)/m;}
+ if(op===&quot;abs&quot;)return Math.abs(ev(n.value,sc));
+ if(op===&quot;neg&quot;)return -ev(n.value,sc);
+ if(op===&quot;lt&quot;)return ev(n.left,sc)&lt;ev(n.right,sc);
+ if(op===&quot;le&quot;)return ev(n.left,sc)&lt;=ev(n.right,sc);
+ if(op===&quot;gt&quot;)return ev(n.left,sc)&gt;ev(n.right,sc);
+ if(op===&quot;ge&quot;)return ev(n.left,sc)&gt;=ev(n.right,sc);
+ if(op===&quot;eq&quot;)return ev(n.left,sc)===ev(n.right,sc);
+ if(op===&quot;ne&quot;)return ev(n.left,sc)!==ev(n.right,sc);
+ if(op===&quot;if&quot;)return ev(n.cond,sc)?ev(n.then,sc):ev(n.else,sc);
+ if(op===&quot;lookup&quot;){var t=spec.tables[n.table],k=ev(n.key,sc);
+   if(typeof k===&quot;number&quot;)k=String(Math.round(k));
+   if(!(k in t.rows)){if(&quot;default&quot; in t)return t.default;throw new Error(&quot;lookup &quot;+k);}
+   return t.rows[k];}
+ if(op===&quot;lookup2&quot;){var g=spec.tables[n.table],rk=ev(n.row,sc),ck=ev(n.col,sc);
+   if(typeof rk===&quot;number&quot;)rk=Math.round(rk);if(typeof ck===&quot;number&quot;)ck=Math.round(ck);
+   var ri=g.rows.indexOf(rk),ci=g.cols.indexOf(ck);
+   if(ri&lt;0||ci&lt;0){if(&quot;default&quot; in g)return g.default;throw new Error(&quot;lookup2&quot;);}
+   return g.values[ri][ci];}
+ if(op===&quot;bracket&quot;){var bt=spec.tables[n.table],v=ev(n.value,sc),lo=0;
+   for(var i=0;i&lt;bt.rows.length;i++){var r=bt.rows[i];
+     if(r.up_to===null||r.up_to===undefined||v&lt;=r.up_to)return r.fixed+(v-lo)*r.rate;
+     lo=r.up_to;}
+   throw new Error(&quot;bracket&quot;);}
+ if(op===&quot;clamp&quot;){var cv=ev(n.value,sc);
+   if(n.min!==null&amp;&amp;n.min!==undefined)cv=Math.max(cv,ev(n.min,sc));
+   if(n.max!==null&amp;&amp;n.max!==undefined)cv=Math.min(cv,ev(n.max,sc));
+   return cv;}
+ throw new Error(&quot;op &quot;+op);}
+function fmt(v,f){if(typeof v===&quot;boolean&quot;)return v?&quot;예&quot;:&quot;아니오&quot;;
+ if(typeof v!==&quot;number&quot;)return String(v);
+ if(f===&quot;krw&quot;)return Math.floor(v).toLocaleString(&quot;ko-KR&quot;)+&quot;원&quot;;
+ if(f===&quot;usd&quot;)return &quot;$&quot;+v.toLocaleString(&quot;en-US&quot;,{minimumFractionDigits:2,maximumFractionDigits:2});
+ if(f===&quot;hours&quot;)return (Math.round(v*10)/10).toLocaleString(&quot;ko-KR&quot;)+&quot;시간&quot;;
+ if(f===&quot;pct&quot;)return (Math.round(v*10)/10)+&quot;%&quot;;
+ if(f===&quot;raw&quot;)return v.toLocaleString(&quot;ko-KR&quot;);
+ return v.toLocaleString(&quot;ko-KR&quot;);}
+function text(t,sc){return String(t).replace(/\{([a-z][a-z0-9_]*)(?:\|(raw|pct|krw|usd))?\}/g,
+ function(m,name,mod){var v=sc[name];if(mod===&quot;krw&quot;)return fmt(v,&quot;krw&quot;);
+  if(mod===&quot;usd&quot;)return fmt(v,&quot;usd&quot;);if(mod===&quot;pct&quot;)return fmt(v,&quot;pct&quot;);
+  if(mod===&quot;raw&quot;)return String(v);
+  return typeof v===&quot;number&quot;?v.toLocaleString(&quot;ko-KR&quot;):String(v);});}
+function run(){var sc={};
+ spec.inputs.forEach(function(inp){var el=root.querySelector(&quot;[data-calc-key=&#x27;&quot;+inp.key+&quot;&#x27;]&quot;);
+  var raw=el?el.value:inp.default;
+  if(inp.type===&quot;number&quot;){var n=parseFloat(String(raw).replace(/,/g,&quot;&quot;));
+   if(isNaN(n))n=inp.default;
+   if(inp.min!==undefined)n=Math.max(inp.min,n);
+   if(inp.max!==undefined)n=Math.min(inp.max,n);sc[inp.key]=n;}
+  else if(inp.type===&quot;toggle&quot;){sc[inp.key]=(raw===&quot;true&quot;||raw===&quot;1&quot;||raw===&quot;on&quot;);}
+  else{sc[inp.key]=raw;}});
+ var out=root.querySelector(&quot;[data-calc-out]&quot;);
+ try{
+  var gates=spec.eligibility_gates||[];
+  for(var i=0;i&lt;gates.length;i++){if(ev(gates[i].when,sc)){
+   out.innerHTML=&quot;&lt;strong&gt;&quot;+gates[i].reason+&quot;&lt;/strong&gt;&quot;+
+    (gates[i].alternative?&quot;&lt;br&gt;&quot;+gates[i].alternative:&quot;&quot;);return;}}
+  var full={};Object.keys(sc).forEach(function(k){full[k]=sc[k];});
+  var steps=spec.steps||{};
+  Object.keys(steps).forEach(function(k){full[k]=ev(steps[k],full);});
+  var o=spec.outputs,h=&quot;&lt;div style=&#x27;font-size:15px;&#x27;&gt;&quot;+o.headline.label+&quot;&lt;/div&gt;&quot;+
+   &quot;&lt;div style=&#x27;font-size:30px;font-weight:800;&#x27;&gt;&quot;+fmt(ev(o.headline.value,full),o.headline.format)+&quot;&lt;/div&gt;&quot;;
+  (o.rows||[]).forEach(function(r){h+=&quot;&lt;div style=&#x27;display:flex;justify-content:space-between;gap:12px;border-top:1px solid #334155;padding:6px 0;&#x27;&gt;&lt;span&gt;&quot;+r.label+&quot;&lt;/span&gt;&lt;strong&gt;&quot;+fmt(ev(r.value,full),r.format)+&quot;&lt;/strong&gt;&lt;/div&gt;&quot;;});
+  if(o.caution&amp;&amp;(!o.caution.when||ev(o.caution.when,full)))
+   h+=&quot;&lt;p style=&#x27;color:#fde68a;&#x27;&gt;&quot;+text(o.caution.text,full)+&quot;&lt;/p&gt;&quot;;
+  if(o.next_action){h+=&quot;&lt;p&gt;&lt;strong&gt;&quot;+(o.next_action.title||&quot;다음 단계&quot;)+&quot;&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;&quot;+
+   o.next_action.items.map(function(it){return &quot;&lt;li&gt;&quot;+text(it,full)+&quot;&lt;/li&gt;&quot;;}).join(&quot;&quot;)+&quot;&lt;/ul&gt;&quot;;}
+  out.innerHTML=h;
+ }catch(e){out.innerHTML=&quot;&lt;strong&gt;입력값을 다시 확인해 주세요.&lt;/strong&gt;&quot;;}}
+root.querySelectorAll(&quot;select,input&quot;).forEach(function(el){
+ el.addEventListener(&quot;change&quot;,run);el.addEventListener(&quot;input&quot;,run);});
+run();
+})();
+&lt;/script&gt;&lt;/div&gt;
+&lt;figure&gt;&lt;img src=&quot;https://images.pexels.com/photos/36699880/pexels-photo-36699880.jpeg?auto=compress&amp;amp;amp;cs=tinysrgb&amp;amp;amp;h=650&amp;amp;amp;w=940&amp;amp;amp;auto=compress&amp;amp;amp;cs=tinysrgb&amp;amp;amp;w=1200&quot; alt=&quot;세금 계산기와 영수증&quot; loading=&quot;lazy&quot; style=&quot;width:100%;height:auto;&quot;&gt;&lt;/figure&gt;
+
+&lt;p&gt;마지막 줄은 규모가 커졌을 때의 모습을 보여줍니다. 성인 자녀가 10억원을 한 번에 받으면 공제 5,000만원을 뺀 과세표준 9억 5,000만원이 10억원 이하 구간에 걸리고, 여기에 30% 세율과 누진공제 6,000만원을 적용해 산출세액 2억 2,500만원이 나옵니다. 신고세액공제 3%를 빼면 최종 2억 1,825만원입니다. 1억원 구간의 10%와 10억원 구간의 30%는 같은 법 조문 안에서 이어지는 하나의 누진표라는 점을 기억하면 계산이 훨씬 단순해집니다.&lt;/p&gt;
+
+
+
+&lt;h2&gt;세율표와 누진공제, 숫자로 확인하기&lt;/h2&gt;
+
+&lt;p&gt;증여세 세율은 과세표준 구간마다 다르고, 각 구간에는 누진공제가 붙습니다. 누진공제를 빼는 이유는 높은 세율을 과세표준 전체에 곱하면 저구간 세금까지 과도하게 올라가기 때문입니다.&lt;/p&gt;
+
+&lt;table&gt;
+&lt;caption&gt;증여세 과세표준 구간별 세율과 누진공제&lt;/caption&gt;
+&lt;thead&gt;
+&lt;tr&gt;&lt;th&gt;과세표준&lt;/th&gt;&lt;th&gt;세율&lt;/th&gt;&lt;th&gt;누진공제&lt;/th&gt;&lt;/tr&gt;
+&lt;/thead&gt;
+&lt;tbody&gt;
+&lt;tr&gt;&lt;td&gt;1억원 이하&lt;/td&gt;&lt;td&gt;10%&lt;/td&gt;&lt;td&gt;없음&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td&gt;5억원 이하&lt;/td&gt;&lt;td&gt;20%&lt;/td&gt;&lt;td&gt;1,000만원&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td&gt;10억원 이하&lt;/td&gt;&lt;td&gt;30%&lt;/td&gt;&lt;td&gt;6,000만원&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td&gt;30억원 이하&lt;/td&gt;&lt;td&gt;40%&lt;/td&gt;&lt;td&gt;1억 6,000만원&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td&gt;30억원 초과&lt;/td&gt;&lt;td&gt;50%&lt;/td&gt;&lt;td&gt;4억 6,000만원&lt;/td&gt;&lt;/tr&gt;
+&lt;/tbody&gt;
+&lt;/table&gt;
+
+&lt;p&gt;여기에 신고세액공제가 붙습니다. 증여일이 속하는 달의 말일부터 3개월 이내에 법정신고기한 안에 신고하면 산출세액의 3%를 공제합니다. 485만원이라는 숫자는 500만원에서 3%를 뺀 결과이고, 776만원은 800만원의 97%, 873만원은 900만원의 97%입니다. 세율표만 보고 계산을 끝내면 이 3%를 놓쳐 실제 낼 세금보다 크게 잡게 됩니다. 반대로 기한을 넘기면 이 공제를 받지 못하므로, 증여 시점을 정할 때 신고 일정까지 함께 달력에 표시해 두는 편이 좋습니다.&lt;/p&gt;
+
+
+
+&lt;h2&gt;혼인·출산 증여재산공제 1억원, 조건을 정확히 보기&lt;/h2&gt;
+
+&lt;p&gt;자녀에게 재산을 넘기는 시점이 혼인이나 출산과 겹치면 공제가 커집니다. 직계존속이 혼인 또는 출산을 사유로 증여할 때 1억원이 추가로 공제되며, 이는 기존 직계존속 공제에 더해집니다. 성인 자녀 기준으로 5,000만원에 1억원이 붙어 1억 5,000만원까지 세금 없이 넘길 수 있습니다.&lt;/p&gt;
+
+
+&lt;p&gt;다만 시간 조건이 있습니다. 혼인 사유는 혼인신고일 전후 각 2년, 출산 사유는 출생·입양일부터 2년 이내여야 합니다. 즉 혼인신고를 한 날을 기준으로 앞뒤 2년 창이 열리고, 그 창을 벗어난 증여는 추가 공제 대상이 아닙니다. 출산의 경우 아이가 태어난 날이나 입양된 날부터 2년이 기준입니다. 1억 5,000만원을 한 번에 넘기는 경우라면 공제 한도 전체가 적용되어 과세표준이 0원이 되고, 계산기에서도 증여재산공제 1억 5,000만원, 최종 세액 0원으로 표시됩니다.&lt;/p&gt;
+
+&lt;p&gt;주의할 점은 이 추가 공제가 성인 자녀에게만 적용된다는 것입니다. 미성년 자녀는 기본 공제 2,000만원 구간에서 계산되고, 혼인·출산 추가 공제 대상으로 보지 않습니다. 또한 추가 공제 역시 10년 누계 틀 안에서 움직이므로, 이미 다른 증여로 한도를 일부 사용했다면 남은 여력은 그만큼 줄어든 상태로 계산해야 합니다.&lt;/p&gt;
+
+&lt;h2&gt;10년 합산, 실제로 어떻게 걸리는가&lt;/h2&gt;
+
+&lt;p&gt;10년 합산은 증여세에서 가장 강력한 변수입니다. 국세청 안내 기준으로 같은 관계 그룹에서 10년 이내에 받은 증여는 모두 합쳐서 과세표준을 만들고, 기존에 이미 낸 세금은 기납부세액공제로 정산합니다. 문제는 이 정산이 자동으로 &quot;세금 0원&quot;을 보장하지 않는다는 점입니다. 예전 증여가 비과세 한도 안이었다면 그 금액은 공제 한도를 이미 깎아 놓은 상태로 남습니다.&lt;/p&gt;
+&lt;div class=&quot;ocd19-chart ocd19-flow&quot; data-vp-dataset=&quot;cb165a66841a&quot; data-vp-intent=&quot;process&quot; data-vp-steps=&quot;3&quot; style=&quot;text-align:left;background:#f8fafc;border:1px solid #e2e8f0;border-radius:12px;padding:18px 20px;margin:26px 0;&quot;&gt;
+&lt;p style=&quot;margin:0 0 4px;font-size:15px;font-weight:700;color:#0f172a;line-height:1.35;&quot;&gt;계산기가 내 숫자로 하는 일&lt;/p&gt;
+&lt;p style=&quot;margin:0 0 16px;font-size:12.5px;line-height:1.5;color:#64748b;&quot;&gt;입력, 계산, 핵심 결과 순서&lt;/p&gt;
+&lt;div style=&quot;display:flex;flex-wrap:wrap;align-items:stretch;gap:8px;&quot;&gt;
+&lt;div style=&quot;flex:1 1 150px;min-width:0;background:#ffffff;border:1px solid #dbe3f0;border-radius:10px;padding:12px 12px 14px;&quot;&gt;
+&lt;div style=&quot;font-size:10.5px;font-weight:700;letter-spacing:0.05em;text-transform:uppercase;color:#1d4ed8;margin:0 0 4px;&quot;&gt;단계 1&lt;/div&gt;
+&lt;div style=&quot;font-size:13px;font-weight:700;color:#0f172a;line-height:1.3;margin:0 0 4px;&quot;&gt;입력값 넣기&lt;/div&gt;
+&lt;div style=&quot;font-size:11.5px;color:#334155;line-height:1.45;&quot;&gt;증여재산가액 (10년 합산분 포함) · 증여한 사람과의 관계 · 혼인·출산 공제 해당 (성인 자녀만)&lt;/div&gt;
+&lt;/div&gt;
+&lt;div style=&quot;flex:0 0 auto;align-self:center;font-size:15px;line-height:1;color:#cbd5e1;&quot;&gt;&amp;rarr;&lt;/div&gt;
+&lt;div style=&quot;flex:1 1 150px;min-width:0;background:#ffffff;border:1px solid #dbe3f0;border-radius:10px;padding:12px 12px 14px;&quot;&gt;
+&lt;div style=&quot;font-size:10.5px;font-weight:700;letter-spacing:0.05em;text-transform:uppercase;color:#1d4ed8;margin:0 0 4px;&quot;&gt;단계 2&lt;/div&gt;
+&lt;div style=&quot;font-size:13px;font-weight:700;color:#0f172a;line-height:1.3;margin:0 0 4px;&quot;&gt;계산 실행&lt;/div&gt;
+&lt;div style=&quot;font-size:11.5px;color:#334155;line-height:1.45;&quot;&gt;증여세 계산 (2026, 관계별 공제·10년 합산)&lt;/div&gt;
+&lt;/div&gt;
+&lt;div style=&quot;flex:0 0 auto;align-self:center;font-size:15px;line-height:1;color:#cbd5e1;&quot;&gt;&amp;rarr;&lt;/div&gt;
+&lt;div style=&quot;flex:1 1 150px;min-width:0;background:#ffffff;border:1px solid #dbe3f0;border-radius:10px;padding:12px 12px 14px;&quot;&gt;
+&lt;div style=&quot;font-size:10.5px;font-weight:700;letter-spacing:0.05em;text-transform:uppercase;color:#1d4ed8;margin:0 0 4px;&quot;&gt;단계 3&lt;/div&gt;
+&lt;div style=&quot;font-size:13px;font-weight:700;color:#0f172a;line-height:1.3;margin:0 0 4px;&quot;&gt;결과 확인&lt;/div&gt;
+&lt;div style=&quot;font-size:11.5px;color:#334155;line-height:1.45;&quot;&gt;최종 증여세 (신고세액공제 반영)&lt;/div&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+
+
+&lt;p&gt;가장 흔한 형태는 이런 경우입니다. 성인 자녀가 결혼 자금으로 5,000만원을 받았고, 그때는 공제 한도 안이라 세금이 0원이었습니다. 몇 년 뒤 부모가 다시 5,000만원을 넘기려 한다면, 앞의 5,000만원이 이미 10년 한도를 다 쓴 상태이므로 두 번째 증여는 전액이 과세표준으로 들어갑니다. 여기에 혼인·출산 추가 공제 1억원이 적용되는 시점이라면 결과가 달라지므로, 두 사건의 시간 순서를 함께 놓고 봐야 합니다.&lt;/p&gt;
+
+&lt;p&gt;이런 이유로 증여세 계산기를 쓸 때는 &quot;이번에 받을 금액&quot;만 넣지 말고, 최근 10년 안에 같은 관계에서 받은 금액을 더한 숫자를 넣어야 합니다. 계산기의 입력 항목 이름이 증여재산가액(10년 합산분 포함)인 것도 같은 이유입니다. 입력값을 10년 합산 기준으로 넣으면 공제, 과세표준, 산출세액, 신고세액공제 3%, 최종 세액이 한 번에 나옵니다.&lt;/p&gt;
+
+
+
+&lt;h2&gt;계산기 입력 순서: 관계, 가액, 혼인·출산 여부&lt;/h2&gt;
+
+
+&lt;p&gt;계산기 구조는 단순합니다. 첫째 입력은 관계입니다. 배우자, 부모·조부모에서 성인 자녀로 가는 경우, 부모·조부모에서 미성년 자녀로 가는 경우, 기타친족(형제·며느리·사위 등) 중에서 고릅니다. 둘째 입력은 증여재산가액이며 10년 합산분을 포함한 숫자로 적습니다. 셋째 입력은 혼인·출산 공제 해당 여부로, 성인 자녀에만 적용됩니다.&lt;/p&gt;
+&lt;div class=&quot;ocd19-chart ocd19-threshold&quot; data-vp-dataset=&quot;9a1e7736318e&quot; data-vp-intent=&quot;threshold&quot; style=&quot;text-align:left;background:#f8fafc;border:1px solid #e2e8f0;border-radius:12px;padding:18px 20px;margin:26px 0;&quot;&gt;
+&lt;p style=&quot;margin:0 0 4px;font-size:15px;font-weight:700;color:#0f172a;line-height:1.35;&quot;&gt;증여세 과세표준 구간별 세율과 누진공제&lt;/p&gt;
+&lt;p style=&quot;margin:0 0 16px;font-size:12.5px;line-height:1.5;color:#64748b;&quot;&gt;구간 안에서 적용되는 값 — 1억원 이하 10% … 30억원 초과 50%&lt;/p&gt;
+&lt;div style=&quot;display:flex;flex-wrap:wrap;gap:8px;&quot;&gt;&lt;div style=&quot;flex:1 1 110px;min-width:0;background:#ffffff;border:1px solid #dbe3f0;border-top:4px solid #1d4ed8;border-radius:8px;padding:10px 12px;&quot;&gt;&lt;div style=&quot;font-size:11px;font-weight:700;color:#64748b;line-height:1.35;margin:0 0 3px;&quot;&gt;1억원 이하&lt;/div&gt;&lt;div style=&quot;font-size:12px;color:#334155;line-height:1.4;margin:0 0 5px;&quot;&gt;&lt;/div&gt;&lt;div style=&quot;font-size:15px;font-weight:700;color:#0f172a;line-height:1.3;&quot;&gt;10%&lt;/div&gt;&lt;/div&gt;&lt;div style=&quot;flex:1 1 110px;min-width:0;background:#ffffff;border:1px solid #dbe3f0;border-top:4px solid #0ea5e9;border-radius:8px;padding:10px 12px;&quot;&gt;&lt;div style=&quot;font-size:11px;font-weight:700;color:#64748b;line-height:1.35;margin:0 0 3px;&quot;&gt;5억원 이하&lt;/div&gt;&lt;div style=&quot;font-size:12px;color:#334155;line-height:1.4;margin:0 0 5px;&quot;&gt;&lt;/div&gt;&lt;div style=&quot;font-size:15px;font-weight:700;color:#0f172a;line-height:1.3;&quot;&gt;20%&lt;/div&gt;&lt;/div&gt;&lt;div style=&quot;flex:1 1 110px;min-width:0;background:#ffffff;border:1px solid #dbe3f0;border-top:4px solid #10b981;border-radius:8px;padding:10px 12px;&quot;&gt;&lt;div style=&quot;font-size:11px;font-weight:700;color:#64748b;line-height:1.35;margin:0 0 3px;&quot;&gt;10억원 이하&lt;/div&gt;&lt;div style=&quot;font-size:12px;color:#334155;line-height:1.4;margin:0 0 5px;&quot;&gt;&lt;/div&gt;&lt;div style=&quot;font-size:15px;font-weight:700;color:#0f172a;line-height:1.3;&quot;&gt;30%&lt;/div&gt;&lt;/div&gt;&lt;div style=&quot;flex:1 1 110px;min-width:0;background:#ffffff;border:1px solid #dbe3f0;border-top:4px solid #f59e0b;border-radius:8px;padding:10px 12px;&quot;&gt;&lt;div style=&quot;font-size:11px;font-weight:700;color:#64748b;line-height:1.35;margin:0 0 3px;&quot;&gt;30억원 이하&lt;/div&gt;&lt;div style=&quot;font-size:12px;color:#334155;line-height:1.4;margin:0 0 5px;&quot;&gt;&lt;/div&gt;&lt;div style=&quot;font-size:15px;font-weight:700;color:#0f172a;line-height:1.3;&quot;&gt;40%&lt;/div&gt;&lt;/div&gt;&lt;div style=&quot;flex:1 1 110px;min-width:0;background:#ffffff;border:1px solid #dbe3f0;border-top:4px solid #f97316;border-radius:8px;padding:10px 12px;&quot;&gt;&lt;div style=&quot;font-size:11px;font-weight:700;color:#64748b;line-height:1.35;margin:0 0 3px;&quot;&gt;30억원 초과&lt;/div&gt;&lt;div style=&quot;font-size:12px;color:#334155;line-height:1.4;margin:0 0 5px;&quot;&gt;&lt;/div&gt;&lt;div style=&quot;font-size:15px;font-weight:700;color:#0f172a;line-height:1.3;&quot;&gt;50%&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;
+&lt;p style=&quot;margin:12px 0 0;font-size:12.5px;line-height:1.5;color:#b91c1c;font-weight:700;&quot;&gt;&amp;#9888; 증여세 과세표준 구간별 세율과 누진공제 — 구간 경계를 넘으면 적용되는 값이 바뀝니다.&lt;/p&gt;
+&lt;/div&gt;
+
+
+&lt;p&gt;출력은 다섯 줄입니다. 증여재산공제, 과세표준, 산출세액, 신고세액공제 3%, 최종 세액 순서로 나옵니다. 이 다섯 줄이 곧 &quot;왜 이 세금이 나왔는지&quot;에 대한 설명이므로, 신고서를 준비할 때도 같은 순서로 숫자를 대조하면 실수를 줄일 수 있습니다. 관계별 공제 한도는 배우자 6억원, 성인 자녀 5,000만원, 미성년 자녀 2,000만원, 기타친족 1,000만원이고, 직계비속 공제는 5,000만원입니다.&lt;/p&gt;
+
+&lt;p&gt;계산기는 몇 가지를 포함하지 않습니다. 세대생략 할증(손자녀 30%), 부담부증여, 재산 평가, 기납부세액공제가 빠져 있습니다. 그래서 결과는 &quot;이 조건에서 이 정도&quot;라는 기준값으로 읽고, 실제 신고 전에는 반드시 별도 확인이 필요합니다. 특히 부동산이나 주식처럼 평가가 필요한 재산, 채무를 함께 넘기는 부담부증여, 손자녀에게 직접 넘기는 세대생략 구조는 계산기 범위 밖입니다.&lt;/p&gt;
+
+&lt;h2&gt;신고기한 3개월과 3% 공제의 의미&lt;/h2&gt;
+
+&lt;p&gt;증여세는 신고 기한이 짧습니다. 증여일이 속하는 달의 말일부터 3개월 이내입니다. 예를 들어 12월에 증여했다면 그 달의 말일이 기준이 되고, 거기서 3개월이 지나면 법정신고기한을 넘긴 것으로 봅니다. 기한 안에 신고하면 산출세액의 3%를 신고세액공제로 받지만, 기한을 넘기면 이 공제를 받지 못합니다.&lt;/p&gt;
+
+&lt;p&gt;금액이 클수록 3%의 절대액도 커집니다. 1억원 증여에서 성인 자녀 기준 산출세액 500만원의 3%는 15만원이지만, 10억원 증여에서 산출세액 2억 2,500만원의 3%는 675만원입니다. 같은 조문, 같은 비율이지만 규모에 따라 체감이 달라집니다. 12월에 증여를 결정했다면 신고 일정을 3월 창 안에 미리 배치해 두는 것이 안전합니다.&lt;/p&gt;
+
+
+
+&lt;h2&gt;자주 묻는 질문&lt;/h2&gt;
+
+&lt;h3&gt;Q1. 부모가 성인 자녀에게 1억원을 주면 세금이 얼마인가요?&lt;/h3&gt;
+&lt;p&gt;증여재산공제 5,000만원을 빼면 과세표준 5,000만원이 됩니다. 1억원 이하 구간 세율 10%를 적용해 산출세액 500만원이 나오고, 기한 내 신고 시 신고세액공제 3%를 빼 최종 485만원입니다. 이미 10년 안에 받은 증여가 있다면 그 금액을 합산해 계산해야 합니다.&lt;/p&gt;
+&lt;figure&gt;&lt;img src=&quot;https://images.pexels.com/photos/6892906/pexels-photo-6892906.jpeg?auto=compress&amp;amp;amp;cs=tinysrgb&amp;amp;amp;h=650&amp;amp;amp;w=940&amp;amp;amp;auto=compress&amp;amp;amp;cs=tinysrgb&amp;amp;amp;w=1200&quot; alt=&quot;달력에 표시된 신고 일정&quot; loading=&quot;lazy&quot; style=&quot;width:100%;height:auto;&quot;&gt;&lt;/figure&gt;
+
+&lt;h3&gt;Q2. 부부 사이 1억원 증여는 정말 0원인가요?&lt;/h3&gt;
+&lt;p&gt;배우자 증여재산공제는 10년 누계 6억원입니다. 1억원은 한도 안쪽이므로 과세표준이 0원이고 세금도 0원입니다. 다만 6억원을 넘는 부분은 과세표준이 생기고, 10년 누계 기준으로 한도가 관리된다는 점은 그대로 적용됩니다.&lt;/p&gt;
+
+&lt;h3&gt;Q3. 혼인·출산 공제 1억원은 누구에게 적용되나요?&lt;/h3&gt;
+&lt;p&gt;직계존속이 혼인 또는 출산을 사유로 증여할 때 1억원이 추가로 공제됩니다. 혼인신고일 전후 각 2년, 출생·입양일부터 2년 이내여야 하며, 성인 자녀 기준으로 기본 5,000만원에 더해 1억 5,000만원까지 세금 없이 넘길 수 있습니다.&lt;/p&gt;
+
+&lt;h3&gt;Q4. 미성년 자녀에게 1억원을 주면요?&lt;/h3&gt;
+&lt;p&gt;미성년 자녀 공제는 10년 누계 2,000만원입니다. 과세표준은 8,000만원, 10% 세율로 산출세액 800만원이 나오고, 신고세액공제 3%를 반영하면 776만원입니다. 성인 자녀 485만원과 비교하면 291만원 차이가 납니다.&lt;/p&gt;
+
+&lt;h3&gt;Q5. 기타친족에게 1억원을 주면 세금은?&lt;/h3&gt;
+&lt;p&gt;기타친족 공제는 10년 누계 1,000만원입니다. 과세표준 9,000만원에 10%를 적용해 900만원, 신고세액공제 3% 반영 후 873만원입니다. 관계별 공제 한도가 1,000만원뿐이라는 점을 먼저 확인해야 합니다.&lt;/p&gt;
+
+&lt;h3&gt;Q6. 10억원을 한 번에 받으면 세율이 몇 %인가요?&lt;/h3&gt;
+&lt;p&gt;성인 자녀가 10억원을 받으면 공제 5,000만원을 뺀 과세표준 9억 5,000만원이 10억원 이하 구간에 들어갑니다. 30% 세율에 누진공제 6,000만원을 적용해 산출세액 2억 2,500만원, 신고세액공제 반영 후 2억 1,825만원입니다.&lt;/p&gt;
+
+&lt;h2&gt;지금 확인해야 할 세 가지&lt;/h2&gt;
+
+&lt;h2&gt;함께 보면 좋은 글&lt;/h2&gt;&lt;p&gt;아래 글도 함께 확인해 보세요.&lt;/p&gt;&lt;ul style=&quot;margin:1em 0;padding:14px 16px;background:#f8fafc;border:1px solid #dbe4f0;border-radius:12px;&quot;&gt;&lt;li&gt;&lt;a href=&quot;https://cashpond.kr/entry/2026-housing-acquisition-tax-rate-calculator&quot;&gt;주택 취득세 2026: 6억원 1%·9억원 3%, 6~9억 계산식 세율&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://cashpond.kr/entry/2026-four-major-insurance-deduction-calculator&quot;&gt;2026 4대보험료 계산: 국민연금 9.5%, 건강보험 7.19%, 월급에서 빠지는 금액&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;</description>
+    <category>세금·연말정산·절세</category>
+    <pubDate>Sat, 19 Dec 2026 21:58:17 +0900</pubDate>
+  </item>
   <item>
     <title>대학 학위 중요도 23%, 2023년의 절반 — 자녀 교육비 1억 원의 계산법이 바뀌었다</title>
     <link>https://cashpond.kr/entry/degree-value-23-percent-break-even-calculator</link>
@@ -6679,24 +6986,7 @@ run();
     <category>생활금융·지원금</category>
     <pubDate>Wed, 02 Dec 2026 11:15:30 +0900</pubDate>
   </item>
-  <item>
-    <title>국세청 세무 일정과 납세자 계획</title>
-    <link>https://cashpond.kr/entry/national-tax-service-tax-calendar-and-services</link>
-    <guid isPermaLink="true">https://cashpond.kr/entry/national-tax-service-tax-calendar-and-services</guid>
-    <description>&lt;h2 data-ke-size=&quot;size26&quot;&gt;국세청 세무 일정과 납세자 계획&lt;/h2&gt;
-&lt;blockquote data-ke-style=&quot;style1&quot; style=&quot;margin: 1.5em 0; padding: 16px 18px; background: #f3f6fb; border-left: 4px solid #2563eb; border-radius: 0 12px 12px 0;&quot;&gt;
-&lt;p data-ke-size=&quot;size16&quot; style=&quot;margin: 0;&quot;&gt;과세대상 유흥장소를 운영하는 사업자라면 유흥음식행위를 한 달의 다음 달 25일까지 개별소비세 신고와 납부를 마쳐야 합니다. 예를 들어 5월에 이뤄진 유흥음식행위에 대한 개별소비세는 6월 25일까지 신고·납부하는 것이며, 이 날짜를 석유류나 담배 개별소비세의 납부일인 30일과 헷갈리면 기한을 놓치게 됩니다. 국세청 월별 세무일정에서 기한을 직접 확인하고, 세율과 교육세, 가산세 기준까지 함께 정리했습니다.&lt;/p&gt;
-&lt;/blockquote&gt;
-&lt;p data-ke-size=&quot;size16&quot;&gt;과세대상 유흥장소를 운영하는 사업자라면 유흥음식행위를 한 달의 다음 달 &lt;a href=&quot;https://nts.go.kr/nts/ad/taxSchdul/selectList.do?taxYear=2026&amp;amp;taxMonth=06&amp;amp;mi=135747&quot; rel=&quot;nofollow noopener noreferrer&quot;&gt;25일&lt;/a&gt;까지 개별소비세 신고와 납부를 마쳐야 합니다. 예를 들어 &lt;a href=&quot;https://nts.go.kr/nts/ad/taxSchdul/selectList.do?taxYear=2026&amp;amp;taxMonth=06&amp;amp;mi=135747&quot; rel=&quot;nofollow noopener noreferrer&quot;&gt;5월&lt;/a&gt;에 이뤄진 유흥음식행위에 대한 개별소비세는 6월 25일까지 신고·납부하는 것이며, 이 날짜를 석유류나 담배 개별소비세의 납부일인 30일과 헷갈리면 기한을 놓치게 됩니다. 국세청 월별 세무일정에서 기한을 직접 확인하고, 세율과 교육세, 가산세 기준까지 함께 정리했습니다.&lt;/p&gt;
-&lt;div class=&quot;summary-block&quot;&gt;
-&lt;h3 data-ke-size=&quot;size23&quot;&gt;핵심 요약&lt;/h3&gt;
-&lt;ul data-ke-list-type=&quot;disc&quot; style=&quot;list-style-type: disc;&quot;&gt;
-&lt;li&gt;유흥음식행위를 한 달의 다음 달 25일까지 과세대상 유흥장소 개별소비세를 신고·납부합니다. 2026년 6월 세무일정에서 5월분 신고·납부일이 25일로 적혀 있습니다.&lt;/li&gt;
-&lt;li&gt;석유류·담배 개별소비세와 교통·에너지·환경세는 다음 달 말일인 30일에 신고·납부합니다. 유흥장소와 날짜가 다르니 구분해서 확인해야 합니다.&lt;/li&gt;
-&lt;li&gt;유흥음식요금의 &lt;a href=&quot;https://www.law.go.kr/법령/개별소비세법&quot; rel=&quot;nofollow noopener noreferrer&quot;&gt;10%&lt;/a&gt;가 개별소비세이며, 여기에 개별소비세액의 &lt;a href=&quot;https://www.la</description>
-    <category>생활금융·지원금</category>
-    <pubDate>Wed, 02 Dec 2026 09:15:04 +0900</pubDate>
-  </item>
+
 
 
 
