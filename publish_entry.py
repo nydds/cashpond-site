@@ -8,6 +8,10 @@ Fits the existing nydds/cashpond-site static structure (no new templates):
   rss.xml                      newest-first, capped at 30 items
   sitemap.xml                  new <url> + home/latest/category lastmod refresh
   build_latest.py              run at the end (also refreshes its TODAY stamp)
+  build_search_index.py        run at the end: assets/search-index.json is
+                               regenerated from entry/*.html on EVERY publish
+                               and repair (2026-12-19; before this it was a
+                               frozen Dec-4 snapshot, 232 of 259 posts)
 
 Usage:
   python3 publish_entry.py --fragment <prepared.html> --slug <slug> \
@@ -18,7 +22,8 @@ Usage:
   prev/next nav + related section preserved verbatim, dateModified
   bumped. Cards are replaced in place (no cascade insert), the RSS
   item (if still in the top 30) gets the new body with its original
-  pubDate, sitemap entry lastmod is refreshed, latest.html rebuilt.
+  pubDate, sitemap entry lastmod is refreshed, latest.html rebuilt,
+  search-index.json regenerated (repaired body must be searchable).
   Nothing is added: no new card, RSS item, or sitemap URL, so a repair
   can never masquerade as a new publish. Without --repair an existing
   slug still hard-fails (slug collision), exactly as before.
@@ -299,6 +304,23 @@ def hero_used_by_other_entry(root, hero_name, slug):
     return None
 
 
+def run_search_index():
+    """Regenerate assets/search-index.json from entry/*.html.
+
+    The index froze at the Dec-4 snapshot (232 posts) because no publish
+    path ever rewrote it; this is now part of both publish and repair so
+    the frozen-snapshot failure cannot recur silently. Fail loudly: a
+    publish whose search index did not move is not a finished publish.
+    """
+    r = subprocess.run([sys.executable, 'build_search_index.py'], cwd=ROOT,
+                       capture_output=True, text=True)
+    if r.returncode != 0:
+        print(r.stdout)
+        print(r.stderr, file=sys.stderr)
+        fail('build_search_index.py failed')
+    return r.stdout.strip()
+
+
 def repair_main(args):
     """Replace an already-published entry in place (see module docstring).
 
@@ -519,6 +541,7 @@ def repair_main(args):
         print(r.stdout)
         print(r.stderr, file=sys.stderr)
         fail('build_latest.py failed')
+    search_index = run_search_index()
 
     print(json.dumps({
         'repair': True,
@@ -534,6 +557,7 @@ def repair_main(args):
         'rss_updated': rss_updated,
         'sitemap_lastmod': iso,
         'build_latest': r.stdout.strip(),
+        'search_index': search_index,
     }, ensure_ascii=False, indent=2))
 
 
@@ -829,6 +853,7 @@ def main():
         print(r.stdout)
         print(r.stderr, file=sys.stderr)
         fail('build_latest.py failed')
+    search_index = run_search_index()
 
     print(json.dumps({
         'entry': str(entry_path.relative_to(ROOT)),
@@ -847,6 +872,7 @@ def main():
         'rss_dropped': dropped,
         'sitemap_urls': sm_text.count('<url>'),
         'build_latest': r.stdout.strip(),
+        'search_index': search_index,
     }, ensure_ascii=False, indent=2))
 
 

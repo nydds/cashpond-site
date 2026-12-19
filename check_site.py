@@ -19,6 +19,10 @@ What it checks
    - the current page is rendered as <span>, never as a link to itself
    - prev/next step exactly one page in the right direction
 2. Internal links: every href="/..." in the built HTML resolves to a file.
+3. Search index: assets/search-index.json exactly matches entry/*.html
+   (build_search_index.check_index). A stale/frozen index fails the run —
+   it shipped frozen at 232/259 posts from Dec 4 to Dec 19, 2026 because
+   nothing checked it.
 """
 import argparse
 import re
@@ -166,6 +170,11 @@ def check_internal_links():
     return checked, problems
 
 
+def check_search_index():
+    import build_search_index
+    return build_search_index.check_index(ROOT)
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument('--pagination-only', action='store_true')
@@ -182,7 +191,13 @@ def main():
         print(f'internal links: {n_links} hrefs checked, {len(link_problems)} {level}')
         for p in link_problems[:40]:
             print('  WARN' if not args.strict_links else '  FAIL', p)
-    if pag_problems or (args.strict_links and link_problems):
+    search_problems = []
+    if not args.pagination_only:
+        search_problems = check_search_index()
+        print(f'search-index: {len(search_problems)} problem(s)')
+        for p in search_problems:
+            print('  FAIL', p)
+    if pag_problems or search_problems or (args.strict_links and link_problems):
         return 1
     print('OK')
     return 0

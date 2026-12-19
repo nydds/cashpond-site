@@ -26,4 +26,9 @@ Cloudflare Pages에 그대로 배포되며, 기존 `/entry/<slug>` URL을 100% �
 원본 백업/빌드 스크립트는 상위 워크스페이스의 `work/cashpond-backup/`에 있습니다.
 (`crawl_list.py` → `fetch_posts.py` → `parse_posts.py` → `download_images.py` → `optimize_images.py` → `build_site.py`)
 
-새 글을 올릴 때는 `entry/<slug>.html`을 추가하고 `sitemap.xml`·`rss.xml`·`assets/search-index.json`을 갱신합니다.
+새 글 발행·수선은 `publish_entry.py`가 정본 경로입니다. `entry/<slug>.html` 추가와
+`sitemap.xml`·`rss.xml`·`latest.html` 갱신에 더해, 마지막에 `build_search_index.py`를
+실행해 `assets/search-index.json`을 `entry/*.html` 전수에서 재생성합니다
+(2026-12-19 배선 — 그전에는 12/04 스냅샷 232건에서 동결돼 있었습니다).
+수동으로 글을 만졌다면 `python3 build_search_index.py` 후 `python3 check_site.py`로
+색인 정합(건수·slug·본문)을 확인하세요. 색인이 낡으면 check_site가 실패합니다.
