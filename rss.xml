@@ -5,9 +5,241 @@
   <link>https://cashpond.kr/</link>
   <description>한국과 미국의 거시경제·세금·금융 실무 가이드 — 연말정산·청약·대출·배당을 숫자와 출처로 정리합니다</description>
   <language>ko</language>
-  <pubDate>Mon, 21 Dec 2026 01:59:36 +0900</pubDate>
-  <lastBuildDate>Mon, 21 Dec 2026 01:59:36 +0900</lastBuildDate>
+  <pubDate>Mon, 21 Dec 2026 06:01:14 +0900</pubDate>
+  <lastBuildDate>Mon, 21 Dec 2026 06:01:14 +0900</lastBuildDate>
   <managingEditor>Money복사기</managingEditor>
+  <item>
+    <title>전월세 전환율 2026: 기준금리 3.25%+2% = 5.25% 상한, 보증금↔월세 계산</title>
+    <link>https://cashpond.kr/entry/2026-jeonse-monthly-rent-conversion-rate-5-25-calculator</link>
+    <guid isPermaLink="true">https://cashpond.kr/entry/2026-jeonse-monthly-rent-conversion-rate-5-25-calculator</guid>
+    <description>&lt;h2&gt;전월세 전환율 2026: 기준금리 3.25%+2% = 5.25% 상한, 보증금↔월세 계산&lt;/h2&gt;
+&lt;p data-paos-assembly=&quot;kr:64&quot; class=&quot;v2-core-answer&quot;&gt;&lt;strong&gt;2026년 12월 현재 전월세 전환율 법정 상한은 5.25%이고, 보증금 1억 원을 월세로 바꾸면 월 437,500원(연 525만 원)을 넘길 수 없습니다.&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;이 5.25%는 주택임대차보호법 제7조의2가 정한 두 후보 중 낮은 쪽입니다. ① 시행령이 정한 연 1할, 곧 10%와 ② 한국은행 공시 기준금리 3.25%에 시행령 이율 연 2%를 더한 5.25%를 비교하면 5.25%가 작습니다. 기준금리는 2026년 7월 16일 2.75%, 8월 27일 3.00%, 11월 26일 3.25% 순으로 올라왔고, 그 결과 상한은 5.00%에서 5.25%로 0.25%p 올랐습니다. 법이 정한 최대치로 계산해도 종전 상한의 105% 수준입니다. 12월 갱신·재계약을 앞두고 5%대 전환율로 이미 협의해 둔 계약도 이 상한과 다시 견줘 봐야 하는 이유가 여기 있습니다.&lt;/p&gt;
+&lt;div class=&quot;tldr&quot;&gt;
+&lt;h3&gt;한 줄 요약&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;2026년 12월 법정 전월세 전환율 상한은 min(10%, 기준금리 3.25% + 2%) = 5.25%입니다.&lt;/li&gt;
+&lt;li&gt;보증금 1억 원을 월세로 바꾸면 월 437,500원, 연 525만 원이 법정 최대입니다.&lt;/li&gt;
+&lt;li&gt;현재 월세 400,000원은 상한보다 월 37,500원 낮고, 보증금 환산액은 91,428,571원입니다.&lt;/li&gt;
+&lt;li&gt;시장 전환율 6% 요구 시 월 500,000원으로 상한을 월 62,500원 초과합니다.&lt;/li&gt;
+&lt;li&gt;기준금리 9% 구간에서는 10% 한도가 적용되어 월 833,333원에서 멈춥니다.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;figure&gt;&lt;img src=&quot;https://images.pexels.com/photos/29916107/pexels-photo-29916107.jpeg?auto=compress&amp;amp;cs=tinysrgb&amp;amp;h=650&amp;amp;w=940&amp;amp;auto=compress&amp;amp;cs=tinysrgb&amp;amp;w=1200&quot; alt=&quot;Close-up image of US dollars and Japanese yen notes, representing currency exchange concept.&quot; loading=&quot;lazy&quot; style=&quot;width:100%;height:auto;&quot;&gt;&lt;/figure&gt;
+&lt;/div&gt;
+
+
+&lt;h2&gt;전월세 전환율이란 무엇이고, 왜 상한이 매달 움직이는가&lt;/h2&gt;
+
+&lt;p&gt;전월세 전환율은 보증금을 월세로 옮길 때 적용하는 연 단위 비율입니다. 예를 들어 보증금 1억 원을 월세로 전환하면서 전환율 5.25%를 적용하면 연 525만 원, 월 437,500원이 나옵니다. 계산식은 단순합니다. 보증금 × 전환율 ÷ 12입니다. 문제는 이 비율을 임대인과 임차인이 자유롭게 정할 수 없다는 점입니다.&lt;/p&gt;
+
+&lt;p&gt;주택임대차보호법 제7조의2는 &quot;보증금의 전부 또는 일부를 월 단위 차임으로 전환하는 경우&quot; 다음 각 호 중 낮은 비율을 곱한 금액을 초과할 수 없다고 정합니다. 제1호는 대통령령으로 정하는 비율, 즉 연 1할(10%)입니다. 제2호는 한국은행에서 공시한 기준금리에 대통령령이 정한 이율(연 2%)을 더한 비율입니다. 기준금리가 오르면 제2호가 따라 올라가고, 두 값 중 낮은 쪽이 상한이 되므로 상한 자체가 움직입니다.&lt;/p&gt;
+
+&lt;p&gt;2026년 11월 26일 기준금리 3.25%를 넣으면 3.25% + 2% = 5.25%입니다. 10%보다 작으므로 상한은 5.25%입니다. 만약 기준금리가 8%를 넘어서면 8% + 2% = 10%가 되어 제1호와 같아지고, 그 위로는 기준금리가 아무리 올라도 상한은 10%에서 멈춥니다. 이 상한 구조를 이해하면 왜 &quot;기준금리 인상 = 월세 상한 인상&quot;이라는 뉴스가 매번 반복되는지 알 수 있습니다.&lt;/p&gt;
+
+&lt;h2&gt;보증금 1억 원, 월세 상한은 얼마인가&lt;/h2&gt;
+
+&lt;p&gt;보증금 1억 원을 전부 월세로 바꾸는 경우를 계산해 보겠습니다. 100,000,000원 × 5.25% = 5,250,000원이 1년치이고, 이를 12로 나누면 월 437,500원입니다. 원 단위 아래는 버립니다. 연간으로는 525만 원입니다.&lt;/p&gt;
+&lt;div class=&quot;calc-cta&quot; style=&quot;background:#1e3a8a;border-radius:14px;padding:20px;margin:24px 0;color:#fff;font-family:system-ui,sans-serif;&quot;&gt;&lt;span style=&quot;color:#fbbf24;font-weight:700;&quot;&gt;&amp;#9889; 무료 계산기&lt;/span&gt;&lt;div style=&quot;font-size:20px;font-weight:800;margin:6px 0;&quot;&gt;&lt;a href=&quot;#calc-B90083&quot; style=&quot;color:#fff;&quot;&gt;전월세 전환율 계산기 (2026, 기준금리+2% 법정 상한)&lt;/a&gt;&lt;/div&gt;&lt;div&gt;내 숫자를 넣으면 결과가 바로 바뀝니다.&lt;/div&gt;&lt;div id=&quot;calc-B90083&quot;&gt;&lt;label style=&quot;display:block;margin-top:8px;font-weight:700;&quot;&gt;보증금 (월세로 전환할 금액)&lt;/label&gt;&lt;input type=&quot;number&quot; data-calc-key=&quot;deposit_amount&quot; value=&quot;100000000&quot; min=&quot;0&quot; max=&quot;5000000000&quot; style=&quot;width:100%;padding:8px;box-sizing:border-box;&quot;&gt;&lt;label style=&quot;display:block;margin-top:8px;font-weight:700;&quot;&gt;한국은행 기준금리&lt;/label&gt;&lt;input type=&quot;number&quot; data-calc-key=&quot;base_rate&quot; value=&quot;3.25&quot; min=&quot;0&quot; max=&quot;20&quot; style=&quot;width:100%;padding:8px;box-sizing:border-box;&quot;&gt;&lt;label style=&quot;display:block;margin-top:8px;font-weight:700;&quot;&gt;현재 월세 (비교용)&lt;/label&gt;&lt;input type=&quot;number&quot; data-calc-key=&quot;current_monthly_rent&quot; value=&quot;400000&quot; min=&quot;0&quot; max=&quot;50000000&quot; style=&quot;width:100%;padding:8px;box-sizing:border-box;&quot;&gt;&lt;label style=&quot;display:block;margin-top:8px;font-weight:700;&quot;&gt;시장에서 요구하는 전환율 (연)&lt;/label&gt;&lt;input type=&quot;number&quot; data-calc-key=&quot;market_rate&quot; value=&quot;5.0&quot; min=&quot;0&quot; max=&quot;30&quot; style=&quot;width:100%;padding:8px;box-sizing:border-box;&quot;&gt;&lt;div data-calc-out style=&quot;margin-top:14px;background:rgba(255,255,255,.08);border-radius:10px;padding:14px;&quot;&gt;&lt;/div&gt;&lt;/div&gt;&lt;script&gt;
+(function(){
+var spec={&quot;schema&quot;: &quot;calc_spec/v1&quot;, &quot;title&quot;: &quot;전월세 전환율 계산기 (2026, 기준금리+2% 법정 상한)&quot;, &quot;description&quot;: &quot;보증금과 한국은행 기준금리를 넣으면 법정 전환율(기준금리+2%, 최대 10%), 월세 상한과 연간 월세, 현재 월세와의 차이, 현재 월세의 보증금 환산액, 시장 요구 월세의 법정 상한 초과분을 계산한다.&quot;, &quot;logic&quot;: &quot;법정 전환율 = min(기준금리/100+0.02, 0.10). 월세 상한 = floor(보증금×전환율/12). 연간 월세 = 월세 상한×12. 현재 월세와 차이 = 월세 상한−현재 월세. 보증금 환산액 = floor(현재 월세×12/전환율). 시장 요구 월세 = floor(보증금×(시장 전환율/100)/12). 초과분 = max(시장 요구 월세−월세 상한, 0).&quot;, &quot;inputs&quot;: [{&quot;key&quot;: &quot;deposit_amount&quot;, &quot;label&quot;: &quot;보증금 (월세로 전환할 금액)&quot;, &quot;type&quot;: &quot;number&quot;, &quot;default&quot;: 100000000, &quot;min&quot;: 0, &quot;max&quot;: 5000000000, &quot;unit&quot;: &quot;원&quot;}, {&quot;key&quot;: &quot;base_rate&quot;, &quot;label&quot;: &quot;한국은행 기준금리&quot;, &quot;type&quot;: &quot;number&quot;, &quot;default&quot;: 3.25, &quot;min&quot;: 0, &quot;max&quot;: 20, &quot;unit&quot;: &quot;%&quot;}, {&quot;key&quot;: &quot;current_monthly_rent&quot;, &quot;label&quot;: &quot;현재 월세 (비교용)&quot;, &quot;type&quot;: &quot;number&quot;, &quot;default&quot;: 400000, &quot;min&quot;: 0, &quot;max&quot;: 50000000, &quot;unit&quot;: &quot;원&quot;}, {&quot;key&quot;: &quot;market_rate&quot;, &quot;label&quot;: &quot;시장에서 요구하는 전환율 (연)&quot;, &quot;type&quot;: &quot;number&quot;, &quot;default&quot;: 5.0, &quot;min&quot;: 0, &quot;max&quot;: 30, &quot;unit&quot;: &quot;%&quot;}], &quot;tables&quot;: {}, &quot;steps&quot;: {&quot;cap_rate&quot;: {&quot;op&quot;: &quot;min&quot;, &quot;values&quot;: [{&quot;op&quot;: &quot;add&quot;, &quot;left&quot;: {&quot;op&quot;: &quot;div&quot;, &quot;left&quot;: {&quot;op&quot;: &quot;var&quot;, &quot;name&quot;: &quot;base_rate&quot;}, &quot;right&quot;: {&quot;op&quot;: &quot;const&quot;, &quot;value&quot;: 100}}, &quot;right&quot;: {&quot;op&quot;: &quot;const&quot;, &quot;value&quot;: 0.02}}, {&quot;op&quot;: &quot;const&quot;, &quot;value&quot;: 0.1}]}, &quot;cap_rate_percent&quot;: {&quot;op&quot;: &quot;mul&quot;, &quot;left&quot;: {&quot;op&quot;: &quot;var&quot;, &quot;name&quot;: &quot;cap_rate&quot;}, &quot;right&quot;: {&quot;op&quot;: &quot;const&quot;, &quot;value&quot;: 100}}, &quot;monthly_cap&quot;: {&quot;op&quot;: &quot;if&quot;, &quot;cond&quot;: {&quot;op&quot;: &quot;gt&quot;, &quot;left&quot;: {&quot;op&quot;: &quot;var&quot;, &quot;name&quot;: &quot;deposit_amount&quot;}, &quot;right&quot;: {&quot;op&quot;: &quot;const&quot;, &quot;value&quot;: 0}}, &quot;then&quot;: {&quot;op&quot;: &quot;floor&quot;, &quot;value&quot;: {&quot;op&quot;: &quot;div&quot;, &quot;left&quot;: {&quot;op&quot;: &quot;mul&quot;, &quot;left&quot;: {&quot;op&quot;: &quot;var&quot;, &quot;name&quot;: &quot;deposit_amount&quot;}, &quot;right&quot;: {&quot;op&quot;: &quot;var&quot;, &quot;name&quot;: &quot;cap_rate&quot;}}, &quot;right&quot;: {&quot;op&quot;: &quot;const&quot;, &quot;value&quot;: 12}}, &quot;digits&quot;: 0}, &quot;else&quot;: {&quot;op&quot;: &quot;const&quot;, &quot;value&quot;: 0}}, &quot;annual_cap&quot;: {&quot;op&quot;: &quot;mul&quot;, &quot;left&quot;: {&quot;op&quot;: &quot;var&quot;, &quot;name&quot;: &quot;monthly_cap&quot;}, &quot;right&quot;: {&quot;op&quot;: &quot;const&quot;, &quot;value&quot;: 12}}, &quot;gap_vs_current&quot;: {&quot;op&quot;: &quot;sub&quot;, &quot;left&quot;: {&quot;op&quot;: &quot;var&quot;, &quot;name&quot;: &quot;monthly_cap&quot;}, &quot;right&quot;: {&quot;op&quot;: &quot;var&quot;, &quot;name&quot;: &quot;current_monthly_rent&quot;}}, &quot;deposit_equivalent&quot;: {&quot;op&quot;: &quot;if&quot;, &quot;cond&quot;: {&quot;op&quot;: &quot;gt&quot;, &quot;left&quot;: {&quot;op&quot;: &quot;var&quot;, &quot;name&quot;: &quot;cap_rate&quot;}, &quot;right&quot;: {&quot;op&quot;: &quot;const&quot;, &quot;value&quot;: 0}}, &quot;then&quot;: {&quot;op&quot;: &quot;floor&quot;, &quot;value&quot;: {&quot;op&quot;: &quot;div&quot;, &quot;left&quot;: {&quot;op&quot;: &quot;mul&quot;, &quot;left&quot;: {&quot;op&quot;: &quot;var&quot;, &quot;name&quot;: &quot;current_monthly_rent&quot;}, &quot;right&quot;: {&quot;op&quot;: &quot;const&quot;, &quot;value&quot;: 12}}, &quot;right&quot;: {&quot;op&quot;: &quot;var&quot;, &quot;name&quot;: &quot;cap_rate&quot;}}, &quot;digits&quot;: 0}, &quot;else&quot;: {&quot;op&quot;: &quot;const&quot;, &quot;value&quot;: 0}}, &quot;market_monthly&quot;: {&quot;op&quot;: &quot;floor&quot;, &quot;value&quot;: {&quot;op&quot;: &quot;div&quot;, &quot;left&quot;: {&quot;op&quot;: &quot;mul&quot;, &quot;left&quot;: {&quot;op&quot;: &quot;var&quot;, &quot;name&quot;: &quot;deposit_amount&quot;}, &quot;right&quot;: {&quot;op&quot;: &quot;div&quot;, &quot;left&quot;: {&quot;op&quot;: &quot;var&quot;, &quot;name&quot;: &quot;market_rate&quot;}, &quot;right&quot;: {&quot;op&quot;: &quot;const&quot;, &quot;value&quot;: 100}}}, &quot;right&quot;: {&quot;op&quot;: &quot;const&quot;, &quot;value&quot;: 12}}, &quot;digits&quot;: 0}, &quot;excess_over_legal&quot;: {&quot;op&quot;: &quot;max&quot;, &quot;values&quot;: [{&quot;op&quot;: &quot;sub&quot;, &quot;left&quot;: {&quot;op&quot;: &quot;var&quot;, &quot;name&quot;: &quot;market_monthly&quot;}, &quot;right&quot;: {&quot;op&quot;: &quot;var&quot;, &quot;name&quot;: &quot;monthly_cap&quot;}}, {&quot;op&quot;: &quot;const&quot;, &quot;value&quot;: 0}]}}, &quot;outputs&quot;: {&quot;headline&quot;: {&quot;label&quot;: &quot;법정 상한 월세 (월, 기준금리+2%·최대 10%)&quot;, &quot;value&quot;: {&quot;op&quot;: &quot;var&quot;, &quot;name&quot;: &quot;monthly_cap&quot;}, &quot;format&quot;: &quot;krw&quot;}, &quot;rows&quot;: [{&quot;label&quot;: &quot;법정 전환율 (기준금리+2%, 연 10% 한도)&quot;, &quot;value&quot;: {&quot;op&quot;: &quot;var&quot;, &quot;name&quot;: &quot;cap_rate_percent&quot;}, &quot;format&quot;: &quot;percent&quot;}, {&quot;label&quot;: &quot;법정 상한 월세&quot;, &quot;value&quot;: {&quot;op&quot;: &quot;var&quot;, &quot;name&quot;: &quot;monthly_cap&quot;}, &quot;format&quot;: &quot;krw&quot;}, {&quot;label&quot;: &quot;연간 월세 상한액&quot;, &quot;value&quot;: {&quot;op&quot;: &quot;var&quot;, &quot;name&quot;: &quot;annual_cap&quot;}, &quot;format&quot;: &quot;krw&quot;}, {&quot;label&quot;: &quot;현재 월세와 차이 (양수=상한이 더 큼)&quot;, &quot;value&quot;: {&quot;op&quot;: &quot;var&quot;, &quot;name&quot;: &quot;gap_vs_current&quot;}, &quot;format&quot;: &quot;krw&quot;}, {&quot;label&quot;: &quot;현재 월세를 보증금으로 환산한 금액&quot;, &quot;value&quot;: {&quot;op&quot;: &quot;var&quot;, &quot;name&quot;: &quot;deposit_equivalent&quot;}, &quot;format&quot;: &quot;krw&quot;}, {&quot;label&quot;: &quot;시장 요구 전환율로 계산한 월세&quot;, &quot;value&quot;: {&quot;op&quot;: &quot;var&quot;, &quot;name&quot;: &quot;market_monthly&quot;}, &quot;format&quot;: &quot;krw&quot;}, {&quot;label&quot;: &quot;법정 상한 초과분 (월)&quot;, &quot;value&quot;: {&quot;op&quot;: &quot;var&quot;, &quot;name&quot;: &quot;excess_over_legal&quot;}, &quot;format&quot;: &quot;krw&quot;}], &quot;caution&quot;: {&quot;text&quot;: &quot;주택임대차보호법 제7조의2(월차임 전환 시 산정률의 제한)는 보증금의 전부 또는 일부를 월 단위 차임으로 전환할 때 다음 각 호 중 낮은 비율을 곱한 월차임을 초과할 수 없다고 정한다: ① 대통령령으로 정하는 비율(연 1할=10%), ② 한국은행에서 공시한 기준금리에 대통령령으로 정하는 이율(연 2%)을 더한 비율. 2026년 11월 26일 기준금리 3.25%면 3.25%+2%=5.25%가 상한이다. 상가·오피스텔 등 주택이 아닌 임대차에는 적용되지 않고, 증액청구 한도(약정 차임등의 1/20)는 별도 규정이다.&quot;}, &quot;comparison&quot;: {&quot;type&quot;: &quot;scenarios&quot;, &quot;label&quot;: &quot;보증금 1억 원을 월세로 바꿀 때 기준금리·기간별 법정 상한 월세&quot;, &quot;scenarios&quot;: [{&quot;label&quot;: &quot;보증금 1억·기준금리 3.25% (상한 5.25%)&quot;, &quot;inputs&quot;: {&quot;deposit_amount&quot;: 100000000, &quot;base_rate&quot;: 3.25, &quot;current_monthly_rent&quot;: 400000, &quot;market_rate&quot;: 5.0}}, {&quot;label&quot;: &quot;보증금 1억·기준금리 2.50% (상한 4.50%)&quot;, &quot;inputs&quot;: {&quot;deposit_amount&quot;: 100000000, &quot;base_rate&quot;: 2.5, &quot;current_monthly_rent&quot;: 400000, &quot;market_rate&quot;: 5.0}}, {&quot;label&quot;: &quot;보증금 5억·기준금리 3.00% (상한 5.00%)&quot;, &quot;inputs&quot;: {&quot;deposit_amount&quot;: 500000000, &quot;base_rate&quot;: 3.0, &quot;current_monthly_rent&quot;: 1500000, &quot;market_rate&quot;: 5.0}}, {&quot;label&quot;: &quot;보증금 1억·기준금리 9% (상한 10% 적용)&quot;, &quot;inputs&quot;: {&quot;deposit_amount&quot;: 100000000, &quot;base_rate&quot;: 9.0, &quot;current_monthly_rent&quot;: 400000, &quot;market_rate&quot;: 5.0}}], &quot;format&quot;: &quot;raw&quot;}, &quot;next_action&quot;: {&quot;title&quot;: &quot;Next steps&quot;, &quot;items&quot;: [&quot;공식 출처에서 최신 수치를 확인하세요: 주택임대차보호법 제7조의2 (월차임 전환 시 산정률의 제한) (https://www.law.go.kr/LSW/lsLinkProc.do?joNo=000702&amp;lsNm=%EC%A3%BC%ED%83%9D%EC%9E%84%EB%8C%80%EC%B0%A8%EB%B3%B4%ED%98%B8%EB%B2%95&amp;mode=11)&quot;, &quot;공식 출처에서 최신 수치를 확인하세요: 주택임대차보호법 시행령 제9조 (월차임 전환 시 산정률) (https://www.law.go.kr/lsLinkProc.do?joNo=000900&amp;lsClsCd=E&amp;lsNm=%EC%A3%BC%ED%83%9D%EC%9E%84%EB%8C%80%EC%B0%A8%EB%B3%B4%ED%98%B8%EB%B2%95%EC%8B%9C%ED%96%89%EB%A0%B9&amp;mode=11)&quot;]}}, &quot;test_vectors&quot;: [{&quot;name&quot;: &quot;zero_deposit&quot;, &quot;inputs&quot;: {&quot;deposit_amount&quot;: 0, &quot;base_rate&quot;: 3.25, &quot;current_monthly_rent&quot;: 400000, &quot;market_rate&quot;: 5.0}, &quot;expect&quot;: {&quot;eligible&quot;: false, &quot;gate&quot;: &quot;deposit_zero&quot;}, &quot;expected_gates&quot;: [&quot;deposit_zero&quot;]}, {&quot;name&quot;: &quot;base_3_25_deposit_100m&quot;, &quot;inputs&quot;: {&quot;deposit_amount&quot;: 100000000, &quot;base_rate&quot;: 3.25, &quot;current_monthly_rent&quot;: 400000, &quot;market_rate&quot;: 5.0}, &quot;expect&quot;: {&quot;headline&quot;: 437500.0, &quot;cap_rate&quot;: 0.0525, &quot;annual_cap&quot;: 5250000, &quot;gap_vs_current&quot;: 37500, &quot;deposit_equivalent&quot;: 91428571}, &quot;expected_gates&quot;: []}, {&quot;name&quot;: &quot;base_3_00_deposit_500m&quot;, &quot;inputs&quot;: {&quot;deposit_amount&quot;: 500000000, &quot;base_rate&quot;: 3.0, &quot;current_monthly_rent&quot;: 500000, &quot;market_rate&quot;: 5.0}, &quot;expect&quot;: {&quot;headline&quot;: 2083333.0, &quot;cap_rate&quot;: 0.05, &quot;deposit_equivalent&quot;: 120000000}, &quot;expected_gates&quot;: []}, {&quot;name&quot;: &quot;base_9_cap_10pct&quot;, &quot;inputs&quot;: {&quot;deposit_amount&quot;: 100000000, &quot;base_rate&quot;: 9.0, &quot;current_monthly_rent&quot;: 400000, &quot;market_rate&quot;: 5.0}, &quot;expect&quot;: {&quot;eligible&quot;: false, &quot;gate&quot;: &quot;cap_hits_10pct&quot;}, &quot;expected_gates&quot;: [&quot;cap_hits_10pct&quot;]}, {&quot;name&quot;: &quot;base_0_floor_and_market_over&quot;, &quot;inputs&quot;: {&quot;deposit_amount&quot;: 120000000, &quot;base_rate&quot;: 0, &quot;current_monthly_rent&quot;: 400000, &quot;market_rate&quot;: 5.0}, &quot;expect&quot;: {&quot;eligible&quot;: false, &quot;gate&quot;: &quot;base_rate_nonpositive&quot;}, &quot;expected_gates&quot;: [&quot;base_rate_nonpositive&quot;, &quot;market_over_legal&quot;]}, {&quot;name&quot;: &quot;market_over_legal_gate&quot;, &quot;inputs&quot;: {&quot;deposit_amount&quot;: 100000000, &quot;base_rate&quot;: 3.25, &quot;current_monthly_rent&quot;: 400000, &quot;market_rate&quot;: 6.0}, &quot;expect&quot;: {&quot;eligible&quot;: false, &quot;gate&quot;: &quot;market_over_legal&quot;}, &quot;expected_gates&quot;: [&quot;market_over_legal&quot;]}], &quot;id&quot;: &quot;B90083&quot;, &quot;eligibility_gates&quot;: [{&quot;id&quot;: &quot;deposit_zero&quot;, &quot;when&quot;: {&quot;op&quot;: &quot;le&quot;, &quot;left&quot;: {&quot;op&quot;: &quot;var&quot;, &quot;name&quot;: &quot;deposit_amount&quot;}, &quot;right&quot;: {&quot;op&quot;: &quot;const&quot;, &quot;value&quot;: 0}}, &quot;reason&quot;: &quot;월세로 전환할 보증금이 0이면 계산할 월세 상한이 없다.&quot;, &quot;alternative&quot;: &quot;전환하려는 보증금(또는 보증금 증액분)을 입력하세요.&quot;}, {&quot;id&quot;: &quot;cap_hits_10pct&quot;, &quot;when&quot;: {&quot;op&quot;: &quot;gt&quot;, &quot;left&quot;: {&quot;op&quot;: &quot;var&quot;, &quot;name&quot;: &quot;base_rate&quot;}, &quot;right&quot;: {&quot;op&quot;: &quot;const&quot;, &quot;value&quot;: 8}}, &quot;reason&quot;: &quot;기준금리+2%가 연 10%를 넘으면 제1호의 비율(연 1할=10%)이 더 낮아져 상한이 10%에서 멈춘다.&quot;, &quot;alternative&quot;: &quot;상한은 연 10%를 넘지 않습니다.&quot;}, {&quot;id&quot;: &quot;base_rate_nonpositive&quot;, &quot;when&quot;: {&quot;op&quot;: &quot;le&quot;, &quot;left&quot;: {&quot;op&quot;: &quot;var&quot;, &quot;name&quot;: &quot;base_rate&quot;}, &quot;right&quot;: {&quot;op&quot;: &quot;const&quot;, &quot;value&quot;: 0}}, &quot;reason&quot;: &quot;기준금리가 0 이하이면 제2호 비율(기준금리+2%)만 적용되고, 시장 전환율이 이보다 높으면 초과분이 법정 상한 초과가 된다.&quot;, &quot;alternative&quot;: &quot;기준금리는 한국은행 공시 값을 확인하세요.&quot;}, {&quot;id&quot;: &quot;market_over_legal&quot;, &quot;when&quot;: {&quot;op&quot;: &quot;gt&quot;, &quot;left&quot;: {&quot;op&quot;: &quot;div&quot;, &quot;left&quot;: {&quot;op&quot;: &quot;var&quot;, &quot;name&quot;: &quot;market_rate&quot;}, &quot;right&quot;: {&quot;op&quot;: &quot;const&quot;, &quot;value&quot;: 100}}, &quot;right&quot;: {&quot;op&quot;: &quot;min&quot;, &quot;values&quot;: [{&quot;op&quot;: &quot;add&quot;, &quot;left&quot;: {&quot;op&quot;: &quot;div&quot;, &quot;left&quot;: {&quot;op&quot;: &quot;var&quot;, &quot;name&quot;: &quot;base_rate&quot;}, &quot;right&quot;: {&quot;op&quot;: &quot;const&quot;, &quot;value&quot;: 100}}, &quot;right&quot;: {&quot;op&quot;: &quot;const&quot;, &quot;value&quot;: 0.02}}, {&quot;op&quot;: &quot;const&quot;, &quot;value&quot;: 0.1}]}}, &quot;reason&quot;: &quot;시장에서 요구하는 전환율이 법정 상한(기준금리+2%)을 넘으면 법정 상한 초과분은 그대로 지급할 의무가 없다고 다툴 수 있다.&quot;, &quot;alternative&quot;: &quot;임대인과 전환율을 다시 협의하거나, 초과분에 대해 주택임대차분쟁조정위원회 등에 문의하세요.&quot;}]},root=document.getElementById(&quot;calc-B90083&quot;);
+if(!root)return;
+function ev(n,sc){var op=n.op;
+ if(op===&quot;const&quot;)return n.value;
+ if(op===&quot;var&quot;)return sc[n.name];
+ if(op===&quot;add&quot;)return ev(n.left,sc)+ev(n.right,sc);
+ if(op===&quot;sub&quot;)return ev(n.left,sc)-ev(n.right,sc);
+ if(op===&quot;mul&quot;)return ev(n.left,sc)*ev(n.right,sc);
+ if(op===&quot;div&quot;){var d=ev(n.right,sc);if(!d)throw new Error(&quot;div0&quot;);return ev(n.left,sc)/d;}
+ if(op===&quot;pow&quot;)return Math.pow(ev(n.left,sc),ev(n.right,sc));
+ if(op===&quot;min&quot;)return Math.min.apply(null,n.values.map(function(v){return ev(v,sc);}));
+ if(op===&quot;max&quot;)return Math.max.apply(null,n.values.map(function(v){return ev(v,sc);}));
+ if(op===&quot;and&quot;)return n.values.every(function(v){return !!ev(v,sc);});
+ if(op===&quot;or&quot;)return n.values.some(function(v){return !!ev(v,sc);});
+ if(op===&quot;not&quot;)return !ev(n.value,sc);
+ if(op===&quot;round&quot;){var d=n.digits||0,m=Math.pow(10,d),v=ev(n.value,sc);return Math.sign(v)*Math.round(Math.abs(v)*m)/m;}
+ if(op===&quot;floor&quot;){var d=n.digits||0,m=Math.pow(10,d);return Math.floor(ev(n.value,sc)*m+1e-9)/m;}
+ if(op===&quot;ceil&quot;){var d=n.digits||0,m=Math.pow(10,d);return Math.ceil(ev(n.value,sc)*m-1e-9)/m;}
+ if(op===&quot;abs&quot;)return Math.abs(ev(n.value,sc));
+ if(op===&quot;neg&quot;)return -ev(n.value,sc);
+ if(op===&quot;lt&quot;)return ev(n.left,sc)&lt;ev(n.right,sc);
+ if(op===&quot;le&quot;)return ev(n.left,sc)&lt;=ev(n.right,sc);
+ if(op===&quot;gt&quot;)return ev(n.left,sc)&gt;ev(n.right,sc);
+ if(op===&quot;ge&quot;)return ev(n.left,sc)&gt;=ev(n.right,sc);
+ if(op===&quot;eq&quot;)return ev(n.left,sc)===ev(n.right,sc);
+ if(op===&quot;ne&quot;)return ev(n.left,sc)!==ev(n.right,sc);
+ if(op===&quot;if&quot;)return ev(n.cond,sc)?ev(n.then,sc):ev(n.else,sc);
+ if(op===&quot;lookup&quot;){var t=spec.tables[n.table],k=ev(n.key,sc);
+   if(typeof k===&quot;number&quot;)k=String(Math.round(k));
+   if(!(k in t.rows)){if(&quot;default&quot; in t)return t.default;throw new Error(&quot;lookup &quot;+k);}
+   return t.rows[k];}
+ if(op===&quot;lookup2&quot;){var g=spec.tables[n.table],rk=ev(n.row,sc),ck=ev(n.col,sc);
+   if(typeof rk===&quot;number&quot;)rk=Math.round(rk);if(typeof ck===&quot;number&quot;)ck=Math.round(ck);
+   var ri=g.rows.indexOf(rk),ci=g.cols.indexOf(ck);
+   if(ri&lt;0||ci&lt;0){if(&quot;default&quot; in g)return g.default;throw new Error(&quot;lookup2&quot;);}
+   return g.values[ri][ci];}
+ if(op===&quot;bracket&quot;){var bt=spec.tables[n.table],v=ev(n.value,sc),lo=0;
+   for(var i=0;i&lt;bt.rows.length;i++){var r=bt.rows[i];
+     if(r.up_to===null||r.up_to===undefined||v&lt;=r.up_to)return r.fixed+(v-lo)*r.rate;
+     lo=r.up_to;}
+   throw new Error(&quot;bracket&quot;);}
+ if(op===&quot;clamp&quot;){var cv=ev(n.value,sc);
+   if(n.min!==null&amp;&amp;n.min!==undefined)cv=Math.max(cv,ev(n.min,sc));
+   if(n.max!==null&amp;&amp;n.max!==undefined)cv=Math.min(cv,ev(n.max,sc));
+   return cv;}
+ throw new Error(&quot;op &quot;+op);}
+function fmt(v,f){if(typeof v===&quot;boolean&quot;)return v?&quot;예&quot;:&quot;아니오&quot;;
+ if(typeof v!==&quot;number&quot;)return String(v);
+ if(f===&quot;krw&quot;)return Math.floor(v).toLocaleString(&quot;ko-KR&quot;)+&quot;원&quot;;
+ if(f===&quot;usd&quot;)return &quot;$&quot;+v.toLocaleString(&quot;en-US&quot;,{minimumFractionDigits:2,maximumFractionDigits:2});
+ if(f===&quot;hours&quot;)return (Math.round(v*10)/10).toLocaleString(&quot;ko-KR&quot;)+&quot;시간&quot;;
+ if(f===&quot;pct&quot;)return (Math.round(v*10)/10)+&quot;%&quot;;
+ if(f===&quot;raw&quot;)return v.toLocaleString(&quot;ko-KR&quot;);
+ return v.toLocaleString(&quot;ko-KR&quot;);}
+function text(t,sc){return String(t).replace(/\{([a-z][a-z0-9_]*)(?:\|(raw|pct|krw|usd))?\}/g,
+ function(m,name,mod){var v=sc[name];if(mod===&quot;krw&quot;)return fmt(v,&quot;krw&quot;);
+  if(mod===&quot;usd&quot;)return fmt(v,&quot;usd&quot;);if(mod===&quot;pct&quot;)return fmt(v,&quot;pct&quot;);
+  if(mod===&quot;raw&quot;)return String(v);
+  return typeof v===&quot;number&quot;?v.toLocaleString(&quot;ko-KR&quot;):String(v);});}
+function run(){var sc={};
+ spec.inputs.forEach(function(inp){var el=root.querySelector(&quot;[data-calc-key=&#x27;&quot;+inp.key+&quot;&#x27;]&quot;);
+  var raw=el?el.value:inp.default;
+  if(inp.type===&quot;number&quot;){var n=parseFloat(String(raw).replace(/,/g,&quot;&quot;));
+   if(isNaN(n))n=inp.default;
+   if(inp.min!==undefined)n=Math.max(inp.min,n);
+   if(inp.max!==undefined)n=Math.min(inp.max,n);sc[inp.key]=n;}
+  else if(inp.type===&quot;toggle&quot;){sc[inp.key]=(raw===&quot;true&quot;||raw===&quot;1&quot;||raw===&quot;on&quot;);}
+  else{sc[inp.key]=raw;}});
+ var out=root.querySelector(&quot;[data-calc-out]&quot;);
+ try{
+  var gates=spec.eligibility_gates||[];
+  for(var i=0;i&lt;gates.length;i++){if(ev(gates[i].when,sc)){
+   out.innerHTML=&quot;&lt;strong&gt;&quot;+gates[i].reason+&quot;&lt;/strong&gt;&quot;+
+    (gates[i].alternative?&quot;&lt;br&gt;&quot;+gates[i].alternative:&quot;&quot;);return;}}
+  var full={};Object.keys(sc).forEach(function(k){full[k]=sc[k];});
+  var steps=spec.steps||{};
+  Object.keys(steps).forEach(function(k){full[k]=ev(steps[k],full);});
+  var o=spec.outputs,h=&quot;&lt;div style=&#x27;font-size:15px;&#x27;&gt;&quot;+o.headline.label+&quot;&lt;/div&gt;&quot;+
+   &quot;&lt;div style=&#x27;font-size:30px;font-weight:800;&#x27;&gt;&quot;+fmt(ev(o.headline.value,full),o.headline.format)+&quot;&lt;/div&gt;&quot;;
+  (o.rows||[]).forEach(function(r){h+=&quot;&lt;div style=&#x27;display:flex;justify-content:space-between;gap:12px;border-top:1px solid #334155;padding:6px 0;&#x27;&gt;&lt;span&gt;&quot;+r.label+&quot;&lt;/span&gt;&lt;strong&gt;&quot;+fmt(ev(r.value,full),r.format)+&quot;&lt;/strong&gt;&lt;/div&gt;&quot;;});
+  if(o.caution&amp;&amp;(!o.caution.when||ev(o.caution.when,full)))
+   h+=&quot;&lt;p style=&#x27;color:#fde68a;&#x27;&gt;&quot;+text(o.caution.text,full)+&quot;&lt;/p&gt;&quot;;
+  if(o.next_action){h+=&quot;&lt;p&gt;&lt;strong&gt;&quot;+(o.next_action.title||&quot;다음 단계&quot;)+&quot;&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;&quot;+
+   o.next_action.items.map(function(it){return &quot;&lt;li&gt;&quot;+text(it,full)+&quot;&lt;/li&gt;&quot;;}).join(&quot;&quot;)+&quot;&lt;/ul&gt;&quot;;}
+  out.innerHTML=h;
+ }catch(e){out.innerHTML=&quot;&lt;strong&gt;입력값을 다시 확인해 주세요.&lt;/strong&gt;&quot;;}}
+root.querySelectorAll(&quot;select,input&quot;).forEach(function(el){
+ el.addEventListener(&quot;change&quot;,run);el.addEventListener(&quot;input&quot;,run);});
+run();
+})();
+&lt;/script&gt;&lt;/div&gt;
+&lt;figure&gt;&lt;img src=&quot;https://images.pexels.com/photos/6771426/pexels-photo-6771426.jpeg?auto=compress&amp;amp;cs=tinysrgb&amp;amp;h=650&amp;amp;w=940&amp;amp;auto=compress&amp;amp;cs=tinysrgb&amp;amp;w=1200&quot; alt=&quot;Laptop screen with trading charts, calculator app, Euros and Bitcoin coins on desk.&quot; loading=&quot;lazy&quot; style=&quot;width:100%;height:auto;&quot;&gt;&lt;/figure&gt;
+
+&lt;p&gt;여기서 자주 나오는 질문이 &quot;지금 내가 내는 월세 400,000원은 상한 안인가&quot;입니다. 437,500원에서 400,000원을 빼면 37,500원이 남습니다. 즉 현재 월세는 법정 상한보다 월 37,500원 낮은 수준입니다. 반대로 현재 월세 400,000원을 보증금으로 되돌려 환산하면 400,000원 × 12 ÷ 5.25% = 91,428,571원이 됩니다. 월세 40만 원은 보증금 약 9,143만 원과 같은 값이라는 뜻입니다.&lt;/p&gt;
+
+&lt;p&gt;시장이 요구하는 전환율이 법정 상한을 넘는 경우도 자주 생깁니다. 시장에서 전환율 6%를 요구한다면 100,000,000원 × 6% ÷ 12 = 500,000원이 됩니다. 법정 상한 437,500원과 비교하면 월 62,500원 초과입니다. 연간으로 환산하면 75만 원이 넘는 차이지만, 이 숫자는 계약서에 적힌 전환율이 아니라 법이 정한 상한과의 비교값이라는 점을 기억해야 합니다.&lt;/p&gt;
+
+
+
+
+
+&lt;h2&gt;기준금리별·보증금별 시나리오 비교&lt;/h2&gt;
+
+&lt;p&gt;같은 보증금 1억 원이라도 기준금리가 달라지면 상한이 달라집니다. 아래 표는 슬롯 계산 결과를 그대로 옮긴 것입니다.&lt;/p&gt;
+
+&lt;table&gt;
+&lt;caption&gt;보증금 1억 원을 월세로 바꿀 때 기준금리·기간별 법정 상한 월세&lt;/caption&gt;
+&lt;thead&gt;
+&lt;tr&gt;&lt;th&gt;시나리오&lt;/th&gt;&lt;th&gt;법정 상한 월세&lt;/th&gt;&lt;/tr&gt;
+&lt;/thead&gt;
+&lt;tbody&gt;
+&lt;tr&gt;&lt;td&gt;보증금 1억·기준금리 3.25% (상한 5.25%)&lt;/td&gt;&lt;td&gt;437,500원&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td&gt;보증금 1억·기준금리 2.50% (상한 4.50%)&lt;/td&gt;&lt;td&gt;375,000원&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td&gt;보증금 5억·기준금리 3.00% (상한 5.00%)&lt;/td&gt;&lt;td&gt;2,083,333원&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td&gt;보증금 1억·기준금리 9% (상한 10% 적용)&lt;/td&gt;&lt;td&gt;833,333원&lt;/td&gt;&lt;/tr&gt;
+&lt;/tbody&gt;
+&lt;/table&gt;
+&lt;div class=&quot;ocd19-chart ocd19-info_data_strip&quot; data-vp-dataset=&quot;00e1dd83f999&quot; data-vp-intent=&quot;threshold&quot; data-vp-table=&quot;table:57af9f990f38&quot; style=&quot;text-align:left;background:#f8fafc;border:1px solid #e2e8f0;border-radius:12px;padding:18px 20px;margin:26px 0;&quot;&gt;
+&lt;p style=&quot;margin:0 0 4px;font-size:15px;font-weight:700;color:#0f172a;line-height:1.35;&quot;&gt;보증금 1억 원을 월세로 바꿀 때 기준금리·기간별 법정 상한 월세&lt;/p&gt;
+&lt;p style=&quot;margin:0 0 16px;font-size:12.5px;line-height:1.5;color:#64748b;&quot;&gt;한눈에 보기 — 보증금 1억·기준금리 2.50% (상한 4.50%) 375,000원 … 보증금 5억·기준금리 3.00% (상한 5.00%) 2,083,333원&lt;/p&gt;
+&lt;div style=&quot;display:flex;flex-wrap:wrap;gap:8px;&quot;&gt;&lt;div style=&quot;flex:1 1 120px;min-width:0;background:#ffffff;border:1px solid #e3e7e4;border-top:4px solid #d4af37;border-radius:10px;padding:14px 12px;&quot;&gt;&lt;div style=&quot;font-size:22px;font-weight:900;color:#0b3d2e;line-height:1.15;&quot;&gt;2,083,333원&lt;/div&gt;&lt;div style=&quot;font-size:12px;color:#334155;line-height:1.4;margin-top:4px;&quot;&gt;보증금 5억·기준금리 3.00% (상한 5.00%)&lt;/div&gt;&lt;/div&gt;&lt;div style=&quot;flex:1 1 120px;min-width:0;background:#ffffff;border:1px solid #e3e7e4;border-top:4px solid #d4af37;border-radius:10px;padding:14px 12px;&quot;&gt;&lt;div style=&quot;font-size:22px;font-weight:900;color:#0b3d2e;line-height:1.15;&quot;&gt;833,333원&lt;/div&gt;&lt;div style=&quot;font-size:12px;color:#334155;line-height:1.4;margin-top:4px;&quot;&gt;보증금 1억·기준금리 9% (상한 10% 적용)&lt;/div&gt;&lt;/div&gt;&lt;div style=&quot;flex:1 1 120px;min-width:0;background:#ffffff;border:1px solid #e3e7e4;border-top:4px solid #d4af37;border-radius:10px;padding:14px 12px;&quot;&gt;&lt;div style=&quot;font-size:22px;font-weight:900;color:#0b3d2e;line-height:1.15;&quot;&gt;437,500원&lt;/div&gt;&lt;div style=&quot;font-size:12px;color:#334155;line-height:1.4;margin-top:4px;&quot;&gt;보증금 1억·기준금리 3.25% (상한 5.25%)&lt;/div&gt;&lt;/div&gt;&lt;div style=&quot;flex:1 1 120px;min-width:0;background:#ffffff;border:1px solid #e3e7e4;border-top:4px solid #d4af37;border-radius:10px;padding:14px 12px;&quot;&gt;&lt;div style=&quot;font-size:22px;font-weight:900;color:#0b3d2e;line-height:1.15;&quot;&gt;375,000원&lt;/div&gt;&lt;div style=&quot;font-size:12px;color:#334155;line-height:1.4;margin-top:4px;&quot;&gt;보증금 1억·기준금리 2.50% (상한 4.50%)&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;
+&lt;/div&gt;
+
+
+&lt;p&gt;표를 읽는 방법은 세 가지입니다. 첫째, 기준금리 2.50%일 때는 상한이 4.50%여서 월 375,000원이었습니다. 지금 5.25% 구간에서는 같은 보증금이 월 437,500원이 되므로, 기준금리 인상이 임대인에게는 유리하고 임차인에게는 불리하게 작동합니다. 둘째, 보증금 5억 원에 기준금리 3.00%(상한 5.00%)를 적용하면 월 2,083,333원입니다. 보증금이 커지면 상한 월세도 비례해서 커지므로, 고가 전세의 반전세 전환 협상에서는 절대 금액이 훨씬 크게 느껴집니다. 셋째, 기준금리 9%처럼 극단적인 구간에서는 9% + 2% = 11%가 아니라 10% 한도가 적용되어 월 833,333원에서 멈춥니다.&lt;/p&gt;
+&lt;p&gt;자료: 주택임대차보호법 제7조의2·시행령 제9조, &lt;a href=&quot;https://www.bok.or.kr&quot; rel=&quot;nofollow noopener noreferrer&quot;&gt;한국은행 기준금리(2026.11.26 3.25%)&lt;/a&gt;&lt;/p&gt;
+
+
+
+&lt;h2&gt;법정 상한과 시장 전환율이 어긋날 때&lt;/h2&gt;
+&lt;div class=&quot;ocd19-chart ocd19-info_ranking_strip&quot; data-vp-dataset=&quot;3d0b0f199e9e&quot; data-vp-intent=&quot;threshold&quot; data-vp-table=&quot;chart:817a01342c68&quot; style=&quot;text-align:left;background:#f8fafc;border:1px solid #e2e8f0;border-radius:12px;padding:18px 20px;margin:26px 0;&quot;&gt;
+&lt;p style=&quot;margin:0 0 4px;font-size:15px;font-weight:700;color:#0f172a;line-height:1.35;&quot;&gt;보증금 1억 원을 월세로 바꿀 때 기준금리별 월세 상한&lt;/p&gt;
+&lt;p style=&quot;margin:0 0 16px;font-size:12.5px;line-height:1.5;color:#64748b;&quot;&gt;큰 순서대로 순위 — 기준금리 0% (2.00%) 166,666원 … 기준금리 9% (10% 한도) 833,333원&lt;/p&gt;
+&lt;div style=&quot;display:flex;align-items:center;gap:12px;background:#f4e9c8;border:1px solid #e3e7e4;border-radius:10px;padding:10px 14px;margin:0 0 8px;&quot;&gt;&lt;span style=&quot;flex:0 0 auto;font-size:20px;font-weight:900;color:#0b3d2e;&quot;&gt;1&lt;/span&gt;&lt;span style=&quot;flex:1 1 auto;font-size:13.5px;color:#334155;line-height:1.4;&quot;&gt;기준금리 9% (10% 한도)&lt;/span&gt;&lt;span style=&quot;flex:0 0 auto;font-size:15px;font-weight:800;color:#0f172a;white-space:nowrap;&quot;&gt;833,333원&lt;/span&gt;&lt;/div&gt;
+&lt;div style=&quot;display:flex;align-items:center;gap:12px;background:#ffffff;border:1px solid #e3e7e4;border-radius:10px;padding:10px 14px;margin:0 0 8px;&quot;&gt;&lt;span style=&quot;flex:0 0 auto;font-size:20px;font-weight:900;color:#0b3d2e;&quot;&gt;2&lt;/span&gt;&lt;span style=&quot;flex:1 1 auto;font-size:13.5px;color:#334155;line-height:1.4;&quot;&gt;기준금리 3.25% (5.25%)&lt;/span&gt;&lt;span style=&quot;flex:0 0 auto;font-size:15px;font-weight:800;color:#0f172a;white-space:nowrap;&quot;&gt;437,500원&lt;/span&gt;&lt;/div&gt;
+&lt;div style=&quot;display:flex;align-items:center;gap:12px;background:#ffffff;border:1px solid #e3e7e4;border-radius:10px;padding:10px 14px;margin:0 0 8px;&quot;&gt;&lt;span style=&quot;flex:0 0 auto;font-size:20px;font-weight:900;color:#0b3d2e;&quot;&gt;3&lt;/span&gt;&lt;span style=&quot;flex:1 1 auto;font-size:13.5px;color:#334155;line-height:1.4;&quot;&gt;기준금리 2.50% (4.50%)&lt;/span&gt;&lt;span style=&quot;flex:0 0 auto;font-size:15px;font-weight:800;color:#0f172a;white-space:nowrap;&quot;&gt;375,000원&lt;/span&gt;&lt;/div&gt;
+&lt;div style=&quot;display:flex;align-items:center;gap:12px;background:#ffffff;border:1px solid #e3e7e4;border-radius:10px;padding:10px 14px;margin:0 0 8px;&quot;&gt;&lt;span style=&quot;flex:0 0 auto;font-size:20px;font-weight:900;color:#0b3d2e;&quot;&gt;4&lt;/span&gt;&lt;span style=&quot;flex:1 1 auto;font-size:13.5px;color:#334155;line-height:1.4;&quot;&gt;기준금리 0% (2.00%)&lt;/span&gt;&lt;span style=&quot;flex:0 0 auto;font-size:15px;font-weight:800;color:#0f172a;white-space:nowrap;&quot;&gt;166,666원&lt;/span&gt;&lt;/div&gt;
+
+&lt;/div&gt;
+
+
+&lt;p&gt;실무에서 가장 흔한 분쟁은 &quot;주변이 6%인데 왜 5.25%만 받느냐&quot;는 임대인 주장입니다. 법 제7조의2는 시장 관행이 아니라 상한을 정하는 규정이므로, 시장 전환율이 6%라도 보증금 전환 부분에는 5.25%가 적용됩니다. 앞서 본 대로 월 500,000원과 437,500원의 차이, 월 62,500원이 초과분입니다.&lt;/p&gt;
+
+&lt;p&gt;다만 주의할 점이 있습니다. 이 상한은 보증금의 전부 또는 일부를 월 단위 차임으로 전환할 때 적용되는 규정입니다. 이미 월세가 붙어 있는 계약에서 월세를 올리는 증액청구는 별도 규정(약정 차임등의 1/20)이 적용되므로, 두 한도를 섞어 계산하면 안 됩니다. 또한 상가·오피스텔처럼 주택이 아닌 임대차에는 이 조항이 적용되지 않습니다. 주택임대차보호법의 적용 대상인지부터 확인하는 것이 첫 단계입니다.&lt;/p&gt;
+
+&lt;p&gt;또 하나, 상한은 &quot;초과할 수 없다&quot;는 최대치이지 &quot;이 비율로 정해야 한다&quot;는 강제 규정이 아닙니다. 임대인과 임차인이 5.25%보다 낮은 비율로 합의하는 것은 얼마든지 가능합니다. 협상에서는 상한이 기준선이고, 그 아래에서 얼마를 더 깎아내는지가 실제 결과를 만듭니다.&lt;/p&gt;
+
+&lt;h2&gt;계산기로 직접 확인하는 방법&lt;/h2&gt;
+
+&lt;p&gt;종이와 계산기로도 충분히 확인할 수 있지만, 입력값이 네 개면 결과가 일곱 줄로 갈라지므로 전용 계산기를 쓰는 편이 빠릅니다. 전월세 전환율 계산기에 넣는 값은 보증금(월세로 전환할 금액), 한국은행 기준금리, 현재 월세(비교용), 시장에서 요구하는 전환율 네 가지입니다.&lt;/p&gt;
+
+&lt;p&gt;기본값은 보증금 100,000,000원, 기준금리 3.25%, 현재 월세 400,000원, 시장 전환율 5.00%입니다. 이 값을 그대로 넣으면 법정 전환율 5.25%, 법정 상한 월세 437,500원, 연간 월세 상한액 5,250,000원, 현재 월세와의 차이 37,500원, 현재 월세의 보증금 환산액 91,428,571원, 시장 요구 전환율로 계산한 월세 416,666원, 법정 상한 초과분 0원이 나옵니다. 시장 전환율을 6.00%로 바꾸면 시장 요구 월세가 500,000원으로 올라가고 초과분 62,500원이 표시됩니다.&lt;/p&gt;
+
+&lt;p&gt;계산기 로직은 이렇게 고정되어 있습니다. 법정 전환율 = 기준금리 + 2%, 단 최대 10%. 월세 상한 = 보증금 × 전환율 ÷ 12(원 미만 버림). 연간 월세 = 월세 상한 × 12. 현재 월세와의 차이 = 월세 상한 − 현재 월세. 보증금 환산액 = 현재 월세 × 12 ÷ 전환율. 시장 요구 월세 = 보증금 × 시장 전환율 ÷ 12. 초과분 = 시장 요구 월세 − 월세 상한(음수면 0).&lt;/p&gt;
+&lt;figure&gt;&lt;img src=&quot;https://images.pexels.com/photos/40996025/pexels-photo-40996025.jpeg?auto=compress&amp;amp;cs=tinysrgb&amp;amp;h=650&amp;amp;w=940&amp;amp;auto=compress&amp;amp;cs=tinysrgb&amp;amp;w=1200&quot; alt=&quot;Indonesian rupiah and US dollar notes displayed on a dark backdrop, symbolizing currency exchange.&quot; loading=&quot;lazy&quot; style=&quot;width:100%;height:auto;&quot;&gt;&lt;/figure&gt;
+
+
+
+&lt;h2&gt;협상 전에 준비할 것 — 다음 단계&lt;/h2&gt;
+
+&lt;p&gt;계산 결과를 들고 협상 자리에 앉기 전에, 아래 항목을 순서대로 처리하는 것이 좋습니다.&lt;/p&gt;
+
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;등본·계약서 확인:&lt;/strong&gt; 주택임대차보호법 적용 대상 주택인지, 상가·오피스텔이 아닌지 확인합니다. 계약서에 적힌 보증금과 월세, 전환 협의 중인 금액을 한 장에 정리합니다.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;한국은행 기준금리 확인:&lt;/strong&gt; 한국은행 공시 기준금리가 2026년 11월 26일 3.25%인지 확인하고, 인상 이력(2026년 7월 16일 2.75%, 8월 27일 3.00%, 11월 26일 3.25%)을 메모해 둡니다. 기준금리가 바뀌면 상한도 바뀝니다.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;계산기 입력·결과 캡처:&lt;/strong&gt; 보증금, 기준금리, 현재 월세, 시장 전환율을 넣고 법정 상한 월세, 연간 상한액, 초과분을 캡처해 협상 근거로 보관합니다.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;초과분 서면 통지:&lt;/strong&gt; 시장 요구 월세가 법정 상한을 넘으면, 계산 결과를 첨부해 조정을 요청하는 내용을 문자나 내용증명으로 남깁니다. 구두 협의만으로는 나중에 다툴 근거가 약합니다.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;분쟁 시 공식 창구:&lt;/strong&gt; 협의가 결렬되면 주택임대차분쟁조정위원회 조정 신청 또는 대한법률구조공단 상담을 검토합니다. 관할 주민센터의 임대차 상담 창구에서 1차 확인을 받는 방법도 있습니다.&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;p&gt;이 목록에서 가장 먼저 할 일은 계산기 입력입니다. 보증금과 기준금리 3.25%만 넣어도 법정 상한 월세가 바로 나오고, 현재 월세를 함께 넣으면 차이 37,500원처럼 협상에서 바로 쓸 수 있는 숫자가 나옵니다. 시장 전환율 칸에 상대가 제시한 비율을 넣으면 초과분까지 한 번에 확인할 수 있으니, 계약서를 펴기 전에 먼저 계산기부터 열어 두는 것이 순서입니다.&lt;/p&gt;
+
+
+
+&lt;h2&gt;자주 묻는 질문&lt;/h2&gt;
+
+&lt;h3&gt;Q1. 기준금리가 또 오르면 상한은 얼마가 되나요?&lt;/h3&gt;
+&lt;p&gt;상한은 기준금리 + 2%이고 최대 10%입니다. 기준금리 3.25%면 5.25%이고, 기준금리가 8%를 넘으면 10% 한도에 걸립니다. 계산기의 기준금리 칸에 새 금리를 넣으면 상한과 월세가 다시 계산됩니다.&lt;/p&gt;
+
+&lt;h3&gt;Q2. 전세를 반전세로 바꿀 때 보증금 전부에 상한이 적용되나요?&lt;/h3&gt;
+&lt;p&gt;법 제7조의2는 보증금의 전부 또는 일부를 월 단위 차임으로 전환하는 경우를 다룹니다. 1억 원 중 일부만 월세로 돌려도 그 전환 부분에 상한이 적용됩니다. 계산기에서는 월세로 전환할 금액만 보증금 칸에 넣으면 됩니다.&lt;/p&gt;
+
+&lt;h3&gt;Q3. 시장 전환율이 6%인데 계약서에 6%로 적혀 있으면 어떻게 되나요?&lt;/h3&gt;
+&lt;p&gt;법정 상한은 5.25%이므로, 보증금 전환 부분에 대해서는 상한을 넘는 비율을 그대로 적용하기 어렵습니다. 1억 원 기준으로 시장 요구 월세 500,000원과 상한 437,500원의 차이, 월 62,500원이 초과분으로 계산됩니다.&lt;/p&gt;
+
+&lt;h3&gt;Q4. 월세 증액도 같은 5.25% 상한을 받나요?&lt;/h3&gt;
+&lt;p&gt;아닙니다. 증액청구 한도는 약정 차임등의 1/20로 따로 정해져 있습니다. 전월세 전환율 상한은 보증금을 월세로 바꿀 때 적용되는 규정이므로, 두 한도를 섞어 계산하지 않도록 주의해야 합니다.&lt;/p&gt;
+
+&lt;h3&gt;Q5. 상가나 오피스텔도 적용되나요?&lt;/h3&gt;
+&lt;p&gt;주택임대차보호법 제7조의2는 주택이 아닌 임대차에는 적용되지 않습니다. 상가·오피스텔 계약은 별도 규정을 확인해야 합니다.&lt;/p&gt;
+
+
+
+&lt;p&gt;정리하면 이번 달 기준선은 5.25%, 보증금 1억 원 기준 월 437,500원입니다. 이 숫자를 외우는 것보다, 지금 내 보증금과 현재 월세를 계산기에 넣어 내 계약의 상한과 초과분을 직접 확인하는 것이 다음 행동입니다.&lt;/p&gt;
+
+&lt;h2&gt;함께 보면 좋은 글&lt;/h2&gt;&lt;p&gt;아래 글도 함께 확인해 보세요.&lt;/p&gt;&lt;ul style=&quot;margin:1em 0;padding:14px 16px;background:#f8fafc;border:1px solid #dbe4f0;border-radius:12px;&quot;&gt;&lt;li&gt;&lt;a href=&quot;https://cashpond.kr/entry/bank-of-korea-raises-base-rate-to-3-25&quot;&gt;한국은행 기준금리 3.25% 인상, 내 대출이자에 미치는 영향&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://cashpond.kr/entry/2026-minimum-wage-monthly-pay-calculator&quot;&gt;2026 최저임금 월급 계산: 시급 10,320원, 209시간, 연장수당까지 실수령 기준&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;</description>
+    <category>대출·청약·부동산</category>
+    <pubDate>Mon, 21 Dec 2026 06:01:14 +0900</pubDate>
+  </item>
   <item>
     <title>월세 세액공제 2026: 총급여 5,500만 이하 17%·8,000만 이하 15%, 최대 170만 원</title>
     <link>https://cashpond.kr/entry/2026-monthly-rent-tax-credit-17-15-percent-calculator</link>
@@ -7560,213 +7792,7 @@ run();
     <category>생활금융·지원금</category>
     <pubDate>Mon, 07 Dec 2026 01:59:34 +0900</pubDate>
   </item>
-  <item>
-    <title>뉴스 환율과 환전 환율이 다른 이유: 오후 3시 고시와 24시간 외환시장 구조</title>
-    <link>https://cashpond.kr/entry/understanding-exchange-rates-and-market-structure</link>
-    <guid isPermaLink="true">https://cashpond.kr/entry/understanding-exchange-rates-and-market-structure</guid>
-    <description>&lt;h2&gt;뉴스 환율과 환전 환율이 다른 이유: 오후 &lt;a href=&quot;https://www.bok.or.kr/portal/bbs/B0000218/view.do?menuNo=200147&amp;nttId=10017498&amp;pageIndex=2&amp;searchOptn2=05&quot; rel=&quot;nofollow noopener noreferrer&quot;&gt;3&lt;/a&gt;시 고시와 &lt;a href=&quot;https://www.bok.or.kr/portal/bbs/B0000218/view.do?menuNo=200147&amp;nttId=10017498&amp;pageIndex=2&amp;searchOptn2=05&quot; rel=&quot;nofollow noopener noreferrer&quot;&gt;24&lt;/a&gt;시간 외환시장 구조&lt;/h2&gt;
-&lt;blockquote style=&quot;margin:1.5em 0;padding:16px 18px;background:#f3f6fb;border-left:4px solid #2563eb;border-radius:0 12px 12px 0;&quot;&gt;&lt;p style=&quot;margin:0&quot;&gt;환율은 금리와 무역 조건 등 여러 요인에 따라 움직이며, 미국의 금리 정책과 관세 정책도 달러와 환율에 영향을 준다. 미국 금리 안정화 전략과 관세 정책의 상호작용을 다룬 이 사이트의 관련 글은 금리와 달러의 움직임을 함께 읽는 데 참고가 된다. 이 기사는 고시 시점과 결정 방식을 설명할 뿐, 세금 신고나 연금 수령에 어떤 환율을 써야 하는지는 다루지 않으므로, 행정 절차에 적용할 환율은 해당 절차의 안내를 따로 확인해야 한다.&lt;/p&gt;&lt;/blockquote&gt;
-&lt;p&gt;뉴스에서 본 환율과 실제로 환전할 때 적용되는 환율이 다른 이유는 기준환율이 정해지는 방식에 있다. 한국은행 경제교육 게시물에 따르면 기준환율은 오후 3시에 고시되며, 중개회사를 통해 오전 9시부터 오후 3시까지 이뤄진 은행 간 거래 가격으로 정해진다. 외환시장은 24시간 운영되지만, 계약일로부터 2일 이내에 결제가 이뤄지면 현물환이고 그 이후는 선물환이다. 전자중개시스템은 2002년 10월부터 중개회사를 통한 거래에 쓰이고 있다. 이 글은 한국은행이 2013년 1월 14일에 게시한 13년 전 자료를 바탕으로 환율 시점과 외환시장 구조를 정리한다.&lt;/p&gt;
 
-&lt;h2&gt;핵심 요약&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;기준환율은 오후 3시에 고시된다. 고시되는 가격은 중개회사를 통해 오전 9시부터 오후 3시까지 이뤄진 은행 간 거래 가격이다.&lt;/li&gt;
-&lt;li&gt;외환시장은 24시간 운영된다. 원화는 서울뿐 아니라 도쿄, 런던, 뉴욕 등 전 세계 외환시장에서 거래된다.&lt;/li&gt;
-&lt;li&gt;계약일로부터 2일 이내에 결제가 이뤄지면 현물환, 그 이후는 선물환이다.&lt;/li&gt;
-&lt;li&gt;중개회사를 통한 거래에는 2002년 10월부터 전자중개시스템이 활용되고 있다.&lt;/li&gt;
-&lt;li&gt;근거 자료는 한국은행 경제교육 게시물로, 등록일은 2013년 1월 14일이다. 조회수는 보강 시점에 다시 확인한 24,326회이며 수시로 변하는 수치이다. 담당부서는 경제교육기획팀이며 연락처는 02-759-5321이다.&lt;/li&gt;
-&lt;/ul&gt;
-
-&lt;img src=&quot;https://upload.wikimedia.org/wikipedia/commons/8/8e/Bank_of_Korea_20070103.jpg&quot; alt=&quot;한국은행 본점 건물(서울)&quot; /&gt;
-&lt;p&gt;사진: 한국은행 본점 건물(서울). 출처: Wikimedia Commons, File:Bank of Korea 20070103.jpg, 퍼블릭 도메인.&lt;/p&gt;
-
-&lt;h2&gt;24시간 돌아가는 외환시장과 오후 3시 고시&lt;/h2&gt;
-&lt;p&gt;외환시장은 24시간 거래가 이뤄지는 세계적인 시장이다. 한국은행 경제교육 게시물은 외환시장에서는 24시간 거래가 이뤄지는데도 오후 3시에 환율이 고시되기 때문에 헷갈릴 수 있다고 설명한다. 원화도 서울뿐 아니라 도쿄, 런던, 뉴욕 등 전 세계 외환시장에서 거래되고 있다. 시장이 밤낮없이 이어진다는 점이 곧 모든 거래가 같은 방식으로 이뤄진다는 뜻은 아니다. 외환시장에서는 대부분의 거래가 제한된 참여자들에 의해 장외에서 이뤄진다. 장외시장에서는 수요와 공급 조건이 맞으면 언제 어디서든 거래가 성립한다. 이 구조를 알아야 뉴스 환율과 환전 환율이 왜 다른지 이해할 수 있다.&lt;/p&gt;
-&lt;p&gt;24시간 운영과 오후 3시 고시는 서로 다른 차원의 개념이다. 24시간 운영은 시장이 어떻게 돌아가는지를 설명하고, 오후 3시 고시는 그날의 기준이 되는 가격이 언제 어떻게 정해지는지를 설명한다. 시장이 계속 열려 있다고 해서 기준환율이 실시간으로 바뀌는 것은 아니며, 기준환율은 정해진 시간대의 거래 가격으로 정해진다. 이 개념들을 섞으면 환율 시점을 잘못 읽게 된다.&lt;/p&gt;
-&lt;p&gt;장외시장과 장내시장의 구분도 함께 알아야 한다. 외환시장의 대부분의 거래는 장외에서 이뤄지며, 장외시장에서는 수요와 공급 조건이 맞으면 언제 어디서든 거래가 성립한다. 반면 일부 외환파생상품은 주식처럼 별도의 구조로 만들어져 거래소, 즉 장내시장에서 거래되기도 한다. 같은 외환시장이라는 이름 아래에서도 거래가 이뤄지는 장소와 방식이 다르므로, 환율이라는 숫자 하나만으로는 시장의 구조를 다 알 수 없다. 원화가 서울뿐 아니라 도쿄, 런던, 뉴욕 등 전 세계 외환시장에서 거래된다는 점도 같은 맥락이다. 거래 장소가 여러 곳으로 나뉘어 있다는 사실이 곧 시장이 24시간 이어지는 이유이다.&lt;/p&gt;
-
-&lt;table border=&quot;1&quot;&gt;
-&lt;tr&gt;
-&lt;th&gt;구분&lt;/th&gt;
-&lt;th&gt;24시간 시장 운영&lt;/th&gt;
-&lt;th&gt;오후 3시 기준환율&lt;/th&gt;
-&lt;/tr&gt;
-&lt;tr&gt;
-&lt;td&gt;설명하는 것&lt;/td&gt;
-&lt;td&gt;시장이 어떻게 돌아가는지&lt;/td&gt;
-&lt;td&gt;기준 가격이 언제 어떻게 정해지는지&lt;/td&gt;
-&lt;/tr&gt;
-&lt;tr&gt;
-&lt;td&gt;시간 개념&lt;/td&gt;
-&lt;td&gt;24시간 연속 거래&lt;/td&gt;
-&lt;td&gt;오후 3시 고시&lt;/td&gt;
-&lt;/tr&gt;
-&lt;tr&gt;
-&lt;td&gt;가격의 근거&lt;/td&gt;
-&lt;td&gt;전 세계 시장의 거래&lt;/td&gt;
-&lt;td&gt;오전 9시부터 오후 3시까지 중개회사 경유 은행 간 거래 가격&lt;/td&gt;
-&lt;/tr&gt;
-&lt;tr&gt;
-&lt;td&gt;읽는 법&lt;/td&gt;
-&lt;td&gt;환전 시점의 실시간 가격을 따로 확인할 것&lt;/td&gt;
-&lt;td&gt;고시 가격과 실제 거래 가격을 구분할 것&lt;/td&gt;
-&lt;/tr&gt;
-&lt;/table&gt;
-&lt;figure&gt;&lt;img src=&quot;https://lh3.googleusercontent.com/d/1p-mmcbZQTvrdP0_KopWf1JurLVIJ8e1w&quot; alt=&quot;차트: 은행 간 거래 시간대와 24시간 외환시장 구조 — 중개회사를 통한 은행 간 거래는 오전 9시부터 오후 3시까지 6시간 동안 이뤄지며, 나머지 18시간에도 전 세계 외환시장에서는 거래가 이어진다. 6시간과 18시간은 한국은행 경제교육 게시물의 거래 시간대를 시간 수로 정리한 것이다.&quot; loading=&quot;lazy&quot; referrerpolicy=&quot;no-referrer&quot; style=&quot;width:100%;height:auto;&quot;&gt;&lt;figcaption&gt;중개회사를 통한 은행 간 거래는 오전 9시부터 오후 3시까지 6시간 동안 이뤄지며, 나머지 18시간에도 전 세계 외환시장에서는 거래가 이어진다. 6시간과 18시간은 한국은행 경제교육 게시물의 거래 시간대를 시간 수로 정리한 것이다.&lt;br&gt;자료: 한국은행 경제교육 &amp;#x27;뉴스에서 알려준 환율, 환전때 환율과 왜 다르지?&amp;#x27;&lt;/figcaption&gt;&lt;/figure&gt;
-
-&lt;h2&gt;기준환율은 어떻게 정해지나&lt;/h2&gt;
-&lt;p&gt;오후 3시에 발표되는 기준환율은 어디서 결정된 것일까. 한국은행 경제교육 게시물에 따르면, 이 가격은 장외시장인 은행 간 시장 중에서도 중개회사를 통해 오전 9시부터 오후 3시까지 이뤄진 거래가격을 말한다. 즉 기준환율은 하루 종일 거래된 모든 가격의 평균이 아니라, 정해진 시간대에 중개회사를 거친 은행 간 거래에서 형성된 가격이다. 이 시간대를 벗어난 거래 가격은 그날의 기준환율에 반영되지 않는다. 환전할 때 적용되는 환율이 뉴스에서 본 기준환율과 다른 것은 이 때문이다. 실제 환전 가격에는 거래 시점의 시장 가격과 은행의 스프레드, 수수료가 함께 반영된다.&lt;/p&gt;
-&lt;p&gt;환율은 금리와 무역 조건 등 여러 요인에 따라 움직이며, 미국의 금리 정책과 관세 정책도 달러와 환율에 영향을 준다. &lt;a href=&quot;https://cashpond.kr/entry/us-rate-strategy-vs-tariff-risk-2025&quot;&gt;미국 금리 안정화 전략과 관세 정책의 상호작용&lt;/a&gt;을 다룬 이 사이트의 관련 글은 금리와 달러의 움직임을 함께 읽는 데 참고가 된다. 이 기사는 고시 시점과 결정 방식을 설명할 뿐, 세금 신고나 연금 수령에 어떤 환율을 써야 하는지는 다루지 않으므로, 행정 절차에 적용할 환율은 해당 절차의 안내를 따로 확인해야 한다.&lt;/p&gt;
-&lt;p&gt;기준환율과 실제 거래 가격을 구분하는 습관이 중요한 이유는, 두 가격이 정해지는 기준이 다르기 때문이다. 기준환율은 정해진 시간대에 중개회사를 거친 은행 간 거래 가격에서 정해지지만, 실제 환전 가격은 거래를 실행하는 시점의 시장 가격을 바탕으로 정해진다. 같은 날이라도 거래 시점에 따라 적용 가격이 달라질 수 있으며, 고시된 가격을 보고 환전 가격을 그대로 예상하면 어긋날 수 있다. 뉴스가 전하는 환율이 기준환율인지, 거래 시점의 시장 가격인지부터 확인하는 것이 순서이다.&lt;/p&gt;
-
-&lt;img src=&quot;https://upload.wikimedia.org/wikipedia/commons/8/83/Korea_Banknotes_-_1000_Won_and_10000_Won.jpg&quot; alt=&quot;원화 지폐&quot; /&gt;
-&lt;p&gt;사진: 원화 지폐. 출처: Wikimedia Commons, File:Korea Banknotes - 1000 Won and 10000 Won.jpg, 한국은행 발행 지폐 사진, 라이선스 표기: South Korean currency.&lt;/p&gt;
-
-
-&lt;p&gt;위 차트는 은행 간 거래가 집중되는 시간대를 보여준다. 중개회사를 통한 은행 간 거래는 오전 9시부터 오후 3시까지 6시간 동안 이뤄지며, 나머지 18시간에도 전 세계 외환시장에서는 거래가 이어진다. 6시간과 18시간은 게시물의 거래 시간대를 시간 수로 정리한 것이다.&lt;/p&gt;
-
-&lt;table border=&quot;1&quot;&gt;
-&lt;tr&gt;
-&lt;th&gt;항목&lt;/th&gt;
-&lt;th&gt;수치&lt;/th&gt;
-&lt;th&gt;게시물의 설명&lt;/th&gt;
-&lt;/tr&gt;
-&lt;tr&gt;
-&lt;td&gt;기준환율 고시&lt;/td&gt;
-&lt;td&gt;오후 3시&lt;/td&gt;
-&lt;td&gt;오후 3시에 환율이 고시된다&lt;/td&gt;
-&lt;/tr&gt;
-&lt;tr&gt;
-&lt;td&gt;은행 간 거래 시간&lt;/td&gt;
-&lt;td&gt;오전 9시부터 오후 3시까지&lt;/td&gt;
-&lt;td&gt;중개회사를 통해 이뤄진 거래가격이 기준환율이 된다&lt;/td&gt;
-&lt;/tr&gt;
-&lt;tr&gt;
-&lt;td&gt;현물환 결제 기한&lt;/td&gt;
-&lt;td&gt;계약일로부터 2일 이내&lt;/td&gt;
-&lt;td&gt;2일 이내에 결제가 이뤄지면 현물환이다&lt;/td&gt;
-&lt;/tr&gt;
-&lt;tr&gt;
-&lt;td&gt;전자중개시스템 도입&lt;/td&gt;
-&lt;td&gt;2002년 10월부터&lt;/td&gt;
-&lt;td&gt;중개회사를 통한 거래에 전자중개시스템을 활용한다&lt;/td&gt;
-&lt;/tr&gt;
-&lt;tr&gt;
-&lt;td&gt;근거 자료 등록일&lt;/td&gt;
-&lt;td&gt;2013년 1월 14일&lt;/td&gt;
-&lt;td&gt;한국은행 경제교육 게시물의 등록일이다&lt;/td&gt;
-&lt;/tr&gt;
-&lt;tr&gt;
-&lt;td&gt;게시물 조회수&lt;/td&gt;
-&lt;td&gt;24,326회&lt;/td&gt;
-&lt;td&gt;보강 시점에 다시 확인한 값이며 수시로 변한다&lt;/td&gt;
-&lt;/tr&gt;
-&lt;/table&gt;
-
-&lt;h2&gt;2002년 10월부터 바뀐 거래 방식: 전자중개시스템&lt;/h2&gt;
-&lt;p&gt;우리나라는 2002년 10월부터 중개회사를 통한 거래에 전자중개시스템을 활용하고 있다. 이 시스템에서는 은행 딜러가 전용단말기에 직접 매매 주문을 입력하면 중개회사 전산망을 통해 거래가 자동적으로 체결된다. 그 전에는 딜링기기, 텔렉스, 팩시밀리, 전화 등 통신기기를 이용해 거래했다. 전자중개시스템은 중개회사를 통한 거래에 적용되는 방식이다. 게시물은 중개회사를 통한 거래에 대해서만 전자중개시스템 활용을 말하고 있으며, 그 밖의 거래까지 같은 방식이라고 단정할 근거는 이 게시물에 없다.&lt;/p&gt;
-&lt;p&gt;전자중개시스템의 도입 시점을 아는 것은 시장 구조를 이해하는 데 도움이 된다. 2002년 10월 이후 중개회사를 통한 은행 간 거래는 전산망을 통해 체결되는 구조가 되었고, 이는 오전 9시부터 오후 3시까지의 거래 시간대와 함께 오늘의 은행 간 시장 구조를 이룬다. 다만 이 게시물만으로는 전자중개시스템이 거래 가격이나 스프레드에 어떤 영향을 주는지까지는 알 수 없으므로, 그 부분은 별도의 자료로 확인해야 한다.&lt;/p&gt;
-&lt;p&gt;거래 방식이 바뀐 배경에는 거래 상대방을 직접 만나지 않고도 거래를 성사시켜야 한다는 외환시장의 특성이 있다. 전 세계에서 거래되는 통화를 모두 만나서 거래할 수는 없으므로, 통신기기를 이용해 거래해 왔다. 전자중개시스템은 이 흐름을 이어받은 것으로, 은행 딜러가 전용단말기에 직접 매매 주문을 입력하면 중개회사 전산망을 통해 거래가 자동적으로 체결될 수 있게 해준다. 거래 방식의 변화는 시장 구조를 설명하는 자료이지, 거래 가격이나 환율 수준을 예측하는 자료가 아니므로, 도입 시점을 가격 전망의 근거로 삼아서는 안 된다.&lt;/p&gt;
-
-&lt;h2&gt;현물환과 선물환은 2일로 갈린다&lt;/h2&gt;
-&lt;p&gt;외환시장에서는 결제 시점에 따라 거래를 구분한다. 한국은행 경제교육 게시물에 따르면 계약일로부터 2일 이내에 결제가 이뤄지면 현물환, 그 이후는 선물환으로 정해두고 있다. 다른 나라와의 시차 등으로 결제일을 무조건 당일로 하기는 어렵기 때문에 2일이라는 기준을 둔 것이다. 계약일로부터 2일 이내에 결제가 이뤄지는지가 현물환인지 선물환인지를 가르는 기준이다.&lt;/p&gt;
-&lt;p&gt;스와프 거래는 현물환과 선물환 거래를 합해 놓은 것이다. 현물환과 선물환을 구분하는 기준은 결제 시점이므로, 송금이나 환전을 계획할 때는 계약일과 결제일 사이의 간격을 먼저 확인하는 것이 순서이다. 이 게시물에는 주말이나 공휴일이 낀 경우 결제일을 어떻게 계산하는지가 나와 있지 않으므로, 실제 거래에서는 거래 은행의 안내를 확인해야 한다.&lt;/p&gt;
-
-&lt;table border=&quot;1&quot;&gt;
-&lt;tr&gt;
-&lt;th&gt;거래 유형&lt;/th&gt;
-&lt;th&gt;결제 완료 기준&lt;/th&gt;
-&lt;th&gt;게시물의 설명&lt;/th&gt;
-&lt;/tr&gt;
-&lt;tr&gt;
-&lt;td&gt;현물환&lt;/td&gt;
-&lt;td&gt;계약일로부터 2일 이내 결제&lt;/td&gt;
-&lt;td&gt;2일 이내에 결제가 이뤄지면 현물환이다&lt;/td&gt;
-&lt;/tr&gt;
-&lt;tr&gt;
-&lt;td&gt;선물환&lt;/td&gt;
-&lt;td&gt;계약일로부터 2일 이후 결제&lt;/td&gt;
-&lt;td&gt;2일 이후는 선물환으로 정해두고 있다&lt;/td&gt;
-&lt;/tr&gt;
-&lt;tr&gt;
-&lt;td&gt;스와프&lt;/td&gt;
-&lt;td&gt;현물환과 선물환을 합한 거래&lt;/td&gt;
-&lt;td&gt;현물환과 선물환 거래를 합해 놓은 것이다&lt;/td&gt;
-&lt;/tr&gt;
-&lt;/table&gt;
-
-&lt;p&gt;결제 시점을 기준으로 거래를 구분하는 방식은 외환시장의 관행에서 온 것이다. 다른 나라와의 시차 등으로 결제일을 무조건 당일로 하기는 어렵기 때문에, 계약일로부터 2일 이내에 결제가 이뤄지면 현물환으로 정해두고 있다. 이 기준은 결제일을 정하는 약속에 가깝다. 계약을 맺은 날과 돈이 실제로 오가는 날이 다를 수 있다는 점을 전제로, 그 간격이 2일 이내인지 아닌지로 거래의 성격을 나누는 것이다. 송금 일정을 짤 때도 계약일과 결제일을 따로 적어 두는 것이 이 구분을 실무에 적용하는 방법이다.&lt;/p&gt;
-
-&lt;h2&gt;한국거래소에 상장된 통화 파생상품&lt;/h2&gt;
-&lt;p&gt;일부 외환파생상품은 주식처럼 별도의 구조로 만들어져 거래소, 즉 장내시장에서 거래되기도 한다. 우리나라에도 통화선물 및 일부 통화옵션이 한국거래소에 상장돼 거래되고 있다. 장내시장의 상품은 표준화된 조건으로 거래된다는 점에서, 은행 간 장외시장에서 개별 조건으로 이뤄지는 거래와 구분된다. 통화선물과 일부 통화옵션이 상장돼 있다는 사실 자체는 게시물에 나와 있지만, 각 상품의 계약 규모나 만기일 같은 세부 조건은 이 게시물에 나와 있지 않으므로 한국거래소의 상품 안내를 따로 확인해야 한다.&lt;/p&gt;
-&lt;p&gt;달러를 둘러싼 구조 변화에 대한 논의도 환율을 읽는 배경이 된다. &lt;a href=&quot;https://cashpond.kr/entry/stablecoin-us-debt-dollar-future&quot;&gt;달러의 미래와 스테이블코인&lt;/a&gt;을 다룬 이 사이트의 관련 글은 달러의 지위가 어떻게 논의되는지를 정리하고 있다. 통화 파생상품이 상장돼 거래된다는 사실과 달러의 지위에 대한 논의는 서로 다른 층위의 이야기이므로, 환율 시점을 확인할 때는 게시물의 사실과 시장의 논의를 구분해 읽어야 한다.&lt;/p&gt;
-&lt;p&gt;장내시장과 장외시장을 구분하면 통화 파생상품의 위치가 분명해진다. 통화선물과 일부 통화옵션은 한국거래소라는 장내시장에 상장돼 거래되며, 은행 간 외환 거래는 장외시장에서 이뤄진다. 상장 상품은 거래소의 틀 안에서 거래된다는 점에서, 개별 조건으로 이뤄지는 장외 거래와 성격이 다르다. 다만 상장돼 있다는 사실만으로 어떤 상품이 개인의 상황에 맞는지까지 판단할 수는 없으므로, 상품의 세부 조건은 한국거래소의 안내를 따로 확인해야 한다.&lt;/p&gt;
-
-&lt;table border=&quot;1&quot;&gt;
-&lt;tr&gt;
-&lt;th&gt;구분&lt;/th&gt;
-&lt;th&gt;거래 시장&lt;/th&gt;
-&lt;th&gt;주요 특징&lt;/th&gt;
-&lt;/tr&gt;
-&lt;tr&gt;
-&lt;td&gt;은행 간 거래&lt;/td&gt;
-&lt;td&gt;장외시장&lt;/td&gt;
-&lt;td&gt;중개회사를 통해 오전 9시부터 오후 3시까지 거래되며, 이 가격으로 기준환율이 정해진다&lt;/td&gt;
-&lt;/tr&gt;
-&lt;tr&gt;
-&lt;td&gt;통화선물 및 일부 통화옵션&lt;/td&gt;
-&lt;td&gt;한국거래소 장내시장&lt;/td&gt;
-&lt;td&gt;상장돼 거래되며 표준화된 조건으로 거래된다&lt;/td&gt;
-&lt;/tr&gt;
-&lt;tr&gt;
-&lt;td&gt;현물 외환&lt;/td&gt;
-&lt;td&gt;은행 간 시장&lt;/td&gt;
-&lt;td&gt;계약일로부터 2일 이내에 결제가 이뤄지면 현물환이다&lt;/td&gt;
-&lt;/tr&gt;
-&lt;/table&gt;
-
-&lt;h2&gt;미국 동부 시간으로 보면 몇 시인가&lt;/h2&gt;
-&lt;p&gt;오후 3시는 한국 시간 기준이다. 한국 시간 오후 3시는 미국 동부 표준시 기준 오전 1시, 일광절약시간제 적용 시 오전 2시에 해당한다. 미국에서 기준환율 고시 시점을 기다린다면 밤사이 시간이라는 점을 염두에 둬야 한다. 이 환산은 한국 시간과 미국 동부 시간의 시차에서 도출한 것이며, 게시물의 고시 시점과 함께 읽어야 한다.&lt;/p&gt;
-&lt;p&gt;이 게시물의 담당부서는 경제교육기획팀이며 연락처는 02-759-5321이다. 경제교육기획팀은 이 게시물의 담당부서이지, 스팟 거래 문의를 받는 창구가 아니다. 게시물 내용에 대한 문의는 담당부서를 통해 확인할 수 있으나, 개별 거래 조건이나 결제일 계산은 거래 은행에 확인하는 것이 맞다.&lt;/p&gt;
-&lt;p&gt;고시 시점을 확인할 때는 한국 시간과 미국 동부 시간의 시차를 함께 적어 두는 것이 실수를 줄인다. 한국 시간 오후 3시는 미국 동부 표준시 기준 오전 1시이며, 일광절약시간제가 적용되는 기간에는 오전 2시가 된다. 같은 고시라도 계절에 따라 미국 현지 시각이 달라지므로, 달력에 고시 시점을 적을 때는 표준시와 일광절약시간제를 구분해 적어야 한다.&lt;/p&gt;
-
-&lt;table border=&quot;1&quot;&gt;
-&lt;tr&gt;
-&lt;th&gt;기준&lt;/th&gt;
-&lt;th&gt;시각&lt;/th&gt;
-&lt;/tr&gt;
-&lt;tr&gt;
-&lt;td&gt;한국 시간 기준환율 고시&lt;/td&gt;
-&lt;td&gt;오후 3시&lt;/td&gt;
-&lt;/tr&gt;
-&lt;tr&gt;
-&lt;td&gt;미국 동부 표준시&lt;/td&gt;
-&lt;td&gt;오전 1시&lt;/td&gt;
-&lt;/tr&gt;
-&lt;tr&gt;
-&lt;td&gt;미국 동부 일광절약시간제 적용 시&lt;/td&gt;
-&lt;td&gt;오전 2시&lt;/td&gt;
-&lt;/tr&gt;
-&lt;/table&gt;
-
-&lt;h2&gt;자주 묻는 질문&lt;/h2&gt;
-&lt;h3&gt;뉴스에서 본 환율과 환전할 때 환율이 왜 다른가?&lt;/h3&gt;
-&lt;p&gt;뉴스에서 보는 환율은 대개 오후 3시에 고시되는 기준환율이다. 기준환율은 중개회사를 통해 오전 9시부터 오후 3시까지 이뤄진 은행 간 거래 가격으로 정해진다. 반면 실제 환전 가격은 거래 시점의 시장 가격에 은행의 스프레드와 수수료가 더해져 정해진다. 따라서 고시 가격과 환전 가격은 다를 수밖에 없으며, 환전 전에 거래 은행이 제시하는 실시간 가격과 수수료를 함께 확인해야 한다.&lt;/p&gt;
-&lt;h3&gt;오후 3시 기준환율은 어떻게 정해지나?&lt;/h3&gt;
-&lt;p&gt;오후 3시에 발표되는 기준환율은 장외시장인 은행 간 시장 중에서도 중개회사를 통해 오전 9시부터 오후 3시까지 이뤄진 거래가격이다. 하루 종일 거래된 모든 가격의 평균이 아니라, 정해진 시간대에 중개회사를 거친 은행 간 거래에서 형성된 가격이다. 이 시간대를 벗어난 거래 가격은 그날의 기준환율에 반영되지 않는다.&lt;/p&gt;
-&lt;h3&gt;현물환과 선물환은 어떻게 구분하나?&lt;/h3&gt;
-&lt;p&gt;계약일로부터 2일 이내에 결제가 이뤄지면 현물환, 그 이후는 선물환으로 정해두고 있다. 결제일을 무조건 당일로 하기는 어려운 사정이 있어 2일이라는 기준을 두었다. 스와프 거래는 현물환과 선물환 거래를 합해 놓은 것이다. 주말이나 공휴일이 낀 경우 결제일을 어떻게 계산하는지는 이 게시물에 나와 있지 않으므로 거래 은행에 확인해야 한다.&lt;/p&gt;
-&lt;h3&gt;한국 시간 오후 3시 고시는 미국 동부 시간으로 몇 시인가?&lt;/h3&gt;
-&lt;p&gt;미국 동부 표준시로는 오전 1시, 일광절약시간제가 적용되는 기간에는 오전 2시가 된다. 미국에서는 밤사이 시간이다. 기준환율 고시를 실시간으로 확인하려면 이 시차를 감안해 일정을 잡아야 하며, 고시 가격은 한국은행 경제교육 게시물에서 확인할 수 있다. 고시된 가격은 그날의 기준환율이며, 실제 환전 가격은 거래 시점의 시장 가격과 다를 수 있다.&lt;/p&gt;
-
-&lt;h2&gt;마무리&lt;/h2&gt;
-&lt;img src=&quot;https://upload.wikimedia.org/wikipedia/commons/3/3c/BankofKoreaMuseum.jpg&quot; alt=&quot;한국은행 화폐박물관 건물&quot; /&gt;
-&lt;p&gt;사진: 한국은행 화폐박물관 건물. 출처: Wikimedia Commons, File:BankofKoreaMuseum.jpg, CC BY-SA 2.0.&lt;/p&gt;
-&lt;p&gt;뉴스 환율과 환전 환율이 다른 이유는 기준환율이 정해지는 방식에 있다. 기준환율은 오후 3시에 고시되며, 중개회사를 통해 오전 9시부터 오후 3시까지 이뤄진 은행 간 거래 가격으로 정해진다. 계약일로부터 2일 이내에 결제가 이뤄지면 현물환이고, 전자중개시스템은 2002년 10월부터 중개회사를 통한 거래에 적용되고 있다. 이 글의 근거는 한국은행이 2013년 1월 14일에 게시한 경제교육 게시물이며, 조회수는 보강 시점에 다시 확인한 24,326회이다. 환율 시점을 확인할 때는 고시 시점과 실제 거래 시점을 구분해 읽는 것이 순서이다.&lt;/p&gt;
-</description>
-    <category>생활금융·지원금</category>
-    <pubDate>Sun, 06 Dec 2026 21:58:13 +0900</pubDate>
-  </item>
 
 
 
