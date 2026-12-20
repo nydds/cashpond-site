@@ -5,9 +5,275 @@
   <link>https://cashpond.kr/</link>
   <description>한국과 미국의 거시경제·세금·금융 실무 가이드 — 연말정산·청약·대출·배당을 숫자와 출처로 정리합니다</description>
   <language>ko</language>
-  <pubDate>Sun, 20 Dec 2026 05:57:51 +0900</pubDate>
-  <lastBuildDate>Sun, 20 Dec 2026 05:57:51 +0900</lastBuildDate>
+  <pubDate>Sun, 20 Dec 2026 21:58:18 +0900</pubDate>
+  <lastBuildDate>Sun, 20 Dec 2026 21:58:18 +0900</lastBuildDate>
   <managingEditor>Money복사기</managingEditor>
+  <item>
+    <title>5인 이상 사업장 연장·야간·휴일수당 2026: 50%와 100%, 통상임금 시급 계산</title>
+    <link>https://cashpond.kr/entry/2026-overtime-night-holiday-allowance-calculator</link>
+    <guid isPermaLink="true">https://cashpond.kr/entry/2026-overtime-night-holiday-allowance-calculator</guid>
+    <description>&lt;h2&gt;5인 이상 사업장 연장·야간·휴일수당 2026: 50%와 100%, 통상임금 시급 계산&lt;/h2&gt;
+&lt;p data-paos-assembly=&quot;kr:62&quot; class=&quot;v2-core-answer&quot;&gt;&lt;strong&gt;통상임금 시급 10,000원에 연장 10시간·야간 4시간·휴일 8시간·휴일 초과 2시간을 더하면 가산수당은 330,000원으로, 시급의 3,300%에 해당합니다.&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;이 금액은 근로기준법 제56조가 정한 네 갈래 가산을 그대로 더한 값입니다. 연장 10시간에 150,000원(시급의 150%), 야간 4시간에 20,000원(50% 가산), 휴일 8시간 이내 8시간에 120,000원(150%), 휴일 8시간 초과 2시간에 40,000원(200%)이 각각 붙습니다. 여기서 150,000 + 20,000 + 120,000 + 40,000 = 330,000원입니다. 같은 시간을 일했더라도 야간과 휴일이 어디에 겹치느냐에 따라 총액이 달라지기 때문에, 연말 급여 정산에서는 시간을 네 칸으로 나눠 담는 것이 출발점입니다.&lt;/p&gt;
+
+&lt;div class=&quot;tldr&quot;&gt;
+  &lt;p&gt;&lt;strong&gt;한눈에 정리&lt;/strong&gt;&lt;/p&gt;
+  &lt;ul&gt;
+    &lt;li&gt;&lt;strong&gt;연장근로&lt;/strong&gt;: 통상임금의 100분의 50 이상 가산 → 시급 × 시간 × 150%&lt;/li&gt;
+    &lt;li&gt;&lt;strong&gt;휴일근로 8시간 이내&lt;/strong&gt;: 100분의 50 가산 → 시급 × 시간 × 150%&lt;/li&gt;
+    &lt;li&gt;&lt;strong&gt;휴일근로 8시간 초과&lt;/strong&gt;: 100분의 100 가산 → 시급 × 시간 × 200%&lt;/li&gt;
+    &lt;li&gt;&lt;strong&gt;야간근로&lt;/strong&gt;: 오후 10시부터 다음 날 오전 6시 사이 근로, 100분의 50 이상 가산 → 시급 × 시간 × 50%(가산분만)&lt;/li&gt;
+    &lt;li&gt;&lt;strong&gt;적용 대상&lt;/strong&gt;: 상시 5인 이상의 근로자를 사용하는 사용자&lt;/li&gt;
+    &lt;li&gt;&lt;strong&gt;근거&lt;/strong&gt;: 근로기준법 제56조(시행 2026. 12. 10., 법률 제21784호)&lt;/li&gt;
+  &lt;/ul&gt;
+&lt;/div&gt;
+
+&lt;h2&gt;제56조는 네 가지 가산을 따로 세지 않고 겹쳐서 더한다&lt;/h2&gt;
+&lt;div class=&quot;calc-cta&quot; style=&quot;background:#1e3a8a;border-radius:14px;padding:20px;margin:24px 0;color:#fff;font-family:system-ui,sans-serif;&quot;&gt;&lt;span style=&quot;color:#fbbf24;font-weight:700;&quot;&gt;&amp;#9889; 무료 계산기&lt;/span&gt;&lt;div style=&quot;font-size:20px;font-weight:800;margin:6px 0;&quot;&gt;&lt;a href=&quot;#calc-B90077&quot; style=&quot;color:#fff;&quot;&gt;5인 이상 사업장 연장·야간·휴일 가산수당 계산기 (2026)&lt;/a&gt;&lt;/div&gt;&lt;div&gt;내 숫자를 넣으면 결과가 바로 바뀝니다.&lt;/div&gt;&lt;div id=&quot;calc-B90077&quot;&gt;&lt;label style=&quot;display:block;margin-top:8px;font-weight:700;&quot;&gt;통상임금 시급&lt;/label&gt;&lt;input type=&quot;number&quot; data-calc-key=&quot;hourly_wage&quot; value=&quot;12000&quot; min=&quot;0&quot; max=&quot;10000000&quot; style=&quot;width:100%;padding:8px;box-sizing:border-box;&quot;&gt;&lt;label style=&quot;display:block;margin-top:8px;font-weight:700;&quot;&gt;연장근로 시간 (월)&lt;/label&gt;&lt;input type=&quot;number&quot; data-calc-key=&quot;overtime_hours&quot; value=&quot;10&quot; min=&quot;0&quot; max=&quot;500&quot; style=&quot;width:100%;padding:8px;box-sizing:border-box;&quot;&gt;&lt;label style=&quot;display:block;margin-top:8px;font-weight:700;&quot;&gt;야간근로 시간 (22시~06시, 월)&lt;/label&gt;&lt;input type=&quot;number&quot; data-calc-key=&quot;night_hours&quot; value=&quot;0&quot; min=&quot;0&quot; max=&quot;500&quot; style=&quot;width:100%;padding:8px;box-sizing:border-box;&quot;&gt;&lt;label style=&quot;display:block;margin-top:8px;font-weight:700;&quot;&gt;휴일근로 8시간 이내 (월)&lt;/label&gt;&lt;input type=&quot;number&quot; data-calc-key=&quot;holiday_8_hours&quot; value=&quot;0&quot; min=&quot;0&quot; max=&quot;500&quot; style=&quot;width:100%;padding:8px;box-sizing:border-box;&quot;&gt;&lt;label style=&quot;display:block;margin-top:8px;font-weight:700;&quot;&gt;휴일근로 8시간 초과 (월)&lt;/label&gt;&lt;input type=&quot;number&quot; data-calc-key=&quot;holiday_over_hours&quot; value=&quot;0&quot; min=&quot;0&quot; max=&quot;500&quot; style=&quot;width:100%;padding:8px;box-sizing:border-box;&quot;&gt;&lt;label style=&quot;display:block;margin-top:8px;font-weight:700;&quot;&gt;상시 근로자 수&lt;/label&gt;&lt;input type=&quot;number&quot; data-calc-key=&quot;regular_employees&quot; value=&quot;10&quot; min=&quot;0&quot; max=&quot;100000&quot; style=&quot;width:100%;padding:8px;box-sizing:border-box;&quot;&gt;&lt;div data-calc-out style=&quot;margin-top:14px;background:rgba(255,255,255,.08);border-radius:10px;padding:14px;&quot;&gt;&lt;/div&gt;&lt;/div&gt;&lt;script&gt;
+(function(){
+var spec={&quot;schema&quot;: &quot;calc_spec/v1&quot;, &quot;title&quot;: &quot;5인 이상 사업장 연장·야간·휴일 가산수당 계산기 (2026)&quot;, &quot;description&quot;: &quot;통상임금 시급과 연장·야간·휴일근로 시간을 넣으면 근로기준법 제56조에 따른 연장(150%)·야간(50% 가산)·휴일 8시간 이내(150%)·휴일 8시간 초과(200%) 수당을 계산한다.&quot;, &quot;logic&quot;: &quot;overtime_pay = 시급 × 연장시간 × 1.5. night_premium = 시급 × 야간시간 × 0.5. holiday_8_pay = 시급 × 휴일 8시간 이내 × 1.5. holiday_over_pay = 시급 × 휴일 8시간 초과 × 2.0. total_allowance = 네 항목 합. 상시 5인 이상 사업장에만 적용된다.&quot;, &quot;inputs&quot;: [{&quot;key&quot;: &quot;hourly_wage&quot;, &quot;label&quot;: &quot;통상임금 시급&quot;, &quot;type&quot;: &quot;number&quot;, &quot;default&quot;: 12000, &quot;min&quot;: 0, &quot;max&quot;: 10000000, &quot;unit&quot;: &quot;원&quot;}, {&quot;key&quot;: &quot;overtime_hours&quot;, &quot;label&quot;: &quot;연장근로 시간 (월)&quot;, &quot;type&quot;: &quot;number&quot;, &quot;default&quot;: 10, &quot;min&quot;: 0, &quot;max&quot;: 500, &quot;unit&quot;: &quot;시간&quot;}, {&quot;key&quot;: &quot;night_hours&quot;, &quot;label&quot;: &quot;야간근로 시간 (22시~06시, 월)&quot;, &quot;type&quot;: &quot;number&quot;, &quot;default&quot;: 0, &quot;min&quot;: 0, &quot;max&quot;: 500, &quot;unit&quot;: &quot;시간&quot;}, {&quot;key&quot;: &quot;holiday_8_hours&quot;, &quot;label&quot;: &quot;휴일근로 8시간 이내 (월)&quot;, &quot;type&quot;: &quot;number&quot;, &quot;default&quot;: 0, &quot;min&quot;: 0, &quot;max&quot;: 500, &quot;unit&quot;: &quot;시간&quot;}, {&quot;key&quot;: &quot;holiday_over_hours&quot;, &quot;label&quot;: &quot;휴일근로 8시간 초과 (월)&quot;, &quot;type&quot;: &quot;number&quot;, &quot;default&quot;: 0, &quot;min&quot;: 0, &quot;max&quot;: 500, &quot;unit&quot;: &quot;시간&quot;}, {&quot;key&quot;: &quot;regular_employees&quot;, &quot;label&quot;: &quot;상시 근로자 수&quot;, &quot;type&quot;: &quot;number&quot;, &quot;default&quot;: 10, &quot;min&quot;: 0, &quot;max&quot;: 100000, &quot;unit&quot;: &quot;명&quot;}], &quot;tables&quot;: {}, &quot;steps&quot;: {&quot;overtime_pay&quot;: {&quot;op&quot;: &quot;mul&quot;, &quot;left&quot;: {&quot;op&quot;: &quot;mul&quot;, &quot;left&quot;: {&quot;op&quot;: &quot;var&quot;, &quot;name&quot;: &quot;hourly_wage&quot;}, &quot;right&quot;: {&quot;op&quot;: &quot;var&quot;, &quot;name&quot;: &quot;overtime_hours&quot;}}, &quot;right&quot;: {&quot;op&quot;: &quot;const&quot;, &quot;value&quot;: 1.5}}, &quot;night_premium&quot;: {&quot;op&quot;: &quot;mul&quot;, &quot;left&quot;: {&quot;op&quot;: &quot;mul&quot;, &quot;left&quot;: {&quot;op&quot;: &quot;var&quot;, &quot;name&quot;: &quot;hourly_wage&quot;}, &quot;right&quot;: {&quot;op&quot;: &quot;var&quot;, &quot;name&quot;: &quot;night_hours&quot;}}, &quot;right&quot;: {&quot;op&quot;: &quot;const&quot;, &quot;value&quot;: 0.5}}, &quot;holiday_8_pay&quot;: {&quot;op&quot;: &quot;mul&quot;, &quot;left&quot;: {&quot;op&quot;: &quot;mul&quot;, &quot;left&quot;: {&quot;op&quot;: &quot;var&quot;, &quot;name&quot;: &quot;hourly_wage&quot;}, &quot;right&quot;: {&quot;op&quot;: &quot;var&quot;, &quot;name&quot;: &quot;holiday_8_hours&quot;}}, &quot;right&quot;: {&quot;op&quot;: &quot;const&quot;, &quot;value&quot;: 1.5}}, &quot;holiday_over_pay&quot;: {&quot;op&quot;: &quot;mul&quot;, &quot;left&quot;: {&quot;op&quot;: &quot;mul&quot;, &quot;left&quot;: {&quot;op&quot;: &quot;var&quot;, &quot;name&quot;: &quot;hourly_wage&quot;}, &quot;right&quot;: {&quot;op&quot;: &quot;var&quot;, &quot;name&quot;: &quot;holiday_over_hours&quot;}}, &quot;right&quot;: {&quot;op&quot;: &quot;const&quot;, &quot;value&quot;: 2.0}}, &quot;total_allowance&quot;: {&quot;op&quot;: &quot;add&quot;, &quot;left&quot;: {&quot;op&quot;: &quot;add&quot;, &quot;left&quot;: {&quot;op&quot;: &quot;add&quot;, &quot;left&quot;: {&quot;op&quot;: &quot;var&quot;, &quot;name&quot;: &quot;overtime_pay&quot;}, &quot;right&quot;: {&quot;op&quot;: &quot;var&quot;, &quot;name&quot;: &quot;night_premium&quot;}}, &quot;right&quot;: {&quot;op&quot;: &quot;var&quot;, &quot;name&quot;: &quot;holiday_8_pay&quot;}}, &quot;right&quot;: {&quot;op&quot;: &quot;var&quot;, &quot;name&quot;: &quot;holiday_over_pay&quot;}}}, &quot;outputs&quot;: {&quot;headline&quot;: {&quot;label&quot;: &quot;가산수당 포함 지급액 (월, 통상임금 시급 기준)&quot;, &quot;value&quot;: {&quot;op&quot;: &quot;var&quot;, &quot;name&quot;: &quot;total_allowance&quot;}, &quot;format&quot;: &quot;krw&quot;}, &quot;rows&quot;: [{&quot;label&quot;: &quot;연장근로 (시급 × 시간 × 150%)&quot;, &quot;value&quot;: {&quot;op&quot;: &quot;var&quot;, &quot;name&quot;: &quot;overtime_pay&quot;}, &quot;format&quot;: &quot;krw&quot;}, {&quot;label&quot;: &quot;야간 가산 (시급 × 시간 × 50%)&quot;, &quot;value&quot;: {&quot;op&quot;: &quot;var&quot;, &quot;name&quot;: &quot;night_premium&quot;}, &quot;format&quot;: &quot;krw&quot;}, {&quot;label&quot;: &quot;휴일 8시간 이내 (시급 × 시간 × 150%)&quot;, &quot;value&quot;: {&quot;op&quot;: &quot;var&quot;, &quot;name&quot;: &quot;holiday_8_pay&quot;}, &quot;format&quot;: &quot;krw&quot;}, {&quot;label&quot;: &quot;휴일 8시간 초과 (시급 × 시간 × 200%)&quot;, &quot;value&quot;: {&quot;op&quot;: &quot;var&quot;, &quot;name&quot;: &quot;holiday_over_pay&quot;}, &quot;format&quot;: &quot;krw&quot;}, {&quot;label&quot;: &quot;합계&quot;, &quot;value&quot;: {&quot;op&quot;: &quot;var&quot;, &quot;name&quot;: &quot;total_allowance&quot;}, &quot;format&quot;: &quot;krw&quot;}], &quot;caution&quot;: {&quot;text&quot;: &quot;시급은 통상임금 기준이며, 통상임금에 어떤 수당이 포함되는지는 판례·고시에 따라 달라질 수 있다. 야간근로가 연장근로와 겹치면 연장 50%에 야간 50%가 중첩된다. 휴게시간을 제외한 실 근로시간 기준으로 입력해야 하고, 주휴·연차·최저임금 등 다른 수당은 포함하지 않았다.&quot;}, &quot;comparison&quot;: {&quot;type&quot;: &quot;scenarios&quot;, &quot;label&quot;: &quot;시급 12,000원 기준 근로 유형별 가산수당&quot;, &quot;scenarios&quot;: [{&quot;label&quot;: &quot;연장 10시간&quot;, &quot;inputs&quot;: {&quot;hourly_wage&quot;: 12000, &quot;overtime_hours&quot;: 10, &quot;night_hours&quot;: 0, &quot;holiday_8_hours&quot;: 0, &quot;holiday_over_hours&quot;: 0, &quot;regular_employees&quot;: 10}}, {&quot;label&quot;: &quot;연장 10시간 + 야간 5시간 (중첩)&quot;, &quot;inputs&quot;: {&quot;hourly_wage&quot;: 12000, &quot;overtime_hours&quot;: 10, &quot;night_hours&quot;: 5, &quot;holiday_8_hours&quot;: 0, &quot;holiday_over_hours&quot;: 0, &quot;regular_employees&quot;: 10}}, {&quot;label&quot;: &quot;휴일 8시간 + 초과 2시간&quot;, &quot;inputs&quot;: {&quot;hourly_wage&quot;: 12000, &quot;overtime_hours&quot;: 0, &quot;night_hours&quot;: 0, &quot;holiday_8_hours&quot;: 8, &quot;holiday_over_hours&quot;: 2, &quot;regular_employees&quot;: 10}}], &quot;format&quot;: &quot;raw&quot;}, &quot;next_action&quot;: {&quot;title&quot;: &quot;확인할 것&quot;, &quot;items&quot;: [&quot;5인 미만 사업장은 근로계약이나 취업규칙에 정한 바에 따라 지급하면 된다.&quot;, &quot;휴일 8시간 이내 근로시간을 먼저 입력하세요.&quot;, &quot;연장·야간·휴일 근로시간을 입력하세요.&quot;, &quot;공식 출처에서 최신 기준 확인: 국가법령정보센터 — 근로기준법 제56조(연장·야간 및 휴일 근로) [시행 2026. 12. 10.]&quot;]}}, &quot;test_vectors&quot;: [{&quot;name&quot;: &quot;zero_hours&quot;, &quot;inputs&quot;: {&quot;hourly_wage&quot;: 12000, &quot;overtime_hours&quot;: 0, &quot;night_hours&quot;: 0, &quot;holiday_8_hours&quot;: 0, &quot;holiday_over_hours&quot;: 0, &quot;regular_employees&quot;: 10}, &quot;expect&quot;: {&quot;eligible&quot;: false, &quot;gate&quot;: &quot;no_hours&quot;}}, {&quot;name&quot;: &quot;mixed_10k&quot;, &quot;inputs&quot;: {&quot;hourly_wage&quot;: 10000, &quot;overtime_hours&quot;: 10, &quot;night_hours&quot;: 4, &quot;holiday_8_hours&quot;: 8, &quot;holiday_over_hours&quot;: 2, &quot;regular_employees&quot;: 10}, &quot;expect&quot;: {&quot;headline&quot;: 330000.0, &quot;overtime_pay&quot;: 150000, &quot;night_premium&quot;: 20000, &quot;holiday_8_pay&quot;: 120000, &quot;holiday_over_pay&quot;: 40000}}, {&quot;name&quot;: &quot;holiday_8h_boundary&quot;, &quot;inputs&quot;: {&quot;hourly_wage&quot;: 12000, &quot;overtime_hours&quot;: 0, &quot;night_hours&quot;: 0, &quot;holiday_8_hours&quot;: 8, &quot;holiday_over_hours&quot;: 0, &quot;regular_employees&quot;: 10}, &quot;expect&quot;: {&quot;headline&quot;: 144000.0, &quot;holiday_8_pay&quot;: 144000}}, {&quot;name&quot;: &quot;high_20k&quot;, &quot;inputs&quot;: {&quot;hourly_wage&quot;: 20000, &quot;overtime_hours&quot;: 30, &quot;night_hours&quot;: 10, &quot;holiday_8_hours&quot;: 8, &quot;holiday_over_hours&quot;: 4, &quot;regular_employees&quot;: 10}, &quot;expect&quot;: {&quot;headline&quot;: 1400000.0, &quot;overtime_pay&quot;: 900000, &quot;night_premium&quot;: 100000, &quot;holiday_over_pay&quot;: 160000}}, {&quot;name&quot;: &quot;night_only&quot;, &quot;inputs&quot;: {&quot;hourly_wage&quot;: 10000, &quot;overtime_hours&quot;: 0, &quot;night_hours&quot;: 8, &quot;holiday_8_hours&quot;: 0, &quot;holiday_over_hours&quot;: 0, &quot;regular_employees&quot;: 10}, &quot;expect&quot;: {&quot;headline&quot;: 40000.0, &quot;night_premium&quot;: 40000}}, {&quot;name&quot;: &quot;holiday_over_without_8h_gate&quot;, &quot;inputs&quot;: {&quot;hourly_wage&quot;: 10000, &quot;overtime_hours&quot;: 0, &quot;night_hours&quot;: 0, &quot;holiday_8_hours&quot;: 0, &quot;holiday_over_hours&quot;: 2, &quot;regular_employees&quot;: 10}, &quot;expect&quot;: {&quot;eligible&quot;: false, &quot;gate&quot;: &quot;holiday_over_without_8h&quot;}}], &quot;id&quot;: &quot;B90077&quot;, &quot;eligibility_gates&quot;: [{&quot;id&quot;: &quot;under_5_employees&quot;, &quot;when&quot;: {&quot;op&quot;: &quot;lt&quot;, &quot;left&quot;: {&quot;op&quot;: &quot;var&quot;, &quot;name&quot;: &quot;regular_employees&quot;}, &quot;right&quot;: {&quot;op&quot;: &quot;const&quot;, &quot;value&quot;: 5}}, &quot;reason&quot;: &quot;근로기준법 제56조의 가산수당은 상시 5인 이상 사업장에만 적용된다.&quot;, &quot;alternative&quot;: &quot;5인 미만 사업장은 근로계약이나 취업규칙에 정한 바에 따라 지급하면 된다.&quot;}, {&quot;id&quot;: &quot;holiday_over_without_8h&quot;, &quot;when&quot;: {&quot;op&quot;: &quot;and&quot;, &quot;values&quot;: [{&quot;op&quot;: &quot;gt&quot;, &quot;left&quot;: {&quot;op&quot;: &quot;var&quot;, &quot;name&quot;: &quot;holiday_over_hours&quot;}, &quot;right&quot;: {&quot;op&quot;: &quot;const&quot;, &quot;value&quot;: 0}}, {&quot;op&quot;: &quot;lt&quot;, &quot;left&quot;: {&quot;op&quot;: &quot;var&quot;, &quot;name&quot;: &quot;holiday_8_hours&quot;}, &quot;right&quot;: {&quot;op&quot;: &quot;const&quot;, &quot;value&quot;: 8}}]}, &quot;reason&quot;: &quot;휴일근로 8시간 초과분은 8시간 이내 근로가 먼저 있다는 전제에서 100% 가산이 적용된다.&quot;, &quot;alternative&quot;: &quot;휴일 8시간 이내 근로시간을 먼저 입력하세요.&quot;}, {&quot;id&quot;: &quot;no_hours&quot;, &quot;when&quot;: {&quot;op&quot;: &quot;and&quot;, &quot;values&quot;: [{&quot;op&quot;: &quot;eq&quot;, &quot;left&quot;: {&quot;op&quot;: &quot;var&quot;, &quot;name&quot;: &quot;overtime_hours&quot;}, &quot;right&quot;: {&quot;op&quot;: &quot;const&quot;, &quot;value&quot;: 0}}, {&quot;op&quot;: &quot;eq&quot;, &quot;left&quot;: {&quot;op&quot;: &quot;var&quot;, &quot;name&quot;: &quot;night_hours&quot;}, &quot;right&quot;: {&quot;op&quot;: &quot;const&quot;, &quot;value&quot;: 0}}, {&quot;op&quot;: &quot;eq&quot;, &quot;left&quot;: {&quot;op&quot;: &quot;var&quot;, &quot;name&quot;: &quot;holiday_8_hours&quot;}, &quot;right&quot;: {&quot;op&quot;: &quot;const&quot;, &quot;value&quot;: 0}}, {&quot;op&quot;: &quot;eq&quot;, &quot;left&quot;: {&quot;op&quot;: &quot;var&quot;, &quot;name&quot;: &quot;holiday_over_hours&quot;}, &quot;right&quot;: {&quot;op&quot;: &quot;const&quot;, &quot;value&quot;: 0}}]}, &quot;reason&quot;: &quot;계산할 근로시간이 입력되지 않았다.&quot;, &quot;alternative&quot;: &quot;연장·야간·휴일 근로시간을 입력하세요.&quot;}]},root=document.getElementById(&quot;calc-B90077&quot;);
+if(!root)return;
+function ev(n,sc){var op=n.op;
+ if(op===&quot;const&quot;)return n.value;
+ if(op===&quot;var&quot;)return sc[n.name];
+ if(op===&quot;add&quot;)return ev(n.left,sc)+ev(n.right,sc);
+ if(op===&quot;sub&quot;)return ev(n.left,sc)-ev(n.right,sc);
+ if(op===&quot;mul&quot;)return ev(n.left,sc)*ev(n.right,sc);
+ if(op===&quot;div&quot;){var d=ev(n.right,sc);if(!d)throw new Error(&quot;div0&quot;);return ev(n.left,sc)/d;}
+ if(op===&quot;pow&quot;)return Math.pow(ev(n.left,sc),ev(n.right,sc));
+ if(op===&quot;min&quot;)return Math.min.apply(null,n.values.map(function(v){return ev(v,sc);}));
+ if(op===&quot;max&quot;)return Math.max.apply(null,n.values.map(function(v){return ev(v,sc);}));
+ if(op===&quot;and&quot;)return n.values.every(function(v){return !!ev(v,sc);});
+ if(op===&quot;or&quot;)return n.values.some(function(v){return !!ev(v,sc);});
+ if(op===&quot;not&quot;)return !ev(n.value,sc);
+ if(op===&quot;round&quot;){var d=n.digits||0,m=Math.pow(10,d),v=ev(n.value,sc);return Math.sign(v)*Math.round(Math.abs(v)*m)/m;}
+ if(op===&quot;floor&quot;){var d=n.digits||0,m=Math.pow(10,d);return Math.floor(ev(n.value,sc)*m+1e-9)/m;}
+ if(op===&quot;ceil&quot;){var d=n.digits||0,m=Math.pow(10,d);return Math.ceil(ev(n.value,sc)*m-1e-9)/m;}
+ if(op===&quot;abs&quot;)return Math.abs(ev(n.value,sc));
+ if(op===&quot;neg&quot;)return -ev(n.value,sc);
+ if(op===&quot;lt&quot;)return ev(n.left,sc)&lt;ev(n.right,sc);
+ if(op===&quot;le&quot;)return ev(n.left,sc)&lt;=ev(n.right,sc);
+ if(op===&quot;gt&quot;)return ev(n.left,sc)&gt;ev(n.right,sc);
+ if(op===&quot;ge&quot;)return ev(n.left,sc)&gt;=ev(n.right,sc);
+ if(op===&quot;eq&quot;)return ev(n.left,sc)===ev(n.right,sc);
+ if(op===&quot;ne&quot;)return ev(n.left,sc)!==ev(n.right,sc);
+ if(op===&quot;if&quot;)return ev(n.cond,sc)?ev(n.then,sc):ev(n.else,sc);
+ if(op===&quot;lookup&quot;){var t=spec.tables[n.table],k=ev(n.key,sc);
+   if(typeof k===&quot;number&quot;)k=String(Math.round(k));
+   if(!(k in t.rows)){if(&quot;default&quot; in t)return t.default;throw new Error(&quot;lookup &quot;+k);}
+   return t.rows[k];}
+ if(op===&quot;lookup2&quot;){var g=spec.tables[n.table],rk=ev(n.row,sc),ck=ev(n.col,sc);
+   if(typeof rk===&quot;number&quot;)rk=Math.round(rk);if(typeof ck===&quot;number&quot;)ck=Math.round(ck);
+   var ri=g.rows.indexOf(rk),ci=g.cols.indexOf(ck);
+   if(ri&lt;0||ci&lt;0){if(&quot;default&quot; in g)return g.default;throw new Error(&quot;lookup2&quot;);}
+   return g.values[ri][ci];}
+ if(op===&quot;bracket&quot;){var bt=spec.tables[n.table],v=ev(n.value,sc),lo=0;
+   for(var i=0;i&lt;bt.rows.length;i++){var r=bt.rows[i];
+     if(r.up_to===null||r.up_to===undefined||v&lt;=r.up_to)return r.fixed+(v-lo)*r.rate;
+     lo=r.up_to;}
+   throw new Error(&quot;bracket&quot;);}
+ if(op===&quot;clamp&quot;){var cv=ev(n.value,sc);
+   if(n.min!==null&amp;&amp;n.min!==undefined)cv=Math.max(cv,ev(n.min,sc));
+   if(n.max!==null&amp;&amp;n.max!==undefined)cv=Math.min(cv,ev(n.max,sc));
+   return cv;}
+ throw new Error(&quot;op &quot;+op);}
+function fmt(v,f){if(typeof v===&quot;boolean&quot;)return v?&quot;예&quot;:&quot;아니오&quot;;
+ if(typeof v!==&quot;number&quot;)return String(v);
+ if(f===&quot;krw&quot;)return Math.floor(v).toLocaleString(&quot;ko-KR&quot;)+&quot;원&quot;;
+ if(f===&quot;usd&quot;)return &quot;$&quot;+v.toLocaleString(&quot;en-US&quot;,{minimumFractionDigits:2,maximumFractionDigits:2});
+ if(f===&quot;hours&quot;)return (Math.round(v*10)/10).toLocaleString(&quot;ko-KR&quot;)+&quot;시간&quot;;
+ if(f===&quot;pct&quot;)return (Math.round(v*10)/10)+&quot;%&quot;;
+ if(f===&quot;raw&quot;)return v.toLocaleString(&quot;ko-KR&quot;);
+ return v.toLocaleString(&quot;ko-KR&quot;);}
+function text(t,sc){return String(t).replace(/\{([a-z][a-z0-9_]*)(?:\|(raw|pct|krw|usd))?\}/g,
+ function(m,name,mod){var v=sc[name];if(mod===&quot;krw&quot;)return fmt(v,&quot;krw&quot;);
+  if(mod===&quot;usd&quot;)return fmt(v,&quot;usd&quot;);if(mod===&quot;pct&quot;)return fmt(v,&quot;pct&quot;);
+  if(mod===&quot;raw&quot;)return String(v);
+  return typeof v===&quot;number&quot;?v.toLocaleString(&quot;ko-KR&quot;):String(v);});}
+function run(){var sc={};
+ spec.inputs.forEach(function(inp){var el=root.querySelector(&quot;[data-calc-key=&#x27;&quot;+inp.key+&quot;&#x27;]&quot;);
+  var raw=el?el.value:inp.default;
+  if(inp.type===&quot;number&quot;){var n=parseFloat(String(raw).replace(/,/g,&quot;&quot;));
+   if(isNaN(n))n=inp.default;
+   if(inp.min!==undefined)n=Math.max(inp.min,n);
+   if(inp.max!==undefined)n=Math.min(inp.max,n);sc[inp.key]=n;}
+  else if(inp.type===&quot;toggle&quot;){sc[inp.key]=(raw===&quot;true&quot;||raw===&quot;1&quot;||raw===&quot;on&quot;);}
+  else{sc[inp.key]=raw;}});
+ var out=root.querySelector(&quot;[data-calc-out]&quot;);
+ try{
+  var gates=spec.eligibility_gates||[];
+  for(var i=0;i&lt;gates.length;i++){if(ev(gates[i].when,sc)){
+   out.innerHTML=&quot;&lt;strong&gt;&quot;+gates[i].reason+&quot;&lt;/strong&gt;&quot;+
+    (gates[i].alternative?&quot;&lt;br&gt;&quot;+gates[i].alternative:&quot;&quot;);return;}}
+  var full={};Object.keys(sc).forEach(function(k){full[k]=sc[k];});
+  var steps=spec.steps||{};
+  Object.keys(steps).forEach(function(k){full[k]=ev(steps[k],full);});
+  var o=spec.outputs,h=&quot;&lt;div style=&#x27;font-size:15px;&#x27;&gt;&quot;+o.headline.label+&quot;&lt;/div&gt;&quot;+
+   &quot;&lt;div style=&#x27;font-size:30px;font-weight:800;&#x27;&gt;&quot;+fmt(ev(o.headline.value,full),o.headline.format)+&quot;&lt;/div&gt;&quot;;
+  (o.rows||[]).forEach(function(r){h+=&quot;&lt;div style=&#x27;display:flex;justify-content:space-between;gap:12px;border-top:1px solid #334155;padding:6px 0;&#x27;&gt;&lt;span&gt;&quot;+r.label+&quot;&lt;/span&gt;&lt;strong&gt;&quot;+fmt(ev(r.value,full),r.format)+&quot;&lt;/strong&gt;&lt;/div&gt;&quot;;});
+  if(o.caution&amp;&amp;(!o.caution.when||ev(o.caution.when,full)))
+   h+=&quot;&lt;p style=&#x27;color:#fde68a;&#x27;&gt;&quot;+text(o.caution.text,full)+&quot;&lt;/p&gt;&quot;;
+  if(o.next_action){h+=&quot;&lt;p&gt;&lt;strong&gt;&quot;+(o.next_action.title||&quot;다음 단계&quot;)+&quot;&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;&quot;+
+   o.next_action.items.map(function(it){return &quot;&lt;li&gt;&quot;+text(it,full)+&quot;&lt;/li&gt;&quot;;}).join(&quot;&quot;)+&quot;&lt;/ul&gt;&quot;;}
+  out.innerHTML=h;
+ }catch(e){out.innerHTML=&quot;&lt;strong&gt;입력값을 다시 확인해 주세요.&lt;/strong&gt;&quot;;}}
+root.querySelectorAll(&quot;select,input&quot;).forEach(function(el){
+ el.addEventListener(&quot;change&quot;,run);el.addEventListener(&quot;input&quot;,run);});
+run();
+})();
+&lt;/script&gt;&lt;/div&gt;
+&lt;figure&gt;&lt;img src=&quot;https://images.pexels.com/photos/31321050/pexels-photo-31321050.jpeg?auto=compress&amp;amp;cs=tinysrgb&amp;amp;h=650&amp;amp;w=940&amp;amp;auto=compress&amp;amp;cs=tinysrgb&amp;amp;w=1200&quot; alt=&quot;Female factory worker operating a computer in an industrial setting, highlighting modern textile manufacturing.&quot; loading=&quot;lazy&quot; style=&quot;width:100%;height:auto;&quot;&gt;&lt;/figure&gt;
+&lt;p&gt;근로기준법 제56조는 조문 하나에 연장·야간·휴일 가산을 모두 담고 있습니다. 사용자는 연장근로에 통상임금의 100분의 50 이상을, 휴일근로 중 8시간 이내분에는 100분의 50을, 8시간을 넘는 부분에는 100분의 100을 가산해 지급해야 합니다. 야간근로에는 통상임금의 100분의 50 이상을 더합니다. 조문이 &quot;이상&quot;이라고 쓴 대목은 취업규칙이나 근로계약에서 그보다 유리한 기준을 정할 수 있다는 뜻이고, &quot;100분의 50&quot;처럼 딱 숫자만 적힌 대목은 그 비율이 하한선이라는 의미입니다.&lt;/p&gt;
+&lt;p&gt;실무에서 자주 갈리는 지점은 이 가산들이 서로 배타적이라고 오해하는 데서 생깁니다. 그렇지 않습니다. 오후 10시부터 다음 날 오전 6시 사이에 연장근로를 했다면 그 시간은 연장 가산 50%와 야간 가산 50%가 동시에 붙어 시급의 200%가 됩니다. 휴일 8시간을 넘겨 일한 시간이 야간에 걸쳐 있으면 휴일 초과 가산 100%에 야간 가산 50%가 또 얹힙니다. 계산기가 항목을 네 줄로 쪼개 보여주는 이유가 바로 이것입니다. 총액 하나만 보여주면 어느 시간대가 얼마로 계산됐는지 확인할 방법이 없습니다.&lt;/p&gt;
+
+&lt;table&gt;
+  &lt;caption&gt;근로기준법 제56조 가산율 요약(시행 2026. 12. 10.)&lt;/caption&gt;
+  &lt;thead&gt;
+    &lt;tr&gt;&lt;th&gt;구분&lt;/th&gt;&lt;th&gt;가산율&lt;/th&gt;&lt;th&gt;계산식&lt;/th&gt;&lt;th&gt;비고&lt;/th&gt;&lt;/tr&gt;
+  &lt;/thead&gt;
+  &lt;tbody&gt;
+    &lt;tr&gt;&lt;td&gt;연장근로&lt;/td&gt;&lt;td&gt;통상임금의 100분의 50 이상&lt;/td&gt;&lt;td&gt;시급 × 시간 × 150%&lt;/td&gt;&lt;td&gt;야간과 겹치면 야간 가산 별도&lt;/td&gt;&lt;/tr&gt;
+    &lt;tr&gt;&lt;td&gt;휴일근로 8시간 이내&lt;/td&gt;&lt;td&gt;통상임금의 100분의 50&lt;/td&gt;&lt;td&gt;시급 × 시간 × 150%&lt;/td&gt;&lt;td&gt;8시간 경계가 기준&lt;/td&gt;&lt;/tr&gt;
+    &lt;tr&gt;&lt;td&gt;휴일근로 8시간 초과&lt;/td&gt;&lt;td&gt;통상임금의 100분의 100&lt;/td&gt;&lt;td&gt;시급 × 시간 × 200%&lt;/td&gt;&lt;td&gt;8시간 이내분과 분리 입력&lt;/td&gt;&lt;/tr&gt;
+    &lt;tr&gt;&lt;td&gt;야간근로&lt;/td&gt;&lt;td&gt;통상임금의 100분의 50 이상&lt;/td&gt;&lt;td&gt;시급 × 시간 × 50%(가산분)&lt;/td&gt;&lt;td&gt;22시~익일 6시 실제 근로시간&lt;/td&gt;&lt;/tr&gt;
+  &lt;/tbody&gt;
+&lt;/table&gt;
+
+
+&lt;p&gt;야간근로의 범위에 대해서는 고용노동부 빠른인터넷상담이 분명한 답을 제시합니다. 야간근로는 소정근로시간에 해당하는지 여부와 무관하게 오후 10시부터 다음 날 오전 6시 사이의 실제 근로시간을 기준으로 판단합니다. 즉 근무표상 정규 시간대가 주간이든 야간이든, 그 사람이 22시에서 6시 사이에 실제로 일했다면 그 시간만큼은 야간 가산이 붙습니다. 반대로 근무표가 야간조로 짜여 있더라도 휴게시간으로 실제 근로가 없었던 구간은 빠집니다.&lt;/p&gt;
+
+
+
+&lt;h2&gt;상시 5인 이상이라는 첫 번째 관문&lt;/h2&gt;
+&lt;p&gt;계산에 들어가기 전에 확인할 것은 사업장 규모입니다. 제56조의 가산 규정은 상시 5인 이상의 근로자를 사용하는 사용자에게 적용됩니다. 상시 근로자 수가 5명에 미치지 못하는 사업장은 제56조의 가산 규정을 직접 적용받지 않고, 근로계약이나 취업규칙에서 정한 바에 따라 지급하면 됩니다. 그래서 계산기의 입력 칸에도 상시 근로자 수가 들어 있습니다.&lt;/p&gt;
+&lt;div class=&quot;ocd19-chart ocd19-scenario&quot; data-vp-dataset=&quot;aeac30e6de9b&quot; data-vp-intent=&quot;scenario&quot; style=&quot;text-align:left;background:#f8fafc;border:1px solid #e2e8f0;border-radius:12px;padding:18px 20px;margin:26px 0;&quot;&gt;
+&lt;p style=&quot;margin:0 0 4px;font-size:15px;font-weight:700;color:#0f172a;line-height:1.35;&quot;&gt;계산기 기본 입력값&lt;/p&gt;
+&lt;p style=&quot;margin:0 0 16px;font-size:12.5px;line-height:1.5;color:#64748b;&quot;&gt;행을 눌러 최저 사례와 비교한 수치를 확인하세요.&lt;/p&gt;
+&lt;details style=&quot;background:#ffffff;border:1px solid #dbe3f0;border-radius:10px;padding:10px 14px;margin:0 0 8px;&quot;&gt;
+&lt;summary style=&quot;cursor:pointer;font-size:13px;font-weight:700;color:#0f172a;line-height:1.45;list-style-position:outside;&quot;&gt;통상임금 시급&lt;/summary&gt;
+&lt;div style=&quot;margin:10px 0 0;border-top:1px solid #eef2f7;padding-top:8px;&quot;&gt;
+&lt;div style=&quot;display:flex;justify-content:space-between;gap:12px;font-size:12.5px;line-height:1.5;color:#334155;padding:3px 0;&quot;&gt;&lt;span&gt;기본값&lt;/span&gt; &lt;span style=&quot;font-weight:700;color:#0f172a;white-space:nowrap;&quot;&gt;12,000&lt;/span&gt;&lt;/div&gt;
+&lt;/div&gt;
+&lt;p style=&quot;margin:8px 0 0;font-size:12px;line-height:1.5;color:#64748b;&quot;&gt;통상임금 시급&lt;/p&gt;
+&lt;/details&gt;
+&lt;details style=&quot;background:#ffffff;border:1px solid #dbe3f0;border-radius:10px;padding:10px 14px;margin:0 0 8px;&quot;&gt;
+&lt;summary style=&quot;cursor:pointer;font-size:13px;font-weight:700;color:#0f172a;line-height:1.45;list-style-position:outside;&quot;&gt;연장근로 시간 (월)&lt;/summary&gt;
+&lt;div style=&quot;margin:10px 0 0;border-top:1px solid #eef2f7;padding-top:8px;&quot;&gt;
+&lt;div style=&quot;display:flex;justify-content:space-between;gap:12px;font-size:12.5px;line-height:1.5;color:#334155;padding:3px 0;&quot;&gt;&lt;span&gt;기본값&lt;/span&gt; &lt;span style=&quot;font-weight:700;color:#0f172a;white-space:nowrap;&quot;&gt;10&lt;/span&gt;&lt;/div&gt;
+&lt;/div&gt;
+&lt;p style=&quot;margin:8px 0 0;font-size:12px;line-height:1.5;color:#64748b;&quot;&gt;연장근로 시간 (월)&lt;/p&gt;
+&lt;/details&gt;
+&lt;details style=&quot;background:#ffffff;border:1px solid #dbe3f0;border-radius:10px;padding:10px 14px;margin:0 0 8px;&quot;&gt;
+&lt;summary style=&quot;cursor:pointer;font-size:13px;font-weight:700;color:#0f172a;line-height:1.45;list-style-position:outside;&quot;&gt;상시 근로자 수&lt;/summary&gt;
+&lt;div style=&quot;margin:10px 0 0;border-top:1px solid #eef2f7;padding-top:8px;&quot;&gt;
+&lt;div style=&quot;display:flex;justify-content:space-between;gap:12px;font-size:12.5px;line-height:1.5;color:#334155;padding:3px 0;&quot;&gt;&lt;span&gt;기본값&lt;/span&gt; &lt;span style=&quot;font-weight:700;color:#0f172a;white-space:nowrap;&quot;&gt;10&lt;/span&gt;&lt;/div&gt;
+&lt;/div&gt;
+&lt;p style=&quot;margin:8px 0 0;font-size:12px;line-height:1.5;color:#64748b;&quot;&gt;상시 근로자 수&lt;/p&gt;
+&lt;/details&gt;
+&lt;/div&gt;
+
+&lt;p&gt;연말 정산에서 다툼이 생기는 이유는 이 &quot;상시 5인&quot;이 하루하루의 출근 인원을 세는 방식이 아니기 때문입니다. 계산기를 쓸 때는 상시 근로자 수를 넣되, 5인 경계에 걸쳐 있는 사업장이라면 인원 산정 기간과 방법을 먼저 확인하고 그 숫자를 넣어야 합니다. 5인 이상으로 판단되면 그 사업장의 모든 근로자에게 제56조가 적용됩니다. 특정 직종이나 특정 근로자만 빠지는 구조가 아닙니다.&lt;/p&gt;
+&lt;p&gt;참고로 계산기에서 상시 근로자 수를 5명 미만으로 넣어도 수식 자체는 그대로 돌아갑니다. 이 숫자는 계산 결과를 자동으로 0으로 만들기 위한 안전장치가 아니라, 사용자가 자기 사업장의 적용 여부를 한 번 더 되짚어보게 하려는 확인 항목입니다. 결과 금액이 화면에 찍혔다고 해서 곧바로 지급 의무가 확정되는 것은 아니라는 뜻입니다.&lt;/p&gt;
+
+
+
+&lt;h2&gt;통상임금 시급을 정하는 일이 절반이다&lt;/h2&gt;
+&lt;p&gt;두 번째 관문은 시급입니다. 제56조의 모든 가산은 통상임금을 기준으로 계산합니다. 시급 12,000원을 기준으로 연장 10시간을 계산하면 12,000 × 10 × 1.5 = 180,000원, 야간 5시간 가산은 12,000 × 5 × 0.5 = 30,000원, 휴일 8시간 이내는 12,000 × 8 × 1.5 = 144,000원, 휴일 8시간 초과 2시간은 12,000 × 2 × 2.0 = 48,000원입니다.&lt;/p&gt;
+&lt;p&gt;자료: &lt;a href=&quot;https://www.law.go.kr&quot; rel=&quot;nofollow noopener noreferrer&quot;&gt;근로기준법 제56조(시행 2026.12.10.)&lt;/a&gt;; &lt;a href=&quot;https://www.moel.go.kr&quot; rel=&quot;nofollow noopener noreferrer&quot;&gt;고용노동부 빠른인터넷상담&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;여기서 시급에 무엇을 넣느냐에 따라 결과가 크게 흔들립니다. 통상임금은 기본급만을 뜻하지 않지만, 모든 수당이 다 들어가는 것도 아닙니다. 어떤 수당이 통상임금에 포함되는지는 판례와 고시에 따라 달라질 수 있으므로, 계산기에 숫자를 넣기 전에 자기 사업장의 임금 명세서에서 통상임금 산정 기준을 먼저 확인해야 합니다. 계산기가 안내하는 주의 문구가 이 대목을 짚고 있습니다.&lt;/p&gt;
+&lt;p&gt;또 하나 놓치기 쉬운 것은 근로시간의 기준입니다. 계산기에는 휴게시간을 제외한 실 근로시간을 넣어야 합니다. 8시간 근무표에 휴게 1시간이 들어 있다면 실제 근로는 7시간이고, 연장 판단도 그 7시간을 기준으로 합니다. 계산 결과에는 주휴수당, 연차수당, 최저임금 위반 여부, 기타 수당이 포함되지 않습니다. 가산수당만 따로 떼어 보는 도구라는 점을 기억해야 합니다.&lt;/p&gt;
+
+
+
+&lt;h2&gt;같은 시급, 다른 조건 — 시나리오별 비교&lt;/h2&gt;
+&lt;p&gt;시급을 12,000원으로 고정하면 근로 유형에 따라 총액이 어떻게 달라지는지 바로 볼 수 있습니다. 아래 표는 입력값을 시급만 같게 두고 근로 시간 구성을 바꾼 결과입니다.&lt;/p&gt;
+
+&lt;table&gt;
+  &lt;caption&gt;시급 12,000원 기준 근로 유형별 가산수당&lt;/caption&gt;
+  &lt;thead&gt;
+    &lt;tr&gt;&lt;th&gt;시나리오&lt;/th&gt;&lt;th&gt;가산수당 합계&lt;/th&gt;&lt;/tr&gt;
+  &lt;/thead&gt;
+  &lt;tbody&gt;
+    &lt;tr&gt;&lt;td&gt;연장 10시간&lt;/td&gt;&lt;td&gt;180,000원&lt;/td&gt;&lt;/tr&gt;
+    &lt;tr&gt;&lt;td&gt;연장 10시간 + 야간 5시간 (중첩)&lt;/td&gt;&lt;td&gt;210,000원&lt;/td&gt;&lt;/tr&gt;
+    &lt;tr&gt;&lt;td&gt;휴일 8시간 + 초과 2시간&lt;/td&gt;&lt;td&gt;192,000원&lt;/td&gt;&lt;/tr&gt;
+  &lt;/tbody&gt;
+&lt;/table&gt;
+&lt;div class=&quot;ocd19-chart ocd19-threshold&quot; data-vp-dataset=&quot;a285fd4e7acd&quot; data-vp-intent=&quot;threshold&quot; style=&quot;text-align:left;background:#f8fafc;border:1px solid #e2e8f0;border-radius:12px;padding:18px 20px;margin:26px 0;&quot;&gt;
+&lt;p style=&quot;margin:0 0 4px;font-size:15px;font-weight:700;color:#0f172a;line-height:1.35;&quot;&gt;시급 12,000원 기준 근로 유형별 가산수당 — 가산수당 합계&lt;/p&gt;
+&lt;p style=&quot;margin:0 0 16px;font-size:12.5px;line-height:1.5;color:#64748b;&quot;&gt;구간 안에서 적용되는 값 — 연장 10시간 180,000원 … 연장 10시간 + 야간 5시간 (중첩) 210,000원&lt;/p&gt;
+&lt;div style=&quot;display:flex;flex-wrap:wrap;gap:8px;&quot;&gt;&lt;div style=&quot;flex:1 1 110px;min-width:0;background:#ffffff;border:1px solid #dbe3f0;border-top:4px solid #1d4ed8;border-radius:8px;padding:10px 12px;&quot;&gt;&lt;div style=&quot;font-size:11px;font-weight:700;color:#64748b;line-height:1.35;margin:0 0 3px;&quot;&gt;연장 10시간&lt;/div&gt;&lt;div style=&quot;font-size:12px;color:#334155;line-height:1.4;margin:0 0 5px;&quot;&gt;&lt;/div&gt;&lt;div style=&quot;font-size:15px;font-weight:700;color:#0f172a;line-height:1.3;&quot;&gt;180,000원&lt;/div&gt;&lt;/div&gt;&lt;div style=&quot;flex:1 1 110px;min-width:0;background:#ffffff;border:1px solid #dbe3f0;border-top:4px solid #0ea5e9;border-radius:8px;padding:10px 12px;&quot;&gt;&lt;div style=&quot;font-size:11px;font-weight:700;color:#64748b;line-height:1.35;margin:0 0 3px;&quot;&gt;연장 10시간 + 야간 5시간 (중첩)&lt;/div&gt;&lt;div style=&quot;font-size:12px;color:#334155;line-height:1.4;margin:0 0 5px;&quot;&gt;&lt;/div&gt;&lt;div style=&quot;font-size:15px;font-weight:700;color:#0f172a;line-height:1.3;&quot;&gt;210,000원&lt;/div&gt;&lt;/div&gt;&lt;div style=&quot;flex:1 1 110px;min-width:0;background:#ffffff;border:1px solid #dbe3f0;border-top:4px solid #10b981;border-radius:8px;padding:10px 12px;&quot;&gt;&lt;div style=&quot;font-size:11px;font-weight:700;color:#64748b;line-height:1.35;margin:0 0 3px;&quot;&gt;휴일 8시간 + 초과 2시간&lt;/div&gt;&lt;div style=&quot;font-size:12px;color:#334155;line-height:1.4;margin:0 0 5px;&quot;&gt;&lt;/div&gt;&lt;div style=&quot;font-size:15px;font-weight:700;color:#0f172a;line-height:1.3;&quot;&gt;192,000원&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;
+&lt;p style=&quot;margin:12px 0 0;font-size:12.5px;line-height:1.5;color:#b91c1c;font-weight:700;&quot;&gt;&amp;#9888; 시급 12,000원 기준 근로 유형별 가산수당 — 가산수당 합계 — 구간 경계를 넘으면 적용되는 값이 바뀝니다.&lt;/p&gt;
+&lt;/div&gt;
+
+&lt;div class=&quot;ocd19-chart ocd19-info_stat_hero&quot; data-vp-dataset=&quot;4f0fae36371e&quot; data-vp-intent=&quot;threshold&quot; style=&quot;text-align:left;background:linear-gradient(160deg,#0f5240 0%,#06231a 85%);border-radius:14px;padding:24px 22px;margin:26px 0;&quot;&gt;&lt;p style=&quot;margin:0 0 4px;font-size:15px;font-weight:700;color:#ffffff;line-height:1.35;&quot;&gt;시급 12,000원 기준 근로 유형별 가산수당 (2026)&lt;/p&gt;&lt;p style=&quot;margin:0 0 16px;font-size:12.5px;line-height:1.5;color:#cfe3d8;&quot;&gt;구간 안에서 적용되는 값 — 야간 5시간 30,000원 … 연장 10시간 180,000원&lt;/p&gt;&lt;p style=&quot;margin:0 0 6px;font-size:12px;font-weight:700;letter-spacing:0.08em;color:#d4af37;&quot;&gt;연장 10시간&lt;/p&gt;&lt;p style=&quot;margin:0;font-size:46px;font-weight:900;line-height:1.05;color:#ffffff;&quot;&gt;180,000원&lt;/p&gt;&lt;div style=&quot;width:64px;height:5px;border-radius:3px;background:#d4af37;margin:16px 0 14px;&quot;&gt;&lt;/div&gt;&lt;p style=&quot;margin:0;font-size:14px;line-height:1.6;color:#e8f0ea;&quot;&gt;시급 12,000원 기준 근로 유형별 가산수당 (2026)&lt;/p&gt;&lt;/div&gt;
+
+&lt;figure&gt;&lt;img src=&quot;https://images.pexels.com/photos/8731042/pexels-photo-8731042.jpeg?auto=compress&amp;amp;cs=tinysrgb&amp;amp;h=650&amp;amp;w=940&amp;amp;auto=compress&amp;amp;cs=tinysrgb&amp;amp;w=1200&quot; alt=&quot;A close-up of a hand holding a law book on a wooden table, emphasizing legal studies.&quot; loading=&quot;lazy&quot; style=&quot;width:100%;height:auto;&quot;&gt;&lt;/figure&gt;
+
+&lt;p&gt;첫 줄과 둘째 줄의 차이를 보면 중첩 가산의 크기가 드러납니다. 연장 10시간만 있으면 180,000원이지만, 그중 5시간이 22시 이후에 걸쳐 있으면 야간 가산 30,000원이 더해져 210,000원이 됩니다. 같은 10시간인데 30,000원이 붙는 것이고, 이는 시급 12,000원의 250%에 해당하는 금액입니다. 반대로 야간 시간을 연장 시간과 따로 세어 이중으로 입력하면 같은 시간을 두 번 계산하는 오류가 납니다. 연장 칸에는 연장 시간을, 야간 칸에는 그중 22시~6시에 걸친 시간을 넣는 것이 맞습니다.&lt;/p&gt;
+&lt;p&gt;셋째 줄은 휴일 구조를 보여줍니다. 휴일 8시간에 초과 2시간을 더하면 144,000 + 48,000 = 192,000원입니다. 휴일 8시간만 일했다면 144,000원이고, 여기에 2시간을 더 얹으면 48,000원이 추가됩니다. 8시간 경계를 넘는 순간 시급 배수가 150%에서 200%로 뛰기 때문에, 휴일 근로는 8시간 이내분과 초과분을 반드시 나눠 입력해야 합니다.&lt;/p&gt;
+
+
+
+&lt;h2&gt;8시간 경계와 게이트 없이 계산되는 경우&lt;/h2&gt;
+&lt;p&gt;계산기는 휴일 8시간 초과 칸을 8시간 이내 칸과 독립적으로 처리합니다. 예를 들어 시급 10,000원으로 휴일 8시간 이내 칸은 0으로 두고 초과 칸에 2시간만 넣으면 결과는 40,000원이 나옵니다. 실제 근무표에서는 8시간을 먼저 채우고 그 다음 시간이 초과분이 되지만, 계산기 내부에서는 두 칸을 따로 곱해서 더하기 때문에 입력 순서나 선행 조건이 결과를 막지 않습니다. 이 구조 덕분에 &quot;8시간 이내 6시간 + 초과 2시간&quot;처럼 애매한 조합도 그대로 검증할 수 있습니다.&lt;/p&gt;
+&lt;p&gt;시급 20,000원처럼 단가가 높아지면 규모가 어떻게 커지는지도 확인해 둘 만합니다. 시급 20,000원에 연장 30시간, 야간 10시간, 휴일 8시간 이내 8시간, 휴일 8시간 초과 4시간을 넣으면 연장 900,000원, 야간 가산 100,000원, 휴일 초과분 160,000원을 포함해 합계 1,400,000원이 됩니다. 시급이 두 배가 되면 같은 시간 구성에서 총액도 정확히 두 배가 됩니다. 가산율 자체는 시급과 무관하게 고정이기 때문입니다.&lt;/p&gt;
+&lt;div class=&quot;ocd19-chart ocd19-flow&quot; data-vp-dataset=&quot;793d0f919baf&quot; data-vp-intent=&quot;process&quot; data-vp-steps=&quot;3&quot; style=&quot;text-align:left;background:#f8fafc;border:1px solid #e2e8f0;border-radius:12px;padding:18px 20px;margin:26px 0;&quot;&gt;
+&lt;p style=&quot;margin:0 0 4px;font-size:15px;font-weight:700;color:#0f172a;line-height:1.35;&quot;&gt;계산기가 내 숫자로 하는 일&lt;/p&gt;
+&lt;p style=&quot;margin:0 0 16px;font-size:12.5px;line-height:1.5;color:#64748b;&quot;&gt;입력, 계산, 핵심 결과 순서&lt;/p&gt;
+&lt;div style=&quot;display:flex;flex-wrap:wrap;align-items:stretch;gap:8px;&quot;&gt;
+&lt;div style=&quot;flex:1 1 150px;min-width:0;background:#ffffff;border:1px solid #dbe3f0;border-radius:10px;padding:12px 12px 14px;&quot;&gt;
+&lt;div style=&quot;font-size:10.5px;font-weight:700;letter-spacing:0.05em;text-transform:uppercase;color:#1d4ed8;margin:0 0 4px;&quot;&gt;단계 1&lt;/div&gt;
+&lt;div style=&quot;font-size:13px;font-weight:700;color:#0f172a;line-height:1.3;margin:0 0 4px;&quot;&gt;입력값 넣기&lt;/div&gt;
+&lt;div style=&quot;font-size:11.5px;color:#334155;line-height:1.45;&quot;&gt;통상임금 시급 · 연장근로 시간 (월) · 야간근로 시간 (22시~06시, 월) · 휴일근로 8시간 이내 (월)&lt;/div&gt;
+&lt;/div&gt;
+&lt;div style=&quot;flex:0 0 auto;align-self:center;font-size:15px;line-height:1;color:#cbd5e1;&quot;&gt;&amp;rarr;&lt;/div&gt;
+&lt;div style=&quot;flex:1 1 150px;min-width:0;background:#ffffff;border:1px solid #dbe3f0;border-radius:10px;padding:12px 12px 14px;&quot;&gt;
+&lt;div style=&quot;font-size:10.5px;font-weight:700;letter-spacing:0.05em;text-transform:uppercase;color:#1d4ed8;margin:0 0 4px;&quot;&gt;단계 2&lt;/div&gt;
+&lt;div style=&quot;font-size:13px;font-weight:700;color:#0f172a;line-height:1.3;margin:0 0 4px;&quot;&gt;계산 실행&lt;/div&gt;
+&lt;div style=&quot;font-size:11.5px;color:#334155;line-height:1.45;&quot;&gt;5인 이상 사업장 연장·야간·휴일 가산수당 계산기 (2026)&lt;/div&gt;
+&lt;/div&gt;
+&lt;div style=&quot;flex:0 0 auto;align-self:center;font-size:15px;line-height:1;color:#cbd5e1;&quot;&gt;&amp;rarr;&lt;/div&gt;
+&lt;div style=&quot;flex:1 1 150px;min-width:0;background:#ffffff;border:1px solid #dbe3f0;border-radius:10px;padding:12px 12px 14px;&quot;&gt;
+&lt;div style=&quot;font-size:10.5px;font-weight:700;letter-spacing:0.05em;text-transform:uppercase;color:#1d4ed8;margin:0 0 4px;&quot;&gt;단계 3&lt;/div&gt;
+&lt;div style=&quot;font-size:13px;font-weight:700;color:#0f172a;line-height:1.3;margin:0 0 4px;&quot;&gt;결과 확인&lt;/div&gt;
+&lt;div style=&quot;font-size:11.5px;color:#334155;line-height:1.45;&quot;&gt;가산수당 포함 지급액 (월, 통상임금 시급 기준)&lt;/div&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+
+&lt;p&gt;야간만 있는 달도 계산해 볼 수 있습니다. 시급 10,000원으로 야간 8시간만 입력하면 야간 가산 40,000원이 전부입니다. 이 40,000원은 시급의 50%를 8시간에 곱한 금액이고, 야간근로 자체의 본봉 상당액은 여기에 포함되지 않습니다. 계산기가 보여주는 값은 어디까지나 &quot;가산수당 포함 지급액&quot;이라는 점, 즉 가산분을 중심으로 한 항목별 합계라는 점을 다시 확인해 두면 좋습니다.&lt;/p&gt;
+
+
+
+
+&lt;h2&gt;연말 정산에서 순서대로 확인할 것&lt;/h2&gt;
+&lt;p&gt;정산 담당자라면 다음 순서로 확인하는 것이 빠릅니다. 첫째, 상시 5인 이상 사업장인지 확인합니다. 5인 미만이라면 제56조 가산 의무는 적용되지 않고 근로계약이나 취업규칙이 기준이 됩니다. 둘째, 통상임금 시급을 확정합니다. 셋째, 휴일 8시간 이내 근로시간을 먼저 입력합니다. 넷째, 연장·야간·휴일 근로시간을 각 칸에 나눠 넣습니다. 다섯째, 나온 네 줄의 합계가 급여대장의 가산수당 항목과 맞는지 대조합니다.&lt;/p&gt;
+&lt;p&gt;근로자 입장에서는 반대 방향으로 검증하면 됩니다. 급여명세서에 찍힌 가산수당 총액을 보고, 자신의 실제 근로시간을 네 칸으로 나눠 계산기에 넣은 뒤 차이를 확인합니다. 차이가 난다면 22시~6시 사이에 실제로 일한 시간이 야간 칸에서 빠졌는지, 휴일 8시간을 넘긴 시간이 초과 칸이 아니라 이내 칸에 들어갔는지, 휴게시간이 제대로 제외됐는지를 순서대로 봅니다. 세 가지 중 하나가 원인인 경우가 대부분입니다.&lt;/p&gt;
+&lt;p&gt;법령 기준은 근로기준법 제56조(시행 2026. 12. 10., 법률 제21784호)이며, 야간근로의 판단 기준은 고용노동부 빠른인터넷상담의 답변을 참고했습니다. 최신 조문은 국가법령정보센터에서 근로기준법 제56조(연장·야간 및 휴일 근로) [시행 2026. 12. 10.] 항목으로 직접 확인할 수 있습니다. 취업규칙이 법보다 유리한 기준을 두고 있다면 그 기준이 우선한다는 점도 함께 기억해야 합니다.&lt;/p&gt;
+
+
+
+&lt;h2&gt;자주 묻는 질문&lt;/h2&gt;
+&lt;p&gt;&lt;strong&gt;Q. 야간근로 가산은 연장 가산과 별도로 붙나요?&lt;/strong&gt;&lt;br&gt;
+붙습니다. 연장근로에 통상임금의 100분의 50 이상, 야간근로에 100분의 50 이상이 각각 가산되므로, 22시 이후의 연장근로는 두 가산이 중첩됩니다. 시급 12,000원 기준으로 연장 10시간에 야간 5시간이 겹치면 180,000원에 30,000원이 더해져 210,000원이 됩니다.&lt;/p&gt;
+&lt;figure&gt;&lt;img src=&quot;https://images.pexels.com/photos/39463023/pexels-photo-39463023.jpeg?auto=compress&amp;amp;cs=tinysrgb&amp;amp;h=650&amp;amp;w=940&amp;amp;auto=compress&amp;amp;cs=tinysrgb&amp;amp;w=1200&quot; alt=&quot;Construction worker welding with sparks flying during night shift in Ho Chi Minh City.&quot; loading=&quot;lazy&quot; style=&quot;width:100%;height:auto;&quot;&gt;&lt;/figure&gt;
+&lt;p&gt;&lt;strong&gt;Q. 휴일근로 8시간 경계는 어떻게 나누나요?&lt;/strong&gt;&lt;br&gt;
+8시간 이내분은 통상임금의 100분의 50, 8시간 초과분은 100분의 100을 가산합니다. 시급 12,000원으로 휴일 8시간과 초과 2시간을 일하면 144,000원과 48,000원으로 나뉘어 합계 192,000원입니다. 계산기에서는 두 칸을 따로 입력해야 합니다.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Q. 5인 미만 사업장도 이 계산기를 쓸 수 있나요?&lt;/strong&gt;&lt;br&gt;
+계산 자체는 가능하지만 결과를 그대로 지급 기준으로 삼을 수는 없습니다. 제56조는 상시 5인 이상의 근로자를 사용하는 사용자에게 적용되므로, 5인 미만 사업장은 근로계약이나 취업규칙에서 정한 바에 따릅니다.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Q. 야간에 일했는데 근무표상 정규 시간이 아니면 가산이 빠지나요?&lt;/strong&gt;&lt;br&gt;
+빠지지 않습니다. 야간근로는 소정근로시간 해당 여부와 무관하게 22시부터 익일 6시 사이의 실제 근로시간을 기준으로 판단합니다. 다만 휴게시간은 실제 근로시간에서 제외됩니다.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Q. 통상임금에 어떤 수당이 들어가는지 계산기가 알려주나요?&lt;/strong&gt;&lt;br&gt;
+계산기는 입력받은 시급을 그대로 사용합니다. 통상임금에 어떤 수당이 포함되는지는 판례·고시에 따라 달라질 수 있으므로, 임금 명세서와 취업규칙을 먼저 확인한 뒤 확정한 시급을 넣어야 합니다.&lt;/p&gt;
+
+&lt;h2&gt;지금 바로 해볼 다음 단계&lt;/h2&gt;
+&lt;p&gt;이번 달 근무표를 옆에 두고, 통상임금 시급과 상시 근로자 수를 먼저 적은 뒤 연장·야간·휴일 8시간 이내·휴일 8시간 초과 네 칸에 시간을 채워 넣어 보십시오. 시급 10,000원 기준으로 연장 10시간·야간 4시간·휴일 8시간·휴일 초과 2시간을 넣으면 합계 330,000원이 나오고, 항목별로 연장 150,000원·야간 20,000원·휴일 120,000원·초과 40,000원이 각각 표시됩니다. 이 네 줄을 급여대장과 나란히 놓고 대조하는 것만으로 연말 정산의 대부분의 착오가 걸러집니다.&lt;/p&gt;
+
+&lt;h2&gt;함께 보면 좋은 글&lt;/h2&gt;&lt;p&gt;아래 글도 함께 확인해 보세요.&lt;/p&gt;&lt;ul style=&quot;margin:1em 0;padding:14px 16px;background:#f8fafc;border:1px solid #dbe4f0;border-radius:12px;&quot;&gt;&lt;li&gt;&lt;a href=&quot;https://cashpond.kr/entry/2026-weekly-holiday-pay-calculator&quot;&gt;주휴수당 계산 2026: 주 15시간·개근 조건과 40시간 비례 공식&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://cashpond.kr/entry/2026-annual-leave-allowance-calculator&quot;&gt;연차수당 계산 2026: 15일에서 25일까지, 미사용 일수 × 통상임금&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;</description>
+    <category>생활금융·지원금</category>
+    <pubDate>Sun, 20 Dec 2026 21:58:18 +0900</pubDate>
+  </item>
   <item>
     <title>근로장려금 2026: 단독 165만·홑벌이 285만·맞벌이 330만, 받는지 1분 체크</title>
     <link>https://cashpond.kr/entry/2026-earned-income-tax-credit-165-285-330-calculator</link>
@@ -7523,28 +7789,7 @@ run();
     <category>생활금융·지원금</category>
     <pubDate>Sat, 05 Dec 2026 05:38:45 +0900</pubDate>
   </item>
-  <item>
-    <title>생명보험협회 회원사 디렉토리 및 연락처 안내</title>
-    <link>https://cashpond.kr/entry/korean-life-insurer-member-directory-and-contact-numbers</link>
-    <guid isPermaLink="true">https://cashpond.kr/entry/korean-life-insurer-member-directory-and-contact-numbers</guid>
-    <description>&lt;h2 data-ke-size=&quot;size26&quot;&gt;생명보험협회 회원사 디렉토리 및 연락처 안내&lt;/h2&gt;
-&lt;blockquote data-ke-style=&quot;style1&quot; style=&quot;margin: 1.5em 0; padding: 16px 18px; background: #f3f6fb; border-left: 4px solid #2563eb; border-radius: 0 12px 12px 0;&quot;&gt;
-&lt;p data-ke-size=&quot;size16&quot; style=&quot;margin: 0;&quot;&gt;생명보험협회 회원사 디렉토리를 참고해 필요한 보험사 연락처를 확인하고 안전하게 상담을 진행하세요. 한화생명 대표번호 02-789-5114·고객상담 1588-6363을 비롯한 열한 개사 연락처는 위 표에서 한 번에 확인할 수 있습니다. 연락처는 바뀔 수 있으니 전화하기 전에 디렉토리에서 한 번 더 확인하고, 상담 내용은 메모해 두면 다음 상담 때 도움이 됩니다.&lt;/p&gt;
-&lt;/blockquote&gt;
-&lt;p data-ke-size=&quot;size16&quot;&gt;한화생명 대표번호는 &lt;a href=&quot;https://www.klia.or.kr/klia/company/member/list.do&quot; rel=&quot;nofollow noopener noreferrer&quot;&gt;02-789-5114&lt;/a&gt;, 고객상담 전화번호는 &lt;a href=&quot;https://www.klia.or.kr/klia/company/member/list.do&quot; rel=&quot;nofollow noopener noreferrer&quot;&gt;1588-6363&lt;/a&gt;입니다. 생명보험협회 회원사 디렉토리에서 열한 개 생명보험사의 대표번호와 상담전화, 주소, 홈페이지를 한 번에 확인할 수 있습니다.&lt;/p&gt;
-&lt;div class=&quot;summary-box&quot;&gt;
-&lt;h3 data-ke-size=&quot;size23&quot;&gt;핵심 요약&lt;/h3&gt;
-&lt;ul data-ke-list-type=&quot;disc&quot; style=&quot;list-style-type: disc;&quot;&gt;
-&lt;li&gt;한화생명 대표번호 02-789-5114·고객상담 1588-6363 — 본사 주소는 서울특별시 영등포구 63로 50 한화금융센터입니다.&lt;/li&gt;
-&lt;li&gt;대표번호와 상담전화가 같은 회사는 삼성생명 1588-3114, iM라이프생명 1588-4770 등 네 곳입니다.&lt;/li&gt;
-&lt;li&gt;상담 전에 대표번호와 상담전화를 구분해 확인하세요. 한화생명 대표 02-789-5114·상담 1588-6363처럼 번호가 다른 회사가 일곱 곳입니다.&lt;/li&gt;
-&lt;/ul&gt;
-&lt;/div&gt;
-&lt;h2 data-ke-size=&quot;size26&quot;&gt;한화생명 대표번호와 고객상담 번호&lt;/h2&gt;
-&lt;p data-ke-size=&quot;size16&quot;&gt;한화생명 대표번호는 02-789-5114이고, 고객상담 전화번호는 1588-6363입니다. 본사는 서울특별시 영등포구 63로 50 한화금융센터(여의도동)에 있으며, 공식 홈페이지는 &lt;a href=&quot;http://www.hanwhalife.com&quot; rel=&quot;nofollow noopener noreferrer&quot;&gt;www.hanwhalife.com&lt;/a&gt;입니다. 대표번호는 회사</description>
-    <category>생활금융·지원금</category>
-    <pubDate>Fri, 04 Dec 2026 10:15:52 +0900</pubDate>
-  </item>
+
 
 
 
