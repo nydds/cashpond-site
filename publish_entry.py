@@ -191,13 +191,24 @@ def cascade_insert(page_files, new_card, grow=False):
 
 
 def grow_page(last_page, new_n):
-    """Clone the last page of a list into page new_n with an empty post list."""
+    """Clone the last page of a list into page new_n with an empty post list.
+
+    Page 1 lives at <list>/index.html (home root or category/<name>/);
+    pages 2+ live at <list>/page/<n>/index.html. Growing from page 1
+    (2026-12-20 fix: a category reaching its 13th post crashed here on
+    int(category-name)) must create <list>/page/<new_n>/ and retitle.
+    """
     src = last_page.read_text(encoding='utf-8')
-    prev_n = int(last_page.parent.name)
-    src = src.replace(f'— {prev_n}페이지', f'— {new_n}페이지')
-    src = src.replace(f'/page/{prev_n}/', f'/page/{new_n}/')
+    if last_page.parent.name.isdigit() and last_page.parent.parent.name == 'page':
+        prev_n = int(last_page.parent.name)
+        src = src.replace(f'— {prev_n}페이지', f'— {new_n}페이지')
+        src = src.replace(f'/page/{prev_n}/', f'/page/{new_n}/')
+        dest = last_page.parent.parent / str(new_n) / 'index.html'
+    else:
+        src = re.sub(r'(<title>[^<]*?)( — 머니 저수지)?</title>',
+                     rf'\g<1> — {new_n}페이지</title>', src, count=1)
+        dest = last_page.parent / 'page' / str(new_n) / 'index.html'
     src = UL_RE.sub(lambda m: m.group(1) + m.group(4) + m.group(5), src, count=1)
-    dest = last_page.parent.parent / str(new_n) / 'index.html'
     dest.parent.mkdir(parents=True, exist_ok=True)
     dest.write_text(src, encoding='utf-8')
     return dest
@@ -249,7 +260,14 @@ def refresh_pagination(pages, url_for):
                 p.write_text(PAGINATION_RE.sub('', text, count=1), encoding='utf-8')
             continue
         if not PAGINATION_RE.search(text):
-            fail(f'no pagination nav in {p}')
+            # Page 1 of a list that just grew past one page has no nav
+            # yet (2026-12-20 fix): insert it after the post list.
+            m = UL_RE.search(text)
+            if not m:
+                fail(f'no pagination nav or post list in {p}')
+            p.write_text(text[:m.end()] + '\n' + nav + text[m.end():],
+                         encoding='utf-8')
+            continue
         new_text = PAGINATION_RE.sub(lambda m: nav, text, count=1)
         if new_text != text:
             p.write_text(new_text, encoding='utf-8')
