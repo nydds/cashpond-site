@@ -5,9 +5,208 @@
   <link>https://cashpond.kr/</link>
   <description>한국과 미국의 거시경제·세금·금융 실무 가이드 — 연말정산·청약·대출·배당을 숫자와 출처로 정리합니다</description>
   <language>ko</language>
-  <pubDate>Thu, 24 Dec 2026 01:59:32 +0900</pubDate>
-  <lastBuildDate>Thu, 24 Dec 2026 01:59:32 +0900</lastBuildDate>
+  <pubDate>Thu, 24 Dec 2026 21:58:23 +0900</pubDate>
+  <lastBuildDate>Thu, 24 Dec 2026 21:58:23 +0900</lastBuildDate>
   <managingEditor>Money복사기</managingEditor>
+  <item>
+    <title>임산부·출산가구 전기요금 할인, 월 최대 16,000원 — 신청 안 하면 한 푼도 안 깎입니다</title>
+    <link>https://cashpond.kr/entry/2026-kepco-birth-household-electricity-discount-16000-calculator</link>
+    <guid isPermaLink="true">https://cashpond.kr/entry/2026-kepco-birth-household-electricity-discount-16000-calculator</guid>
+    <description>&lt;h1&gt;임산부·출산가구 전기요금 할인, 월 최대 16,000원 — 신청 안 하면 한 푼도 안 깎입니다&lt;/h1&gt;
+&lt;h2&gt;임산부·출산가구 전기요금 할인, 월 최대 16,000원 — 신청 안 하면 한 푼도 안 깎입니다&lt;/h2&gt;
+&lt;p data-paos-assembly=&quot;kr:70&quot;&gt;출생일로부터 3년 미만인 영아가 주민등록표에 포함된 가구는 주택용 전기요금의 30%를 월 16,000원 한도로 할인받습니다. 한전 공식 복지할인 안내가 정한 기준이며, 신청한 달 요금부터 적용되고 지난 달 요금으로 소급되지 않습니다. 아이가 태어난 달에 바로 신청하느냐, 몇 달 뒤에 신청하느냐에 따라 받는 달 수가 그대로 달라집니다.&lt;/p&gt;
+&lt;h2&gt;핵심 요약&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;대상: 주민등록표상 출생일로부터 3년 미만인 영아가 포함된 가구 (첫째 아이도 가능)&lt;/li&gt;
+&lt;li&gt;할인: 해당 월 주택용 전기요금의 30%, 월 16,000원 한도&lt;/li&gt;
+&lt;li&gt;기간: 신청일이 속한 월분부터 영아가 출생일로부터 3년이 되는 날이 속한 월분까지&lt;/li&gt;
+&lt;li&gt;신청: 한전 고객센터 123, 사이버지점·한전ON, 주민센터&lt;/li&gt;
+&lt;/ul&gt;
+&lt;div class=&quot;calc-cta&quot; style=&quot;background:#1e3a8a;border-radius:14px;padding:20px;margin:24px 0;color:#fff;font-family:system-ui,sans-serif;&quot;&gt;&lt;span style=&quot;color:#fbbf24;font-weight:700;&quot;&gt;&amp;#9889; 무료 계산기&lt;/span&gt;&lt;div style=&quot;font-size:20px;font-weight:800;margin:6px 0;&quot;&gt;&lt;a href=&quot;#calc-B90114&quot; style=&quot;color:#fff;&quot;&gt;출산가구 전기요금 할인 계산기 (30%·월 16,000원 한도·정액 중복)&lt;/a&gt;&lt;/div&gt;&lt;div&gt;내 숫자를 넣으면 결과가 바로 바뀝니다.&lt;/div&gt;&lt;div id=&quot;calc-B90114&quot;&gt;&lt;label style=&quot;display:block;margin-top:8px;font-weight:700;&quot;&gt;이번 달 주택용 전기요금&lt;/label&gt;&lt;input type=&quot;number&quot; data-calc-key=&quot;monthly_bill&quot; value=&quot;60000&quot; min=&quot;0&quot; max=&quot;1000000&quot; style=&quot;width:100%;padding:8px;box-sizing:border-box;&quot;&gt;&lt;label style=&quot;display:block;margin-top:8px;font-weight:700;&quot;&gt;수급자·차상위 정액 감면액 (해당 없으면 0)&lt;/label&gt;&lt;input type=&quot;number&quot; data-calc-key=&quot;fixed_discount&quot; value=&quot;0&quot; min=&quot;0&quot; max=&quot;20000&quot; style=&quot;width:100%;padding:8px;box-sizing:border-box;&quot;&gt;&lt;label style=&quot;display:block;margin-top:8px;font-weight:700;&quot;&gt;출산가구 자격 남은 개월 수 (만 3세 되는 달까지)&lt;/label&gt;&lt;input type=&quot;number&quot; data-calc-key=&quot;months_left&quot; value=&quot;12&quot; min=&quot;0&quot; max=&quot;36&quot; style=&quot;width:100%;padding:8px;box-sizing:border-box;&quot;&gt;&lt;div data-calc-out style=&quot;margin-top:14px;background:rgba(255,255,255,.08);border-radius:10px;padding:14px;&quot;&gt;&lt;/div&gt;&lt;/div&gt;&lt;script&gt;
+(function(){
+var spec={&quot;schema&quot;: &quot;calc_spec/v1&quot;, &quot;id&quot;: &quot;B90114&quot;, &quot;title&quot;: &quot;출산가구 전기요금 할인 계산기 (30%·월 16,000원 한도·정액 중복)&quot;, &quot;description&quot;: &quot;월 전기요금과 수급자·차상위 정액 감면액, 남은 자격 개월 수를 넣으면 출산가구 30% 할인액(월 16,000원 한도), 정액 중복 적용 후 총 할인액과 남은 기간 총액을 계산한다.&quot;, &quot;logic&quot;: &quot;정액 감면을 먼저 적용한 남은 요금 = max(월 요금-정액 감면,0). 출산가구 할인 = min(남은 요금×30%, 16,000원). 총 할인 = min(정액+출산가구 할인, 월 요금). 할인 후 요금 = 월 요금-총 할인. 남은 기간 총 할인 = 총 할인×남은 개월 수(요금 일정 가정).&quot;, &quot;inputs&quot;: [{&quot;key&quot;: &quot;monthly_bill&quot;, &quot;label&quot;: &quot;이번 달 주택용 전기요금&quot;, &quot;type&quot;: &quot;number&quot;, &quot;default&quot;: 60000, &quot;min&quot;: 0, &quot;max&quot;: 1000000, &quot;unit&quot;: &quot;원&quot;}, {&quot;key&quot;: &quot;fixed_discount&quot;, &quot;label&quot;: &quot;수급자·차상위 정액 감면액 (해당 없으면 0)&quot;, &quot;type&quot;: &quot;number&quot;, &quot;default&quot;: 0, &quot;min&quot;: 0, &quot;max&quot;: 20000, &quot;unit&quot;: &quot;원&quot;}, {&quot;key&quot;: &quot;months_left&quot;, &quot;label&quot;: &quot;출산가구 자격 남은 개월 수 (만 3세 되는 달까지)&quot;, &quot;type&quot;: &quot;number&quot;, &quot;default&quot;: 12, &quot;min&quot;: 0, &quot;max&quot;: 36, &quot;unit&quot;: &quot;개월&quot;}], &quot;tables&quot;: {}, &quot;steps&quot;: {&quot;remaining_bill&quot;: {&quot;op&quot;: &quot;max&quot;, &quot;values&quot;: [{&quot;op&quot;: &quot;sub&quot;, &quot;left&quot;: {&quot;op&quot;: &quot;var&quot;, &quot;name&quot;: &quot;monthly_bill&quot;}, &quot;right&quot;: {&quot;op&quot;: &quot;var&quot;, &quot;name&quot;: &quot;fixed_discount&quot;}}, {&quot;op&quot;: &quot;const&quot;, &quot;value&quot;: 0}]}, &quot;birth_discount&quot;: {&quot;op&quot;: &quot;min&quot;, &quot;values&quot;: [{&quot;op&quot;: &quot;mul&quot;, &quot;left&quot;: {&quot;op&quot;: &quot;var&quot;, &quot;name&quot;: &quot;remaining_bill&quot;}, &quot;right&quot;: {&quot;op&quot;: &quot;const&quot;, &quot;value&quot;: 0.3}}, {&quot;op&quot;: &quot;const&quot;, &quot;value&quot;: 16000}]}, &quot;total_discount&quot;: {&quot;op&quot;: &quot;min&quot;, &quot;values&quot;: [{&quot;op&quot;: &quot;add&quot;, &quot;left&quot;: {&quot;op&quot;: &quot;var&quot;, &quot;name&quot;: &quot;fixed_discount&quot;}, &quot;right&quot;: {&quot;op&quot;: &quot;var&quot;, &quot;name&quot;: &quot;birth_discount&quot;}}, {&quot;op&quot;: &quot;var&quot;, &quot;name&quot;: &quot;monthly_bill&quot;}]}, &quot;bill_after&quot;: {&quot;op&quot;: &quot;sub&quot;, &quot;left&quot;: {&quot;op&quot;: &quot;var&quot;, &quot;name&quot;: &quot;monthly_bill&quot;}, &quot;right&quot;: {&quot;op&quot;: &quot;var&quot;, &quot;name&quot;: &quot;total_discount&quot;}}, &quot;discount_rate&quot;: {&quot;op&quot;: &quot;if&quot;, &quot;cond&quot;: {&quot;op&quot;: &quot;gt&quot;, &quot;left&quot;: {&quot;op&quot;: &quot;var&quot;, &quot;name&quot;: &quot;monthly_bill&quot;}, &quot;right&quot;: {&quot;op&quot;: &quot;const&quot;, &quot;value&quot;: 0}}, &quot;then&quot;: {&quot;op&quot;: &quot;div&quot;, &quot;left&quot;: {&quot;op&quot;: &quot;var&quot;, &quot;name&quot;: &quot;total_discount&quot;}, &quot;right&quot;: {&quot;op&quot;: &quot;var&quot;, &quot;name&quot;: &quot;monthly_bill&quot;}}, &quot;else&quot;: {&quot;op&quot;: &quot;const&quot;, &quot;value&quot;: 0}}, &quot;period_total&quot;: {&quot;op&quot;: &quot;mul&quot;, &quot;left&quot;: {&quot;op&quot;: &quot;var&quot;, &quot;name&quot;: &quot;total_discount&quot;}, &quot;right&quot;: {&quot;op&quot;: &quot;var&quot;, &quot;name&quot;: &quot;months_left&quot;}}}, &quot;outputs&quot;: {&quot;headline&quot;: {&quot;label&quot;: &quot;이번 달 총 할인액&quot;, &quot;value&quot;: {&quot;op&quot;: &quot;var&quot;, &quot;name&quot;: &quot;total_discount&quot;}, &quot;format&quot;: &quot;krw&quot;}, &quot;rows&quot;: [{&quot;label&quot;: &quot;정액 감면 적용 후 남은 요금&quot;, &quot;value&quot;: {&quot;op&quot;: &quot;var&quot;, &quot;name&quot;: &quot;remaining_bill&quot;}, &quot;format&quot;: &quot;krw&quot;}, {&quot;label&quot;: &quot;출산가구 30% 할인액 (월 16,000원 한도)&quot;, &quot;value&quot;: {&quot;op&quot;: &quot;var&quot;, &quot;name&quot;: &quot;birth_discount&quot;}, &quot;format&quot;: &quot;krw&quot;}, {&quot;label&quot;: &quot;총 할인액 (정액+출산가구)&quot;, &quot;value&quot;: {&quot;op&quot;: &quot;var&quot;, &quot;name&quot;: &quot;total_discount&quot;}, &quot;format&quot;: &quot;krw&quot;}, {&quot;label&quot;: &quot;할인 후 요금&quot;, &quot;value&quot;: {&quot;op&quot;: &quot;var&quot;, &quot;name&quot;: &quot;bill_after&quot;}, &quot;format&quot;: &quot;krw&quot;}, {&quot;label&quot;: &quot;실효 할인율&quot;, &quot;value&quot;: {&quot;op&quot;: &quot;var&quot;, &quot;name&quot;: &quot;discount_rate&quot;}, &quot;format&quot;: &quot;percent&quot;}, {&quot;label&quot;: &quot;남은 자격 기간 총 할인 (요금 일정 가정)&quot;, &quot;value&quot;: {&quot;op&quot;: &quot;var&quot;, &quot;name&quot;: &quot;period_total&quot;}, &quot;format&quot;: &quot;krw&quot;}], &quot;caution&quot;: {&quot;text&quot;: &quot;한전 복지할인 기준이다. 출산가구는 주민등록표상 출생일로부터 3년 미만인 영아가 포함된 가구로, 주택용 전기요금의 30%를 월 16,000원 한도로 할인받으며 여름철(6월 1일~8월 31일)에도 한도는 16,000원 그대로다. 기초생활수급자·차상위계층 정액 감면과는 중복 적용돼 정액을 먼저 적용한 뒤 남은 요금에 30%를 적용하고, 대가족·3자녀·장애인·유공자 할인과는 가장 큰 것 하나만 적용된다. 신청일이 속한 월분부터 영아가 3년이 되는 날이 속한 월분까지 적용되며 소급되지 않는다.&quot;}, &quot;comparison&quot;: {&quot;type&quot;: &quot;scenarios&quot;, &quot;label&quot;: &quot;월 요금·정액 중복 여부에 따른 출산가구 할인&quot;, &quot;scenarios&quot;: [{&quot;label&quot;: &quot;월 30,000원, 정액 없음: 할인 9,000원&quot;, &quot;inputs&quot;: {&quot;monthly_bill&quot;: 30000, &quot;fixed_discount&quot;: 0, &quot;months_left&quot;: 12}}, {&quot;label&quot;: &quot;월 50,000원, 정액 없음: 할인 15,000원&quot;, &quot;inputs&quot;: {&quot;monthly_bill&quot;: 50000, &quot;fixed_discount&quot;: 0, &quot;months_left&quot;: 12}}, {&quot;label&quot;: &quot;월 60,000원, 정액 없음: 한도 16,000원&quot;, &quot;inputs&quot;: {&quot;monthly_bill&quot;: 60000, &quot;fixed_discount&quot;: 0, &quot;months_left&quot;: 12}}, {&quot;label&quot;: &quot;월 90,000원, 생계·의료 정액 16,000원 중복: 총 32,000원&quot;, &quot;inputs&quot;: {&quot;monthly_bill&quot;: 90000, &quot;fixed_discount&quot;: 16000, &quot;months_left&quot;: 12}}], &quot;format&quot;: &quot;raw&quot;}, &quot;next_action&quot;: {&quot;title&quot;: &quot;다음 단계&quot;, &quot;items&quot;: [&quot;한전 사이버지점 복지할인 적용기준에서 대상·한도 확인 (https://cyber.kepco.co.kr/ckepco/front/jsp/CY/H/C/CYHCHP00208.jsp)&quot;, &quot;한전 고객센터 123 또는 한전ON·주민센터에서 신청, 아파트 관리비 포함 세대는 관리사무소 경유&quot;]}}, &quot;test_vectors&quot;: [{&quot;name&quot;: &quot;bill_30000&quot;, &quot;inputs&quot;: {&quot;monthly_bill&quot;: 30000, &quot;fixed_discount&quot;: 0, &quot;months_left&quot;: 12}, &quot;expect&quot;: {&quot;headline&quot;: 9000, &quot;birth_discount&quot;: 9000, &quot;bill_after&quot;: 21000}, &quot;expected_gates&quot;: []}, {&quot;name&quot;: &quot;bill_60000_cap&quot;, &quot;inputs&quot;: {&quot;monthly_bill&quot;: 60000, &quot;fixed_discount&quot;: 0, &quot;months_left&quot;: 12}, &quot;expect&quot;: {&quot;headline&quot;: 16000, &quot;birth_discount&quot;: 16000, &quot;bill_after&quot;: 44000, &quot;period_total&quot;: 192000}, &quot;expected_gates&quot;: []}, {&quot;name&quot;: &quot;fixed_overlap_90000&quot;, &quot;inputs&quot;: {&quot;monthly_bill&quot;: 90000, &quot;fixed_discount&quot;: 16000, &quot;months_left&quot;: 6}, &quot;expect&quot;: {&quot;headline&quot;: 32000, &quot;remaining_bill&quot;: 74000, &quot;birth_discount&quot;: 16000, &quot;bill_after&quot;: 58000}, &quot;expected_gates&quot;: []}, {&quot;name&quot;: &quot;bill_50000&quot;, &quot;inputs&quot;: {&quot;monthly_bill&quot;: 50000, &quot;fixed_discount&quot;: 0, &quot;months_left&quot;: 1}, &quot;expect&quot;: {&quot;headline&quot;: 15000, &quot;discount_rate&quot;: 0.3}, &quot;expected_gates&quot;: []}, {&quot;name&quot;: &quot;period_ended_gate&quot;, &quot;inputs&quot;: {&quot;monthly_bill&quot;: 60000, &quot;fixed_discount&quot;: 0, &quot;months_left&quot;: 0}, &quot;expect&quot;: {}, &quot;expected_gates&quot;: [&quot;eligibility_period_ended&quot;]}], &quot;eligibility_gates&quot;: [{&quot;id&quot;: &quot;eligibility_period_ended&quot;, &quot;when&quot;: {&quot;op&quot;: &quot;eq&quot;, &quot;left&quot;: {&quot;op&quot;: &quot;var&quot;, &quot;name&quot;: &quot;months_left&quot;}, &quot;right&quot;: {&quot;op&quot;: &quot;const&quot;, &quot;value&quot;: 0}}, &quot;reason&quot;: &quot;출산가구 할인은 주민등록표상 출생일로부터 3년 미만인 영아가 있는 가구가 신청한 월분부터 영아가 3년이 되는 날이 속한 월분까지만 적용되며, 남은 자격 개월 수가 0이면 할인 대상 기간이 끝난 상태입니다. 신청 전 기간은 소급되지 않습니다.&quot;, &quot;alternative&quot;: &quot;기간이 끝났다면 대가족·3자녀·장애인·국가유공자 복지할인 중 가장 큰 것 하나가 적용되는지, 기초생활수급자·차상위 정액 감면과 중복되는지 한전 사이버지점 복지할인 기준에서 확인하세요.&quot;}]},root=document.getElementById(&quot;calc-B90114&quot;);
+if(!root)return;
+function ev(n,sc){var op=n.op;
+ if(op===&quot;const&quot;)return n.value;
+ if(op===&quot;var&quot;)return sc[n.name];
+ if(op===&quot;add&quot;)return ev(n.left,sc)+ev(n.right,sc);
+ if(op===&quot;sub&quot;)return ev(n.left,sc)-ev(n.right,sc);
+ if(op===&quot;mul&quot;)return ev(n.left,sc)*ev(n.right,sc);
+ if(op===&quot;div&quot;){var d=ev(n.right,sc);if(!d)throw new Error(&quot;div0&quot;);return ev(n.left,sc)/d;}
+ if(op===&quot;pow&quot;)return Math.pow(ev(n.left,sc),ev(n.right,sc));
+ if(op===&quot;min&quot;)return Math.min.apply(null,n.values.map(function(v){return ev(v,sc);}));
+ if(op===&quot;max&quot;)return Math.max.apply(null,n.values.map(function(v){return ev(v,sc);}));
+ if(op===&quot;and&quot;)return n.values.every(function(v){return !!ev(v,sc);});
+ if(op===&quot;or&quot;)return n.values.some(function(v){return !!ev(v,sc);});
+ if(op===&quot;not&quot;)return !ev(n.value,sc);
+ if(op===&quot;round&quot;){var d=n.digits||0,m=Math.pow(10,d),v=ev(n.value,sc);return Math.sign(v)*Math.round(Math.abs(v)*m)/m;}
+ if(op===&quot;floor&quot;){var d=n.digits||0,m=Math.pow(10,d);return Math.floor(ev(n.value,sc)*m+1e-9)/m;}
+ if(op===&quot;ceil&quot;){var d=n.digits||0,m=Math.pow(10,d);return Math.ceil(ev(n.value,sc)*m-1e-9)/m;}
+ if(op===&quot;abs&quot;)return Math.abs(ev(n.value,sc));
+ if(op===&quot;neg&quot;)return -ev(n.value,sc);
+ if(op===&quot;lt&quot;)return ev(n.left,sc)&lt;ev(n.right,sc);
+ if(op===&quot;le&quot;)return ev(n.left,sc)&lt;=ev(n.right,sc);
+ if(op===&quot;gt&quot;)return ev(n.left,sc)&gt;ev(n.right,sc);
+ if(op===&quot;ge&quot;)return ev(n.left,sc)&gt;=ev(n.right,sc);
+ if(op===&quot;eq&quot;)return ev(n.left,sc)===ev(n.right,sc);
+ if(op===&quot;ne&quot;)return ev(n.left,sc)!==ev(n.right,sc);
+ if(op===&quot;if&quot;)return ev(n.cond,sc)?ev(n.then,sc):ev(n.else,sc);
+ if(op===&quot;lookup&quot;){var t=spec.tables[n.table],k=ev(n.key,sc);
+   if(typeof k===&quot;number&quot;)k=String(Math.round(k));
+   if(!(k in t.rows)){if(&quot;default&quot; in t)return t.default;throw new Error(&quot;lookup &quot;+k);}
+   return t.rows[k];}
+ if(op===&quot;lookup2&quot;){var g=spec.tables[n.table],rk=ev(n.row,sc),ck=ev(n.col,sc);
+   if(typeof rk===&quot;number&quot;)rk=Math.round(rk);if(typeof ck===&quot;number&quot;)ck=Math.round(ck);
+   var ri=g.rows.indexOf(rk),ci=g.cols.indexOf(ck);
+   if(ri&lt;0||ci&lt;0){if(&quot;default&quot; in g)return g.default;throw new Error(&quot;lookup2&quot;);}
+   return g.values[ri][ci];}
+ if(op===&quot;bracket&quot;){var bt=spec.tables[n.table],v=ev(n.value,sc),lo=0;
+   for(var i=0;i&lt;bt.rows.length;i++){var r=bt.rows[i];
+     if(r.up_to===null||r.up_to===undefined||v&lt;=r.up_to)return r.fixed+(v-lo)*r.rate;
+     lo=r.up_to;}
+   throw new Error(&quot;bracket&quot;);}
+ if(op===&quot;clamp&quot;){var cv=ev(n.value,sc);
+   if(n.min!==null&amp;&amp;n.min!==undefined)cv=Math.max(cv,ev(n.min,sc));
+   if(n.max!==null&amp;&amp;n.max!==undefined)cv=Math.min(cv,ev(n.max,sc));
+   return cv;}
+ throw new Error(&quot;op &quot;+op);}
+function fmt(v,f){if(typeof v===&quot;boolean&quot;)return v?&quot;예&quot;:&quot;아니오&quot;;
+ if(typeof v!==&quot;number&quot;)return String(v);
+ if(f===&quot;krw&quot;)return Math.floor(v).toLocaleString(&quot;ko-KR&quot;)+&quot;원&quot;;
+ if(f===&quot;usd&quot;)return &quot;$&quot;+v.toLocaleString(&quot;en-US&quot;,{minimumFractionDigits:2,maximumFractionDigits:2});
+ if(f===&quot;hours&quot;)return (Math.round(v*10)/10).toLocaleString(&quot;ko-KR&quot;)+&quot;시간&quot;;
+ if(f===&quot;pct&quot;)return (Math.round(v*10)/10)+&quot;%&quot;;
+ if(f===&quot;raw&quot;)return v.toLocaleString(&quot;ko-KR&quot;);
+ return v.toLocaleString(&quot;ko-KR&quot;);}
+function text(t,sc){return String(t).replace(/\{([a-z][a-z0-9_]*)(?:\|(raw|pct|krw|usd))?\}/g,
+ function(m,name,mod){var v=sc[name];if(mod===&quot;krw&quot;)return fmt(v,&quot;krw&quot;);
+  if(mod===&quot;usd&quot;)return fmt(v,&quot;usd&quot;);if(mod===&quot;pct&quot;)return fmt(v,&quot;pct&quot;);
+  if(mod===&quot;raw&quot;)return String(v);
+  return typeof v===&quot;number&quot;?v.toLocaleString(&quot;ko-KR&quot;):String(v);});}
+function run(){var sc={};
+ spec.inputs.forEach(function(inp){var el=root.querySelector(&quot;[data-calc-key=&#x27;&quot;+inp.key+&quot;&#x27;]&quot;);
+  var raw=el?el.value:inp.default;
+  if(inp.type===&quot;number&quot;){var n=parseFloat(String(raw).replace(/,/g,&quot;&quot;));
+   if(isNaN(n))n=inp.default;
+   if(inp.min!==undefined)n=Math.max(inp.min,n);
+   if(inp.max!==undefined)n=Math.min(inp.max,n);sc[inp.key]=n;}
+  else if(inp.type===&quot;toggle&quot;){sc[inp.key]=(raw===&quot;true&quot;||raw===&quot;1&quot;||raw===&quot;on&quot;);}
+  else{sc[inp.key]=raw;}});
+ var out=root.querySelector(&quot;[data-calc-out]&quot;);
+ try{
+  var gates=spec.eligibility_gates||[];
+  for(var i=0;i&lt;gates.length;i++){if(ev(gates[i].when,sc)){
+   out.innerHTML=&quot;&lt;strong&gt;&quot;+gates[i].reason+&quot;&lt;/strong&gt;&quot;+
+    (gates[i].alternative?&quot;&lt;br&gt;&quot;+gates[i].alternative:&quot;&quot;);return;}}
+  var full={};Object.keys(sc).forEach(function(k){full[k]=sc[k];});
+  var steps=spec.steps||{};
+  Object.keys(steps).forEach(function(k){full[k]=ev(steps[k],full);});
+  var o=spec.outputs,h=&quot;&lt;div style=&#x27;font-size:15px;&#x27;&gt;&quot;+o.headline.label+&quot;&lt;/div&gt;&quot;+
+   &quot;&lt;div style=&#x27;font-size:30px;font-weight:800;&#x27;&gt;&quot;+fmt(ev(o.headline.value,full),o.headline.format)+&quot;&lt;/div&gt;&quot;;
+  (o.rows||[]).forEach(function(r){h+=&quot;&lt;div style=&#x27;display:flex;justify-content:space-between;gap:12px;border-top:1px solid #334155;padding:6px 0;&#x27;&gt;&lt;span&gt;&quot;+r.label+&quot;&lt;/span&gt;&lt;strong&gt;&quot;+fmt(ev(r.value,full),r.format)+&quot;&lt;/strong&gt;&lt;/div&gt;&quot;;});
+  if(o.caution&amp;&amp;(!o.caution.when||ev(o.caution.when,full)))
+   h+=&quot;&lt;p style=&#x27;color:#fde68a;&#x27;&gt;&quot;+text(o.caution.text,full)+&quot;&lt;/p&gt;&quot;;
+  if(o.next_action){h+=&quot;&lt;p&gt;&lt;strong&gt;&quot;+(o.next_action.title||&quot;다음 단계&quot;)+&quot;&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;&quot;+
+   o.next_action.items.map(function(it){return &quot;&lt;li&gt;&quot;+text(it,full)+&quot;&lt;/li&gt;&quot;;}).join(&quot;&quot;)+&quot;&lt;/ul&gt;&quot;;}
+  out.innerHTML=h;
+ }catch(e){out.innerHTML=&quot;&lt;strong&gt;입력값을 다시 확인해 주세요.&lt;/strong&gt;&quot;;}}
+root.querySelectorAll(&quot;select,input&quot;).forEach(function(el){
+ el.addEventListener(&quot;change&quot;,run);el.addEventListener(&quot;input&quot;,run);});
+run();
+})();
+&lt;/script&gt;&lt;/div&gt;
+&lt;figure&gt;&lt;img src=&quot;https://images.pexels.com/photos/24498495/pexels-photo-24498495.jpeg?auto=compress&amp;amp;cs=tinysrgb&amp;amp;h=650&amp;amp;w=940&amp;amp;auto=compress&amp;amp;cs=tinysrgb&amp;amp;w=1200&quot; alt=&quot;A low-angle view of a building&amp;#x27;s exterior covered with multiple air conditioner units in an urban setting.&quot; loading=&quot;lazy&quot; style=&quot;width:100%;height:auto;&quot;&gt;&lt;/figure&gt;
+&lt;h2&gt;누가 받을 수 있나&lt;/h2&gt;
+&lt;p&gt;한전 복지할인 적용기준에서 출산가구는 &quot;주민등록표상 출생일로부터 3년 미만인 영아가 포함된 가구&quot;입니다. 자녀가 3명 이상이어야 하는 다자녀 할인과 달리, 첫째 아이 한 명만 있어도 대상이 됩니다. 소득이나 재산 기준은 한전 안내의 출산가구 항목에 없습니다. 기준은 실제 양육 장소가 아니라 주민등록표입니다. 다만 영아가 주민등록지와 다른 곳에서 실제로 거주하는 경우 실거주지 신청이 가능하도록 제도가 개선됐고, 주민등록지와 실거주지 중 한 곳에만 신청할 수 있습니다.&lt;/p&gt;
+&lt;h2&gt;얼마나 깎이나&lt;/h2&gt;
+&lt;p&gt;할인액은 해당 월 전기요금에 30%를 곱한 값과 월 16,000원 중 작은 쪽입니다. 요금이 30,000원이면 9,000원, 50,000원이면 15,000원이 깎이고, 요금이 약 53,333원을 넘으면 30% 계산값이 한도를 넘어 16,000원에서 멈춥니다. 여름철 에어컨으로 요금이 크게 오르는 달에도 할인액은 16,000원이 상한입니다.&lt;/p&gt;
+&lt;table&gt;
+&lt;thead&gt;&lt;tr&gt;&lt;th&gt;월 전기요금&lt;/th&gt;&lt;th&gt;30% 계산값&lt;/th&gt;&lt;th&gt;실제 할인액&lt;/th&gt;&lt;/tr&gt;&lt;/thead&gt;
+&lt;tbody&gt;
+&lt;tr&gt;&lt;td&gt;30,000원&lt;/td&gt;&lt;td&gt;9,000원&lt;/td&gt;&lt;td&gt;9,000원&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td&gt;50,000원&lt;/td&gt;&lt;td&gt;15,000원&lt;/td&gt;&lt;td&gt;15,000원&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td&gt;60,000원&lt;/td&gt;&lt;td&gt;18,000원&lt;/td&gt;&lt;td&gt;16,000원 (한도)&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td&gt;90,000원&lt;/td&gt;&lt;td&gt;27,000원&lt;/td&gt;&lt;td&gt;16,000원 (한도)&lt;/td&gt;&lt;/tr&gt;
+&lt;/tbody&gt;
+&lt;/table&gt;
+&lt;div class=&quot;ocd19-chart ocd19-dumbbell&quot; data-vp-dataset=&quot;25c4c45d3d79&quot; data-vp-intent=&quot;compare&quot; data-vp-table=&quot;table:7ddcf5fd6fb8&quot; style=&quot;text-align:left;background:#f8fafc;border:1px solid #e2e8f0;border-radius:12px;padding:18px 20px;margin:26px 0;&quot;&gt;
+&lt;p style=&quot;margin:0 0 4px;font-size:15px;font-weight:700;color:#0f172a;line-height:1.35;&quot;&gt;30% 계산값&lt;/p&gt;
+&lt;p style=&quot;margin:0 0 16px;font-size:12.5px;line-height:1.5;color:#64748b;&quot;&gt;최저 사례(빈 점)와의 거리&lt;/p&gt;
+&lt;p style=&quot;margin:0 0 12px;font-size:11.5px;color:#64748b;&quot;&gt;&amp;#9675; 최저: 30,000원 9,000원&lt;/p&gt;
+&lt;div style=&quot;margin:0 0 13px;&quot;&gt;
+&lt;div style=&quot;display:flex;justify-content:space-between;align-items:baseline;gap:10px;font-size:13px;color:#334155;line-height:1.35;margin:0 0 5px;&quot;&gt;&lt;span style=&quot;flex:1 1 auto;&quot;&gt;30,000원&lt;/span&gt; &lt;span style=&quot;flex:0 0 auto;font-weight:700;color:#0f172a;white-space:nowrap;&quot;&gt;9,000원&lt;/span&gt;&lt;/div&gt;
+&lt;div style=&quot;position:relative;height:14px;&quot;&gt;
+&lt;div style=&quot;position:absolute;left:0;right:0;top:6px;height:2px;background:#e8eefc;border-radius:2px;&quot;&gt;&lt;/div&gt;
+&lt;div style=&quot;position:absolute;left:33.3%;width:0.5%;top:6px;height:2px;background:#1d4ed8;border-radius:2px;&quot;&gt;&lt;/div&gt;
+&lt;div style=&quot;position:absolute;left:calc(33.3% - 5px);top:2px;width:8px;height:8px;border-radius:50%;background:#ffffff;border:2px solid #64748b;&quot;&gt;&lt;/div&gt;
+&lt;div style=&quot;position:absolute;left:calc(33.3% - 6px);top:1px;width:12px;height:12px;border-radius:50%;background:#1d4ed8;&quot;&gt;&lt;/div&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;div style=&quot;margin:0 0 13px;&quot;&gt;
+&lt;div style=&quot;display:flex;justify-content:space-between;align-items:baseline;gap:10px;font-size:13px;color:#334155;line-height:1.35;margin:0 0 5px;&quot;&gt;&lt;span style=&quot;flex:1 1 auto;&quot;&gt;50,000원&lt;/span&gt; &lt;span style=&quot;flex:0 0 auto;font-weight:700;color:#0f172a;white-space:nowrap;&quot;&gt;15,000원&lt;/span&gt;&lt;/div&gt;
+&lt;div style=&quot;position:relative;height:14px;&quot;&gt;
+&lt;div style=&quot;position:absolute;left:0;right:0;top:6px;height:2px;background:#e8eefc;border-radius:2px;&quot;&gt;&lt;/div&gt;
+&lt;div style=&quot;position:absolute;left:33.3%;width:22.2%;top:6px;height:2px;background:#0ea5e9;border-radius:2px;&quot;&gt;&lt;/div&gt;
+&lt;div style=&quot;position:absolute;left:calc(33.3% - 5px);top:2px;width:8px;height:8px;border-radius:50%;background:#ffffff;border:2px solid #64748b;&quot;&gt;&lt;/div&gt;
+&lt;div style=&quot;position:absolute;left:calc(55.6% - 6px);top:1px;width:12px;height:12px;border-radius:50%;background:#0ea5e9;&quot;&gt;&lt;/div&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;div style=&quot;margin:0 0 13px;&quot;&gt;
+&lt;div style=&quot;display:flex;justify-content:space-between;align-items:baseline;gap:10px;font-size:13px;color:#334155;line-height:1.35;margin:0 0 5px;&quot;&gt;&lt;span style=&quot;flex:1 1 auto;&quot;&gt;60,000원&lt;/span&gt; &lt;span style=&quot;flex:0 0 auto;font-weight:700;color:#0f172a;white-space:nowrap;&quot;&gt;18,000원&lt;/span&gt;&lt;/div&gt;
+&lt;div style=&quot;position:relative;height:14px;&quot;&gt;
+&lt;div style=&quot;position:absolute;left:0;right:0;top:6px;height:2px;background:#e8eefc;border-radius:2px;&quot;&gt;&lt;/div&gt;
+&lt;div style=&quot;position:absolute;left:33.3%;width:33.3%;top:6px;height:2px;background:#10b981;border-radius:2px;&quot;&gt;&lt;/div&gt;
+&lt;div style=&quot;position:absolute;left:calc(33.3% - 5px);top:2px;width:8px;height:8px;border-radius:50%;background:#ffffff;border:2px solid #64748b;&quot;&gt;&lt;/div&gt;
+&lt;div style=&quot;position:absolute;left:calc(66.7% - 6px);top:1px;width:12px;height:12px;border-radius:50%;background:#10b981;&quot;&gt;&lt;/div&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;div style=&quot;margin:0 0 13px;&quot;&gt;
+&lt;div style=&quot;display:flex;justify-content:space-between;align-items:baseline;gap:10px;font-size:13px;color:#334155;line-height:1.35;margin:0 0 5px;&quot;&gt;&lt;span style=&quot;flex:1 1 auto;&quot;&gt;90,000원&lt;/span&gt; &lt;span style=&quot;flex:0 0 auto;font-weight:700;color:#0f172a;white-space:nowrap;&quot;&gt;27,000원&lt;/span&gt;&lt;/div&gt;
+&lt;div style=&quot;position:relative;height:14px;&quot;&gt;
+&lt;div style=&quot;position:absolute;left:0;right:0;top:6px;height:2px;background:#e8eefc;border-radius:2px;&quot;&gt;&lt;/div&gt;
+&lt;div style=&quot;position:absolute;left:33.3%;width:66.7%;top:6px;height:2px;background:#f59e0b;border-radius:2px;&quot;&gt;&lt;/div&gt;
+&lt;div style=&quot;position:absolute;left:calc(33.3% - 5px);top:2px;width:8px;height:8px;border-radius:50%;background:#ffffff;border:2px solid #64748b;&quot;&gt;&lt;/div&gt;
+&lt;div style=&quot;position:absolute;left:calc(100.0% - 6px);top:1px;width:12px;height:12px;border-radius:50%;background:#f59e0b;&quot;&gt;&lt;/div&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+
+
+&lt;p&gt;자료: &lt;a href=&quot;https://cyber.kepco.co.kr/ckepco/front/jsp/CY/H/C/CYHCHP00208.jsp&quot; rel=&quot;nofollow noopener noreferrer&quot;&gt;한국전력 사이버지점 복지할인 요금제 적용기준&lt;/a&gt;&lt;/p&gt;
+&lt;h2&gt;계절별 감면 상한 — 여름에도 16,000원 그대로입니다&lt;/h2&gt;
+&lt;p&gt;한전 복지할인 표는 계절을 기타 계절과 여름철(6월 1일~8월 31일)로 나눕니다. 여름철 한도가 오르는 것은 정액 할인 대상뿐입니다. 장애인·상이유공자·독립유공자와 생계·의료급여 수급자는 월 16,000원에서 여름철 20,000원으로, 주거·교육급여 수급자는 10,000원에서 12,000원으로, 차상위계층은 8,000원에서 10,000원으로 오릅니다.&lt;/p&gt;
+&lt;div class=&quot;ocd19-chart ocd19-info_stat_hero&quot; data-vp-dataset=&quot;45d6f13d233e&quot; data-vp-intent=&quot;threshold&quot; data-vp-table=&quot;chart:91725003ed5f&quot; style=&quot;text-align:left;background:linear-gradient(160deg,#0f5240 0%,#06231a 85%);border-radius:14px;padding:24px 22px;margin:26px 0;&quot;&gt;&lt;p style=&quot;margin:0 0 4px;font-size:15px;font-weight:700;color:#ffffff;line-height:1.35;&quot;&gt;복지할인 계절별 한도 — 출산가구는 여름에도 16,000원&lt;/p&gt;&lt;p style=&quot;margin:0 0 16px;font-size:12.5px;line-height:1.5;color:#cfe3d8;&quot;&gt;구간 안에서 적용되는 값 — 차상위 여름철 10,000원 … 장애인·유공자·생계의료 여름철 20,000원&lt;/p&gt;&lt;p style=&quot;margin:0 0 6px;font-size:12px;font-weight:700;letter-spacing:0.08em;color:#d4af37;&quot;&gt;장애인·유공자·생계의료 여름철&lt;/p&gt;&lt;p style=&quot;margin:0;font-size:46px;font-weight:900;line-height:1.05;color:#ffffff;&quot;&gt;20,000원&lt;/p&gt;&lt;div style=&quot;width:64px;height:5px;border-radius:3px;background:#d4af37;margin:16px 0 14px;&quot;&gt;&lt;/div&gt;&lt;p style=&quot;margin:0;font-size:14px;line-height:1.6;color:#e8f0ea;&quot;&gt;복지할인 계절별 한도 — 출산가구는 여름에도 16,000원&lt;/p&gt;&lt;/div&gt;
+
+&lt;p&gt;반면 출산가구·대가족·3자녀 이상 가구는 표에서 계절 구분 없이 30%(월 16,000원 한도) 한 줄로 표기됩니다. 즉 출산가구는 여름철에도 한도가 20,000원으로 오르지 않고, 겨울철에 따로 오르는 한도도 없습니다. &quot;여름철 한도 2만 원&quot;이라는 설명을 보고 출산가구 할인이 여름에 늘어날 것으로 기대하면 안 됩니다. 요금이 큰 달일수록 할인율이 30%보다 낮아지는 구조이므로, 여름철에는 할인액보다 사용량 자체를 줄이는 쪽이 체감 절감이 큽니다.&lt;/p&gt;
+&lt;h2&gt;대가족·출산가구 중복 규정 — 겹치면 하나만&lt;/h2&gt;
+&lt;p&gt;대가족(주민등록표상 가구원수 5인 이상), 3자녀 이상(자 3인 또는 손 3인 이상), 출산가구는 모두 같은 30%·월 16,000원 한도 할인입니다. 한전 기본공급약관은 감액 대상이 여럿 겹치면 감액요금 중 가장 큰 것 하나만 적용하는 것을 원칙으로 합니다. 세 항목의 할인액이 동일하므로, 출산가구이면서 대가족이기도 한 집이 두 번 신청해도 할인액은 16,000원을 넘지 않습니다.&lt;/p&gt;
+&lt;p&gt;예외는 기초생활수급자·차상위계층입니다. 수급자·차상위 정액 감면은 대가족·3자녀·출산가구·생명유지장치 할인과 중복 적용되며, 정액 감면을 먼저 적용한 뒤 남은 요금에 30%를 적용합니다. 반대로 장애인·유공자 할인과 출산가구 할인은 중복되지 않아 둘 중 큰 쪽 하나만 받습니다. 영아가 만 3세가 돼 출산가구 자격이 끝나도 자녀가 3명 이상이거나 가구원이 5명 이상이면 다자녀·대가족 할인으로 다시 신청해 이어갈 수 있습니다.&lt;/p&gt;
+&lt;figure&gt;&lt;img src=&quot;https://images.pexels.com/photos/6964338/pexels-photo-6964338.jpeg?auto=compress&amp;amp;cs=tinysrgb&amp;amp;h=650&amp;amp;w=940&amp;amp;auto=compress&amp;amp;cs=tinysrgb&amp;amp;w=1200&quot; alt=&quot;A couple reviews bills and manages finances on a kitchen table, looking concerned.&quot; loading=&quot;lazy&quot; style=&quot;width:100%;height:auto;&quot;&gt;&lt;/figure&gt;
+&lt;h2&gt;아파트 관리비 포함 세대 신청법&lt;/h2&gt;
+&lt;p&gt;아파트는 계약 방식에 따라 신청 경로가 갈립니다. 한전 아파트 전기요금제도 안내에 따르면 호별계약은 세대별 청구, 단일계약·종합계약은 아파트별 청구로 세대별 요금은 관리주체가 산정해 관리비로 청구합니다. 관리비 명세서에 전기요금이 포함돼 나오는 세대는 한전에 세대별 고객번호가 없는 경우가 많아, 한전ON에서 세대 단독으로 신청하려다 고객번호 단계에서 막힐 수 있습니다.&lt;/p&gt;
+&lt;p&gt;이런 세대는 관리사무소에 출산가구 복지할인 대상임을 알리고 신청을 접수하는 것이 기본 경로입니다. 관리사무소에서 아파트 전체 고객번호를 받아 한전 고객센터 123으로 직접 신청하는 방법도 있습니다. 신청 다음 달 관리비 명세서 전기료 항목에 할인 반영 여부를 반드시 확인하세요. 한전에서 아파트 전체 요금에서 할인이 빠진 뒤 관리주체가 세대별로 나누는 구조라, 관리사무소에 세대 등록이 전달되지 않으면 고지서에 할인이 보이지 않을 수 있습니다. 반대로 한전 고지서가 세대 앞으로 직접 오는 호별계약 세대는 한전ON·사이버지점이나 123으로 바로 신청하면 됩니다.&lt;/p&gt;
+&lt;h2&gt;필요 서류 및 변경·해지 시점 FAQ&lt;/h2&gt;
+&lt;p&gt;기본 서류는 복지할인 신청서, 주민등록등본, 전기요금 영수증 사본입니다. 주민등록과 실거주지가 달라 실거주지에 감액을 요청하는 경우에는 실거주 확인서가 추가로 필요합니다. 온라인 신청 시 행정정보 공동이용에 동의하면 등본 제출이 생략되는 경우가 있으니, 신청 화면 안내를 먼저 확인하세요.&lt;/p&gt;
+&lt;h3&gt;Q. 신청하면 언제부터 깎이나요?&lt;/h3&gt;
+&lt;p&gt;신청일이 속하는 월분 요금부터 감액됩니다. 출생일로 소급되지 않으므로, 출생신고를 마친 달에 바로 신청하는 것이 받는 달 수를 가장 많이 확보하는 방법입니다.&lt;/p&gt;
+&lt;h3&gt;Q. 언제까지 받을 수 있나요?&lt;/h3&gt;
+&lt;p&gt;영아가 출생일로부터 3년이 되는 날이 속한 월분까지입니다. 그다음 달부터는 출산가구 할인이 적용되지 않습니다.&lt;/p&gt;
+&lt;h3&gt;Q. 이사하면 어떻게 되나요?&lt;/h3&gt;
+&lt;p&gt;이사·사망·수급 해지 등 변동이 생기면 변동일이 속하는 다음 월분 요금부터 감액하지 않습니다. 새 주소에서는 새 고객번호로 다시 신청해야 합니다. 이사 요금정산 전에는 대가족·다자녀·출산가구 할인을 사전 해지해야 한다는 한전 안내도 있으니, 이사 일정이 잡히면 123에 해지와 재신청 순서를 함께 확인하세요.&lt;/p&gt;
+&lt;h3&gt;Q. 가구원이 바뀌면 신고해야 하나요?&lt;/h3&gt;
+&lt;p&gt;대가족·다자녀 자격은 주민등록표 기준이라, 전입·전출로 가구원수가 바뀌면 자격 자체가 달라질 수 있습니다. 변동이 생기면 한전에 변경 신청을 해 두는 것이 안전합니다. 자격이 없어진 뒤에도 할인을 계속 받으면 사후 정산 대상이 될 수 있습니다.&lt;/p&gt;
+&lt;p&gt;전기요금과 함께 주거비를 점검한다면 &lt;a href=&quot;https://cashpond.kr/entry/december-2026-city-gas-wholesale-rate-increase&quot;&gt;도시가스 도매요금 인상, 핵심만 확인하세요&lt;/a&gt;도 함께 확인하세요.&lt;/p&gt;
+&lt;h2&gt;출처&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href=&quot;https://cyber.kepco.co.kr/ckepco/front/jsp/CY/H/C/CYHCHP00208.jsp&quot; rel=&quot;nofollow noopener noreferrer&quot;&gt;한국전력 사이버지점 — 복지할인 요금제 적용기준&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://home.kepco.co.kr/kepco/EB/A/htmlView/EBAAHP002_06.do&quot; rel=&quot;nofollow noopener noreferrer&quot;&gt;한국전력 — 복지할인제도 대상·할인내용&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://cyber.kepco.co.kr/ckepco/front/jsp/CY/H/C/CYHCHP00207.jsp&quot; rel=&quot;nofollow noopener noreferrer&quot;&gt;한국전력 사이버지점 — 아파트 전기요금제도(계약방법별 청구)&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;h2&gt;함께 보면 좋은 글&lt;/h2&gt;&lt;p&gt;아래 글도 함께 확인해 보세요.&lt;/p&gt;&lt;ul style=&quot;margin:1em 0;padding:14px 16px;background:#f8fafc;border:1px solid #dbe4f0;border-radius:12px;&quot;&gt;&lt;li&gt;&lt;a href=&quot;https://cashpond.kr/entry/2026-monthly-rent-tax-credit-17-15-percent-calculator&quot;&gt;월세 세액공제 2026: 총급여 5,500만 이하 17%·8,000만 이하 15%, 최대 170만 원&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;</description>
+    <category>생활금융·지원금</category>
+    <pubDate>Thu, 24 Dec 2026 21:58:23 +0900</pubDate>
+  </item>
   <item>
     <title>월급 300만 원 직원, 사업주가 매달 더 내는 돈 34만6천 원 — 2026 4대보험 계산</title>
     <link>https://cashpond.kr/entry/2026-4insure-employer-cost-3million-salary-calculator</link>
@@ -7525,271 +7724,7 @@ run();
     <category>생활금융·지원금</category>
     <pubDate>Wed, 09 Dec 2026 01:59:33 +0900</pubDate>
   </item>
-  <item>
-    <title>LH 공공주택 서비스 및 신속 공급 절차 실무 가이드</title>
-    <link>https://cashpond.kr/entry/lh-public-housing-services-and-fast-track-supply-guide</link>
-    <guid isPermaLink="true">https://cashpond.kr/entry/lh-public-housing-services-and-fast-track-supply-guide</guid>
-    <description>&lt;h2&gt;LH 공공주택 서비스 및 신속 공급 절차 실무 가이드&lt;/h2&gt;
-&lt;blockquote style=&quot;margin:1.5em 0;padding:16px 18px;background:#f3f6fb;border-left:4px solid #2563eb;border-radius:0 12px 12px 0;&quot;&gt;&lt;p style=&quot;margin:0&quot;&gt;설계 부문 대상은 홍익대학교 박정빈 팀의 Root on Forest가 차지했으며, V자형 지붕으로 빗물을 모으는 친환경 설계와 식물을 돌보는 주거 프로그램이 높은 평가를 받았다. 설계 부문 최우수상은 하혜리·전시은 팀의 WITHIN REACH, 아이디어 부문 최우수상은 해남공업고등학교 장한성 씨의 HARMONY-VIBE: 사일런트 홈 챌린지가 받았다. 설계 부문 대상팀에는 상금 500만 원과 국토교통부장관상, 해외 건축기행 참여 기회와 LH 채용 시 가점이 주어진다.&lt;/p&gt;&lt;/blockquote&gt;
 
-&lt;p&gt;LH 콜센터는 평일 오전 &lt;a href=&quot;https://www.lh.or.kr/&quot; rel=&quot;nofollow noopener noreferrer&quot;&gt;9시&lt;/a&gt;부터 오후 &lt;a href=&quot;https://www.lh.or.kr/&quot; rel=&quot;nofollow noopener noreferrer&quot;&gt;6시&lt;/a&gt;까지 문의를 받으며, 낮 12시부터 오후 1시까지의 점심시간과 토요일·일요일·공휴일에는 상담이 이뤄지지 않는다. 대표 번호는 1600-1004이고, 하자보수는 같은 번호에서 ARS &lt;a href=&quot;http://cs.citzone.com/lh-customer-service-phone/&quot; rel=&quot;nofollow noopener noreferrer&quot;&gt;4번&lt;/a&gt;을 누르거나 &lt;a href=&quot;http://cs.citzone.com/lh-customer-service-phone/&quot; rel=&quot;nofollow noopener noreferrer&quot;&gt;1670-8572&lt;/a&gt;로 바로 연결할 수 있다. 발주부터 착공까지 걸리는 기간은 &lt;a href=&quot;https://www.mt.co.kr/amp/estate/2026/11/19/2026111909405995343&quot; rel=&quot;nofollow noopener noreferrer&quot;&gt;300억 원&lt;/a&gt; 이상 공사에서 &lt;a href=&quot;https://www.mt.co.kr/amp/estate/2026/11/19/2026111909405995343&quot; rel=&quot;nofollow noopener noreferrer&quot;&gt;130일&lt;/a&gt;에서 63일로 67일 줄이는 것이 2026년 11월 19일 발표된 신속 추진방안의 목표이다.&lt;/p&gt;
-
-&lt;div class=&quot;summary-box&quot;&gt;
-&lt;h3&gt;핵심 요약&lt;/h3&gt;
-&lt;ul&gt;
-&lt;li&gt;상담 시간: 평일 오전 9시부터 오후 6시까지 — 점심시간 낮 12시부터 오후 1시까지 제외&lt;/li&gt;
-&lt;li&gt;대표 번호 1600-1004 — 하자보수는 ARS 4번 또는 1670-8572&lt;/li&gt;
-&lt;li&gt;발주부터 착공까지 단축 목표: 300억 원 이상 130일에서 63일로, 100억 원 이상 105일에서 57일로, 100억 원 미만 98일에서 43일로&lt;/li&gt;
-&lt;li&gt;&lt;a href=&quot;https://mbnmoney.mbn.co.kr/news/view?news_no=MM1005963167&quot; rel=&quot;nofollow noopener noreferrer&quot;&gt;제5차&lt;/a&gt; 민간참여 공모: &lt;a href=&quot;https://mbnmoney.mbn.co.kr/news/view?news_no=MM1005963167&quot; rel=&quot;nofollow noopener noreferrer&quot;&gt;11월 13일&lt;/a&gt; 시작 6개 블록 5,782가구 — &lt;a href=&quot;https://www.m-i.kr/news/articleView.html?idxno=2022335&quot; rel=&quot;nofollow noopener noreferrer&quot;&gt;11월 23일&lt;/a&gt; 정정공고로 &lt;a href=&quot;https://www.m-i.kr/news/articleView.html?idxno=2022335&quot; rel=&quot;nofollow noopener noreferrer&quot;&gt;4개&lt;/a&gt; 블록 4,232가구 연기&lt;/li&gt;
-&lt;li&gt;청년자문단·온라인패널 모집 주체는 국토교통부 — 신청은 청년인재DB와 온통광장, &lt;a href=&quot;https://www.gov.kr/portal/locgovNews/4900220?Mcode=11101&amp;pageIndex=646&amp;hideurl=N&quot; rel=&quot;nofollow noopener noreferrer&quot;&gt;2026년 11월 22일&lt;/a&gt; 마감, 활동 기간 2027년 1월부터 12월까지&lt;/li&gt;
-&lt;li&gt;&lt;a href=&quot;https://www.korea.kr/news/policyNewsView.do?newsId=148970016&amp;pWise=sub&amp;pWiseSub=R1&quot; rel=&quot;nofollow noopener noreferrer&quot;&gt;8월 13일&lt;/a&gt; 방안: 수도권 23만 호 이상 추가 공급 — 공공택지 37개월 내 착공 목표&lt;/li&gt;
-&lt;/ul&gt;
-&lt;/div&gt;
-
-&lt;h2&gt;LH 콜센터 상담 시간은 어떻게 되나요?&lt;/h2&gt;
-
-&lt;p&gt;LH 콜센터의 전화 상담은 평일 오전 9시부터 오후 6시까지 운영되며, 낮 12시부터 오후 1시까지는 점심시간으로 상담이 중단된다. 토요일과 일요일, 공휴일에는 전화를 걸어도 상담원과 연결되지 않으므로, 문의가 급하다면 평일 상담 시간 안에 연락해야 한다. 공휴일은 해마다 달라지므로 전화하기 전에 해당 날짜가 공휴일인지 미리 확인하는 편이 안전하다.&lt;/p&gt;
-
-&lt;p&gt;상담 전에 준비할 서류나 자금 계획이 궁금하다면, &lt;a href=&quot;https://cashpond.kr/entry/korea-housing-finance-corporation-services&quot; rel=&quot;nofollow noopener noreferrer&quot;&gt;주택금융공사 대출 상환 서비스 활용법&lt;/a&gt; 글을 함께 살펴보는 것이 도움이 된다.&lt;/p&gt;
-
-&lt;p&gt;전화를 걸었는데 연결되지 않는다면 먼저 현재 시간이 평일 오전 9시부터 오후 6시 사이인지, 점심시간이나 공휴일에 해당하지 않는지 확인한다. 피크 시간에는 연결이 지연될 수 있으므로 잠시 뒤 다시 걸어보는 편이 낫고, 급하지 않은 문의는 LH 공식 홈페이지의 공지사항에서 먼저 찾아보는 방법도 있다.&lt;/p&gt;
-
-&lt;p&gt;공휴일 여부는 LH 공식 홈페이지의 공지사항이나 정부 공식 달력에서 확인할 수 있으며, 설과 추석 같은 연휴에는 상담이 쉬는 날이 이어질 수 있으므로 미리 일정을 잡아 두는 것이 좋다.&lt;/p&gt;
-
-&lt;table border=&quot;1&quot;&gt;
-&lt;tr&gt;
-&lt;th&gt;항목&lt;/th&gt;
-&lt;th&gt;내용&lt;/th&gt;
-&lt;/tr&gt;
-&lt;tr&gt;
-&lt;td&gt;상담 시작&lt;/td&gt;
-&lt;td&gt;오전 9시&lt;/td&gt;
-&lt;/tr&gt;
-&lt;tr&gt;
-&lt;td&gt;상담 종료&lt;/td&gt;
-&lt;td&gt;오후 6시&lt;/td&gt;
-&lt;/tr&gt;
-&lt;tr&gt;
-&lt;td&gt;점심시간 제외&lt;/td&gt;
-&lt;td&gt;낮 12시부터 오후 1시까지&lt;/td&gt;
-&lt;/tr&gt;
-&lt;tr&gt;
-&lt;td&gt;상담 제외일&lt;/td&gt;
-&lt;td&gt;토요일, 일요일, 공휴일&lt;/td&gt;
-&lt;/tr&gt;
-&lt;tr&gt;
-&lt;td&gt;대표 번호&lt;/td&gt;
-&lt;td&gt;1600-1004&lt;/td&gt;
-&lt;/tr&gt;
-&lt;/table&gt;
-
-&lt;figure&gt;&lt;img src=&quot;https://images.pexels.com/photos/4968646/pexels-photo-4968646.jpeg?auto=compress&amp;cs=tinysrgb&amp;h=650&amp;w=940&amp;auto=compress&amp;cs=tinysrgb&amp;w=1200&quot; alt=&quot;LH 콜센터 상담 시간표&quot; referrerpolicy=&quot;no-referrer&quot; loading=&quot;lazy&quot;&gt;&lt;figcaption&gt;LH 콜센터 상담 시간표 — Photo by kaboompics / Pexels&lt;/figcaption&gt;&lt;/figure&gt;
-&lt;figure&gt;&lt;img src=&quot;https://lh3.googleusercontent.com/d/1RTu6aNhE7WtHPsGaPoe1ihFG6mnF0P6A&quot; alt=&quot;차트: 공사 규모별 발주부터 착공까지 소요 기간 — 변경 전과 단축 후 — 공사 규모별 발주 계획 수립부터 착공까지 소요 기간 — 변경 전과 단축 후. 300억 원 이상 종합심사낙찰제 130일에서 63일로 67일 단축, 100억 원 이상 300억 원 미만 간이형 종합심사낙찰제 105일에서 57일로 48일 단축, 100억 원 미만 적격심사 98일에서 43일로 55일 단축. LH 발주·계약·착공 신속 추진방안(2026년 11월 19일 발표) 기준.&quot; loading=&quot;lazy&quot; referrerpolicy=&quot;no-referrer&quot; style=&quot;width:100%;height:auto;&quot;&gt;&lt;figcaption&gt;공사 규모별 발주 계획 수립부터 착공까지 소요 기간 — 변경 전과 단축 후. 300억 원 이상 종합심사낙찰제 130일에서 63일로 67일 단축, 100억 원 이상 300억 원 미만 간이형 종합심사낙찰제 105일에서 57일로 48일 단축, 100억 원 미만 적격심사 98일에서 43일로 55일 단축. LH 발주·계약·착공 신속 추진방안(2026년 11월 19일 발표) 기준.&lt;br&gt;자료: LH &amp;#x27;발주·계약·착공 신속 추진방안&amp;#x27; 보도 (머니투데이, 2026-11-19) — 130→63일, 105→57일, 98→43일&lt;/figcaption&gt;&lt;/figure&gt;
-
-&lt;h2&gt;하자보수 상담은 어떤 번호로 연결되나요?&lt;/h2&gt;
-
-&lt;p&gt;입주한 주택의 하자 접수와 보수 일정은 LH 바로처리 콜센터 1670-8572로 직접 문의할 수 있다. 대표 번호 1600-1004로 전화를 건 뒤 ARS 안내에서 4번을 선택해도 같은 하자 상담으로 연결되며, 두 경로 모두 평일 오전 9시부터 오후 6시까지, 점심시간 낮 12시부터 오후 1시까지를 제외하고 운영된다. 전화하기 전에 하자가 발생한 위치와 증상, 발견한 시점을 정리해 두면 상담원이 보수 일정을 안내하는 데 도움이 된다.&lt;/p&gt;
-
-&lt;p&gt;ARS 조작이 번거롭다면 1670-8572를 먼저 시도하는 편이 빠르며, 분양이나 임대 등 다른 업무를 함께 물어봐야 한다면 1600-1004로 걸어 안내에 따라 번호를 선택하는 방식이 낫다. 하자 사진을 미리 찍어 두면 상담 과정에서 증빙 자료 요청에 바로 대응할 수 있다.&lt;/p&gt;
-
-&lt;p&gt;당첨자나 임대료를 자동응답으로 조회하려면 1661-7700을 이용할 수도 있다.&lt;/p&gt;
-
-&lt;p&gt;상담 전에는 문의할 내용을 미리 메모해 두는 것이 좋다. 절차의 기한이나 필요 서류를 묻는 질문은 구체적으로 적어 둘수록 답변을 빨리 받을 수 있으며, 하자 상담이라면 발생 위치와 증상을 함께 정리해 두면 된다.&lt;/p&gt;
-
-&lt;table border=&quot;1&quot;&gt;
-&lt;tr&gt;
-&lt;th&gt;상담 번호&lt;/th&gt;
-&lt;th&gt;연결 방법&lt;/th&gt;
-&lt;th&gt;특징&lt;/th&gt;
-&lt;/tr&gt;
-&lt;tr&gt;
-&lt;td&gt;1600-1004&lt;/td&gt;
-&lt;td&gt;ARS 4번 선택&lt;/td&gt;
-&lt;td&gt;통합 콜센터 번호, 다른 업무와 함께 문의 가능&lt;/td&gt;
-&lt;/tr&gt;
-&lt;tr&gt;
-&lt;td&gt;1670-8572&lt;/td&gt;
-&lt;td&gt;직접 연결&lt;/td&gt;
-&lt;td&gt;하자보수 전용, ARS 선택 없이 연결&lt;/td&gt;
-&lt;/tr&gt;
-&lt;/table&gt;
-
-&lt;h2&gt;발주부터 착공까지 얼마나 단축되나요?&lt;/h2&gt;
-
-&lt;p&gt;LH가 2026년 11월 19일 발표한 발주·계약·착공 신속 추진방안은 300억 원 이상 종합심사낙찰제 대상 공사의 발주 계획 수립부터 착공까지 걸리는 기간을 130일에서 63일로 67일 줄이는 것을 목표로 삼았다. 이 수치는 이미 달성된 실적이 아니라 방안이 제시한 계획상의 목표이며, 300억 원 이상 공사에만 적용되는 한정된 목표라는 점을 함께 읽어야 한다.&lt;/p&gt;
-
-&lt;p&gt;규모가 작은 공사에도 단축 목표가 따로 정해졌다. 100억 원 이상 300억 원 미만 간이형 종합심사낙찰제 대상 공사는 105일에서 57일로 48일 줄이는 것이 목표이며, 100억 원 미만 적격심사 대상 공사는 98일에서 43일로 55일 줄이는 것이 목표이다. 단계별로는 현장설명과 견적 기간을 &lt;a href=&quot;https://www.businessplus.kr/news/articleView.html?idxno=120132&quot; rel=&quot;nofollow noopener noreferrer&quot;&gt;34일&lt;/a&gt;에서 2일로, 입찰참가자격 사전심사와 종합심사 기간을 각각 14일에서 7일로, 착공 준비 기간을 20일에서 10일로 줄이는 방안이 담겼다.&lt;/p&gt;
-
-&lt;p&gt;단축 방안의 핵심은 착공 예정일을 기준으로 발주 계획을 거꾸로 세우는 방식이다. 계약 체결과 착공 준비를 병행해 절차가 끝나는 대로 바로 착공에 들어갈 수 있도록 한 것도 이번 방안의 특징이다.&lt;/p&gt;
-
-&lt;table border=&quot;1&quot;&gt;
-&lt;tr&gt;
-&lt;th&gt;공사 규모&lt;/th&gt;
-&lt;th&gt;변경 전&lt;/th&gt;
-&lt;th&gt;단축 후&lt;/th&gt;
-&lt;th&gt;단축 일수&lt;/th&gt;
-&lt;/tr&gt;
-&lt;tr&gt;
-&lt;td&gt;300억 원 이상 종합심사낙찰제&lt;/td&gt;
-&lt;td&gt;130일&lt;/td&gt;
-&lt;td&gt;63일&lt;/td&gt;
-&lt;td&gt;67일&lt;/td&gt;
-&lt;/tr&gt;
-&lt;tr&gt;
-&lt;td&gt;100억 원 이상 300억 원 미만 간이형 종합심사낙찰제&lt;/td&gt;
-&lt;td&gt;105일&lt;/td&gt;
-&lt;td&gt;57일&lt;/td&gt;
-&lt;td&gt;48일&lt;/td&gt;
-&lt;/tr&gt;
-&lt;tr&gt;
-&lt;td&gt;100억 원 미만 적격심사&lt;/td&gt;
-&lt;td&gt;98일&lt;/td&gt;
-&lt;td&gt;43일&lt;/td&gt;
-&lt;td&gt;55일&lt;/td&gt;
-&lt;/tr&gt;
-&lt;/table&gt;
-
-
-
-&lt;h2&gt;8월 13일 주택 신속공급 방안의 핵심은 무엇인가요?&lt;/h2&gt;
-
-&lt;p&gt;정부는 2026년 8월 13일 관계부처 합동으로 전월세 및 매매시장 안정을 위한 주택 신속공급 방안을 발표했다. 이 방안은 2026년부터 2030년까지 수도권 135만 호 착공이라는 기존 목표의 이행력을 높이는 동시에, 신규택지 10만 호를 포함해 수도권에 23만 호 이상을 추가로 공급하는 내용을 담고 있다. 이 방안은 2022년 이후 계속된 주택공급 위축을 해소하기 위한 물량·속도·배분 혁신의 일환으로 마련됐다.&lt;/p&gt;
-
-&lt;p&gt;공급 속도를 높이기 위해 공공택지는 발표 후 37개월 안에 착공하는 최단기 모델을 구축하기로 했으며, 종전 68개월에서 크게 단축된 기준이다. 부동산PF 보증과 자금지원도 26조 3,000억 원에서 47조 8,000억 원 이상으로 확대해 사업장의 자금 흐름을 뒷받침하기로 했다.&lt;/p&gt;
-
-&lt;p&gt;과천과 태릉 부지는 2029년에, 나머지 부지는 2030년 안에 착공한다는 일정도 방안과 함께 제시됐다. 조기 착공하는 주택사업에는 세제와 금융, 규제 측면에서 인센티브를 주기로 했다. 금융지원 확대와 함께 청년 등 실수요자를 위한 자금 지원도 강화하기로 했다.&lt;/p&gt;
-
-&lt;h2&gt;2026년 제5차 민간참여 공모는 어떻게 진행되고 있나요?&lt;/h2&gt;
-
-&lt;p&gt;LH는 2026년 11월 13일 제5차 민간참여 공공주택 건설사업의 민간사업자 공모를 시작했다. 공모 대상은 남양주왕숙2와 고양창릉, 수원당수·수원당수2, 시흥거모 등 6개 블록 5,782가구이며, 사업자 선정은 연내에 마치고 2027년 착공을 추진한다는 계획이다.&lt;/p&gt;
-
-&lt;p&gt;공모 시작 일주일 뒤인 2026년 11월 23일에는 정정공고가 나왔고, 6개 블록 가운데 4개 블록 4,232가구의 공모가 연기됐다. 연기된 블록은 남양주왕숙2 A-10블록 1,048가구, 고양창릉 A-3블록 2,374가구, 수원당수 B-1블록 326가구, 수원당수2 B-6블록 484가구이며, 연기 물량은 전체 공모 물량의 73.2%에 해당한다. 남은 시흥거모 A-11블록 448가구와 S-4블록 1,102가구는 당초 일정대로 진행된다.&lt;/p&gt;
-
-&lt;p&gt;하반기 공모는 모두 10개 블록 9,065가구 규모이며, 11월 공모분 외에 연말까지 위례업무지구 등 4개 블록 3,283가구가 순차적으로 공모될 예정이다. 올해 민간참여사업 전체로는 31개 블록 약 2만 4,000가구, 7조 4,000억 원 규모에 이른다.&lt;/p&gt;
-
-&lt;h2&gt;민간참여 공모에 참여하려면 무엇을 확인해야 하나요?&lt;/h2&gt;
-
-&lt;p&gt;공모에 참여하려는 민간사업자는 공고문에서 사업 개요와 신청 자격, 제출 서류, 평가 기준을 차례로 확인해야 한다. 정정공고가 나온 뒤에는 정정된 내용이 기준이 되므로, 처음 공고만 보고 서류를 준비하면 접수 단계에서 반려될 수 있다.&lt;/p&gt;
-
-&lt;p&gt;서류는 공고문에 적힌 형식과 기한을 그대로 지켜야 하며, 사업의 수익성과 리스크를 따로 검토해 참여 여부를 정하는 것이 순서이다. 추가 문의가 필요하면 LH 콜센터 1600-1004로 연락해 담당 안내를 받을 수 있다.&lt;/p&gt;
-
-&lt;figure&gt;&lt;img src=&quot;https://images.pexels.com/photos/5224945/pexels-photo-5224945.jpeg?auto=compress&amp;cs=tinysrgb&amp;h=650&amp;w=940&amp;auto=compress&amp;cs=tinysrgb&amp;w=1200&quot; alt=&quot;민간참여 공모 블록별 가구수 안내&quot; referrerpolicy=&quot;no-referrer&quot; loading=&quot;lazy&quot;&gt;&lt;figcaption&gt;민간참여 공모 블록별 가구수 안내 — Photo by Joslyn Pickens / Pexels&lt;/figcaption&gt;&lt;/figure&gt;
-
-&lt;h2&gt;청년자문단과 청년온라인패널 모집은 누가 주관하나요?&lt;/h2&gt;
-
-&lt;p&gt;2027년 국토교통부 청년정책자문위원회와 청년온라인패널 모집은 국토교통부가 주관하며, LH가 모집하는 사업이 아니다. 제5기 2030청년자문단은 25명 내외를, 청년온라인패널은 최대 1,000명을 모집 대상으로 하며, 두 트랙 모두 만 19세부터 39세까지의 청년이 지원할 수 있다.&lt;/p&gt;
-
-&lt;p&gt;신청은 청년인재DB 홈페이지에서 자문단을, 국토교통부 온통광장에서 온라인패널을 접수했으며, 모집 기간은 2026년 11월 9일부터 11월 22일 오후 6시까지로 이미 마감됐다. 문의처는 국토교통부 청년정책총괄팀 044-201-3642이며, 선발된 자문단은 2027년 1월부터 12월까지 활동한다.&lt;/p&gt;
-
-&lt;p&gt;자문단은 &lt;a href=&quot;https://gosiweek.co.kr/article/1065566080552045&quot; rel=&quot;nofollow noopener noreferrer&quot;&gt;5개&lt;/a&gt; 안팎의 분과로 나뉘어 활동하며, 온라인패널은 월 1회 이상 온라인 설문조사에 참여한다. 설문에 3회 이상 참여하면 활동확인서를 받을 수 있다.&lt;/p&gt;
-
-&lt;p&gt;청년 주거와 관련한 지원 제도를 함께 알아본다면, &lt;a href=&quot;https://cashpond.kr/entry/seoul-housing-support-for-youth-and-couples&quot; rel=&quot;nofollow noopener noreferrer&quot;&gt;서울 청년 신혼부부 주거지원 안내&lt;/a&gt; 글을 참고할 수 있다.&lt;/p&gt;
-
-&lt;table border=&quot;1&quot;&gt;
-&lt;tr&gt;
-&lt;th&gt;트랙&lt;/th&gt;
-&lt;th&gt;모집 인원&lt;/th&gt;
-&lt;th&gt;신청 경로&lt;/th&gt;
-&lt;/tr&gt;
-&lt;tr&gt;
-&lt;td&gt;2030청년자문단&lt;/td&gt;
-&lt;td&gt;25명 내외&lt;/td&gt;
-&lt;td&gt;&lt;a href=&quot;https://www.2030db.go.kr&quot; rel=&quot;nofollow noopener noreferrer&quot;&gt;청년인재DB&lt;/a&gt;&lt;/td&gt;
-&lt;/tr&gt;
-&lt;tr&gt;
-&lt;td&gt;청년온라인패널&lt;/td&gt;
-&lt;td&gt;최대 1,000명&lt;/td&gt;
-&lt;td&gt;국토교통부 온통광장&lt;/td&gt;
-&lt;/tr&gt;
-&lt;/table&gt;
-
-&lt;h2&gt;2026년 11월 24일 발표된 제30회 LH 청년주택건축대전 수상작은 무엇인가요?&lt;/h2&gt;
-
-&lt;p&gt;LH는 2026년 11월 23일 경남 진주 본사에서 제30회 LH 청년주택건축대전 시상식을 열었고, 수상 결과는 2026년 11월 24일 발표됐다. 올해 공모전에는 312개 팀이 참가했으며, 심사를 거쳐 설계 부문 20개 팀과 아이디어 부문 4개 팀 등 모두 24개 팀이 수상작으로 선정됐다.&lt;/p&gt;
-
-&lt;p&gt;설계 부문 대상은 홍익대학교 박정빈 팀의 Root on Forest가 차지했으며, V자형 지붕으로 빗물을 모으는 친환경 설계와 식물을 돌보는 주거 프로그램이 높은 평가를 받았다. 설계 부문 최우수상은 하혜리·전시은 팀의 WITHIN REACH, 아이디어 부문 최우수상은 해남공업고등학교 장한성 씨의 HARMONY-VIBE: 사일런트 홈 챌린지가 받았다. 설계 부문 대상팀에는 상금 500만 원과 국토교통부장관상, 해외 건축기행 참여 기회와 LH 채용 시 가점이 주어진다.&lt;/p&gt;
-
-&lt;p&gt;이 공모전은 1995년에 시작해 30년간 이어진 국내 최장 규모의 주택 공모전으로, 누적 4,997개 팀이 작품을 제출했다. 수상작 전체 목록은 공모전 공식 홈페이지에서 열람할 수 있다.&lt;/p&gt;
-
-&lt;table border=&quot;1&quot;&gt;
-&lt;tr&gt;
-&lt;th&gt;부문&lt;/th&gt;
-&lt;th&gt;수상작&lt;/th&gt;
-&lt;th&gt;수상팀&lt;/th&gt;
-&lt;/tr&gt;
-&lt;tr&gt;
-&lt;td&gt;설계 대상&lt;/td&gt;
-&lt;td&gt;Root on Forest&lt;/td&gt;
-&lt;td&gt;박정빈 팀&lt;/td&gt;
-&lt;/tr&gt;
-&lt;tr&gt;
-&lt;td&gt;설계 최우수상&lt;/td&gt;
-&lt;td&gt;WITHIN REACH&lt;/td&gt;
-&lt;td&gt;하혜리·전시은 팀&lt;/td&gt;
-&lt;/tr&gt;
-&lt;tr&gt;
-&lt;td&gt;아이디어 최우수상&lt;/td&gt;
-&lt;td&gt;HARMONY-VIBE: 사일런트 홈 챌린지&lt;/td&gt;
-&lt;td&gt;장한성&lt;/td&gt;
-&lt;/tr&gt;
-&lt;/table&gt;
-
-&lt;h2&gt;함께 보면 좋은 글&lt;/h2&gt;&lt;p&gt;아래 글도 함께 확인해 보세요.&lt;/p&gt;&lt;ul style=&quot;margin:1em 0;padding:14px 16px;background:#f8fafc;border:1px solid #dbe4f0;border-radius:12px;&quot;&gt;&lt;li&gt;&lt;a href=&quot;https://cashpond.kr/entry/great-american-housing-trap-investment-strategy&quot;&gt;1. 모든 것의 거품, 그 마지막 장: 전례 없는 ‘Great American Housing Trap’과 그 파급 효과2. [심층 분석] 미국 주택 시장의 &#x27;황금 수갑&#x27;: 금리 인하가 불러올 역설적 붕괴3. 실리콘 냉전보다 무서운 &#x27;하우징 트랩&#x27;: 투자자는 무엇을 대비해야 하는가?&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;
-&lt;h2&gt;자주 묻는 질문&lt;/h2&gt;
-
-&lt;h3&gt;67일 단축은 이미 달성된 성과인가요?&lt;/h3&gt;
-
-&lt;p&gt;아직 달성된 실적이 아니라 2026년 11월 19일 발표된 추진방안이 제시한 목표이다. 적용 범위도 300억 원 이상 종합심사낙찰제 대상 공사로 한정되며, 규모가 작은 공사는 48일과 55일이라는 별도의 단축 목표가 정해져 있다.&lt;/p&gt;
-
-&lt;h3&gt;청년자문단 신청은 어디에서 접수하나요?&lt;/h3&gt;
-
-&lt;p&gt;모집 주체는 국토교통부이며, 자문단 신청은 청년인재DB에서, 온라인패널 신청은 국토교통부 온통광장에서 접수했다. 모집 기간은 2026년 11월 9일부터 11월 22일까지였고, 문의는 국토교통부 청년정책총괄팀 044-201-3642로 하면 된다.&lt;/p&gt;
-
-&lt;h3&gt;하자보수 상담은 주말에도 가능한가요?&lt;/h3&gt;
-
-&lt;p&gt;주말과 공휴일에는 상담이 이뤄지지 않으며, 평일 오전 9시부터 오후 6시까지 점심시간 낮 12시부터 오후 1시까지를 제외한 시간에 전화해야 한다. 1670-8572로 바로 연결하거나 1600-1004에서 ARS 4번을 선택하면 된다.&lt;/p&gt;
-
-&lt;h3&gt;정정공고가 나오면 처음 공고는 어떻게 되나요?&lt;/h3&gt;
-
-&lt;p&gt;정정된 내용이 기준이 되며, 처음 공고와 다른 부분은 정정공고대로 읽어야 한다. 2026년 11월 23일 정정공고로 4개 블록 4,232가구의 공모가 연기된 것이 그 예이다.&lt;/p&gt;
-
-&lt;h3&gt;공모전 수상작은 어디에서 볼 수 있나요?&lt;/h3&gt;
-
-&lt;p&gt;수상작 전체 목록은 공모전 공식 홈페이지에서 열람할 수 있으며, 설계 부문 대상작 Root on Forest를 비롯한 24개 팀의 작품이 공개돼 있다.&lt;/p&gt;
-
-&lt;h2&gt;출처&lt;/h2&gt;
-
-&lt;ul&gt;
-&lt;li&gt;LH 공식 홈페이지 — 콜센터 안내&lt;/li&gt;
-&lt;li&gt;LH 고객센터 전화번호와 상담원 연결 ARS 안내&lt;/li&gt;
-&lt;li&gt;LH 발주·계약·착공 신속 추진방안 보도&lt;/li&gt;
-&lt;li&gt;LH 건설공사 발주부터 착공까지 단축 보도&lt;/li&gt;
-&lt;li&gt;수도권 23만 호 이상 추가 공급 보도&lt;/li&gt;
-&lt;li&gt;LH 공공주택 4,232가구 공모 연기 보도&lt;/li&gt;
-&lt;li&gt;LH 민간참여 공공주택 공모 보도&lt;/li&gt;
-&lt;li&gt;2027 국토교통부 청년정책자문위원·청년온라인패널 모집 안내&lt;/li&gt;
-&lt;li&gt;청년인재DB&lt;/li&gt;
-&lt;li&gt;LH 청년주택건축대전 30주년 시상식 보도&lt;/li&gt;
-&lt;/ul&gt;
-
-&lt;section class=&quot;ac-card callout&quot; data-ac-ground=&quot;generic&quot; data-ac-lang=&quot;ko&quot; aria-label=&quot;읽은 뒤 바로 할 일&quot; style=&quot;display:block;box-sizing:border-box;margin:1.8em 0;padding:16px 18px;background:#f6f9fc;border:1px solid #dce4ee;border-left:4px solid #0f766e;border-radius:14px;color:#0f172a;font-family:inherit;font-size:16px;line-height:1.55;text-align:left;word-break:keep-all;overflow-wrap:anywhere&quot;&gt;
-&lt;p class=&quot;ac-kicker&quot; style=&quot;margin:0;font-size:.72em;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:#58687a&quot;&gt;다음 행동&lt;/p&gt;
-&lt;p class=&quot;ac-title&quot; style=&quot;margin:4px 0 10px;font-size:1.04em;font-weight:700;line-height:1.35&quot;&gt;읽은 뒤 바로 할 일&lt;/p&gt;
-&lt;ul class=&quot;ac-list&quot; style=&quot;margin:0;padding:0;list-style:none&quot;&gt;
-&lt;li class=&quot;ac-row&quot; style=&quot;display:block;margin:0 0 8px;padding:10px 12px;background:#ffffff;border:1px solid #dce4ee;border-radius:10px&quot;&gt;&lt;span class=&quot;ac-when&quot; style=&quot;display:block;font-size:.9em;font-weight:600&quot;&gt;내 조건이 글과 다르다면&lt;/span&gt;&lt;span class=&quot;ac-do&quot; style=&quot;display:block;margin-top:2px;font-size:.88em;color:#58687a&quot;&gt;표에서 내 조건에 맞는 줄만 골라 다시 보기&lt;/span&gt;&lt;/li&gt;
-&lt;li class=&quot;ac-row&quot; style=&quot;display:block;margin:0 0 8px;padding:10px 12px;background:#ffffff;border:1px solid #dce4ee;border-radius:10px&quot;&gt;&lt;span class=&quot;ac-when&quot; style=&quot;display:block;font-size:.9em;font-weight:600&quot;&gt;숫자를 직접 따져야 한다면&lt;/span&gt;&lt;span class=&quot;ac-do&quot; style=&quot;display:block;margin-top:2px;font-size:.88em;color:#58687a&quot;&gt;공식 자료의 기준일과 적용 조건 확인&lt;/span&gt;&lt;/li&gt;
-&lt;li class=&quot;ac-row&quot; style=&quot;display:block;margin:0 0 8px;padding:10px 12px;background:#ffffff;border:1px solid #dce4ee;border-radius:10px&quot;&gt;&lt;span class=&quot;ac-when&quot; style=&quot;display:block;font-size:.9em;font-weight:600&quot;&gt;계산 예제가 필요하다면&lt;/span&gt;&lt;span class=&quot;ac-do&quot; style=&quot;display:block;margin-top:2px;font-size:.88em;color:#58687a&quot;&gt;같은 주제의 계산 예제 글을 이어서 보기&lt;/span&gt;&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p class=&quot;ac-note&quot; style=&quot;margin:8px 0 0;font-size:.74em;color:#58687a&quot;&gt;링크는 공식 자료와 이 사이트의 계산 예제입니다.&lt;/p&gt;
-&lt;/section&gt;
-
-&lt;h2&gt;지금 바로 확인할 세 가지&lt;/h2&gt;
-
-&lt;p&gt;먼저 전화하기 전에 평일 오전 9시부터 오후 6시까지의 상담 시간과 점심시간 제외 여부를 확인하고, 1600-1004 또는 1670-8572 가운데 본인 문의에 맞는 번호를 고른다. 다음으로 공모나 모집 일정은 LH 공식 홈페이지와 국토교통부 안내에서 최신 공지를 다시 확인하는데, 청년자문단 모집은 2026년 11월 22일에 이미 마감됐다는 점을 기억해 둔다. 마지막으로 발주 단축 수치는 계획상의 목표라는 점을 구분해 읽으면, 이 가이드의 숫자를 실무에 그대로 적용하는 실수를 피할 수 있다.&lt;/p&gt;
-</description>
-    <category>대출·청약·부동산</category>
-    <pubDate>Tue, 08 Dec 2026 09:59:22 +0900</pubDate>
-  </item>
 
 
 
