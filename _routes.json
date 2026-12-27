@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "description": "Invoke Functions only for repository files that are not public site content (*.py, *.bak*, *.md, dotfiles). Pages, posts, assets and feeds stay static with zero Function invocations.",
+  "include": [
+    "/*.py",
+    "/*.bak*",
+    "/*.md",
+    "/.gitignore",
+    "/.nojekyll"
+  ],
+  "exclude": []
+}

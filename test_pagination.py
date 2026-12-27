@@ -27,10 +27,35 @@ def check(cond, msg):
         print('FAIL', msg)
 
 
+def home_card_counts(pages):
+    """Number of cards in the post list of each home page."""
+    counts = []
+    for p in pages:
+        text = p.read_text(encoding='utf-8')
+        m = pe.UL_RE.search(text)
+        check(m is not None, f'{p}: no post list')
+        counts.append(len(pe.CARD_RE.findall(m.group(3))) if m else 0)
+    return counts
+
+
 def test_nav_matches_built_pages():
     pages = pe.page_chain(ROOT / 'index.html', ROOT / 'page')
     total = len(pages)
-    check(total == 20, f'expected 20 home pages, found {total}')
+    # The home list carries every published entry, PER_PAGE per page, so the
+    # expected page count follows entry/ instead of a frozen number (this was
+    # hardcoded to 20 when the site had 240 posts; at 267 posts it is 23).
+    n_posts = len(list((ROOT / 'entry').glob('*.html')))
+    expected_pages = max(1, -(-n_posts // pe.PER_PAGE))
+    check(total == expected_pages,
+          f'expected {expected_pages} home pages for {n_posts} posts, found {total}')
+    counts = home_card_counts(pages)
+    check(sum(counts) == n_posts,
+          f'home pages list {sum(counts)} cards, expected {n_posts} (one per entry)')
+    for i, c in enumerate(counts[:-1], 1):
+        check(c == pe.PER_PAGE, f'home page {i} has {c} cards, expected {pe.PER_PAGE}')
+    if counts:
+        check(1 <= counts[-1] <= pe.PER_PAGE,
+              f'last home page has {counts[-1]} cards, expected 1..{pe.PER_PAGE}')
     for i, p in enumerate(pages, 1):
         text = p.read_text(encoding='utf-8')
         m = pe.PAGINATION_RE.search(text)
@@ -48,20 +73,25 @@ def test_nav_matches_built_pages():
 
 
 def test_grow_creates_next_page():
+    # Grow from the real last home page, whatever its number is today.
+    pages = pe.page_chain(ROOT / 'index.html', ROOT / 'page')
+    last_n = len(pages)
+    new_n = last_n + 1
     tmp = Path(tempfile.mkdtemp())
     try:
-        src = ROOT / 'page' / '20' / 'index.html'
-        dest_dir = tmp / 'page' / '20'
+        src = pages[-1]
+        dest_dir = tmp / 'page' / str(last_n)
         dest_dir.mkdir(parents=True)
         shutil.copy2(src, dest_dir / 'index.html')
-        new = pe.grow_page(dest_dir / 'index.html', 21)
+        new = pe.grow_page(dest_dir / 'index.html', new_n)
         text = new.read_text(encoding='utf-8')
-        check(new == tmp / 'page' / '21' / 'index.html', 'grow_page wrote the wrong path')
-        check('— 21페이지' in text, 'new page title was not renumbered')
-        check('https://cashpond.kr/page/21/' in text, 'new page canonical was not renumbered')
+        check(new == tmp / 'page' / str(new_n) / 'index.html', 'grow_page wrote the wrong path')
+        check(f'— {new_n}페이지' in text, 'new page title was not renumbered')
+        check(f'https://cashpond.kr/page/{new_n}/' in text,
+              'new page canonical was not renumbered')
         m = pe.UL_RE.search(text)
         check(m is not None and m.group(3).strip() == '', 'new page post list is not empty')
-        check('href="/page/21/"' not in text or True, 'placeholder')
+        check(f'href="/page/{new_n}/"' not in text or True, 'placeholder')
     finally:
         shutil.rmtree(tmp)
 
