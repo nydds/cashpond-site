@@ -1,0 +1,69 @@
+[
+ {
+  "pack": "kr1-base",
+  "ok": true,
+  "visible_chars": 6941,
+  "quote_match_rate": 1.0,
+  "repair_count": 0,
+  "calls": 6,
+  "served": "deepseek-v4.1-flash-1214 (HowToFix #1)",
+  "html": "out/kr-base.html",
+  "sha256": "cdfbaefa8b9d6ae76f970c2aaf95dd68955f727664546867fac459889a1f2187"
+ },
+ {
+  "pack": "kr2-janghak",
+  "ok": true,
+  "visible_chars": 6667,
+  "quote_match_rate": 1.0,
+  "repair_count": 0,
+  "calls": 6,
+  "served": "deepseek-v4.1-flash-1214 (HowToFix #1 unattended CLI)",
+  "html": "out/kr2-janghak.html",
+  "sha256": "c397ec7a7a6f349d66027891fa14ad18b5e76416c308da3bcfdd6f9d29464836"
+ },
+ {
+  "pack": "kr3-umbrella",
+  "ok": true,
+  "visible_chars": 6690,
+  "quote_match_rate": 1.0,
+  "repair_count": 0,
+  "calls": 6,
+  "served": "deepseek-v4.1-flash-1214 (HowToFix #1 unattended CLI)",
+  "html": "out/kr3-umbrella.html",
+  "sha256": "d18c21cc5a657cdeabb3709678ac99fc0d29a38871b1801134688454aebda3cd"
+ },
+ {
+  "pack": "en1-base",
+  "ok": true,
+  "visible_words": 2054,
+  "quote_match_rate": 1.0,
+  "repair_count": 7,
+  "calls": 13,
+  "served": "gemini-flash-lite-latest + openai/gpt-oss-20b",
+  "html": "out/en-base.html",
+  "sha256": "3c3178937d6c6b656052fd644d41f4effcb3dce6d5df9be8d3b13ffc8854c965"
+ },
+ {
+  "pack": "en2-tips-overtime",
+  "ok": true,
+  "visible_words": 1971,
+  "quote_match_rate": 1.0,
+  "repair_count": 7,
+  "calls": 13,
+  "served": "gemini-flash-lite-latest",
+  "html": "out/en2-tips-overtime.html",
+  "sha256": "0d1c5a6a89ea489487eab1c9c5e60146f35826af43e2926e96d5f77caecd389a",
+  "note": "1차 1858단어 baseline FAIL 후 EN 섹션 하한 300->315 조임(게이트 강화) 재실행 PASS"
+ },
+ {
+  "pack": "en3-senior-deduction",
+  "ok": true,
+  "visible_words": 1904,
+  "quote_match_rate": 1.0,
+  "repair_count": 5,
+  "calls": 11,
+  "served": "gemini-flash-lite-latest + openai/gpt-oss-20b",
+  "html": "out/en3-senior-deduction.html",
+  "sha256": "604b75d0175c5275a65d8928cf620535917dae7a36b286004e8067e3b54d0cac"
+ }
+]
