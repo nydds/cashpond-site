@@ -181,3 +181,7 @@ main{padding-top:34px;padding-bottom:60px;min-height:60vh}
   .card{grid-template-columns:104px 1fr}
   .card-excerpt{display:none}
 }
+.fact-box{display:flex;flex-wrap:wrap;gap:8px;align-items:center;background:#f4f7fb;border:1px solid #dbe4f0;border-radius:10px;padding:10px 14px;margin:14px 0}
+.fact-item{background:#fff;border:1px solid #dbe4f0;border-radius:999px;padding:4px 12px}
+.fact-item strong{color:#0b4f9e}
+.fact-source{font-size:13px;margin-left:auto}
