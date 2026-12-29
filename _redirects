@@ -4,3 +4,4 @@
 /feed /rss.xml 200
 /search/* /search/index.html 200
 /category /category/ 301
+/entry/2026-unemployment-benefit-68100-66048-calculator / 302
