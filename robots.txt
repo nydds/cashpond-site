@@ -2,7 +2,4 @@ User-agent: *
 Disallow: /search
 Allow: /
 
-User-agent: bingbot
-Crawl-delay: 20
-
 Sitemap: https://cashpond.kr/sitemap.xml
