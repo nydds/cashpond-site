@@ -1,0 +1,22 @@
+# 머니 저수지 (cashpond.kr)
+
+> 한국과 미국의 거시경제·세금·금융 실무 가이드. 연말정산·청약·대출·배당 등 주제를 숫자와 공식 출처 링크로 정리한 한국어 정적 사이트입니다. 게시글은 /entry/<slug> 경로에 있으며, 일부 글에는 계산기·표·FAQ가 포함됩니다.
+
+- Language: ko
+- Sitemap: https://cashpond.kr/sitemap.xml
+- RSS: https://cashpond.kr/rss.xml
+- Categories: https://cashpond.kr/category/
+- About: https://cashpond.kr/about
+- Contact: https://cashpond.kr/contact
+- English edition: https://en.cashpond.kr/
+- Sources: 본문의 수치는 국세청·건강보험공단·법령정보센터·한국전력공사 등 공식 기관 출처를 함께 표기합니다.
+- Citation: 인용 시 글 URL과 기준일(발행일·수정일)을 함께 표기해 주세요.
+
+## Sections
+
+- 세금·연말정산·절세
+- 대출·청약·부동산
+- 투자·배당·금융상품
+- 생활금융·지원금
+- 미국 거시경제·금리
+- AI·테크·이슈
