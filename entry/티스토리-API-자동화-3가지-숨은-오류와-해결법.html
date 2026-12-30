@@ -58,7 +58,7 @@
 <blockquote data-ke-style="style1">
 <p data-ke-size="size16">"(공식 경로 기준) 문서가 말하는 방법은 POST .../post/modify 입니다."</p>
 </blockquote>
-<p data-ke-size="size16">[CHART: compare | 요청 방식별 결과 | POST+id:새글생성/PUT+id:정상수정 | 예상 | 실제]</p>
+<table><caption>요청 방식별 결과</caption><thead><tr><th>요청 방식</th><th>실제 결과</th></tr></thead><tbody><tr><td>POST+id</td><td>새 글 생성</td></tr><tr><td>PUT+id</td><td>정상 수정</td></tr></tbody></table>
 <h3 data-ke-size="size23">Q. 중복된 글은 어떻게 삭제해야 하나요?</h3>
 <p data-ke-size="size16">관리자 페이지의 '글 목록'에서 중복된 글(213번 등)을 선택하여 삭제하면 됩니다. API를 통한 일괄 삭제는 위험할 수 있으므로, 소량(5개)이라면 직접 삭제하는 것이 안전합니다. 이후 스크립트 실행 전 항상 '현재 존재하는 글 목록'을 조회하여 id 매핑을 확인하는 단계를 추가해야 합니다.</p>
 <h2 data-ke-size="size26">거짓말 2: 본문에 이미지가 있으면 썸네일이 생기는 줄 알았는데</h2>
@@ -97,7 +97,7 @@ decoded_url = html.unescape(raw_url)
 <li><b>필드 명시:</b> 본문에 의존하지 않고, <code>thumbnail</code> 등 메타데이터 필드를 항상 명시적으로 설정한다.</li>
 <li><b>인코딩 검증:</b> HTML에서 추출한 URL은 반드시 이스케이프 해제(<code>unescape</code>) 후 사용한다.</li>
 </ol>
-<p data-ke-size="size16">[CHART: timeline | 디버깅 과정 | 22:00:스크립트 실행, 23:30:중복 글 발견, 00:15:PUT 수정, 01:00:썸네일 오류 확인, 01:30:unescape 적용, 02:00:정상 동작]</p>
+<table><caption>디버깅 과정</caption><thead><tr><th>시각</th><th>단계</th></tr></thead><tbody><tr><td>22:00</td><td>스크립트 실행</td></tr><tr><td>23:30</td><td>중복 글 발견</td></tr><tr><td>00:15</td><td>PUT 수정</td></tr><tr><td>01:00</td><td>썸네일 오류 확인</td></tr><tr><td>01:30</td><td>unescape 적용</td></tr><tr><td>02:00</td><td>정상 동작</td></tr></tbody></table>
 <h3 data-ke-size="size23">Q. 비공식 API 사용 시 가장 큰 리스크는 무엇인가요?</h3>
 <p data-ke-size="size16">서비스 정책 변경 시 API가 갑자기 폐지되거나 동작이 바뀌는 점입니다. 따라서 항상 '실패 시 수동 복구' 절차를 준비해 두어야 합니다.</p>
 <h2 data-ke-size="size26">자주 묻는 질문</h2>

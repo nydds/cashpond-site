@@ -100,7 +100,7 @@
 </ul>
 <h4 data-ke-size="size20">Q. Threads API 없이도 자동화가 가능한가요?</h4>
 <p data-ke-size="size16">가능합니다. 하지만 **브라우저 자동화 도구(예: Playwright, Puppeteer)**를 n8n에 통합하여 실제 웹 브라우저처럼 로그인 후 게시 버튼을 클릭하는 방식을 사용해야 합니다. 이 방식은 API보다 불안정할 수 있으며, 계정 보안상 리스크가 있으므로 **공식 API 사용이 우선**되어야 합니다.</p>
-<p data-ke-size="size16">[CHART: compare | 자동화 방식 비교 | 안정성:API/브라우저, 속도:API/브라우저, 개발 난이도:API/브라우저 | API 방식 | 브라우저 자동화 방식]</p>
+<table><caption>자동화 방식 비교</caption><thead><tr><th>비교 항목</th><th>API 방식</th><th>브라우저 자동화 방식</th></tr></thead><tbody><tr><td>안정성</td><td>높음</td><td>낮음</td></tr><tr><td>속도</td><td>빠름</td><td>느림</td></tr><tr><td>개발 난이도</td><td>낮음</td><td>높음</td></tr></tbody></table>
 <p data-ke-size="size16">---</p>
 <h3 data-ke-size="size23">독자에게 중요한 이유: '무인 공장' 모델의 의미</h3>
 <p data-ke-size="size16">이 파이프라인의 궁극적 목표는 **'무인 계정 운영(Factory)'**입니다. 마치 공장처럼, 소재가 들어오면(입력), LLM이 가공을 하고(처리), n8n이 컨베이어 벨트처럼 제품을 출고(게시)하는 구조입니다.</p>
@@ -173,7 +173,7 @@
 <ul data-ke-list-type="disc" style="list-style-type: disc;">
 <li>**Threads API**: 무료 (Meta 개발자 계정 필요)</li>
 </ul>
-<p data-ke-size="size16">[CHART: bar | 월 예상 자동화 비용 구성 | n8n 서버:5, LLM API:20, 기타 도구:5 | 달러(USD)]</p>
+<table><caption>월 예상 자동화 비용 구성</caption><thead><tr><th>항목</th><th>달러(USD)</th></tr></thead><tbody><tr><td>n8n 서버</td><td>5</td></tr><tr><td>LLM API</td><td>20</td></tr><tr><td>기타 도구</td><td>5</td></tr></tbody></table>
 <p data-ke-size="size16">---</p>
 <h3 data-ke-size="size23">핵심 요약과 다음 단계</h3>
 <p data-ke-size="size16">n8n과 LLM을 활용한 Threads 자동화 파이프라인은 단순한 '편리함'을 넘어, **콘텐츠 비즈니스의 스케일업(확장성)**을 가능하게 하는 핵심 인프라입니다. 하지만 기술적 구현 이후의 **'콘텐츠 전략'**과 **'품질 관리'**가 성공의 열쇠입니다.</p>
