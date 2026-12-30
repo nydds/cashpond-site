@@ -99,13 +99,76 @@
 <p>소득 1억 원 초과 구간에 진입하는 고소득 납세자의 경우 적용 기준이 더욱 엄격해집니다. 해당 고소득 계층에 주어지는 소득 1억 원 초과 공제 한도는 200만 원으로 제한됩니다. 연간 최대 소득공제 한도인 600만 원과 비교하면 상당히 축소된 금액입니다. 이는 고소득자에 대한 무분별한 조세 지원을 방지하고 세수 균형을 유지하기 위한 목적에서 비롯된 결과입니다. 따라서 소득이 높을수록 공제받을 수 있는 세액의 폭이 줄어듦을 인지해야 합니다.</p>
 <p>지금까지 살펴본 소득 구간별 공제 한도 제도는 2026년 종합소득세율 적용 시 절세효과와 밀접하게 연계됩니다. 최저 예상세율 6.6%부터 최고 예상세율 49.5%에 이르는 폭넓은 세율 체계 속에서 각자의 공제액이 계산됩니다. 법인대표의 경우 총급여액 8천만 원 또는 근로소득금액 6625만 원 상한 규정까지 함께 고려해야 합니다.</p>
 </section>
-<section><div class="smart-calc" data-calc="umbrella">
-<h3>노란우산 공제·절세액 계산</h3>
-<p>사업소득금액(원)을 넣으면 구간별 공제 한도를 바로 보여줍니다. 4천만 원 이하 600만 원, 6천만 원 이하 500만 원, 1억 원 이하 400만 원, 초과 200만 원입니다.</p>
-<label for="calc-umbrella-income">사업소득금액</label>
-<input id="calc-umbrella-income" type="number" inputmode="numeric" value="40000000" step="1000000" oninput="var v=+this.value||0;var d=v<=40000000?'600만 원':v<=60000000?'500만 원':v<=100000000?'400만 원':'200만 원';this.nextElementSibling.textContent='공제 한도 '+d">
-<output for="calc-umbrella-income">공제 한도 600만 원</output>
+<section><div class="blue-calc" id="calc-umbrella">
+<p class="bc-badge"><span aria-hidden="true">⚡</span> 무료 계산기</p>
+<h3 class="bc-title">노란우산공제 절세액 계산기 (2026년 세율 기준)</h3>
+<p class="bc-sub">사업소득금액과 납입액, 세율을 넣으면 결과가 바로 바뀝니다.</p>
+<label class="bc-label" for="calc-umb-income">사업소득금액 (원)</label>
+<input class="bc-input" id="calc-umb-income" data-calc-key="income" type="number" inputmode="numeric" min="0" step="1000000" value="40000000"/>
+<label class="bc-label" for="calc-umb-pay">연간 납입 예정액 (원)</label>
+<input class="bc-input" id="calc-umb-pay" data-calc-key="pay" type="number" inputmode="numeric" min="0" step="100000" value="6000000"/>
+<label class="bc-label" for="calc-umb-rate">적용 세율 (지방소득세 포함, 소득 구간별 자동 추천)</label>
+<select class="bc-input" id="calc-umb-rate" data-calc-key="rate">
+<option value="6.6" selected>6.6% — 4천만 원 이하 구간</option>
+<option value="16.5">16.5% — 4천만 원 초과 ~ 6천만 원 이하 구간</option>
+<option value="26.4">26.4% — 6천만 원 초과 ~ 1억 원 이하 구간</option>
+<option value="38.5">38.5% — 1억 원 초과 구간</option>
+<option value="49.5">49.5% — 최고 예상세율</option>
+</select>
+<div class="bc-out" data-calc-out aria-live="polite"><span class="bc-out-label">예상 연간 절세액 (지방소득세 포함)</span><strong class="bc-out-main">396,000원</strong><div class="bc-row"><span class="bc-k">구간별 소득공제 한도</span><strong class="bc-v">6,000,000원</strong></div><div class="bc-row"><span class="bc-k">연간 납입 예정액 (내 입력)</span><strong class="bc-v">6,000,000원</strong></div><div class="bc-row"><span class="bc-k">인정 공제액 (납입액·한도 중 작은 금액)</span><strong class="bc-v">6,000,000원</strong></div><div class="bc-row"><span class="bc-k">적용 세율 (지방소득세 포함)</span><strong class="bc-v">6.6%</strong></div><div class="bc-row"><span class="bc-k">한도 대비 실효 절세율</span><strong class="bc-v">6.6%</strong></div><div class="bc-row"><span class="bc-k">이 구간 예상세율 범위</span><strong class="bc-v">6.6% ~ 16.5%</strong></div><div class="bc-row"><span class="bc-k">이 구간 절세효과 범위</span><strong class="bc-v">396,000원 ~ 990,000원</strong></div><p class="bc-note">법적·세무 자문이 아닌 공식 기준 예상 계산입니다. 2026년 종합소득세율(지방소득세 포함) 기준이며, 실제 절세액은 과세표준과 다른 공제·감면에 따라 달라집니다. 법인대표는 총급여 8천만 원(근로소득금액 6,625만 원)을 초과하면 공제받을 수 없습니다.</p><p class="bc-next">다음 단계</p><ul class="bc-steps"><li>사업소득금액이 4천만 원 이하·6천만 원 이하·1억 원 이하·1억 원 초과 중 어디에 속하는지 먼저 확인하세요.</li><li>구간별 공제 한도(최대 600만 원)까지 납입하면 절세 효과가 가장 큽니다.</li><li>법인대표는 총급여 8천만 원(근로소득금액 6,625만 원)을 넘으면 소득공제를 받을 수 없습니다.</li></ul></div>
 </div>
+<script>
+(function(){
+  var root=document.getElementById('calc-umbrella');
+  if(!root){return;}
+  var BR=[
+    {max:40000000,cap:6000000,lo:'6.6',hi:'16.5',sl:396000,sh:990000},
+    {max:60000000,cap:5000000,lo:'16.5',hi:'26.4',sl:825000,sh:1320000},
+    {max:100000000,cap:4000000,lo:'26.4',hi:'38.5',sl:1056000,sh:1540000},
+    {max:Infinity,cap:2000000,lo:'38.5',hi:'49.5',sl:770000,sh:990000}
+  ];
+  var income=root.querySelector('[data-calc-key="income"]');
+  var pay=root.querySelector('[data-calc-key="pay"]');
+  var rate=root.querySelector('[data-calc-key="rate"]');
+  var out=root.querySelector('[data-calc-out]');
+  function won(n){return Math.round(n).toLocaleString('ko-KR')+'원';}
+  function pct(x){return (Math.round(x*10)/10).toFixed(1)+'%';}
+  function num(el){var v=parseFloat(String(el.value||'').replace(/,/g,''));return isNaN(v)?0:Math.max(0,v);}
+  function brOf(v){for(var i=0;i<BR.length;i++){if(v<=BR[i].max){return BR[i];}}return BR[BR.length-1];}
+  function run(){
+    var inc=num(income),p=num(pay);
+    var r=parseFloat(rate.value);if(isNaN(r)){r=6.6;}
+    var br=brOf(inc);
+    var cap=br.cap,applied=Math.min(p,cap),over=Math.max(0,p-cap);
+    var save=Math.round(applied*r/100);
+    var eff=cap>0?save/cap*100:0;
+    var h='';
+    h+='<span class="bc-out-label">예상 연간 절세액 (지방소득세 포함)</span>';
+    h+='<strong class="bc-out-main">'+won(save)+'</strong>';
+    h+='<div class="bc-row"><span class="bc-k">구간별 소득공제 한도</span><strong class="bc-v">'+won(cap)+'</strong></div>';
+    h+='<div class="bc-row"><span class="bc-k">연간 납입 예정액 (내 입력)</span><strong class="bc-v">'+won(p)+'</strong></div>';
+    h+='<div class="bc-row"><span class="bc-k">인정 공제액 (납입액·한도 중 작은 금액)</span><strong class="bc-v">'+won(applied)+'</strong></div>';
+    h+='<div class="bc-row"><span class="bc-k">적용 세율 (지방소득세 포함)</span><strong class="bc-v">'+r.toFixed(1)+'%</strong></div>';
+    h+='<div class="bc-row"><span class="bc-k">한도 대비 실효 절세율</span><strong class="bc-v">'+pct(eff)+'</strong></div>';
+    h+='<div class="bc-row"><span class="bc-k">이 구간 예상세율 범위</span><strong class="bc-v">'+br.lo+'% ~ '+br.hi+'%</strong></div>';
+    h+='<div class="bc-row"><span class="bc-k">이 구간 절세효과 범위</span><strong class="bc-v">'+won(br.sl)+' ~ '+won(br.sh)+'</strong></div>';
+    var note='법적·세무 자문이 아닌 공식 기준 예상 계산입니다. 2026년 종합소득세율(지방소득세 포함) 기준이며, 실제 절세액은 과세표준과 다른 공제·감면에 따라 달라집니다. 법인대표는 총급여 8천만 원(근로소득금액 6,625만 원)을 초과하면 공제받을 수 없습니다.';
+    if(over>0){note+=' 납입 예정액 중 한도 초과분 '+won(over)+'은 소득공제에 반영되지 않습니다.';}
+    h+='<p class="bc-note">'+note+'</p>';
+    h+='<p class="bc-next">다음 단계</p><ul class="bc-steps">';
+    h+='<li>사업소득금액이 4천만 원 이하·6천만 원 이하·1억 원 이하·1억 원 초과 중 어디에 속하는지 먼저 확인하세요.</li>';
+    h+='<li>구간별 공제 한도(최대 600만 원)까지 납입하면 절세 효과가 가장 큽니다.</li>';
+    h+='<li>법인대표는 총급여 8천만 원(근로소득금액 6,625만 원)을 넘으면 소득공제를 받을 수 없습니다.</li>';
+    h+='</ul>';
+    out.innerHTML=h;
+  }
+  income.addEventListener('input',function(){var br=brOf(num(income));rate.value=br.lo;run();});
+  pay.addEventListener('input',run);
+  pay.addEventListener('change',run);
+  rate.addEventListener('change',run);
+  run();
+})();
+</script>
 <h2>예상세율과 절세효과</h2>
 <p>노란우산공제 납입부금에 대한 절세효과를 산정할 때 기준이 되는 예상세율은 최저 6.6%에서 최고 49.5%까지 적용됩니다. 소득금액 구간과 과세표준에 따라 적용되는 세율이 달라지므로 본인의 소득 수준을 정확히 파악하는 것이 중요합니다. 2026년 기준 세법을 바탕으로 산출된 예상세율은 납부자의 세금 부담을 줄이는 데 기여합니다.</p>
 <p>연간 소득이 4천만 원 이하인 가입자의 경우 최저 6.6%에서 16.5%의 예상세율 구간 내에서 혜택을 받게 됩니다. 이 구간에서의 실제 절세효과는 최소 396,000원에서 최대 990,000원까지 발생합니다. 납입부금 소득공제 한도인 600만 원과 맞물려 저소득 소상공인의 세부담을 실질적으로 완화하는 역할을 수행합니다.</p>

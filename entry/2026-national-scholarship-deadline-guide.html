@@ -92,13 +92,70 @@
 <p>지원구간 산정 기간인 8주 동안 학생들은 자신의 예상 소득 구간을 미리 점검해 볼 수 있습니다. 기존의 10구간 체계에서 5구간 체계로 개편된 내용을 바탕으로 본인의 위치를 가늠하는 것이 도움이 됩니다. 산정이 완료되면 1학기 등록금 고지서에 장학금 수혜 금액이 반영되는지 확인할 수 있습니다.</p>
 <p>대학생들이 1학기 학업 계획을 안정적으로 세우기 위해서는 행정 절차의 소요 시간을 정확히 이해해야 합니다. 심사에 걸리는 8주라는 시간은 장학금 지급 여부를 결정하는 중요한 기준점이 됩니다. 따라서 2회로 제한된 재학생 구제 기회에만 의존하지 말고 최초 신청 일정에 맞추어 성실히 서류를 제출하는 자세가 필요합니다.</p>
 </section>
-<section><div class="smart-calc" data-calc="scholarship">
-<h3>내 구간 단가 빠른 확인</h3>
-<p>가구 소득 구간 번호를 넣으면 확인 순서를 안내합니다. 최소 지원은 50만 원부터입니다.</p>
-<label for="calc-scholarship-tier">구간 번호</label>
-<input id="calc-scholarship-tier" type="number" inputmode="numeric" min="1" max="4" value="1" oninput="var t=Math.min(4,Math.max(1,Math.floor(+this.value||1)));this.nextElementSibling.textContent='구간 '+t+' · 최소 50만 원 · 마감 1월 7일 18시'">
-<output for="calc-scholarship-tier">구간 1 · 최소 50만 원 · 마감 1월 7일 18시</output>
+<section><div class="blue-calc" id="calc-scholarship">
+<p class="bc-badge"><span aria-hidden="true">⚡</span> 무료 계산기</p>
+<h3 class="bc-title">2027학년도 1학기 국가장학금 지원액 계산기</h3>
+<p class="bc-sub">구간과 유형을 고르고 등록금을 넣으면 결과가 바로 바뀝니다.</p>
+<label class="bc-label" for="calc-sch-band">학자금 지원구간</label>
+<select class="bc-input" id="calc-sch-band" data-calc-key="band">
+<option value="a" selected>가 구간</option>
+<option value="b">나 구간</option>
+<option value="c">다 구간</option>
+<option value="d">라 구간</option>
+</select>
+<label class="bc-label" for="calc-sch-type">지원 유형</label>
+<select class="bc-input" id="calc-sch-type" data-calc-key="type">
+<option value="i" selected>Ⅰ유형</option>
+<option value="m">다자녀 첫째·둘째</option>
+</select>
+<label class="bc-label" for="calc-sch-tuition">1학기 등록금 (원, 선택)</label>
+<input class="bc-input" id="calc-sch-tuition" data-calc-key="tuition" type="number" inputmode="numeric" min="0" step="100000" value="3000000" placeholder="예: 3000000"/>
+<div class="bc-out" data-calc-out aria-live="polite"><span class="bc-out-label">예상 실수령액 (1학기 · 등록금과 한도 중 작은 금액)</span><strong class="bc-out-main">3,000,000원</strong><div class="bc-row"><span class="bc-k">연간 최대 지원액 (Ⅰ유형 · 가 구간)</span><strong class="bc-v">6,000,000원</strong></div><div class="bc-row"><span class="bc-k">학기당 최대 지원액 (연간 ÷ 2)</span><strong class="bc-v">3,000,000원</strong></div><div class="bc-row"><span class="bc-k">입력한 1학기 등록금</span><strong class="bc-v">3,000,000원</strong></div><div class="bc-row"><span class="bc-k">등록금 중 장학금으로 못 채우는 차액</span><strong class="bc-v">0원</strong></div><p class="bc-note">등록금이 학기 한도보다 적으면 등록금까지만 지원됩니다. 2027학년도부터 기존 10구간이 5구간 체계로 개편됐으며, 위 단가는 한국장학재단 공고 기준 Ⅰ유형·다자녀 첫째·둘째의 구간별 연간 단가입니다. 실제 수혜 금액은 지원구간 산정 결과에 따라 달라집니다.</p><p class="bc-next">다음 단계</p><ul class="bc-steps"><li>2027. 1. 7.(목) 18시까지 한국장학재단에 2027학년도 1학기 1차 신청을 마치세요. 마감일을 제외하고 24시간 접수됩니다.</li><li>지원구간 산정에 8주 내외가 걸리므로 등록금 납부 일정을 미리 확인하세요.</li><li>1차를 놓쳤다면 재학 중 2회에 한해 2차 신청으로 수혜받을 수 있습니다.</li></ul></div>
 </div>
+<script>
+(function(){
+  var root=document.getElementById('calc-scholarship');
+  if(!root){return;}
+  var BANDS={a:6000000,b:4400000,c:3600000,d:1000000};
+  var MULTI={a:6100000,b:5050000,c:4650000,d:1350000};
+  var BNAME={a:'가 구간',b:'나 구간',c:'다 구간',d:'라 구간'};
+  var TNAME={i:'Ⅰ유형',m:'다자녀 첫째·둘째'};
+  var band=root.querySelector('[data-calc-key="band"]');
+  var type=root.querySelector('[data-calc-key="type"]');
+  var tuition=root.querySelector('[data-calc-key="tuition"]');
+  var out=root.querySelector('[data-calc-out]');
+  function won(n){return Math.round(n).toLocaleString('ko-KR')+'원';}
+  function run(){
+    var b=band.value,t=type.value;
+    var annual=(t==='m'?MULTI:BANDS)[b]||0;
+    var per=annual/2;
+    var raw=String(tuition.value||'').replace(/,/g,'');
+    var tv=parseFloat(raw);
+    var has=!isNaN(tv)&&tv>0;
+    var recv=has?Math.min(per,tv):per;
+    var gap=has?Math.max(0,tv-recv):0;
+    var h='';
+    h+='<span class="bc-out-label">예상 실수령액 (1학기 · 등록금과 한도 중 작은 금액)</span>';
+    h+='<strong class="bc-out-main">'+won(recv)+'</strong>';
+    h+='<div class="bc-row"><span class="bc-k">연간 최대 지원액 ('+TNAME[t]+' · '+BNAME[b]+')</span><strong class="bc-v">'+won(annual)+'</strong></div>';
+    h+='<div class="bc-row"><span class="bc-k">학기당 최대 지원액 (연간 ÷ 2)</span><strong class="bc-v">'+won(per)+'</strong></div>';
+    h+='<div class="bc-row"><span class="bc-k">입력한 1학기 등록금</span><strong class="bc-v">'+(has?won(tv):'미입력 — 한도 전액 기준')+'</strong></div>';
+    h+='<div class="bc-row"><span class="bc-k">등록금 중 장학금으로 못 채우는 차액</span><strong class="bc-v">'+won(gap)+'</strong></div>';
+    h+='<p class="bc-note">등록금이 학기 한도보다 적으면 등록금까지만 지원됩니다. 2027학년도부터 기존 10구간이 5구간 체계로 개편됐으며, 위 단가는 한국장학재단 공고 기준 Ⅰ유형·다자녀 첫째·둘째의 구간별 연간 단가입니다. 실제 수혜 금액은 지원구간 산정 결과에 따라 달라집니다.</p>';
+    h+='<p class="bc-next">다음 단계</p><ul class="bc-steps">';
+    h+='<li>2027. 1. 7.(목) 18시까지 한국장학재단에 2027학년도 1학기 1차 신청을 마치세요. 마감일을 제외하고 24시간 접수됩니다.</li>';
+    h+='<li>지원구간 산정에 8주 내외가 걸리므로 등록금 납부 일정을 미리 확인하세요.</li>';
+    h+='<li>1차를 놓쳤다면 재학 중 2회에 한해 2차 신청으로 수혜받을 수 있습니다.</li>';
+    h+='</ul>';
+    out.innerHTML=h;
+  }
+  band.addEventListener('change',run);
+  type.addEventListener('change',run);
+  tuition.addEventListener('input',run);
+  tuition.addEventListener('change',run);
+  run();
+})();
+</script>
 <h2>최소 지원액과 지방 국립대학 전액장학금</h2>
 <p>2027학년도 국가장학금 제도를 통해 학생들은 경제적 부담을 덜고 학업에 집중할 수 있는 기반을 마련하게 됩니다. 특히 2027학년도 기간 동안 대학생들이 실질적인 혜택을 체감할 수 있도록 다양한 지원책이 운영됩니다. 정부와 한국장학재단은 학비 부담을 완화하기 위해 여러 제도적 장치를 정비하고 있으며 이에 따라 대상자들은 사전에 요건을 꼼꼼히 확인하는 것이 중요합니다.</p>
 <p>라 구간 기준 최소 학기당 50만 원까지 지원받을 수 있어 경제적 여건이 어려운 학생들에게 실질적인 도움이 됩니다. 최소 학기당 50만 원(라 구간)이라는 지원 금액은 등록금 고지서 납부 시 직접 반영되므로 수혜자들의 자금 부담을 즉시 낮추어 줍니다. 학기별로 안정적인 재정 지원이 이루어지므로 학업 지속성을 높이는 데 크게 기여합니다.</p>

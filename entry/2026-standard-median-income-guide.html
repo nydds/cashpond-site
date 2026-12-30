@@ -102,13 +102,72 @@
 <p>복지 급여 신청을 준비하는 대가구 세대는 주민등록상에 등재된 정확한 가구원 수를 먼저 확인해야 합니다. 2026년 기준인 5인 가구의 7,556,719원과 6인 가구의 8,555,952원이라는 소득 기준에 본인의 가구 소득이 부합하는지 면밀하게 대조하는 과정이 반드시 필요합니다.</p>
 <p>복지 제도의 투명성과 실효성을 높이기 위해 매년 발표되는 기준중위소득은 국민기초생활보장 제도의 뼈대가 됩니다. 2026년의 5인 가구 7,556,719원과 6인 가구 8,555,952원 수치는 대가구가 안정적인 사회 안전망 안에서 필요한 지원을 받을 수 있도록 돕는 실질적인 근거로 기능합니다.</p>
 </section>
-<section><div class="smart-calc" data-calc="median">
-<h3>가구원수×급여유형 중위소득 계산</h3>
-<p>가구원 수를 넣으면 2026년 기준 중위소득과 생계급여 32% 선정기준을 계산합니다. 1인 가구 기준은 2,564,238원입니다.</p>
-<label for="calc-median-household">가구원 수</label>
-<input id="calc-median-household" type="number" inputmode="numeric" min="1" max="6" value="1" oninput="var m=[2564238,4199292,5359036,6494738,7556719,8555952][Math.min(6,Math.max(1,Math.floor(+this.value||1)))-1];this.nextElementSibling.textContent='기준 중위소득 '+m.toLocaleString()+'원 · 32% = '+Math.round(m*0.32).toLocaleString()+'원'">
-<output for="calc-median-household">기준 중위소득 2,564,238원 · 32% = 820,556원</output>
+<section><div class="blue-calc" id="calc-median">
+<p class="bc-badge"><span aria-hidden="true">⚡</span> 무료 계산기</p>
+<h3 class="bc-title">2026년 기준 중위소득·급여별 선정기준 계산기</h3>
+<p class="bc-sub">가구원 수와 급여 유형을 고르면 결과가 바로 바뀝니다.</p>
+<label class="bc-label" for="calc-med-hh">가구원 수</label>
+<select class="bc-input" id="calc-med-hh" data-calc-key="household">
+<option value="1" selected>1인 가구</option>
+<option value="2">2인 가구</option>
+<option value="3">3인 가구</option>
+<option value="4">4인 가구</option>
+<option value="5">5인 가구</option>
+<option value="6">6인 가구</option>
+</select>
+<label class="bc-label" for="calc-med-type">급여 유형</label>
+<select class="bc-input" id="calc-med-type" data-calc-key="type">
+<option value="liv" selected>생계급여 (32%)</option>
+<option value="med">의료급여 (40%)</option>
+<option value="hou">주거급여 (48%)</option>
+<option value="edu">교육급여 (50%)</option>
+</select>
+<div class="bc-out" data-calc-out aria-live="polite"><span class="bc-out-label">생계급여 선정기준액 (1인 가구)</span><strong class="bc-out-main">820,556원</strong><div class="bc-row"><span class="bc-k">기준 중위소득 (100%)</span><strong class="bc-v">2,564,238원</strong></div><div class="bc-row"><span class="bc-k">생계급여 선정기준 비율</span><strong class="bc-v">32%</strong></div><p class="bc-subhead">4종 급여 선정기준 한눈에 비교</p><div class="bc-row bc-hl"><span class="bc-k">생계급여 (32%) <span class="bc-pill">선택</span></span><strong class="bc-v">820,556원</strong></div><div class="bc-row"><span class="bc-k">의료급여 (40%)</span><strong class="bc-v">1,025,695원</strong></div><div class="bc-row"><span class="bc-k">주거급여 (48%)</span><strong class="bc-v">1,230,834원</strong></div><div class="bc-row"><span class="bc-k">교육급여 (50%)</span><strong class="bc-v">1,282,119원</strong></div><p class="bc-note">2026년 보건복지부 고시 기준입니다. 7인 이상 가구는 6인 기준에 306,943원씩 더해 산정합니다(7인 생계급여 3,044,848원, 8인 생계급여 3,351,791원). 선정기준과 실제 소득인정액을 비교해 수급 자격을 판단합니다.</p><p class="bc-next">다음 단계</p><ul class="bc-steps"><li>주민등록상 정확한 가구원 수를 먼저 확인하고, 1~6인 기준 중위소득을 대조하세요.</li><li>급여별 비율(생계 32%·의료 40%·주거 48%·교육 50%)을 적용한 선정기준과 실제 소득인정액을 비교하세요.</li><li>지자체 주민센터나 복지로 웹사이트에서 내 가구의 소득인정액을 확인하세요.</li></ul></div>
 </div>
+<script>
+(function(){
+  var root=document.getElementById('calc-median');
+  if(!root){return;}
+  var BASE=[0,2564238,4199292,5359036,6494738,7556719,8555952];
+  var AMT={
+    liv:[0,820556,1343773,1714892,2078316,2418150,2737905],
+    med:[0,1025695,1679717,2143614,2597895,3022688,3422381],
+    hou:[0,1230834,2015660,2572337,3117474,3627225,4106857],
+    edu:[0,1282119,2099646,2679518,3247369,3778360,4277976]
+  };
+  var NAME={liv:'생계급여',med:'의료급여',hou:'주거급여',edu:'교육급여'};
+  var PCT={liv:32,med:40,hou:48,edu:50};
+  var ORDER=['liv','med','hou','edu'];
+  var hh=root.querySelector('[data-calc-key="household"]');
+  var type=root.querySelector('[data-calc-key="type"]');
+  var out=root.querySelector('[data-calc-out]');
+  function won(n){return Math.round(n).toLocaleString('ko-KR')+'원';}
+  function run(){
+    var n=parseInt(hh.value,10);if(!(n>=1&&n<=6)){n=1;}
+    var t=type.value;if(!AMT[t]){t='liv';}
+    var h='';
+    h+='<span class="bc-out-label">'+NAME[t]+' 선정기준액 ('+n+'인 가구)</span>';
+    h+='<strong class="bc-out-main">'+won(AMT[t][n])+'</strong>';
+    h+='<div class="bc-row"><span class="bc-k">기준 중위소득 (100%)</span><strong class="bc-v">'+won(BASE[n])+'</strong></div>';
+    h+='<div class="bc-row"><span class="bc-k">'+NAME[t]+' 선정기준 비율</span><strong class="bc-v">'+PCT[t]+'%</strong></div>';
+    h+='<p class="bc-subhead">4종 급여 선정기준 한눈에 비교</p>';
+    for(var i=0;i<ORDER.length;i++){
+      var k=ORDER[i],on=(k===t);
+      h+='<div class="bc-row'+(on?' bc-hl':'')+'"><span class="bc-k">'+NAME[k]+' ('+PCT[k]+'%)'+(on?' <span class="bc-pill">선택</span>':'')+'</span><strong class="bc-v">'+won(AMT[k][n])+'</strong></div>';
+    }
+    h+='<p class="bc-note">2026년 보건복지부 고시 기준입니다. 7인 이상 가구는 6인 기준에 306,943원씩 더해 산정합니다(7인 생계급여 3,044,848원, 8인 생계급여 3,351,791원). 선정기준과 실제 소득인정액을 비교해 수급 자격을 판단합니다.</p>';
+    h+='<p class="bc-next">다음 단계</p><ul class="bc-steps">';
+    h+='<li>주민등록상 정확한 가구원 수를 먼저 확인하고, 1~6인 기준 중위소득을 대조하세요.</li>';
+    h+='<li>급여별 비율(생계 32%·의료 40%·주거 48%·교육 50%)을 적용한 선정기준과 실제 소득인정액을 비교하세요.</li>';
+    h+='<li>지자체 주민센터나 복지로 웹사이트에서 내 가구의 소득인정액을 확인하세요.</li>';
+    h+='</ul>';
+    out.innerHTML=h;
+  }
+  hh.addEventListener('change',run);
+  type.addEventListener('change',run);
+  run();
+})();
+</script>
 <h2>급여별 선정기준 비율</h2>
 <p>2026년 기준중위소득 제도가 시행됨에 따라 각 복지 사업의 수급자 선정 기준이 명확하게 확정되었습니다. 정부는 국민기초생활보장 제도를 통해 다양한 가구 규모별로 지원을 제공하며 생계급여 선정기준 비율은 32%로 설정되었습니다. 이를 통해 1인 가구는 물론 4인 가구에 이르기까지 소득이 취약한 가구들이 실질적인 생계비를 지원받을 수 있는 법적 기반이 마련되었습니다.</p>
 <p>의료급여 선정기준 비율은 40%로 지정되어 저소득층의 의료비 부담을 크게 덜어주는 역할을 담당합니다. 1인 가구 의료급여 선정기준인 1,025,695원과 같은 구체적인 금액 기준이 적용되며, 이를 초과하지 않는 가구는 국가의 의료 보장 혜택을 받을 수 있습니다. 질병이나 부상으로 인해 병원 치료가 필수적인 가구에 큰 경제적 안전망이 됩니다.</p>
