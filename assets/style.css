@@ -185,3 +185,8 @@ main{padding-top:34px;padding-bottom:60px;min-height:60vh}
 .fact-item{background:#fff;border:1px solid #dbe4f0;border-radius:999px;padding:4px 12px}
 .fact-item strong{color:#0b4f9e}
 .fact-source{font-size:13px;margin-left:auto}
+.entry-content .fact-box ul{flex:1;margin:0;padding-left:1.2em}
+.entry-content .faq-item{border:1px solid var(--line);border-radius:10px;padding:2px 16px 6px;margin:0 0 12px;background:var(--bg-2)}
+.entry-content .faq-item h3{margin:.8em 0 .3em}
+.entry-content .faq-item p{margin:0 0 .8em}
+.entry-content .sources{margin:1.8em 0 0;padding-top:12px;border-top:1px solid var(--line);font-size:14px;color:var(--ink-3)}
