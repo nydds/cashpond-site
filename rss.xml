@@ -67,13 +67,72 @@
 &lt;p&gt;복지 급여 신청을 준비하는 대가구 세대는 주민등록상에 등재된 정확한 가구원 수를 먼저 확인해야 합니다. 2026년 기준인 5인 가구의 7,556,719원과 6인 가구의 8,555,952원이라는 소득 기준에 본인의 가구 소득이 부합하는지 면밀하게 대조하는 과정이 반드시 필요합니다.&lt;/p&gt;
 &lt;p&gt;복지 제도의 투명성과 실효성을 높이기 위해 매년 발표되는 기준중위소득은 국민기초생활보장 제도의 뼈대가 됩니다. 2026년의 5인 가구 7,556,719원과 6인 가구 8,555,952원 수치는 대가구가 안정적인 사회 안전망 안에서 필요한 지원을 받을 수 있도록 돕는 실질적인 근거로 기능합니다.&lt;/p&gt;
 &lt;/section&gt;
-&lt;section&gt;&lt;div class=&quot;smart-calc&quot; data-calc=&quot;median&quot;&gt;
-&lt;h3&gt;가구원수×급여유형 중위소득 계산&lt;/h3&gt;
-&lt;p&gt;가구원 수를 넣으면 2026년 기준 중위소득과 생계급여 32% 선정기준을 계산합니다. 1인 가구 기준은 2,564,238원입니다.&lt;/p&gt;
-&lt;label for=&quot;calc-median-household&quot;&gt;가구원 수&lt;/label&gt;
-&lt;input id=&quot;calc-median-household&quot; type=&quot;number&quot; inputmode=&quot;numeric&quot; min=&quot;1&quot; max=&quot;6&quot; value=&quot;1&quot; oninput=&quot;var m=[2564238,4199292,5359036,6494738,7556719,8555952][Math.min(6,Math.max(1,Math.floor(+this.value||1)))-1];this.nextElementSibling.textContent=&#x27;기준 중위소득 &#x27;+m.toLocaleString()+&#x27;원 · 32% = &#x27;+Math.round(m*0.32).toLocaleString()+&#x27;원&#x27;&quot;&gt;
-&lt;output for=&quot;calc-median-household&quot;&gt;기준 중위소득 2,564,238원 · 32% = 820,556원&lt;/output&gt;
+&lt;section&gt;&lt;div class=&quot;blue-calc&quot; id=&quot;calc-median&quot;&gt;
+&lt;p class=&quot;bc-badge&quot;&gt;&lt;span aria-hidden=&quot;true&quot;&gt;⚡&lt;/span&gt; 무료 계산기&lt;/p&gt;
+&lt;h3 class=&quot;bc-title&quot;&gt;2026년 기준 중위소득·급여별 선정기준 계산기&lt;/h3&gt;
+&lt;p class=&quot;bc-sub&quot;&gt;가구원 수와 급여 유형을 고르면 결과가 바로 바뀝니다.&lt;/p&gt;
+&lt;label class=&quot;bc-label&quot; for=&quot;calc-med-hh&quot;&gt;가구원 수&lt;/label&gt;
+&lt;select class=&quot;bc-input&quot; id=&quot;calc-med-hh&quot; data-calc-key=&quot;household&quot;&gt;
+&lt;option value=&quot;1&quot; selected&gt;1인 가구&lt;/option&gt;
+&lt;option value=&quot;2&quot;&gt;2인 가구&lt;/option&gt;
+&lt;option value=&quot;3&quot;&gt;3인 가구&lt;/option&gt;
+&lt;option value=&quot;4&quot;&gt;4인 가구&lt;/option&gt;
+&lt;option value=&quot;5&quot;&gt;5인 가구&lt;/option&gt;
+&lt;option value=&quot;6&quot;&gt;6인 가구&lt;/option&gt;
+&lt;/select&gt;
+&lt;label class=&quot;bc-label&quot; for=&quot;calc-med-type&quot;&gt;급여 유형&lt;/label&gt;
+&lt;select class=&quot;bc-input&quot; id=&quot;calc-med-type&quot; data-calc-key=&quot;type&quot;&gt;
+&lt;option value=&quot;liv&quot; selected&gt;생계급여 (32%)&lt;/option&gt;
+&lt;option value=&quot;med&quot;&gt;의료급여 (40%)&lt;/option&gt;
+&lt;option value=&quot;hou&quot;&gt;주거급여 (48%)&lt;/option&gt;
+&lt;option value=&quot;edu&quot;&gt;교육급여 (50%)&lt;/option&gt;
+&lt;/select&gt;
+&lt;div class=&quot;bc-out&quot; data-calc-out aria-live=&quot;polite&quot;&gt;&lt;span class=&quot;bc-out-label&quot;&gt;생계급여 선정기준액 (1인 가구)&lt;/span&gt;&lt;strong class=&quot;bc-out-main&quot;&gt;820,556원&lt;/strong&gt;&lt;div class=&quot;bc-row&quot;&gt;&lt;span class=&quot;bc-k&quot;&gt;기준 중위소득 (100%)&lt;/span&gt;&lt;strong class=&quot;bc-v&quot;&gt;2,564,238원&lt;/strong&gt;&lt;/div&gt;&lt;div class=&quot;bc-row&quot;&gt;&lt;span class=&quot;bc-k&quot;&gt;생계급여 선정기준 비율&lt;/span&gt;&lt;strong class=&quot;bc-v&quot;&gt;32%&lt;/strong&gt;&lt;/div&gt;&lt;p class=&quot;bc-subhead&quot;&gt;4종 급여 선정기준 한눈에 비교&lt;/p&gt;&lt;div class=&quot;bc-row bc-hl&quot;&gt;&lt;span class=&quot;bc-k&quot;&gt;생계급여 (32%) &lt;span class=&quot;bc-pill&quot;&gt;선택&lt;/span&gt;&lt;/span&gt;&lt;strong class=&quot;bc-v&quot;&gt;820,556원&lt;/strong&gt;&lt;/div&gt;&lt;div class=&quot;bc-row&quot;&gt;&lt;span class=&quot;bc-k&quot;&gt;의료급여 (40%)&lt;/span&gt;&lt;strong class=&quot;bc-v&quot;&gt;1,025,695원&lt;/strong&gt;&lt;/div&gt;&lt;div class=&quot;bc-row&quot;&gt;&lt;span class=&quot;bc-k&quot;&gt;주거급여 (48%)&lt;/span&gt;&lt;strong class=&quot;bc-v&quot;&gt;1,230,834원&lt;/strong&gt;&lt;/div&gt;&lt;div class=&quot;bc-row&quot;&gt;&lt;span class=&quot;bc-k&quot;&gt;교육급여 (50%)&lt;/span&gt;&lt;strong class=&quot;bc-v&quot;&gt;1,282,119원&lt;/strong&gt;&lt;/div&gt;&lt;p class=&quot;bc-note&quot;&gt;2026년 보건복지부 고시 기준입니다. 7인 이상 가구는 6인 기준에 306,943원씩 더해 산정합니다(7인 생계급여 3,044,848원, 8인 생계급여 3,351,791원). 선정기준과 실제 소득인정액을 비교해 수급 자격을 판단합니다.&lt;/p&gt;&lt;p class=&quot;bc-next&quot;&gt;다음 단계&lt;/p&gt;&lt;ul class=&quot;bc-steps&quot;&gt;&lt;li&gt;주민등록상 정확한 가구원 수를 먼저 확인하고, 1~6인 기준 중위소득을 대조하세요.&lt;/li&gt;&lt;li&gt;급여별 비율(생계 32%·의료 40%·주거 48%·교육 50%)을 적용한 선정기준과 실제 소득인정액을 비교하세요.&lt;/li&gt;&lt;li&gt;지자체 주민센터나 복지로 웹사이트에서 내 가구의 소득인정액을 확인하세요.&lt;/li&gt;&lt;/ul&gt;&lt;/div&gt;
 &lt;/div&gt;
+&lt;script&gt;
+(function(){
+  var root=document.getElementById(&#x27;calc-median&#x27;);
+  if(!root){return;}
+  var BASE=[0,2564238,4199292,5359036,6494738,7556719,8555952];
+  var AMT={
+    liv:[0,820556,1343773,1714892,2078316,2418150,2737905],
+    med:[0,1025695,1679717,2143614,2597895,3022688,3422381],
+    hou:[0,1230834,2015660,2572337,3117474,3627225,4106857],
+    edu:[0,1282119,2099646,2679518,3247369,3778360,4277976]
+  };
+  var NAME={liv:&#x27;생계급여&#x27;,med:&#x27;의료급여&#x27;,hou:&#x27;주거급여&#x27;,edu:&#x27;교육급여&#x27;};
+  var PCT={liv:32,med:40,hou:48,edu:50};
+  var ORDER=[&#x27;liv&#x27;,&#x27;med&#x27;,&#x27;hou&#x27;,&#x27;edu&#x27;];
+  var hh=root.querySelector(&#x27;[data-calc-key=&quot;household&quot;]&#x27;);
+  var type=root.querySelector(&#x27;[data-calc-key=&quot;type&quot;]&#x27;);
+  var out=root.querySelector(&#x27;[data-calc-out]&#x27;);
+  function won(n){return Math.round(n).toLocaleString(&#x27;ko-KR&#x27;)+&#x27;원&#x27;;}
+  function run(){
+    var n=parseInt(hh.value,10);if(!(n&gt;=1&amp;&amp;n&lt;=6)){n=1;}
+    var t=type.value;if(!AMT[t]){t=&#x27;liv&#x27;;}
+    var h=&#x27;&#x27;;
+    h+=&#x27;&lt;span class=&quot;bc-out-label&quot;&gt;&#x27;+NAME[t]+&#x27; 선정기준액 (&#x27;+n+&#x27;인 가구)&lt;/span&gt;&#x27;;
+    h+=&#x27;&lt;strong class=&quot;bc-out-main&quot;&gt;&#x27;+won(AMT[t][n])+&#x27;&lt;/strong&gt;&#x27;;
+    h+=&#x27;&lt;div class=&quot;bc-row&quot;&gt;&lt;span class=&quot;bc-k&quot;&gt;기준 중위소득 (100%)&lt;/span&gt;&lt;strong class=&quot;bc-v&quot;&gt;&#x27;+won(BASE[n])+&#x27;&lt;/strong&gt;&lt;/div&gt;&#x27;;
+    h+=&#x27;&lt;div class=&quot;bc-row&quot;&gt;&lt;span class=&quot;bc-k&quot;&gt;&#x27;+NAME[t]+&#x27; 선정기준 비율&lt;/span&gt;&lt;strong class=&quot;bc-v&quot;&gt;&#x27;+PCT[t]+&#x27;%&lt;/strong&gt;&lt;/div&gt;&#x27;;
+    h+=&#x27;&lt;p class=&quot;bc-subhead&quot;&gt;4종 급여 선정기준 한눈에 비교&lt;/p&gt;&#x27;;
+    for(var i=0;i&lt;ORDER.length;i++){
+      var k=ORDER[i],on=(k===t);
+      h+=&#x27;&lt;div class=&quot;bc-row&#x27;+(on?&#x27; bc-hl&#x27;:&#x27;&#x27;)+&#x27;&quot;&gt;&lt;span class=&quot;bc-k&quot;&gt;&#x27;+NAME[k]+&#x27; (&#x27;+PCT[k]+&#x27;%)&#x27;+(on?&#x27; &lt;span class=&quot;bc-pill&quot;&gt;선택&lt;/span&gt;&#x27;:&#x27;&#x27;)+&#x27;&lt;/span&gt;&lt;strong class=&quot;bc-v&quot;&gt;&#x27;+won(AMT[k][n])+&#x27;&lt;/strong&gt;&lt;/div&gt;&#x27;;
+    }
+    h+=&#x27;&lt;p class=&quot;bc-note&quot;&gt;2026년 보건복지부 고시 기준입니다. 7인 이상 가구는 6인 기준에 306,943원씩 더해 산정합니다(7인 생계급여 3,044,848원, 8인 생계급여 3,351,791원). 선정기준과 실제 소득인정액을 비교해 수급 자격을 판단합니다.&lt;/p&gt;&#x27;;
+    h+=&#x27;&lt;p class=&quot;bc-next&quot;&gt;다음 단계&lt;/p&gt;&lt;ul class=&quot;bc-steps&quot;&gt;&#x27;;
+    h+=&#x27;&lt;li&gt;주민등록상 정확한 가구원 수를 먼저 확인하고, 1~6인 기준 중위소득을 대조하세요.&lt;/li&gt;&#x27;;
+    h+=&#x27;&lt;li&gt;급여별 비율(생계 32%·의료 40%·주거 48%·교육 50%)을 적용한 선정기준과 실제 소득인정액을 비교하세요.&lt;/li&gt;&#x27;;
+    h+=&#x27;&lt;li&gt;지자체 주민센터나 복지로 웹사이트에서 내 가구의 소득인정액을 확인하세요.&lt;/li&gt;&#x27;;
+    h+=&#x27;&lt;/ul&gt;&#x27;;
+    out.innerHTML=h;
+  }
+  hh.addEventListener(&#x27;change&#x27;,run);
+  type.addEventListener(&#x27;change&#x27;,run);
+  run();
+})();
+&lt;/script&gt;
 &lt;h2&gt;급여별 선정기준 비율&lt;/h2&gt;
 &lt;p&gt;2026년 기준중위소득 제도가 시행됨에 따라 각 복지 사업의 수급자 선정 기준이 명확하게 확정되었습니다. 정부는 국민기초생활보장 제도를 통해 다양한 가구 규모별로 지원을 제공하며 생계급여 선정기준 비율은 32%로 설정되었습니다. 이를 통해 1인 가구는 물론 4인 가구에 이르기까지 소득이 취약한 가구들이 실질적인 생계비를 지원받을 수 있는 법적 기반이 마련되었습니다.&lt;/p&gt;
 &lt;p&gt;의료급여 선정기준 비율은 40%로 지정되어 저소득층의 의료비 부담을 크게 덜어주는 역할을 담당합니다. 1인 가구 의료급여 선정기준인 1,025,695원과 같은 구체적인 금액 기준이 적용되며, 이를 초과하지 않는 가구는 국가의 의료 보장 혜택을 받을 수 있습니다. 질병이나 부상으로 인해 병원 치료가 필수적인 가구에 큰 경제적 안전망이 됩니다.&lt;/p&gt;
@@ -235,13 +294,76 @@
 &lt;p&gt;소득 1억 원 초과 구간에 진입하는 고소득 납세자의 경우 적용 기준이 더욱 엄격해집니다. 해당 고소득 계층에 주어지는 소득 1억 원 초과 공제 한도는 200만 원으로 제한됩니다. 연간 최대 소득공제 한도인 600만 원과 비교하면 상당히 축소된 금액입니다. 이는 고소득자에 대한 무분별한 조세 지원을 방지하고 세수 균형을 유지하기 위한 목적에서 비롯된 결과입니다. 따라서 소득이 높을수록 공제받을 수 있는 세액의 폭이 줄어듦을 인지해야 합니다.&lt;/p&gt;
 &lt;p&gt;지금까지 살펴본 소득 구간별 공제 한도 제도는 2026년 종합소득세율 적용 시 절세효과와 밀접하게 연계됩니다. 최저 예상세율 6.6%부터 최고 예상세율 49.5%에 이르는 폭넓은 세율 체계 속에서 각자의 공제액이 계산됩니다. 법인대표의 경우 총급여액 8천만 원 또는 근로소득금액 6625만 원 상한 규정까지 함께 고려해야 합니다.&lt;/p&gt;
 &lt;/section&gt;
-&lt;section&gt;&lt;div class=&quot;smart-calc&quot; data-calc=&quot;umbrella&quot;&gt;
-&lt;h3&gt;노란우산 공제·절세액 계산&lt;/h3&gt;
-&lt;p&gt;사업소득금액(원)을 넣으면 구간별 공제 한도를 바로 보여줍니다. 4천만 원 이하 600만 원, 6천만 원 이하 500만 원, 1억 원 이하 400만 원, 초과 200만 원입니다.&lt;/p&gt;
-&lt;label for=&quot;calc-umbrella-income&quot;&gt;사업소득금액&lt;/label&gt;
-&lt;input id=&quot;calc-umbrella-income&quot; type=&quot;number&quot; inputmode=&quot;numeric&quot; value=&quot;40000000&quot; step=&quot;1000000&quot; oninput=&quot;var v=+this.value||0;var d=v&lt;=40000000?&#x27;600만 원&#x27;:v&lt;=60000000?&#x27;500만 원&#x27;:v&lt;=100000000?&#x27;400만 원&#x27;:&#x27;200만 원&#x27;;this.nextElementSibling.textContent=&#x27;공제 한도 &#x27;+d&quot;&gt;
-&lt;output for=&quot;calc-umbrella-income&quot;&gt;공제 한도 600만 원&lt;/output&gt;
+&lt;section&gt;&lt;div class=&quot;blue-calc&quot; id=&quot;calc-umbrella&quot;&gt;
+&lt;p class=&quot;bc-badge&quot;&gt;&lt;span aria-hidden=&quot;true&quot;&gt;⚡&lt;/span&gt; 무료 계산기&lt;/p&gt;
+&lt;h3 class=&quot;bc-title&quot;&gt;노란우산공제 절세액 계산기 (2026년 세율 기준)&lt;/h3&gt;
+&lt;p class=&quot;bc-sub&quot;&gt;사업소득금액과 납입액, 세율을 넣으면 결과가 바로 바뀝니다.&lt;/p&gt;
+&lt;label class=&quot;bc-label&quot; for=&quot;calc-umb-income&quot;&gt;사업소득금액 (원)&lt;/label&gt;
+&lt;input class=&quot;bc-input&quot; id=&quot;calc-umb-income&quot; data-calc-key=&quot;income&quot; type=&quot;number&quot; inputmode=&quot;numeric&quot; min=&quot;0&quot; step=&quot;1000000&quot; value=&quot;40000000&quot;/&gt;
+&lt;label class=&quot;bc-label&quot; for=&quot;calc-umb-pay&quot;&gt;연간 납입 예정액 (원)&lt;/label&gt;
+&lt;input class=&quot;bc-input&quot; id=&quot;calc-umb-pay&quot; data-calc-key=&quot;pay&quot; type=&quot;number&quot; inputmode=&quot;numeric&quot; min=&quot;0&quot; step=&quot;100000&quot; value=&quot;6000000&quot;/&gt;
+&lt;label class=&quot;bc-label&quot; for=&quot;calc-umb-rate&quot;&gt;적용 세율 (지방소득세 포함, 소득 구간별 자동 추천)&lt;/label&gt;
+&lt;select class=&quot;bc-input&quot; id=&quot;calc-umb-rate&quot; data-calc-key=&quot;rate&quot;&gt;
+&lt;option value=&quot;6.6&quot; selected&gt;6.6% — 4천만 원 이하 구간&lt;/option&gt;
+&lt;option value=&quot;16.5&quot;&gt;16.5% — 4천만 원 초과 ~ 6천만 원 이하 구간&lt;/option&gt;
+&lt;option value=&quot;26.4&quot;&gt;26.4% — 6천만 원 초과 ~ 1억 원 이하 구간&lt;/option&gt;
+&lt;option value=&quot;38.5&quot;&gt;38.5% — 1억 원 초과 구간&lt;/option&gt;
+&lt;option value=&quot;49.5&quot;&gt;49.5% — 최고 예상세율&lt;/option&gt;
+&lt;/select&gt;
+&lt;div class=&quot;bc-out&quot; data-calc-out aria-live=&quot;polite&quot;&gt;&lt;span class=&quot;bc-out-label&quot;&gt;예상 연간 절세액 (지방소득세 포함)&lt;/span&gt;&lt;strong class=&quot;bc-out-main&quot;&gt;396,000원&lt;/strong&gt;&lt;div class=&quot;bc-row&quot;&gt;&lt;span class=&quot;bc-k&quot;&gt;구간별 소득공제 한도&lt;/span&gt;&lt;strong class=&quot;bc-v&quot;&gt;6,000,000원&lt;/strong&gt;&lt;/div&gt;&lt;div class=&quot;bc-row&quot;&gt;&lt;span class=&quot;bc-k&quot;&gt;연간 납입 예정액 (내 입력)&lt;/span&gt;&lt;strong class=&quot;bc-v&quot;&gt;6,000,000원&lt;/strong&gt;&lt;/div&gt;&lt;div class=&quot;bc-row&quot;&gt;&lt;span class=&quot;bc-k&quot;&gt;인정 공제액 (납입액·한도 중 작은 금액)&lt;/span&gt;&lt;strong class=&quot;bc-v&quot;&gt;6,000,000원&lt;/strong&gt;&lt;/div&gt;&lt;div class=&quot;bc-row&quot;&gt;&lt;span class=&quot;bc-k&quot;&gt;적용 세율 (지방소득세 포함)&lt;/span&gt;&lt;strong class=&quot;bc-v&quot;&gt;6.6%&lt;/strong&gt;&lt;/div&gt;&lt;div class=&quot;bc-row&quot;&gt;&lt;span class=&quot;bc-k&quot;&gt;한도 대비 실효 절세율&lt;/span&gt;&lt;strong class=&quot;bc-v&quot;&gt;6.6%&lt;/strong&gt;&lt;/div&gt;&lt;div class=&quot;bc-row&quot;&gt;&lt;span class=&quot;bc-k&quot;&gt;이 구간 예상세율 범위&lt;/span&gt;&lt;strong class=&quot;bc-v&quot;&gt;6.6% ~ 16.5%&lt;/strong&gt;&lt;/div&gt;&lt;div class=&quot;bc-row&quot;&gt;&lt;span class=&quot;bc-k&quot;&gt;이 구간 절세효과 범위&lt;/span&gt;&lt;strong class=&quot;bc-v&quot;&gt;396,000원 ~ 990,000원&lt;/strong&gt;&lt;/div&gt;&lt;p class=&quot;bc-note&quot;&gt;법적·세무 자문이 아닌 공식 기준 예상 계산입니다. 2026년 종합소득세율(지방소득세 포함) 기준이며, 실제 절세액은 과세표준과 다른 공제·감면에 따라 달라집니다. 법인대표는 총급여 8천만 원(근로소득금액 6,625만 원)을 초과하면 공제받을 수 없습니다.&lt;/p&gt;&lt;p class=&quot;bc-next&quot;&gt;다음 단계&lt;/p&gt;&lt;ul class=&quot;bc-steps&quot;&gt;&lt;li&gt;사업소득금액이 4천만 원 이하·6천만 원 이하·1억 원 이하·1억 원 초과 중 어디에 속하는지 먼저 확인하세요.&lt;/li&gt;&lt;li&gt;구간별 공제 한도(최대 600만 원)까지 납입하면 절세 효과가 가장 큽니다.&lt;/li&gt;&lt;li&gt;법인대표는 총급여 8천만 원(근로소득금액 6,625만 원)을 넘으면 소득공제를 받을 수 없습니다.&lt;/li&gt;&lt;/ul&gt;&lt;/div&gt;
 &lt;/div&gt;
+&lt;script&gt;
+(function(){
+  var root=document.getElementById(&#x27;calc-umbrella&#x27;);
+  if(!root){return;}
+  var BR=[
+    {max:40000000,cap:6000000,lo:&#x27;6.6&#x27;,hi:&#x27;16.5&#x27;,sl:396000,sh:990000},
+    {max:60000000,cap:5000000,lo:&#x27;16.5&#x27;,hi:&#x27;26.4&#x27;,sl:825000,sh:1320000},
+    {max:100000000,cap:4000000,lo:&#x27;26.4&#x27;,hi:&#x27;38.5&#x27;,sl:1056000,sh:1540000},
+    {max:Infinity,cap:2000000,lo:&#x27;38.5&#x27;,hi:&#x27;49.5&#x27;,sl:770000,sh:990000}
+  ];
+  var income=root.querySelector(&#x27;[data-calc-key=&quot;income&quot;]&#x27;);
+  var pay=root.querySelector(&#x27;[data-calc-key=&quot;pay&quot;]&#x27;);
+  var rate=root.querySelector(&#x27;[data-calc-key=&quot;rate&quot;]&#x27;);
+  var out=root.querySelector(&#x27;[data-calc-out]&#x27;);
+  function won(n){return Math.round(n).toLocaleString(&#x27;ko-KR&#x27;)+&#x27;원&#x27;;}
+  function pct(x){return (Math.round(x*10)/10).toFixed(1)+&#x27;%&#x27;;}
+  function num(el){var v=parseFloat(String(el.value||&#x27;&#x27;).replace(/,/g,&#x27;&#x27;));return isNaN(v)?0:Math.max(0,v);}
+  function brOf(v){for(var i=0;i&lt;BR.length;i++){if(v&lt;=BR[i].max){return BR[i];}}return BR[BR.length-1];}
+  function run(){
+    var inc=num(income),p=num(pay);
+    var r=parseFloat(rate.value);if(isNaN(r)){r=6.6;}
+    var br=brOf(inc);
+    var cap=br.cap,applied=Math.min(p,cap),over=Math.max(0,p-cap);
+    var save=Math.round(applied*r/100);
+    var eff=cap&gt;0?save/cap*100:0;
+    var h=&#x27;&#x27;;
+    h+=&#x27;&lt;span class=&quot;bc-out-label&quot;&gt;예상 연간 절세액 (지방소득세 포함)&lt;/span&gt;&#x27;;
+    h+=&#x27;&lt;strong class=&quot;bc-out-main&quot;&gt;&#x27;+won(save)+&#x27;&lt;/strong&gt;&#x27;;
+    h+=&#x27;&lt;div class=&quot;bc-row&quot;&gt;&lt;span class=&quot;bc-k&quot;&gt;구간별 소득공제 한도&lt;/span&gt;&lt;strong class=&quot;bc-v&quot;&gt;&#x27;+won(cap)+&#x27;&lt;/strong&gt;&lt;/div&gt;&#x27;;
+    h+=&#x27;&lt;div class=&quot;bc-row&quot;&gt;&lt;span class=&quot;bc-k&quot;&gt;연간 납입 예정액 (내 입력)&lt;/span&gt;&lt;strong class=&quot;bc-v&quot;&gt;&#x27;+won(p)+&#x27;&lt;/strong&gt;&lt;/div&gt;&#x27;;
+    h+=&#x27;&lt;div class=&quot;bc-row&quot;&gt;&lt;span class=&quot;bc-k&quot;&gt;인정 공제액 (납입액·한도 중 작은 금액)&lt;/span&gt;&lt;strong class=&quot;bc-v&quot;&gt;&#x27;+won(applied)+&#x27;&lt;/strong&gt;&lt;/div&gt;&#x27;;
+    h+=&#x27;&lt;div class=&quot;bc-row&quot;&gt;&lt;span class=&quot;bc-k&quot;&gt;적용 세율 (지방소득세 포함)&lt;/span&gt;&lt;strong class=&quot;bc-v&quot;&gt;&#x27;+r.toFixed(1)+&#x27;%&lt;/strong&gt;&lt;/div&gt;&#x27;;
+    h+=&#x27;&lt;div class=&quot;bc-row&quot;&gt;&lt;span class=&quot;bc-k&quot;&gt;한도 대비 실효 절세율&lt;/span&gt;&lt;strong class=&quot;bc-v&quot;&gt;&#x27;+pct(eff)+&#x27;&lt;/strong&gt;&lt;/div&gt;&#x27;;
+    h+=&#x27;&lt;div class=&quot;bc-row&quot;&gt;&lt;span class=&quot;bc-k&quot;&gt;이 구간 예상세율 범위&lt;/span&gt;&lt;strong class=&quot;bc-v&quot;&gt;&#x27;+br.lo+&#x27;% ~ &#x27;+br.hi+&#x27;%&lt;/strong&gt;&lt;/div&gt;&#x27;;
+    h+=&#x27;&lt;div class=&quot;bc-row&quot;&gt;&lt;span class=&quot;bc-k&quot;&gt;이 구간 절세효과 범위&lt;/span&gt;&lt;strong class=&quot;bc-v&quot;&gt;&#x27;+won(br.sl)+&#x27; ~ &#x27;+won(br.sh)+&#x27;&lt;/strong&gt;&lt;/div&gt;&#x27;;
+    var note=&#x27;법적·세무 자문이 아닌 공식 기준 예상 계산입니다. 2026년 종합소득세율(지방소득세 포함) 기준이며, 실제 절세액은 과세표준과 다른 공제·감면에 따라 달라집니다. 법인대표는 총급여 8천만 원(근로소득금액 6,625만 원)을 초과하면 공제받을 수 없습니다.&#x27;;
+    if(over&gt;0){note+=&#x27; 납입 예정액 중 한도 초과분 &#x27;+won(over)+&#x27;은 소득공제에 반영되지 않습니다.&#x27;;}
+    h+=&#x27;&lt;p class=&quot;bc-note&quot;&gt;&#x27;+note+&#x27;&lt;/p&gt;&#x27;;
+    h+=&#x27;&lt;p class=&quot;bc-next&quot;&gt;다음 단계&lt;/p&gt;&lt;ul class=&quot;bc-steps&quot;&gt;&#x27;;
+    h+=&#x27;&lt;li&gt;사업소득금액이 4천만 원 이하·6천만 원 이하·1억 원 이하·1억 원 초과 중 어디에 속하는지 먼저 확인하세요.&lt;/li&gt;&#x27;;
+    h+=&#x27;&lt;li&gt;구간별 공제 한도(최대 600만 원)까지 납입하면 절세 효과가 가장 큽니다.&lt;/li&gt;&#x27;;
+    h+=&#x27;&lt;li&gt;법인대표는 총급여 8천만 원(근로소득금액 6,625만 원)을 넘으면 소득공제를 받을 수 없습니다.&lt;/li&gt;&#x27;;
+    h+=&#x27;&lt;/ul&gt;&#x27;;
+    out.innerHTML=h;
+  }
+  income.addEventListener(&#x27;input&#x27;,function(){var br=brOf(num(income));rate.value=br.lo;run();});
+  pay.addEventListener(&#x27;input&#x27;,run);
+  pay.addEventListener(&#x27;change&#x27;,run);
+  rate.addEventListener(&#x27;change&#x27;,run);
+  run();
+})();
+&lt;/script&gt;
 &lt;h2&gt;예상세율과 절세효과&lt;/h2&gt;
 &lt;p&gt;노란우산공제 납입부금에 대한 절세효과를 산정할 때 기준이 되는 예상세율은 최저 6.6%에서 최고 49.5%까지 적용됩니다. 소득금액 구간과 과세표준에 따라 적용되는 세율이 달라지므로 본인의 소득 수준을 정확히 파악하는 것이 중요합니다. 2026년 기준 세법을 바탕으로 산출된 예상세율은 납부자의 세금 부담을 줄이는 데 기여합니다.&lt;/p&gt;
 &lt;p&gt;연간 소득이 4천만 원 이하인 가입자의 경우 최저 6.6%에서 16.5%의 예상세율 구간 내에서 혜택을 받게 됩니다. 이 구간에서의 실제 절세효과는 최소 396,000원에서 최대 990,000원까지 발생합니다. 납입부금 소득공제 한도인 600만 원과 맞물려 저소득 소상공인의 세부담을 실질적으로 완화하는 역할을 수행합니다.&lt;/p&gt;
@@ -399,13 +521,70 @@
 &lt;p&gt;지원구간 산정 기간인 8주 동안 학생들은 자신의 예상 소득 구간을 미리 점검해 볼 수 있습니다. 기존의 10구간 체계에서 5구간 체계로 개편된 내용을 바탕으로 본인의 위치를 가늠하는 것이 도움이 됩니다. 산정이 완료되면 1학기 등록금 고지서에 장학금 수혜 금액이 반영되는지 확인할 수 있습니다.&lt;/p&gt;
 &lt;p&gt;대학생들이 1학기 학업 계획을 안정적으로 세우기 위해서는 행정 절차의 소요 시간을 정확히 이해해야 합니다. 심사에 걸리는 8주라는 시간은 장학금 지급 여부를 결정하는 중요한 기준점이 됩니다. 따라서 2회로 제한된 재학생 구제 기회에만 의존하지 말고 최초 신청 일정에 맞추어 성실히 서류를 제출하는 자세가 필요합니다.&lt;/p&gt;
 &lt;/section&gt;
-&lt;section&gt;&lt;div class=&quot;smart-calc&quot; data-calc=&quot;scholarship&quot;&gt;
-&lt;h3&gt;내 구간 단가 빠른 확인&lt;/h3&gt;
-&lt;p&gt;가구 소득 구간 번호를 넣으면 확인 순서를 안내합니다. 최소 지원은 50만 원부터입니다.&lt;/p&gt;
-&lt;label for=&quot;calc-scholarship-tier&quot;&gt;구간 번호&lt;/label&gt;
-&lt;input id=&quot;calc-scholarship-tier&quot; type=&quot;number&quot; inputmode=&quot;numeric&quot; min=&quot;1&quot; max=&quot;4&quot; value=&quot;1&quot; oninput=&quot;var t=Math.min(4,Math.max(1,Math.floor(+this.value||1)));this.nextElementSibling.textContent=&#x27;구간 &#x27;+t+&#x27; · 최소 50만 원 · 마감 1월 7일 18시&#x27;&quot;&gt;
-&lt;output for=&quot;calc-scholarship-tier&quot;&gt;구간 1 · 최소 50만 원 · 마감 1월 7일 18시&lt;/output&gt;
+&lt;section&gt;&lt;div class=&quot;blue-calc&quot; id=&quot;calc-scholarship&quot;&gt;
+&lt;p class=&quot;bc-badge&quot;&gt;&lt;span aria-hidden=&quot;true&quot;&gt;⚡&lt;/span&gt; 무료 계산기&lt;/p&gt;
+&lt;h3 class=&quot;bc-title&quot;&gt;2027학년도 1학기 국가장학금 지원액 계산기&lt;/h3&gt;
+&lt;p class=&quot;bc-sub&quot;&gt;구간과 유형을 고르고 등록금을 넣으면 결과가 바로 바뀝니다.&lt;/p&gt;
+&lt;label class=&quot;bc-label&quot; for=&quot;calc-sch-band&quot;&gt;학자금 지원구간&lt;/label&gt;
+&lt;select class=&quot;bc-input&quot; id=&quot;calc-sch-band&quot; data-calc-key=&quot;band&quot;&gt;
+&lt;option value=&quot;a&quot; selected&gt;가 구간&lt;/option&gt;
+&lt;option value=&quot;b&quot;&gt;나 구간&lt;/option&gt;
+&lt;option value=&quot;c&quot;&gt;다 구간&lt;/option&gt;
+&lt;option value=&quot;d&quot;&gt;라 구간&lt;/option&gt;
+&lt;/select&gt;
+&lt;label class=&quot;bc-label&quot; for=&quot;calc-sch-type&quot;&gt;지원 유형&lt;/label&gt;
+&lt;select class=&quot;bc-input&quot; id=&quot;calc-sch-type&quot; data-calc-key=&quot;type&quot;&gt;
+&lt;option value=&quot;i&quot; selected&gt;Ⅰ유형&lt;/option&gt;
+&lt;option value=&quot;m&quot;&gt;다자녀 첫째·둘째&lt;/option&gt;
+&lt;/select&gt;
+&lt;label class=&quot;bc-label&quot; for=&quot;calc-sch-tuition&quot;&gt;1학기 등록금 (원, 선택)&lt;/label&gt;
+&lt;input class=&quot;bc-input&quot; id=&quot;calc-sch-tuition&quot; data-calc-key=&quot;tuition&quot; type=&quot;number&quot; inputmode=&quot;numeric&quot; min=&quot;0&quot; step=&quot;100000&quot; value=&quot;3000000&quot; placeholder=&quot;예: 3000000&quot;/&gt;
+&lt;div class=&quot;bc-out&quot; data-calc-out aria-live=&quot;polite&quot;&gt;&lt;span class=&quot;bc-out-label&quot;&gt;예상 실수령액 (1학기 · 등록금과 한도 중 작은 금액)&lt;/span&gt;&lt;strong class=&quot;bc-out-main&quot;&gt;3,000,000원&lt;/strong&gt;&lt;div class=&quot;bc-row&quot;&gt;&lt;span class=&quot;bc-k&quot;&gt;연간 최대 지원액 (Ⅰ유형 · 가 구간)&lt;/span&gt;&lt;strong class=&quot;bc-v&quot;&gt;6,000,000원&lt;/strong&gt;&lt;/div&gt;&lt;div class=&quot;bc-row&quot;&gt;&lt;span class=&quot;bc-k&quot;&gt;학기당 최대 지원액 (연간 ÷ 2)&lt;/span&gt;&lt;strong class=&quot;bc-v&quot;&gt;3,000,000원&lt;/strong&gt;&lt;/div&gt;&lt;div class=&quot;bc-row&quot;&gt;&lt;span class=&quot;bc-k&quot;&gt;입력한 1학기 등록금&lt;/span&gt;&lt;strong class=&quot;bc-v&quot;&gt;3,000,000원&lt;/strong&gt;&lt;/div&gt;&lt;div class=&quot;bc-row&quot;&gt;&lt;span class=&quot;bc-k&quot;&gt;등록금 중 장학금으로 못 채우는 차액&lt;/span&gt;&lt;strong class=&quot;bc-v&quot;&gt;0원&lt;/strong&gt;&lt;/div&gt;&lt;p class=&quot;bc-note&quot;&gt;등록금이 학기 한도보다 적으면 등록금까지만 지원됩니다. 2027학년도부터 기존 10구간이 5구간 체계로 개편됐으며, 위 단가는 한국장학재단 공고 기준 Ⅰ유형·다자녀 첫째·둘째의 구간별 연간 단가입니다. 실제 수혜 금액은 지원구간 산정 결과에 따라 달라집니다.&lt;/p&gt;&lt;p class=&quot;bc-next&quot;&gt;다음 단계&lt;/p&gt;&lt;ul class=&quot;bc-steps&quot;&gt;&lt;li&gt;2027. 1. 7.(목) 18시까지 한국장학재단에 2027학년도 1학기 1차 신청을 마치세요. 마감일을 제외하고 24시간 접수됩니다.&lt;/li&gt;&lt;li&gt;지원구간 산정에 8주 내외가 걸리므로 등록금 납부 일정을 미리 확인하세요.&lt;/li&gt;&lt;li&gt;1차를 놓쳤다면 재학 중 2회에 한해 2차 신청으로 수혜받을 수 있습니다.&lt;/li&gt;&lt;/ul&gt;&lt;/div&gt;
 &lt;/div&gt;
+&lt;script&gt;
+(function(){
+  var root=document.getElementById(&#x27;calc-scholarship&#x27;);
+  if(!root){return;}
+  var BANDS={a:6000000,b:4400000,c:3600000,d:1000000};
+  var MULTI={a:6100000,b:5050000,c:4650000,d:1350000};
+  var BNAME={a:&#x27;가 구간&#x27;,b:&#x27;나 구간&#x27;,c:&#x27;다 구간&#x27;,d:&#x27;라 구간&#x27;};
+  var TNAME={i:&#x27;Ⅰ유형&#x27;,m:&#x27;다자녀 첫째·둘째&#x27;};
+  var band=root.querySelector(&#x27;[data-calc-key=&quot;band&quot;]&#x27;);
+  var type=root.querySelector(&#x27;[data-calc-key=&quot;type&quot;]&#x27;);
+  var tuition=root.querySelector(&#x27;[data-calc-key=&quot;tuition&quot;]&#x27;);
+  var out=root.querySelector(&#x27;[data-calc-out]&#x27;);
+  function won(n){return Math.round(n).toLocaleString(&#x27;ko-KR&#x27;)+&#x27;원&#x27;;}
+  function run(){
+    var b=band.value,t=type.value;
+    var annual=(t===&#x27;m&#x27;?MULTI:BANDS)[b]||0;
+    var per=annual/2;
+    var raw=String(tuition.value||&#x27;&#x27;).replace(/,/g,&#x27;&#x27;);
+    var tv=parseFloat(raw);
+    var has=!isNaN(tv)&amp;&amp;tv&gt;0;
+    var recv=has?Math.min(per,tv):per;
+    var gap=has?Math.max(0,tv-recv):0;
+    var h=&#x27;&#x27;;
+    h+=&#x27;&lt;span class=&quot;bc-out-label&quot;&gt;예상 실수령액 (1학기 · 등록금과 한도 중 작은 금액)&lt;/span&gt;&#x27;;
+    h+=&#x27;&lt;strong class=&quot;bc-out-main&quot;&gt;&#x27;+won(recv)+&#x27;&lt;/strong&gt;&#x27;;
+    h+=&#x27;&lt;div class=&quot;bc-row&quot;&gt;&lt;span class=&quot;bc-k&quot;&gt;연간 최대 지원액 (&#x27;+TNAME[t]+&#x27; · &#x27;+BNAME[b]+&#x27;)&lt;/span&gt;&lt;strong class=&quot;bc-v&quot;&gt;&#x27;+won(annual)+&#x27;&lt;/strong&gt;&lt;/div&gt;&#x27;;
+    h+=&#x27;&lt;div class=&quot;bc-row&quot;&gt;&lt;span class=&quot;bc-k&quot;&gt;학기당 최대 지원액 (연간 ÷ 2)&lt;/span&gt;&lt;strong class=&quot;bc-v&quot;&gt;&#x27;+won(per)+&#x27;&lt;/strong&gt;&lt;/div&gt;&#x27;;
+    h+=&#x27;&lt;div class=&quot;bc-row&quot;&gt;&lt;span class=&quot;bc-k&quot;&gt;입력한 1학기 등록금&lt;/span&gt;&lt;strong class=&quot;bc-v&quot;&gt;&#x27;+(has?won(tv):&#x27;미입력 — 한도 전액 기준&#x27;)+&#x27;&lt;/strong&gt;&lt;/div&gt;&#x27;;
+    h+=&#x27;&lt;div class=&quot;bc-row&quot;&gt;&lt;span class=&quot;bc-k&quot;&gt;등록금 중 장학금으로 못 채우는 차액&lt;/span&gt;&lt;strong class=&quot;bc-v&quot;&gt;&#x27;+won(gap)+&#x27;&lt;/strong&gt;&lt;/div&gt;&#x27;;
+    h+=&#x27;&lt;p class=&quot;bc-note&quot;&gt;등록금이 학기 한도보다 적으면 등록금까지만 지원됩니다. 2027학년도부터 기존 10구간이 5구간 체계로 개편됐으며, 위 단가는 한국장학재단 공고 기준 Ⅰ유형·다자녀 첫째·둘째의 구간별 연간 단가입니다. 실제 수혜 금액은 지원구간 산정 결과에 따라 달라집니다.&lt;/p&gt;&#x27;;
+    h+=&#x27;&lt;p class=&quot;bc-next&quot;&gt;다음 단계&lt;/p&gt;&lt;ul class=&quot;bc-steps&quot;&gt;&#x27;;
+    h+=&#x27;&lt;li&gt;2027. 1. 7.(목) 18시까지 한국장학재단에 2027학년도 1학기 1차 신청을 마치세요. 마감일을 제외하고 24시간 접수됩니다.&lt;/li&gt;&#x27;;
+    h+=&#x27;&lt;li&gt;지원구간 산정에 8주 내외가 걸리므로 등록금 납부 일정을 미리 확인하세요.&lt;/li&gt;&#x27;;
+    h+=&#x27;&lt;li&gt;1차를 놓쳤다면 재학 중 2회에 한해 2차 신청으로 수혜받을 수 있습니다.&lt;/li&gt;&#x27;;
+    h+=&#x27;&lt;/ul&gt;&#x27;;
+    out.innerHTML=h;
+  }
+  band.addEventListener(&#x27;change&#x27;,run);
+  type.addEventListener(&#x27;change&#x27;,run);
+  tuition.addEventListener(&#x27;input&#x27;,run);
+  tuition.addEventListener(&#x27;change&#x27;,run);
+  run();
+})();
+&lt;/script&gt;
 &lt;h2&gt;최소 지원액과 지방 국립대학 전액장학금&lt;/h2&gt;
 &lt;p&gt;2027학년도 국가장학금 제도를 통해 학생들은 경제적 부담을 덜고 학업에 집중할 수 있는 기반을 마련하게 됩니다. 특히 2027학년도 기간 동안 대학생들이 실질적인 혜택을 체감할 수 있도록 다양한 지원책이 운영됩니다. 정부와 한국장학재단은 학비 부담을 완화하기 위해 여러 제도적 장치를 정비하고 있으며 이에 따라 대상자들은 사전에 요건을 꼼꼼히 확인하는 것이 중요합니다.&lt;/p&gt;
 &lt;p&gt;라 구간 기준 최소 학기당 50만 원까지 지원받을 수 있어 경제적 여건이 어려운 학생들에게 실질적인 도움이 됩니다. 최소 학기당 50만 원(라 구간)이라는 지원 금액은 등록금 고지서 납부 시 직접 반영되므로 수혜자들의 자금 부담을 즉시 낮추어 줍니다. 학기별로 안정적인 재정 지원이 이루어지므로 학업 지속성을 높이는 데 크게 기여합니다.&lt;/p&gt;
