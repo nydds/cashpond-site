@@ -39,8 +39,8 @@ main{padding-top:34px;padding-bottom:60px;min-height:60vh}
 .post-list{list-style:none;margin:0;padding:0;display:grid;gap:18px}
 .card{display:grid;grid-template-columns:240px 1fr;gap:22px;padding:18px 0;border-top:1px solid var(--line-2);align-items:start}
 .card:first-child{border-top:0;padding-top:4px}
-.card-thumb{display:block;border-radius:12px;overflow:hidden;background:var(--bg-2);aspect-ratio:3/2}
-.card-thumb img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .35s}
+.card-thumb{display:block;border-radius:12px;overflow:hidden;background:var(--bg-2);aspect-ratio:1200 / 630}
+.card-thumb img{width:100%;height:100%;object-fit:cover;object-position:center;display:block;transition:transform .35s}
 .card-thumb:hover img{transform:scale(1.03)}
 .card-cat{display:inline-block;font-size:13px;font-weight:700;color:var(--accent);margin-bottom:6px}
 .card-title{font-size:20px;line-height:1.45;margin:0 0 8px;letter-spacing:-.01em}
@@ -220,4 +220,18 @@ main{padding-top:34px;padding-bottom:60px;min-height:60vh}
   .post .entry-content .timeline li::before{left:-30px;width:20px;height:20px;font-size:11px}
   .post .entry-content .step-card li{padding-left:42px}
   .post .entry-content .checklist li{padding-left:38px}
+}
+
+/* blog-engine-v2 inline calculator card (KR 1~3) */
+.entry-content .smart-calc{background:#f4f7fb;border:1px solid #dbe4f0;border-radius:12px;padding:16px;margin:1.8em 0}
+.entry-content .smart-calc h3{margin:0 0 6px;font-size:1.15em;line-height:1.4;color:var(--ink)}
+.entry-content .smart-calc p{margin:0 0 14px;font-size:14.5px;line-height:1.6;color:#475569}
+.entry-content .smart-calc label{display:block;margin:0 0 6px;font-size:14px;font-weight:700;color:#0f172a}
+.entry-content .smart-calc input[type="number"]{display:block;width:100%;min-height:50px;margin:0 0 12px;padding:10px 14px;border:1px solid #cbd5e1;border-radius:10px;background:#fff;font:inherit;font-size:18px;font-weight:700;color:#0f172a;box-sizing:border-box}
+.entry-content .smart-calc input[type="number"]:focus{outline:2px solid #2563eb;outline-offset:1px;border-color:#2563eb}
+.entry-content .smart-calc output{display:block;padding:12px 14px;border:1px solid #bfdbfe;border-radius:10px;background:#eef3ff;font-size:16px;font-weight:700;line-height:1.5;color:#1d4ed8}
+@media (max-width:480px){
+  .entry-content .smart-calc{padding:16px 14px}
+  .entry-content .smart-calc input[type="number"]{font-size:17px}
+  .entry-content .smart-calc output{font-size:15px}
 }
