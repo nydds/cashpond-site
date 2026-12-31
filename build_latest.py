@@ -10,7 +10,7 @@ import re
 from pathlib import Path
 
 ROOT = Path(__file__).parent
-TODAY = "2026-12-30"
+TODAY = "2027-01-01"
 
 CALC = "https://calc.cashpond.kr"
 
