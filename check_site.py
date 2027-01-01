@@ -10,6 +10,7 @@ Exit code 0 = every check passed. Non-zero = the listed defects.
 
 Pagination defects always fail the run. Broken internal links are reported as
 warnings (pre-existing content debt) and only fail with --strict-links.
+Article date defects are always reported and only fail with --strict-links.
 
 What it checks
 1. Pagination (every page that renders a <nav class="pagination">):
@@ -25,6 +26,8 @@ What it checks
    nothing checked it.
 """
 import argparse
+import json
+from datetime import datetime
 import re
 import sys
 from pathlib import Path
@@ -34,7 +37,10 @@ ROOT = Path(__file__).parent
 NAV_RE = re.compile(r'<nav class="pagination"[^>]*>(.*?)</nav>', re.S)
 LINK_RE = re.compile(r'<a class="pg[^"]*"\s+href="([^"]*)"[^>]*>(.*?)</a>', re.S)
 CUR_RE = re.compile(r'<span class="pg current"[^>]*>(.*?)</span>', re.S)
-HREF_RE = re.compile(r'href="(/[^"]*)"')
+HREF_RE = re.compile(r'href="([^"]*)"')
+JSONLD_RE = re.compile(
+    r'<script\b(?=[^>]*\btype\s*=\s*["\']application/ld\+json["\'])[^>]*>(.*?)</script\s*>',
+    re.I | re.S)
 
 # A list page -> the URL path its page 1 lives at, and the path pattern for page N.
 LISTS = []
@@ -162,11 +168,54 @@ def check_internal_links():
             continue
         text = f.read_text(encoding='utf-8')
         for href in set(HREF_RE.findall(text)):
-            if href.startswith('//'):
-                continue  # protocol-relative external URL (cdnjs, daumcdn)
+            parsed = urlparse(href)
+            own = parsed.netloc.lower() in ('cashpond.kr', 'www.cashpond.kr')
+            if not ((href.startswith('/') and not href.startswith('//'))
+                    or (parsed.scheme in ('http', 'https') and own)
+                    or (href.startswith('//') and own)):
+                continue
             checked += 1
-            if resolve(href, '/') is None:
+            target = resolve(href, '/')
+            if target is None or not target.is_file():
                 problems.append(f'{f.relative_to(ROOT)}: broken href {href}')
+    return checked, problems
+
+
+def check_article_dates():
+    checked, problems = 0, []
+    entry = ROOT / 'entry'
+    if not entry.is_dir():
+        return checked, problems
+    for f in sorted(entry.glob('*.html')):
+        for raw in JSONLD_RE.findall(f.read_text(encoding='utf-8')):
+            try:
+                pending = [json.loads(raw)]
+            except json.JSONDecodeError as exc:
+                problems.append(f'{f.relative_to(ROOT)}: invalid JSON-LD ({exc.msg})')
+                continue
+            while pending:
+                node = pending.pop()
+                if isinstance(node, list):
+                    pending.extend(node)
+                elif isinstance(node, dict):
+                    types = node.get('@type', [])
+                    types = [types] if isinstance(types, str) else types
+                    if isinstance(types, list) and any(
+                            t in ('Article', 'BlogPosting') for t in types):
+                        checked += 1
+                        published = node.get('datePublished')
+                        valid = False
+                        if isinstance(published, str) and published.strip():
+                            try:
+                                datetime.fromisoformat(
+                                    published.strip().replace('Z', '+00:00'))
+                                valid = True
+                            except ValueError:
+                                valid = False
+                        if not valid:
+                            problems.append(
+                                f'{f.relative_to(ROOT)}: {types!r} missing/invalid datePublished {published!r}')
+                    pending.extend(node.values())
     return checked, problems
 
 
@@ -191,13 +240,19 @@ def main():
         print(f'internal links: {n_links} hrefs checked, {len(link_problems)} {level}')
         for p in link_problems[:40]:
             print('  WARN' if not args.strict_links else '  FAIL', p)
+    n_articles, date_problems = check_article_dates()
+    level = 'problem(s)' if args.strict_links else 'warning(s)'
+    print(f'JSON-LD dates: {n_articles} articles checked, {len(date_problems)} {level}')
+    for p in date_problems[:40]:
+        print('  WARN' if not args.strict_links else '  FAIL', p)
     search_problems = []
     if not args.pagination_only:
         search_problems = check_search_index()
         print(f'search-index: {len(search_problems)} problem(s)')
         for p in search_problems:
             print('  FAIL', p)
-    if pag_problems or search_problems or (args.strict_links and link_problems):
+    if (pag_problems or search_problems or
+            (args.strict_links and (link_problems or date_problems))):
         return 1
     print('OK')
     return 0

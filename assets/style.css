@@ -256,3 +256,22 @@ main{padding-top:34px;padding-bottom:60px;min-height:60vh}
   .entry-content .blue-calc .bc-note{font-size:13.5px}
   .entry-content .blue-calc ul.bc-steps li{font-size:13.5px}
 }
+
+/* Wave 6.5 touch-target 44px (2026-12-31) */
+.brand,nav a,.nav a,.site-nav a,footer nav a,.breadcrumb a,a.lang{
+  display:inline-flex;align-items:center;min-height:44px;min-width:44px;
+  box-sizing:border-box;max-width:100%;overflow-wrap:anywhere
+}
+.nav,nav,.site-nav{flex-wrap:wrap}
+.breadcrumb{justify-content:flex-start;column-gap:.25rem}
+button,input[type="button"],input[type="submit"],input[type="reset"]{
+  min-height:44px;min-width:44px;box-sizing:border-box
+}
+input:not([type="hidden"]):not([type="checkbox"]):not([type="radio"]),
+select,textarea{
+  min-height:44px;min-width:0;max-width:100%;box-sizing:border-box
+}
+details summary{
+  min-height:44px;box-sizing:border-box;align-content:center;
+  overflow-wrap:anywhere
+}
